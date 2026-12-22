@@ -1,0 +1,44 @@
+CJ Benchmark — Live Update GIF patch
+====================================
+Only 3 website files are added/replaced. The existing database, automation
+workflow, collector, CSS, original animations and all original assets remain
+untouched. The original GIF is included without re-encoding.
+
+1. GitHub Desktop -> Fetch origin -> Pull origin if shown.
+2. Repository -> Show in Explorer. Back up the current index.html.
+3. Unzip the patch. Merge assets/ into the repository assets/ folder (do not
+   delete or replace the whole folder). Copy update-status.js to the root.
+   If index.html is still the V13 original, copy the supplied index.html too.
+   If you have independently modified index.html, keep your current file
+   and insert the following just before </body> instead:
+   <script src="update-status.js?v=1" defer></script>
+4. Check changes, Commit to main, then Push origin. Cloudflare will deploy
+   the website normally. No re-upload of the database or automation files.
+5. To preview the GIF without starting an update, visit
+   https://cj-benchmark.pages.dev/?update-preview=1
+   The small card will say "Preview mode — no database update."
+   Remove the query string to return to normal mode.
+
+Scheduled actual publishing runs are detected automatically through the
+public GitHub Actions API. The panel only shows while it can confirm
+an active publishing run, not while it is queued or after it ends.
+The website remains usable. No API keys, credentials or extra fee.
+Status checks approximately every 3 minutes while the tab is visible;
+API availability/rate limits can delay detection. On API error the panel
+hides rather than claiming an update is running. Reduced-motion users
+will see the text without the GIF.
+
+OPTIONAL — show banner for manual real updates, but NOT preview runs:
+Edit .github/workflows/cj-grow.yml on GitHub. Immediately after the top
+'name:' line (before 'on:'), add the following single top-level line:
+
+run-name: ${{ github.event_name == 'workflow_dispatch' && inputs.preview && 'CJ Database Preview' || 'CJ Database Publish' }}
+
+Leave the rest of the workflow, including the two daily cron schedules,
+exactly as it is. Commit. New manual non-preview runs will also display
+the GIF. Previously started manual runs without a descriptive title
+cannot be distinguished from preview runs and are intentionally ignored.
+
+Test status: syntax and offline mocked status checks are performed.
+Actual live GitHub API behavior and Cloudflare deployment are not
+verified by this patch. No live site or GitHub repository was altered.
