@@ -580,6 +580,26 @@
           "variants": []
         }
       ]
+    },
+    {
+      "id": "wd-q107140450",
+      "qid": "Q107140450",
+      "brand": "Lexus",
+      "model": "LF-Z Electrified",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-ae4b65b3e8f5004c283231259292c50cae3e293f",
+      "description": "Curated model family from Commons category; exact year, generation and trim unconfirmed.",
+      "editions": [
+        {
+          "id": "wd-q107140450-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://commons.wikimedia.org/wiki/Category:Lexus_LF-Z",
+          "variants": []
+        }
+      ]
     }
   ],
   "photos": [
@@ -5093,7 +5113,111 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "5f55ccf0fedf23e7c70d71469214fc9ac5709039",
       "sha256": "25c3ec1715c3a1c91ae035d50634b0a63ebcf592943ba3cef392f0d5d7ae6dc1"
+    },
+    {
+      "id": "wc-ae4b65b3e8f5004c283231259292c50cae3e293f",
+      "vehicleId": "wd-q107140450",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lexus",
+      "model": "LF-Z Electrified",
+      "year": "Unspecified",
+      "kind": "Concept",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/b1516ea2ea3c27e62c18bc96c6c288ad0e74c9ed5f911687dbb384111a4aa014.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lexus_LF-Z_at_Taipei,_front_3.jpg",
+      "sourceName": "File:Lexus LF-Z at Taipei, front 3.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lexus_LF-Z_at_Taipei%2C_front_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lexus LF-Z at Taipei, front 3.jpg \u2014 Ganbaruby | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ae4b65b3e8f5004c283231259292c50cae3e293f",
+      "sha256": "b1516ea2ea3c27e62c18bc96c6c288ad0e74c9ed5f911687dbb384111a4aa014"
+    },
+    {
+      "id": "wc-c1598f5434575ddafa52eeb9001e80597e56cb00",
+      "vehicleId": "wd-q107140450",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lexus",
+      "model": "LF-Z Electrified",
+      "year": "Unspecified",
+      "kind": "Concept",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/efaf71fc76ea0f749046b54898af97633ece27ada47e6bedacdd368c0e06bab1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lexus_LF-Z_at_Taipei,_front_1.jpg",
+      "sourceName": "File:Lexus LF-Z at Taipei, front 1.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Lexus_LF-Z_at_Taipei%2C_front_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lexus LF-Z at Taipei, front 1.jpg \u2014 Ganbaruby | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "c1598f5434575ddafa52eeb9001e80597e56cb00",
+      "sha256": "efaf71fc76ea0f749046b54898af97633ece27ada47e6bedacdd368c0e06bab1"
+    },
+    {
+      "id": "wc-04ccdf1ea13c4a60ce7ab18724325d173e229f9c",
+      "vehicleId": "wd-q107140450",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lexus",
+      "model": "LF-Z Electrified",
+      "year": "Unspecified",
+      "kind": "Concept",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/38b4c03dd9a0fe3678b18bf27885149cc3c4846b1fe48bd6d470eb2d4456be87.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lexus_LF-Z_at_Taipei,_front_2.jpg",
+      "sourceName": "File:Lexus LF-Z at Taipei, front 2.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Lexus_LF-Z_at_Taipei%2C_front_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lexus LF-Z at Taipei, front 2.jpg \u2014 Ganbaruby | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "04ccdf1ea13c4a60ce7ab18724325d173e229f9c",
+      "sha256": "38b4c03dd9a0fe3678b18bf27885149cc3c4846b1fe48bd6d470eb2d4456be87"
+    },
+    {
+      "id": "wc-ca18ceb19a8c092bbf93bb66d9f3d92c5c05f7cf",
+      "vehicleId": "wd-q107140450",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lexus",
+      "model": "LF-Z Electrified",
+      "year": "Unspecified",
+      "kind": "Concept",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/65df84b788f00de030e1734bf973de412924f4c8d653c1a1932d2f89d1fb9d91.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lexus_LF-Z_at_Taipei,_front_4.jpg",
+      "sourceName": "File:Lexus LF-Z at Taipei, front 4.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/20/Lexus_LF-Z_at_Taipei%2C_front_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lexus LF-Z at Taipei, front 4.jpg \u2014 Ganbaruby | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ca18ceb19a8c092bbf93bb66d9f3d92c5c05f7cf",
+      "sha256": "65df84b788f00de030e1734bf973de412924f4c8d653c1a1932d2f89d1fb9d91"
     }
   ],
-  "modern_last_action": "enrich"
+  "modern_last_action": "new"
 }
