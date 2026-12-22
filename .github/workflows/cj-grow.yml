@@ -1,10 +1,8 @@
-
 name: CJ Benchmark - grow database
 
+run-name: ${{ inputs.preview && 'CJ Database Preview' || 'CJ Database Publish' }}
+
 on:
-  schedule:
-    - cron: '30 6 * * *'
-    - cron: '0 15 * * *'
   workflow_dispatch:
     inputs:
       preview:
@@ -15,6 +13,14 @@ on:
         description: 'Maximum new model families'
         type: number
         default: 10
+      mode:
+        description: 'Update mode'
+        type: choice
+        default: single
+        options:
+          - single
+          - afternoon
+          - night
 
 permissions:
   contents: write
@@ -44,10 +50,9 @@ jobs:
 
       - name: Discover and import
         env:
-          EVENT: ${{ github.event_name }}
-          SCHEDULE: ${{ github.event.schedule }}
           PREVIEW: ${{ inputs.preview }}
           LIMIT: ${{ inputs.limit || 10 }}
+          MODE: ${{ inputs.mode || 'single' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -58,31 +63,41 @@ jobs:
             git add auto-data.js automation/state.json assets/auto
           }
 
-          if [ "$EVENT" = "workflow_dispatch" ]; then
-            if [ "$PREVIEW" = "true" ]; then
-              python automation/collector.py --limit "$LIMIT" --dry-run
-              exit 0
-            fi
+          if [ "$PREVIEW" = "true" ]; then
+            python automation/collector.py --limit "$LIMIT" --dry-run
+            exit 0
+          fi
+
+          if [ "$MODE" = "single" ]; then
             python automation/collector.py --limit "$LIMIT"
             save_batch
+
             if ! git diff --cached --quiet; then
               git commit -m "Update automotive references"
               git push origin HEAD:main
             fi
+
             exit 0
           fi
 
-          if [ "$SCHEDULE" = "30 6 * * *" ]; then
+          if [ "$MODE" = "afternoon" ]; then
             duration=3600
-          else
+          elif [ "$MODE" = "night" ]; then
             duration=10800
+          else
+            echo "Unknown update mode"
+            exit 1
           fi
+
+          echo "CJ Benchmark update mode: $MODE"
+          echo "Maximum update duration: $duration seconds"
 
           end=$(( $(date +%s) + duration ))
           failures=0
 
           while [ "$(date +%s)" -lt "$end" ]; do
             remaining=$(( end - $(date +%s) - 60 ))
+
             if [ "$remaining" -le 0 ]; then
               break
             fi
@@ -91,7 +106,7 @@ jobs:
               remaining=900
             fi
 
-            if timeout "$remaining" python -u automation/collector.py --limit 20 && save_batch; then
+            if timeout --kill-after=10s "$remaining" python -u automation/collector.py --limit 20 && save_batch; then
               failures=0
 
               if git diff --cached --quiet; then
@@ -100,20 +115,38 @@ jobs:
               fi
 
               git commit -m "Grow licensed vehicle database"
-              sleep 30
+
+              pause=30
             else
               git restore --staged --worktree -- auto-data.js automation/state.json assets/auto
               git clean -fd -- assets/auto
-              failures=$((failures + 1))
+
+              failures=$(( failures + 1 ))
 
               if [ "$failures" -ge 3 ]; then
                 echo "Source unavailable. Preserving validated batches."
                 break
               fi
 
-              sleep 180
+              pause=180
             fi
+
+            remaining=$(( end - $(date +%s) - 60 ))
+
+            if [ "$remaining" -le 0 ]; then
+              break
+            fi
+
+            if [ "$pause" -gt "$remaining" ]; then
+              pause="$remaining"
+            fi
+
+            sleep "$pause"
           done
 
           python automation/collector.py --validate
+          node --check auto-data.js
+
           git push origin HEAD:main
+
+          echo "CJ Benchmark database update completed."
