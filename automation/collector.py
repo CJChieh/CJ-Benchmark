@@ -3,7 +3,7 @@
 import argparse, hashlib, html, json, os, re, subprocess, time, unicodedata
 from pathlib import Path
 from html.parser import HTMLParser
-from urllib.parse import urlencode, urlparse, unquote
+from urllib.parse import urlencode, urlparse, unquote, quote
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
@@ -14,7 +14,7 @@ ASSETS = ROOT/'assets/auto'
 WD = 'https://www.wikidata.org/w/api.php'
 COMMONS = 'https://commons.wikimedia.org/w/api.php'
 QUERY = 'https://query.wikidata.org/sparql'
-UA = 'CJBenchmarkCollector/1.0 (https://github.com/CJChieh/CJ-Benchmark; Wikimedia licensed reference archive)'
+UA = 'CJBenchmarkCollector/1.4 (https://github.com/CJChieh/CJ-Benchmark; Wikimedia licensed reference archive)'
 LIMIT = 10
 MAX_BYTES = 150_000_000
 MAX_PHOTOS = 3000
@@ -40,32 +40,36 @@ def get(url, params=None, binary=False, maxsize=8_000_000):
                 if len(data)>maxsize: raise ValueError('Response exceeds size limit')
                 if binary and urlparse(r.geturl()).hostname!='upload.wikimedia.org': raise ValueError('Unexpected image host')
                 time.sleep(.35)
-                return data if binary else json.loads(data)
+                if binary: return data
+                decoded=json.loads(data)
+                if isinstance(decoded,dict) and decoded.get('error'):
+                    retry=r.headers.get('Retry-After','')
+                    if retry.isdigit(): decoded['_retry_after']=int(retry)
+                return decoded
         except HTTPError as e:
             if e.code not in (429,500,502,503,504) or attempt==2: raise
             delay=e.headers.get('Retry-After','')
-            time.sleep(min(60,int(delay)) if delay.isdigit() else 3*(attempt+1))
+            time.sleep(max(5,int(delay)) if delay.isdigit() else 5*(2**attempt))
         except (TimeoutError, URLError):
             if attempt==2: raise
             time.sleep(3*(attempt+1))
 
+class SourceUnavailable(RuntimeError): pass
 
 def api(url, **params):
-    for attempt in range(6):
-        data = get(url, {
-            'format': 'json',
-            'formatversion': 2,
-            'maxlag': 5,
-            **params
-        })
-        if 'error' not in data:
-            return data
-        error = data['error']
-        if error.get('code') != 'maxlag' or attempt == 5:
+    # Respect maxlag and Retry-After; never bypass the server's load protection.
+    for attempt in range(4):
+        data=get(url,{'format':'json','formatversion':2,'maxlag':5,**params})
+        error=data.get('error')
+        if not error: return data
+        if error.get('code') not in ('maxlag','ratelimited','readonly'):
             raise RuntimeError(str(error))
-        delay = min(60, 10 * (2 ** attempt))
-        print(f"Wikidata busy. Retrying in {delay}s...")
-        time.sleep(delay)
+        if attempt==3: raise SourceUnavailable(str(error))
+        try: lag=float(error.get('lag',0))
+        except (ValueError,TypeError): lag=0
+        wait=max(15*(2**attempt),min(120,lag),data.get('_retry_after',0))
+        print(f"Source busy ({error.get('code')}); waiting {wait:.0f}s before retry",flush=True)
+        time.sleep(wait)
 
 
 def norm(s):
@@ -107,6 +111,10 @@ def classify(title):
       (r'\b(door panel|door trim)\b',['Interior','Door panel']),
       (r'\b(center console|centre console)\b',['Interior','Center console']),
       (r'\b(seats?|seating)\b',['Interior','Seats']),
+      (r'\b(ambient lighting|ambient light)\b',['Interior','Lighting','Ambient lighting']),
+      (r'\b(headliner|roof lining)\b',['Interior','Headliner']),
+      (r'\b(central screen|center display|infotainment|instrument cluster|head.up display)\b',['Interior','HMI']),
+      (r'\b(upholstery|stitching)\b',['Interior','CMF']),
       (r'\b(interior|cabin)\b',['Interior']),
       (r'\b(exterior|front view|rear view|side view|three.quarter|front|rear|side)\b',['Exterior'])]
     for pattern,tags in patterns:
@@ -114,7 +122,7 @@ def classify(title):
     return []
 
 def depicted_titles(qid):
-    data=api(COMMONS,action='query',list='search',srsearch='haswbstatement:P180='+qid,srnamespace=6,srlimit=8,srprop='')
+    data=api(COMMONS,action='query',list='search',srsearch='haswbstatement:P180='+qid,srnamespace=6,srlimit=20,srprop='')
     return [r['title'].removeprefix('File:') for r in data.get('query',{}).get('search',[]) if '|' not in r['title']]
 
 def info_for(titles):
@@ -188,7 +196,49 @@ def verify(state, original, assets=ASSETS, pending=None):
     assert len(state['photos'])<=MAX_PHOTOS
     assert sum(len(pending.get(Path(p['image']).name,b'')) if Path(p['image']).name in pending else (assets/Path(p['image']).name).stat().st_size for p in state['photos'])<=MAX_BYTES
 
-def run(limit,dry=False):
+# Checked model identities and exact Commons categories; no live Wikidata lookup
+# required during the seed pass. Categories are model-level, never trim assertions.
+SEEDS = [
+ ('Q123470261','Xiaomi','SU7',('Xiaomi SU7',),()),
+ ('Q110114350','Kia','EV9',('Kia EV9',),('Kia EV9 MV1 Dark Gray Black Interior (2).jpg','Kia EV9 MV1 Dark Gray Black Interior (3).jpg')),
+ ('Q111210349','Lotus','Eletre',('Lotus Eletre',),('Lotus Eletre interior.jpg',)),
+ ('Q118120953','Toyota','Crown Sport',('Toyota Crown Sport',),('Toyota Crown Sport Z interior.jpg',)),
+ ('Q99342695','Hyundai','Ioniq 5',('Hyundai Ioniq 5',),('Hyundai IONIQ5 interior in Japan.jpg',)),
+ ('Q86663388','BMW','iX',('BMW iX','BMW iX interiors'),('BMW iX Dashboard CRI 04 2022 5612.jpg','BMW iX hex steering wheel CRI 12 2021 2731.jpg')),
+ ('Q64151961','Honda','e',('Honda e',),('Dashboard Honda e.jpg','Honda e.jpg')),
+ ('Q110184725','NIO','ET5',('NIO ET5 (fastback)','NIO ET5 Touring'),('NIO ET5.jpg',)),
+ ('Q114414285','BYD','Seal',('BYD Seal (BEV)',),('BYD Seal.jpg',)),
+]
+
+def seed_vehicle(seed):
+    q,brand,model,cats,preferred=seed
+    vid='wd-'+q.lower()
+    source='https://commons.wikimedia.org/wiki/Category:'+quote(cats[0].replace(' ','_'),safe='():')
+    return dict(id=vid,qid=q,brand=brand,model=model,origin='Unspecified',body='Unspecified',cover='',
+      description='Curated model family from Commons category; exact year, generation and trim unconfirmed.',
+      editions=[dict(id=vid+'-unknown',label='Model reference',year='Unspecified',generation='Unassigned',source=source,variants=[])])
+
+def seed_titles(seed):
+    q,brand,model,cats,preferred=seed
+    titles=list(preferred)
+    # Query exact model categories, no broad text-search matching.
+    for cat in cats:
+        # Search for interior titles within the same category before general photos.
+        try:
+            data=api(COMMONS,action='query',list='search',srsearch='incategory:"'+cat+'" (interior OR dashboard OR cockpit OR steering OR seats)',srnamespace=6,srlimit=30,srprop='')
+            titles.extend(r['title'].removeprefix('File:') for r in data.get('query',{}).get('search',[]))
+        except RuntimeError as exc:
+            if isinstance(exc,SourceUnavailable): raise
+            print('Interior search unavailable; using category listing:',exc,flush=True)
+        data=api(COMMONS,action='query',list='categorymembers',cmtitle='Category:'+cat,cmtype='file',cmlimit=100)
+        rows=data.get('query',{}).get('categorymembers',[])
+        titles.extend(r['title'].removeprefix('File:') for r in rows if r.get('ns')==6)
+    # Exclude known non-reference file types and explicit comparisons / illustrations.
+    titles=[t for t in dict.fromkeys(titles) if '|' not in t and re.search(r'\.(jpe?g|png|webp)$',t,re.I)
+            and not re.search(r'\b(logo|diagram|drawing|rendering|concept|prototype|comparison| and | vs )\b',t,re.I)]
+    return sorted(titles,key=lambda t: (0 if 'Interior' in classify(t) else 1,0 if t in preferred else 1))[:24]
+
+def run(limit,dry=False,seed_mode=False):
     state=json.loads(STATE.read_text()); original=base(); verify(state,original)
     known={key(v['brand'],v['model']) for v in original['vehicles']+state['vehicles']}
     # Existing named variants are also protected from exact duplicate families.
@@ -198,11 +248,17 @@ def run(limit,dry=False):
     known.update(key(b,m) for b,m in [('BMW','7 Series'),('BMW','i7'),('Mercedes-Benz','EQS'),('Zeekr','009'),('XPeng','X9'),('Bentley','Batur'),('Land Rover','Range Rover'),('Range Rover','Range Rover')])
     if len(state['photos'])>=MAX_PHOTOS or sum((ASSETS/Path(p['image']).name).stat().st_size for p in state['photos'])>=MAX_BYTES:
         print('Storage cap reached; no changes');return
-    qids=discover(state['cursor'])
-    if not qids: state['cursor']=''
-    ents=entities(qids)
-    mids=list(dict.fromkeys(q for e in ents.values() for p in ('P1716','P176','P495') for q in ids(e,p)))
-    related=entities(mids)
+    seed_map={x[0]:x for x in SEEDS if key(x[1],x[2]) not in known and x[0] not in {v['qid'] for v in state['vehicles']}}
+    if seed_mode:
+        qids=list(seed_map)
+        ents={};related={}
+        if not qids: print('Seed queue exhausted');return 0
+    else:
+        qids=discover(state['cursor'])
+        if not qids: state['cursor']=''
+        ents=entities(qids)
+        mids=list(dict.fromkeys(q for e in ents.values() for p in ('P1716','P176','P495') for q in ids(e,p)))
+        related=entities(mids)
     seen={p['commonsSha'] for p in state['photos']}; hashes={p['sha256'] for p in state['photos']}
     for p in original['photos']:
         if p.get('image','').startswith('assets/') and (ROOT/p['image']).is_file(): hashes.add(hashlib.sha256((ROOT/p['image']).read_bytes()).hexdigest())
@@ -210,16 +266,21 @@ def run(limit,dry=False):
     total=sum((ASSETS/Path(p['image']).name).stat().st_size for p in state['photos'])
     known_qids={v['qid'] for v in state['vehicles']}
     for q in qids:
-        if added>=limit or len(state['photos'])>=MAX_PHOTOS or total>=MAX_BYTES: break
-        state['cursor']=q
-        e=ents.get(q,{}); v=make_vehicle(q,e,related)
+        if added>=limit or (seed_mode and added>=1) or len(state['photos'])>=MAX_PHOTOS or total>=MAX_BYTES: break
+        if not seed_mode: state['cursor']=q
+        e=ents.get(q,{}); v=seed_vehicle(seed_map[q]) if seed_mode else make_vehicle(q,e,related)
         if not v or q in known_qids or key(v['brand'],v['model']) in known:continue
-        titles=[t for t in claims(e,'P18') if isinstance(t,str) and '|' not in t][:3]
-        titles=list(dict.fromkeys(titles+depicted_titles(q)))[:8]
+        if seed_mode:
+            titles=seed_titles(seed_map[q])
+        else:
+            titles=[t for prop in ('P5775','P18') for t in claims(e,prop) if isinstance(t,str) and '|' not in t][:5]
+            titles=list(dict.fromkeys(titles+depicted_titles(q)))[:24]
+        pages=info_for(titles)
+        pages.sort(key=lambda page: ('Interior' not in classify(page.get('title','')), not bool(classify(page.get('title','')))))
         photos=[]
-        for page in info_for(titles):
+        for page in pages:
             c=photo_candidate(page)
-            if len(photos)>=4:break
+            if len(photos)>=8:break
             if not c or c['commonsSha'] in seen or len(state['photos'])+len(photos)>=MAX_PHOTOS:continue
             try: data=get(c['thumb'],binary=True,maxsize=650_000); ext=ext_for(data)
             except (ValueError,HTTPError) as ex:
@@ -230,21 +291,30 @@ def run(limit,dry=False):
             fn=sha+'.'+ext; pending[fn]=data; total+=len(data); hashes.add(sha);seen.add(c['commonsSha'])
             categories=c['categories']
             credit=f"{c['title']} — {c['author']}" + (f" | {c['credit']}" if c['credit'] else '') + ' | Wikimedia Commons; thumbnail resized'
-            p=dict(id='wc-'+c['commonsSha'],vehicleId=v['id'],editionId=None,variantId=None,brand=v['brand'],model=v['model'],year=v['editions'][0]['year'],kind='Reference',type=v['body'],categories=categories,detail=categories[-1] if categories else 'Reference photograph',description='Model-level image linked by Wikidata or Commons structured depicts metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.',image='assets/auto/'+fn,source=c['source'],sourceName=c['title'],imageSource=c['original'],credit=credit,license=c['license'],licenseKey=c['licenseKey'],licenseUrl=c['licenseUrl'],commonsSha=c['commonsSha'],sha256=sha)
+            p=dict(id='wc-'+c['commonsSha'],vehicleId=v['id'],editionId=None,variantId=None,brand=v['brand'],model=v['model'],year=v['editions'][0]['year'],kind='Reference',type=v['body'],categories=categories,detail=categories[-1] if categories else 'Reference photograph',description='Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.',image='assets/auto/'+fn,source=c['source'],sourceName=c['title'],imageSource=c['original'],credit=credit,license=c['license'],licenseKey=c['licenseKey'],licenseUrl=c['licenseUrl'],commonsSha=c['commonsSha'],sha256=sha)
             photos.append(p)
         if photos:
             v['cover']=photos[0]['id'];state['vehicles'].append(v);state['photos'].extend(photos);known.add(key(v['brand'],v['model']));known_qids.add(q);added+=1
     verify(state,original,pending=pending)
     print(f'Added {added} vehicle families / {len(pending)} photos; total {len(state["vehicles"])} families, {total:,} bytes; cursor {state["cursor"]}')
-    if dry:return
+    if dry:return added
     ASSETS.mkdir(parents=True,exist_ok=True)
     for name,data in pending.items(): (ASSETS/name).write_bytes(data)
     for path,content in [(STATE,json.dumps(state,ensure_ascii=True,indent=2)+'\n'),(JS,render_state(state))]:
         tmp=path.with_suffix(path.suffix+'.tmp');tmp.write_text(content,encoding='utf-8');os.replace(tmp,path)
+    return added
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--limit',type=int,default=LIMIT);parser.add_argument('--dry-run',action='store_true');parser.add_argument('--validate',action='store_true');args=parser.parse_args()
     if not 1<=args.limit<=20:parser.error('limit must be 1–20')
     if args.validate:
         state=json.loads(STATE.read_text());verify(state,base());assert JS.read_text()==render_state(state);print('Database validated')
-    else:run(args.limit,args.dry_run)
+    else:
+        # Seed pass is independent of the Wikidata API. Persist success before
+        # attempting any other source in a later batch.
+        try:
+            seeded=run(args.limit,args.dry_run,seed_mode=True)
+        except (SourceUnavailable,HTTPError,URLError,TimeoutError) as exc:
+            print('Commons seed source unavailable:',exc,flush=True)
+            seeded=0
+        if not seeded: run(args.limit,args.dry_run)

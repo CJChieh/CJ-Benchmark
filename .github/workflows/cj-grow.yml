@@ -1,7 +1,5 @@
 name: CJ Benchmark - grow database
-
 run-name: ${{ inputs.preview && 'CJ Database Preview' || 'CJ Database Publish' }}
-
 on:
   workflow_dispatch:
     inputs:
@@ -10,7 +8,7 @@ on:
         type: boolean
         default: true
       limit:
-        description: 'Maximum new model families'
+        description: 'Maximum new model families per batch (1-20)'
         type: number
         default: 10
       mode:
@@ -21,132 +19,105 @@ on:
           - single
           - afternoon
           - night
-
 permissions:
   contents: write
-
 concurrency:
   group: cj-grow-${{ github.repository }}
   cancel-in-progress: false
-
 jobs:
   collect:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 200
-
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
       - name: Validate and test
         run: |
           python automation/collector.py --validate
           python -m unittest discover -s automation -p 'test_*.py' -v
+          node --check auto-data.js
           node automation/test_ui.js
-
       - name: Discover and import
         env:
           PREVIEW: ${{ inputs.preview }}
           LIMIT: ${{ inputs.limit || 10 }}
-          MODE: ${{ inputs.mode || 'single' }}
+          MODE: ${{ inputs.mode }}
         run: |
+          set -euo pipefail
+          cp automation/state.json "$RUNNER_TEMP/cj-before.json"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          save_batch() {
-            python automation/collector.py --validate &&
-            node --check auto-data.js &&
-            git add auto-data.js automation/state.json assets/auto
-          }
-
           if [ "$PREVIEW" = "true" ]; then
-            python automation/collector.py --limit "$LIMIT" --dry-run
+            python -u automation/collector.py --limit "$LIMIT" --dry-run
             exit 0
           fi
-
-          if [ "$MODE" = "single" ]; then
-            python automation/collector.py --limit "$LIMIT"
-            save_batch
-
-            if ! git diff --cached --quiet; then
-              git commit -m "Update automotive references"
-              git push origin HEAD:main
-            fi
-
-            exit 0
-          fi
-
-          if [ "$MODE" = "afternoon" ]; then
-            duration=3600
-          elif [ "$MODE" = "night" ]; then
-            duration=10800
-          else
-            echo "Unknown update mode"
-            exit 1
-          fi
-
-          echo "CJ Benchmark update mode: $MODE"
-          echo "Maximum update duration: $duration seconds"
-
+          case "$MODE" in
+            single) duration=900 ;;
+            afternoon) duration=3600 ;;
+            night) duration=10800 ;;
+            *) echo "Invalid mode: $MODE"; exit 1 ;;
+          esac
           end=$(( $(date +%s) + duration ))
+          attempts=0
+          good=0
           failures=0
-
+          empty=0
           while [ "$(date +%s)" -lt "$end" ]; do
-            remaining=$(( end - $(date +%s) - 60 ))
-
-            if [ "$remaining" -le 0 ]; then
-              break
-            fi
-
-            if [ "$remaining" -gt 900 ]; then
-              remaining=900
-            fi
-
-            if timeout --kill-after=10s "$remaining" python -u automation/collector.py --limit 20 && save_batch; then
+            remaining=$((end - $(date +%s) - 60))
+            if [ "$remaining" -le 0 ]; then break; fi
+            if [ "$remaining" -gt 900 ]; then remaining=900; fi
+            attempts=$((attempts+1))
+            before=$(python -c 'import json; s=json.load(open("automation/state.json")); print(len(s["vehicles"]),len(s["photos"]))')
+            if timeout "$remaining" python -u automation/collector.py --limit "$LIMIT" &&
+               python automation/collector.py --validate && node --check auto-data.js; then
+              good=$((good+1))
               failures=0
-
-              if git diff --cached --quiet; then
-                echo "No further changes. Stopping safely."
-                break
+              after=$(python -c 'import json; s=json.load(open("automation/state.json")); print(len(s["vehicles"]),len(s["photos"]))')
+              git add -- auto-data.js automation/state.json assets/auto
+              if ! git diff --cached --quiet; then
+                git commit -m "Grow automotive reference database"
               fi
-
-              git commit -m "Grow licensed vehicle database"
-
-              pause=30
+              if [ "$before" = "$after" ]; then
+                empty=$((empty+1))
+                echo "No new vehicles or photos this batch."
+                if [ "$empty" -ge 3 ]; then break; fi
+              else
+                empty=0
+              fi
+              if [ "$MODE" = "single" ]; then break; fi
+              sleep 30
             else
               git restore --staged --worktree -- auto-data.js automation/state.json assets/auto
               git clean -fd -- assets/auto
-
-              failures=$(( failures + 1 ))
-
-              if [ "$failures" -ge 3 ]; then
-                echo "Source unavailable. Preserving validated batches."
-                break
-              fi
-
-              pause=180
+              failures=$((failures+1))
+              echo "::warning::Source failed or batch timed out; preserved committed batches. Retry after backoff."
+              if [ "$MODE" = "single" ]; then break; fi
+              remaining=$((end - $(date +%s) - 60))
+              if [ "$remaining" -le 0 ]; then break; fi
+              delay=$((60 * failures))
+              if [ "$delay" -gt 300 ]; then delay=300; fi
+              if [ "$delay" -gt "$remaining" ]; then delay=$remaining; fi
+              sleep "$delay"
             fi
-
-            remaining=$(( end - $(date +%s) - 60 ))
-
-            if [ "$remaining" -le 0 ]; then
-              break
-            fi
-
-            if [ "$pause" -gt "$remaining" ]; then
-              pause="$remaining"
-            fi
-
-            sleep "$pause"
           done
-
           python automation/collector.py --validate
           node --check auto-data.js
-
           git push origin HEAD:main
-
-          echo "CJ Benchmark database update completed."
+          python - "$RUNNER_TEMP/cj-before.json" <<'PY'
+          import json, os, sys
+          a=json.load(open(sys.argv[1])); b=json.load(open("automation/state.json"))
+          v=len(b["vehicles"])-len(a["vehicles"]); p=len(b["photos"])-len(a["photos"])
+          message=f"New vehicle families: {v}; new photos: {p}. Total automated families: {len(b['vehicles'])}; photos: {len(b['photos'])}."
+          print(message)
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
+              f.write("## CJ Benchmark update\n\n"+message+"\n")
+              if not (v or p): f.write("\nNo new data published. Review source and storage logs.\n")
+          if not (v or p): print("::warning::No new data published")
+          PY
+          if [ "$good" -eq 0 ]; then
+            echo "::error::No successful collection batch"
+            exit 1
+          fi
