@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""Bounded, fail-closed Wikimedia import. No credentials or paid APIs."""
+import argparse, hashlib, html, json, os, re, subprocess, time, unicodedata
+from pathlib import Path
+from html.parser import HTMLParser
+from urllib.parse import urlencode, urlparse, unquote
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError, URLError
+
+ROOT = Path(__file__).resolve().parents[1]
+STATE = ROOT/'automation/state.json'
+JS = ROOT/'auto-data.js'
+ASSETS = ROOT/'assets/auto'
+WD = 'https://www.wikidata.org/w/api.php'
+COMMONS = 'https://commons.wikimedia.org/w/api.php'
+QUERY = 'https://query.wikidata.org/sparql'
+UA = 'CJBenchmarkCollector/1.0 (https://github.com/CJChieh/CJ-Benchmark; Wikimedia licensed reference archive)'
+LIMIT = 10
+MAX_BYTES = 150_000_000
+MAX_PHOTOS = 3000
+LICENSES = {'cc0':'https://creativecommons.org/publicdomain/zero/1.0/'}
+for family in ('by','by-sa'):
+    for version in ('2.0','2.5','3.0','4.0'):
+        LICENSES[f'cc-{family}-{version}'] = f'https://creativecommons.org/licenses/{family}/{version}/'
+
+class Plain(HTMLParser):
+    def __init__(self): super().__init__(convert_charrefs=True); self.parts=[]
+    def handle_data(self,data): self.parts.append(data)
+
+def clean(value):
+    p=Plain(); p.feed(str(value or '')); return ' '.join(' '.join(p.parts).split())[:500]
+
+def get(url, params=None, binary=False, maxsize=8_000_000):
+    if params: url += '?' + urlencode(params)
+    for attempt in range(3):
+        try:
+            req=Request(url,headers={'User-Agent':UA,'Accept':'image/jpeg,image/png,image/webp' if binary else 'application/json'})
+            with urlopen(req, timeout=35) as r:
+                data=r.read(maxsize+1)
+                if len(data)>maxsize: raise ValueError('Response exceeds size limit')
+                if binary and urlparse(r.geturl()).hostname!='upload.wikimedia.org': raise ValueError('Unexpected image host')
+                time.sleep(.35)
+                return data if binary else json.loads(data)
+        except HTTPError as e:
+            if e.code not in (429,500,502,503,504) or attempt==2: raise
+            delay=e.headers.get('Retry-After','')
+            time.sleep(min(60,int(delay)) if delay.isdigit() else 3*(attempt+1))
+        except (TimeoutError, URLError):
+            if attempt==2: raise
+            time.sleep(3*(attempt+1))
+
+def api(url, **params):
+    data=get(url,{'format':'json','formatversion':2,'maxlag':5,**params})
+    if 'error' in data: raise RuntimeError(str(data['error']))
+    return data
+
+def norm(s):
+    return ''.join(c for c in unicodedata.normalize('NFKD',s).casefold() if c.isalnum() and not unicodedata.combining(c))
+def key(brand,model):
+    b=norm(brand); m=norm(model)
+    return (b,m[len(b):] if m.startswith(b) else m)
+
+def base():
+    # Evaluate only locally supplied, unchanged original data files, not downloaded JavaScript.
+    script="const fs=require('fs'),vm=require('vm'); const c=vm.createContext({}); for(const f of ['data.js','catalog-data.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c); console.log(vm.runInContext('JSON.stringify({vehicles:VEHICLES,photos:[...CATALOG_PHOTOS,...LINKED_SEED,...CONCEPTS]})',c));"
+    return json.loads(subprocess.check_output(['node','-e',script],cwd=ROOT,text=True))
+
+def claims(entity,p):
+    return [s['mainsnak']['datavalue']['value'] for s in entity.get('claims',{}).get(p,[]) if s.get('rank')!='deprecated' and 'datavalue' in s.get('mainsnak',{})]
+def label(e):
+    return clean(e.get('labels',{}).get('en',{}).get('value',''))
+def ids(e,p):
+    return [v['id'] for v in claims(e,p) if isinstance(v,dict) and re.fullmatch(r'Q\d+',v.get('id',''))]
+def entities(qids):
+    result={}
+    for i in range(0,len(qids),40):
+        result.update(api(WD,action='wbgetentities',ids='|'.join(qids[i:i+40]),props='labels|claims',languages='en').get('entities',{}))
+    return result
+
+def discover(cursor):
+    if cursor and not re.fullmatch(r'Q\d+',cursor): raise ValueError('Bad cursor')
+    filt=f'FILTER(STR(?item) > "http://www.wikidata.org/entity/{cursor}")' if cursor else ''
+    q=f'SELECT DISTINCT ?item WHERE {{ ?item wdt:P31 wd:Q3231690; wdt:P18 ?image. {filt} }} ORDER BY STR(?item) LIMIT 60'
+    data=get(QUERY,{'query':q,'format':'json'})
+    return [r['item']['value'].rsplit('/',1)[-1] for r in data['results']['bindings']]
+
+def meta(info,k): return clean(info.get('extmetadata',{}).get(k,{}).get('value',''))
+def classify(title):
+    # Classify only explicit file-name evidence; do not infer CMF or trim from appearance.
+    title=title.lower().replace('_',' ')
+    patterns=[(r'\b(steering wheel)\b',['Interior','Steering wheel']),
+      (r'\b(dashboard|cockpit|instrument panel)\b',['Interior','Dashboard']),
+      (r'\b(door panel|door trim)\b',['Interior','Door panel']),
+      (r'\b(center console|centre console)\b',['Interior','Center console']),
+      (r'\b(seats?|seating)\b',['Interior','Seats']),
+      (r'\b(interior|cabin)\b',['Interior']),
+      (r'\b(exterior|front view|rear view|side view|three.quarter|front|rear|side)\b',['Exterior'])]
+    for pattern,tags in patterns:
+        if re.search(pattern,title): return tags
+    return []
+
+def depicted_titles(qid):
+    data=api(COMMONS,action='query',list='search',srsearch='haswbstatement:P180='+qid,srnamespace=6,srlimit=8,srprop='')
+    return [r['title'].removeprefix('File:') for r in data.get('query',{}).get('search',[]) if '|' not in r['title']]
+
+def info_for(titles):
+    if not titles:return []
+    result=api(COMMONS,action='query',titles='|'.join('File:'+t.removeprefix('File:') for t in titles),redirects=1,prop='imageinfo',iiprop='url|mime|sha1|size|extmetadata',iiurlwidth=800)
+    return result.get('query',{}).get('pages',[])
+
+def photo_candidate(page):
+    if page.get('missing') or not page.get('imageinfo'):return None
+    i=page['imageinfo'][0]; lic=meta(i,'License').lower()
+    if lic not in LICENSES or meta(i,'Restrictions') not in ('','None'):return None
+    if meta(i,'NonFree').lower() in ('true','yes','1'):return None
+    author=meta(i,'Artist')
+    if not author or author.lower() in ('unknown','unknown author','not provided'):return None
+    credit=' | '.join(filter(None,[meta(i,'Credit'),meta(i,'Attribution')]))
+    declared=meta(i,'LicenseUrl')
+    if declared and declared.replace('http://','https://',1).rstrip('/')!=LICENSES[lic].rstrip('/'):return None
+    title=page.get('title','')
+    thumb=i.get('thumburl',''); original=i.get('url',''); source=i.get('descriptionurl','')
+    if not all(urlparse(u).scheme=='https' and urlparse(u).hostname==h for u,h in [(thumb,'upload.wikimedia.org'),(original,'upload.wikimedia.org'),(source,'commons.wikimedia.org')]):return None
+    if i.get('mime') not in ('image/jpeg','image/png','image/webp') or not re.fullmatch(r'[a-z0-9]{20,64}',i.get('sha1','')):return None
+    if i.get('width',0)<400 or i.get('height',0)<250:return None
+    return dict(title=title,thumb=thumb,original=original,source=source,author=author,credit=credit,license=meta(i,'LicenseShortName') or lic,licenseKey=lic,licenseUrl=LICENSES[lic],commonsSha=i['sha1'],categories=classify(title))
+
+def ext_for(data):
+    if data.startswith(b'\xff\xd8\xff') and data.endswith(b'\xff\xd9'):return 'jpg'
+    if data.startswith(b'\x89PNG\r\n\x1a\n') and data.endswith(b'IEND\xaeB\x60\x82'):return 'png'
+    if data.startswith(b'RIFF') and data[8:12]==b'WEBP' and int.from_bytes(data[4:8],'little')+8==len(data):return 'webp'
+    raise ValueError('Unsupported or truncated image')
+
+def make_vehicle(qid,e,related):
+    mid=ids(e,'P1716') or ids(e,'P176')
+    model=label(e); brand=label(related.get(mid[0],{})) if len(mid)==1 else ''
+    if not brand or not model or not claims(e,'P18'):return None
+    originids=ids(e,'P495')
+    origin=label(related.get(originids[0],{})) if len(originids)==1 else ''
+    dates=claims(e,'P5204')
+    years={v['time'][1:5] for v in dates if isinstance(v,dict) and v.get('precision',0)>=9 and re.match(r'^\+\d{4}-',v.get('time',''))}
+    year=next(iter(years)) if len(years)==1 else 'Unspecified'
+    source='https://www.wikidata.org/wiki/'+qid
+    vid='wd-'+qid.lower()
+    return dict(id=vid,qid=qid,brand=brand,model=model,origin=origin or 'Unspecified',body='Unspecified',cover='',description='Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.',editions=[dict(id=vid+'-unknown',label='Model reference',year=year,generation='Unassigned',source=source,variants=[])])
+
+def render_state(state):
+    data={k:state[k] for k in ('vehicles','photos')}
+    return '// Generated by automation/collector.py. Do not edit by hand.\nconst AUTO_DATA = '+json.dumps(data,ensure_ascii=True,separators=(',',':'))+';\nVEHICLES.push(...AUTO_DATA.vehicles);\nCATALOG_PHOTOS.push(...AUTO_DATA.photos);\n'
+
+def verify(state, original, assets=ASSETS, pending=None):
+    pending=pending or {}
+    vids={v['id'] for v in original['vehicles']}; pids={p['id'] for p in original['photos']}
+    vmap={}; keys={key(v['brand'],v['model']) for v in original['vehicles']}
+    hashes=set(); commons=set()
+    for v in state['vehicles']:
+        assert re.fullmatch(r'wd-q\d+',v['id']) and v['id'] not in vids and key(v['brand'],v['model']) not in keys
+        vids.add(v['id']); keys.add(key(v['brand'],v['model'])); vmap[v['id']]=v
+        assert v['editions'] and not v['editions'][0]['variants']
+    for p in state['photos']:
+        assert p['id'] not in pids and re.fullmatch(r'wc-[a-z0-9]+',p['id'])
+        pids.add(p['id'])
+        assert p['vehicleId'] in vmap and p['editionId'] is None and p['variantId'] is None
+        assert p['licenseKey'] in LICENSES and p['licenseUrl']==LICENSES[p['licenseKey']] and p['credit']
+        assert urlparse(p['source']).hostname=='commons.wikimedia.org' and urlparse(p['source']).scheme=='https'
+        assert p['commonsSha'] not in commons and p['sha256'] not in hashes
+        commons.add(p['commonsSha']);hashes.add(p['sha256'])
+        assert re.fullmatch(r'assets/auto/[a-f0-9]{64}\.(jpg|png|webp)',p['image'])
+        path=assets/Path(p['image']).name
+        data=pending[path.name] if path.name in pending else path.read_bytes()
+        assert hashlib.sha256(data).hexdigest()==p['sha256'] and ext_for(data)==path.suffix[1:]
+        assert (p['brand'],p['model'])==(vmap[p['vehicleId']]['brand'],vmap[p['vehicleId']]['model'])
+    assert all(any(p['id']==v['cover'] and p['vehicleId']==v['id'] for p in state['photos']) for v in state['vehicles'])
+    assert len(state['photos'])<=MAX_PHOTOS
+    assert sum(len(pending.get(Path(p['image']).name,b'')) if Path(p['image']).name in pending else (assets/Path(p['image']).name).stat().st_size for p in state['photos'])<=MAX_BYTES
+
+def run(limit,dry=False):
+    state=json.loads(STATE.read_text()); original=base(); verify(state,original)
+    known={key(v['brand'],v['model']) for v in original['vehicles']+state['vehicles']}
+    # Existing named variants are also protected from exact duplicate families.
+    known.update(key(v['brand'],t['name']) for v in original['vehicles'] for e in v['editions'] for t in e['variants'])
+    known.update(key(p['brand'],p['model']) for p in original['photos'])
+    # Editorial families have combined or alternate names.
+    known.update(key(b,m) for b,m in [('BMW','7 Series'),('BMW','i7'),('Mercedes-Benz','EQS'),('Zeekr','009'),('XPeng','X9'),('Bentley','Batur'),('Land Rover','Range Rover'),('Range Rover','Range Rover')])
+    if len(state['photos'])>=MAX_PHOTOS or sum((ASSETS/Path(p['image']).name).stat().st_size for p in state['photos'])>=MAX_BYTES:
+        print('Storage cap reached; no changes');return
+    qids=discover(state['cursor'])
+    if not qids: state['cursor']=''
+    ents=entities(qids)
+    mids=list(dict.fromkeys(q for e in ents.values() for p in ('P1716','P176','P495') for q in ids(e,p)))
+    related=entities(mids)
+    seen={p['commonsSha'] for p in state['photos']}; hashes={p['sha256'] for p in state['photos']}
+    for p in original['photos']:
+        if p.get('image','').startswith('assets/') and (ROOT/p['image']).is_file(): hashes.add(hashlib.sha256((ROOT/p['image']).read_bytes()).hexdigest())
+    pending={}; added=0
+    total=sum((ASSETS/Path(p['image']).name).stat().st_size for p in state['photos'])
+    known_qids={v['qid'] for v in state['vehicles']}
+    for q in qids:
+        if added>=limit or len(state['photos'])>=MAX_PHOTOS or total>=MAX_BYTES: break
+        state['cursor']=q
+        e=ents.get(q,{}); v=make_vehicle(q,e,related)
+        if not v or q in known_qids or key(v['brand'],v['model']) in known:continue
+        titles=[t for t in claims(e,'P18') if isinstance(t,str) and '|' not in t][:3]
+        titles=list(dict.fromkeys(titles+depicted_titles(q)))[:8]
+        photos=[]
+        for page in info_for(titles):
+            c=photo_candidate(page)
+            if len(photos)>=4:break
+            if not c or c['commonsSha'] in seen or len(state['photos'])+len(photos)>=MAX_PHOTOS:continue
+            try: data=get(c['thumb'],binary=True,maxsize=650_000); ext=ext_for(data)
+            except (ValueError,HTTPError) as ex:
+                if isinstance(ex,HTTPError) and ex.code!=404:raise
+                print('Image skipped:',type(ex).__name__);continue
+            sha=hashlib.sha256(data).hexdigest()
+            if sha in hashes or total+len(data)>MAX_BYTES:continue
+            fn=sha+'.'+ext; pending[fn]=data; total+=len(data); hashes.add(sha);seen.add(c['commonsSha'])
+            categories=c['categories']
+            credit=f"{c['title']} — {c['author']}" + (f" | {c['credit']}" if c['credit'] else '') + ' | Wikimedia Commons; thumbnail resized'
+            p=dict(id='wc-'+c['commonsSha'],vehicleId=v['id'],editionId=None,variantId=None,brand=v['brand'],model=v['model'],year=v['editions'][0]['year'],kind='Reference',type=v['body'],categories=categories,detail=categories[-1] if categories else 'Reference photograph',description='Model-level image linked by Wikidata or Commons structured depicts metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.',image='assets/auto/'+fn,source=c['source'],sourceName=c['title'],imageSource=c['original'],credit=credit,license=c['license'],licenseKey=c['licenseKey'],licenseUrl=c['licenseUrl'],commonsSha=c['commonsSha'],sha256=sha)
+            photos.append(p)
+        if photos:
+            v['cover']=photos[0]['id'];state['vehicles'].append(v);state['photos'].extend(photos);known.add(key(v['brand'],v['model']));known_qids.add(q);added+=1
+    verify(state,original,pending=pending)
+    print(f'Added {added} vehicle families / {len(pending)} photos; total {len(state["vehicles"])} families, {total:,} bytes; cursor {state["cursor"]}')
+    if dry:return
+    ASSETS.mkdir(parents=True,exist_ok=True)
+    for name,data in pending.items(): (ASSETS/name).write_bytes(data)
+    for path,content in [(STATE,json.dumps(state,ensure_ascii=True,indent=2)+'\n'),(JS,render_state(state))]:
+        tmp=path.with_suffix(path.suffix+'.tmp');tmp.write_text(content,encoding='utf-8');os.replace(tmp,path)
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser();parser.add_argument('--limit',type=int,default=LIMIT);parser.add_argument('--dry-run',action='store_true');parser.add_argument('--validate',action='store_true');args=parser.parse_args()
+    if not 1<=args.limit<=20:parser.error('limit must be 1–20')
+    if args.validate:
+        state=json.loads(STATE.read_text());verify(state,base());assert JS.read_text()==render_state(state);print('Database validated')
+    else:run(args.limit,args.dry_run)

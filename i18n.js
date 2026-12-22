@@ -121,6 +121,12 @@ First structured collection|首批結構化資料|最初の体系的コレクシ
 Vehicle families|車系|車種シリーズ|차량 계열
 Documented versions|已記錄版本|収録仕様|기록된 버전
 Reference photographs|參考照片|参考写真|참고 사진
+Reference photograph|參考照片|参考写真|참고 사진
+Reference|參考資料|参考資料|참고 자료
+Unspecified|未確認|未確認|미확인
+Model reference|車系參考|車種参考|차종 참고
+Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.|Wikidata 車系參考。世代、市場及配置未確認；僅顯示有資料支持的上市年份。|Wikidataの車種資料。世代、市場、グレードは未確認。発売年は資料がある場合のみ表示。|Wikidata 차종 자료. 세대, 시장, 트림은 미확인이고 출시 연도는 확인된 경우만 표시됩니다.
+Model-level image linked by Wikidata or Commons structured depicts metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.|Wikidata 或 Commons 結構化資料連結的車系照片。分類僅依明確檔名，世代、配置與照片年份未確認。|WikidataまたはCommonsの構造化データによる車種写真。分類は明示的なファイル名に限定し、世代・仕様・撮影年は未確認。|Wikidata 또는 Commons 구조화 데이터로 연결된 차종 사진. 분류는 명시적 파일명을 기반으로 하며 세대, 트림, 촬영 연도는 미확인입니다.
 Brand origins|品牌產地|ブランド原産国|브랜드 원산지
 View vehicle|查看車型|車種を見る|차량 보기
 No matching vehicle families|無符合車系|該当する車種がありません|일치하는 차량 계열 없음

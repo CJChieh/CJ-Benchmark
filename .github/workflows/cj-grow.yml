@@ -1,0 +1,56 @@
+name: CJ Benchmark - grow database
+"on":
+  schedule:
+    - cron: '23 18 * * *' # 03:23 JST
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: 'Preview only (no commit)'
+        type: boolean
+        default: true
+      limit:
+        description: 'Maximum new model families (1-20)'
+        type: number
+        default: 10
+permissions:
+  contents: write
+concurrency:
+  group: cj-grow-${{ github.repository }}
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate and test
+        run: |
+          python automation/collector.py --validate
+          python -m unittest discover -s automation -p 'test_*.py' -v
+          for f in *.js; do node --check "$f"; done
+          node automation/test_ui.js
+      - name: Discover and import
+        env:
+          LIMIT: ${{ inputs.limit || 10 }}
+          PREVIEW: ${{ github.event_name == 'workflow_dispatch' && inputs.preview }}
+        run: |
+          if [ "$PREVIEW" = "true" ]; then
+            python automation/collector.py --limit "$LIMIT" --dry-run
+          else
+            python automation/collector.py --limit "$LIMIT"
+          fi
+          python automation/collector.py --validate
+          node --check auto-data.js
+      - name: Commit validated updates
+        if: github.event_name == 'schedule' || !inputs.preview
+        run: |
+          git add -- auto-data.js automation/state.json assets/auto
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update licensed automotive references"
+          git push origin HEAD:main

@@ -1,6 +1,8 @@
-# CJ Benchmark — V12
+# CJ Benchmark — V13 Self-Growing Database
 
-目前已發布的 CJ Benchmark V12 完整靜態網站（2026-12-22），原始網站的 HTML、CSS、JavaScript、資料和圖片皆保留原始內容，未重新設計。
+以 CJ Benchmark V12（2026-12-22）為基礎的獨立更新套件，保留版面、動畫、原有資料和素材。新資料從 auto-data.js 追加，並透過 GitHub Actions 每日更新。未部署至線上網站。
+
+**安裝、首次測試、每日排程、停止與復原：請閱讀 V13_UPDATE_GUIDE.md。**
 
 ## 檔案結構
 
