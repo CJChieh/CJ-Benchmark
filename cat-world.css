@@ -1,45 +1,33 @@
 *{box-sizing:border-box}
 :root{color-scheme:dark;font-family:Arial,Helvetica,sans-serif}
-html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#060408}
-body{overscroll-behavior:none}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#070215;overscroll-behavior:none}
 [hidden]{display:none!important}
 #tunnel,#world,#portal,#memes{position:fixed;inset:0;width:100%;height:100%}
-#tunnel{display:block}
-#world,#memes{pointer-events:none}
-#portal{z-index:10;display:grid;place-items:center;perspective:950px;background:radial-gradient(ellipse at 50% 50%,transparent 0%,#0004 45%,#000d 100%);isolation:isolate;overflow:hidden}
-.portal-orbit{width:min(82vw,76vh,660px);aspect-ratio:1;border:8px double #efff00;border-radius:50%;box-shadow:0 0 35px #9aff00,inset 0 0 55px #e900ff;position:absolute;animation:orbit 2.5s linear infinite;transform:rotateX(45deg)}
-.portal-cat{width:min(73vw,65vh,510px);aspect-ratio:1;position:relative;border-radius:50%;overflow:hidden;box-shadow:0 0 45px #fff,0 0 100px #cf00ff;animation:cat-spin 2.8s cubic-bezier(.2,.8,.3,1) both;transform-origin:50% 50%;background:#4f226c}
+#tunnel{display:block}#world,#memes{pointer-events:none;overflow:hidden;perspective:900px;transform-style:preserve-3d}
+#portal{z-index:10;display:grid;place-items:center;perspective:950px;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at center,#3a056626,transparent 45%,#0008)}
+.portal-orbit{width:min(85vw,80vh,750px);aspect-ratio:1;border-radius:50%;position:absolute;background:repeating-conic-gradient(from 4deg,#ff05dc 0deg 6deg,#0af5ff 6deg 10deg,#0b0318 10deg 16deg,#ffee00 16deg 22deg,#060514 22deg 30deg);mask:radial-gradient(transparent 55%,#000 58%,transparent 72%);animation:orbit 4s linear infinite;filter:drop-shadow(0 0 24px #ff00be)}
+.portal-cat{width:min(75vw,66vh,550px);aspect-ratio:1;position:relative;border-radius:50%;overflow:hidden;box-shadow:0 0 40px #bd00ff,0 0 90px #ff0088;animation:cat-spin 2.8s cubic-bezier(.2,.8,.3,1) both;transform-origin:50% 50%;background:#4f226c}
 .portal-cat img{width:100%;height:100%;object-fit:cover;display:block}
 .mouth{position:absolute;left:52%;top:55%;width:7%;height:2%;border-radius:50%;transform:translate(-50%,-50%) scale(0);background:radial-gradient(ellipse,#030003 15%,#230029 55%,#050005 75%);box-shadow:0 0 3px 2px #431c33,inset 0 0 8px #000;opacity:0}
-#portal.open .mouth{animation:mouth-open 1s ease-in both}
-#portal.open .portal-cat{animation:cat-approach 1.05s ease-in both}
+#portal.open .mouth{animation:mouth-open 1s ease-in both}#portal.open .portal-cat{animation:cat-approach 1.05s ease-in both}
 .portal-swallow{position:absolute;inset:0;background:#030003;clip-path:circle(0 at 52% 55%);pointer-events:none}
-#portal.open .portal-swallow{animation:swallow 1s .2s ease-in both}
-#portal.depart{animation:depart .4s ease-out forwards}
-@keyframes orbit{to{transform:rotateX(45deg) rotateZ(360deg)}}
+#portal.open .portal-swallow{animation:swallow 1s .2s ease-in both}#portal.depart{animation:depart .4s ease-out forwards}
+@keyframes orbit{to{transform:rotateZ(360deg)}}
 @keyframes cat-spin{0%{transform:translateZ(-400px) rotateY(0) rotateZ(-25deg) scale(.05);opacity:0}15%{opacity:1}78%{transform:rotateY(650deg) rotateZ(8deg)}100%{transform:rotateY(720deg) rotateZ(0)}}
 @keyframes mouth-open{0%{opacity:1;transform:translate(-50%,-50%) scale(.1)}65%{width:24%;height:26%;transform:translate(-50%,-50%) scale(1)}100%{width:90%;height:95%;opacity:1;transform:translate(-50%,-50%) scale(1)}}
-@keyframes cat-approach{100%{transform:scale(3.8)}}
-@keyframes swallow{to{clip-path:circle(145vmax at 52% 55%)}}
-@keyframes depart{to{opacity:0;visibility:hidden}}
-.controls{position:fixed;z-index:30;inset:auto 0 0;display:flex;justify-content:space-between;padding:14px max(14px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom));pointer-events:none}
-.controls a,.controls button{pointer-events:auto;background:#050505e8;color:#fff;font:900 12px/1.1 Arial, sans-serif;letter-spacing:.12em;text-decoration:none;border:1px solid #fff8;padding:12px 16px;border-radius:1px;cursor:pointer}
+@keyframes cat-approach{100%{transform:scale(3.8)}}@keyframes swallow{to{clip-path:circle(145vmax at 52% 55%)}}@keyframes depart{to{opacity:0;visibility:hidden}}
+.controls{position:fixed;z-index:100;inset:auto 0 0;display:flex;justify-content:space-between;padding:14px max(14px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom));pointer-events:none}
+.controls a,.controls button{pointer-events:auto;background:#050505e8;color:#fff;font:900 12px/1.1 Arial,sans-serif;letter-spacing:.12em;text-decoration:none;border:1px solid #fff8;padding:12px 16px;border-radius:1px;cursor:pointer}
 .controls a:hover,.controls button:hover,.controls a:focus-visible,.controls button:focus-visible{background:#e4ff00;color:#111;outline:2px solid #fff}
-.meme{position:absolute;left:var(--x);top:var(--y);width:var(--w);max-width:74vw;aspect-ratio:1;transform:translate(-50%,-50%) rotate(var(--r));transform-origin:center;filter:drop-shadow(7px 10px 0 #0009) drop-shadow(0 0 13px var(--halo));animation:pop-in .65s cubic-bezier(.18,1.45,.38,1) both;pointer-events:auto}
-.meme figure{margin:0;width:100%;height:100%;overflow:hidden;position:relative;border:clamp(3px,.45vw,7px) solid var(--border);background:#111}
-.meme img,.meme .sheet-tile{width:100%;height:100%;object-fit:cover;display:block}
-.sheet-tile{background-image:url('assets/cat-world/memes.png');background-repeat:no-repeat;background-size:400% 300%}
-.meme figcaption{position:absolute;bottom:0;left:0;right:0;padding:7px 4px 6px;color:white;background:#000d;text-align:center;font:900 clamp(10px,1.4vw,19px)/1.05 Impact,'Arial Black',sans-serif;letter-spacing:.025em;text-shadow:1px 1px black;overflow-wrap:anywhere}
-.meme.variant-1 figure{border-radius:50% 4px 45% 5px}
-.meme.variant-2 figure{transform:skewX(-6deg)}
-.meme.variant-3 figure{border-radius:49%}
-.meme.variant-4 figure{transform:scaleX(-1)}
-.meme.variant-4 figcaption{transform:scaleX(-1)}
-.meme.variant-5 figure{filter:saturate(1.4)}
-.meme.variant-6 figure{border-style:double;border-width:10px}
-.meme.retiring{animation:pop-out .45s ease-in forwards}
-@keyframes pop-in{0%{transform:translate(-50%,-50%) rotate(calc(var(--r) - 95deg)) scale(.02);opacity:0}68%{transform:translate(-50%,-50%) rotate(calc(var(--r) + 5deg)) scale(1.13);opacity:1}100%{transform:translate(-50%,-50%) rotate(var(--r)) scale(1);opacity:1}}
-@keyframes pop-out{to{opacity:0;transform:translate(-50%,-50%) rotate(var(--r)) scale(.45)}}
-body.paused .meme{animation-play-state:paused}
-@media(max-width:650px){.meme{width:var(--mobile-w);max-width:65vw}.meme figcaption{font-size:clamp(11px,3vw,16px)}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-delay:0s!important;animation-iteration-count:1!important}.meme{filter:none}.portal-orbit{display:none}}
+.creature{position:absolute;left:0;top:0;width:var(--size);height:var(--size);transform-origin:center;pointer-events:none;will-change:transform,opacity;contain:layout style;isolation:isolate}
+.creature .sprite,.creature .echo{position:absolute;inset:0;display:block;width:100%;height:100%;background-image:url('assets/cat-world/entities.png');background-repeat:no-repeat;background-size:400% 300%;background-position:var(--tile);filter:drop-shadow(0 0 14px var(--glow));will-change:transform}
+.creature .sprite{z-index:3;animation:liquid 7s ease-in-out infinite alternate;animation-delay:var(--offset)}
+.creature .echo{mix-blend-mode:screen;opacity:.33;z-index:1;animation:echo 5s ease-in-out infinite alternate;animation-delay:var(--offset);filter:drop-shadow(0 0 18px var(--glow)) hue-rotate(100deg)}
+.creature .echo.second{opacity:.21;animation-name:echo2;filter:drop-shadow(0 0 16px #ff36cb) hue-rotate(220deg)}
+.creature.gif img{width:100%;height:100%;object-fit:cover;display:block;border-radius:50%;mask:radial-gradient(ellipse at center,#000 49%,#000b 62%,transparent 73%);animation:liquid 7s ease-in-out infinite alternate;filter:drop-shadow(0 0 30px var(--glow))}
+.creature.gif .sprite,.creature.gif .echo{display:none}
+@keyframes liquid{0%{transform:scale(1,.90) rotate(-7deg)}33%{transform:scale(.83,1.12) skew(-9deg,4deg)}66%{transform:scale(1.15,.87) rotate(10deg)}100%{transform:scale(.98,1.09) skew(8deg,-5deg)}}
+@keyframes echo{0%{transform:translate(-13%,0) scale(.88) rotate(-17deg)}100%{transform:translate(32%,-18%) scale(1.22) rotate(36deg)}}
+@keyframes echo2{0%{transform:translate(17%,0) scale(1.1) rotate(24deg)}100%{transform:translate(-26%,19%) scale(.71) rotate(-40deg)}}
+body.paused .creature *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important}.creature .echo{display:none}}

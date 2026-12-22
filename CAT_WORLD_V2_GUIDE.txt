@@ -1,0 +1,14 @@
+CJ Benchmark — Cat Dimension V2 / Psychedelic Edition
+
+此為前一版 Cat Dimension 的增量更新包。
+只會換掉彩蛋頁面，不會更動 index.html、資料庫、主網站功能、GitHub Actions。
+1. GitHub Desktop：Fetch origin；有 Pull origin 就先同步。
+2. 解壓縮本 ZIP，將全部內容複製到 CJ-Benchmark 網站根目錄。
+3. 取代 cat-world.html、cat-world.css、cat-world.js；合併 assets 資料夾。
+   保留原本 assets/cat-world/portal.gif、explosion.gif 及其他素材。
+4. Summary：Cat Dimension V2 - Psychedelic
+5. Commit to main、Push origin，等待 Cloudflare 部署。
+6. 網站 Ctrl+F5，雙擊左上 CJ Benchmark Logo。
+   EXIT / Esc 返回，PAUSE 停止運動，RESUME 繼續。
+預設每 2 秒出現一個新貓咪生物，共 12 種新原創去背貓咪與兩 GIF。
+為避免太強的閃爍，使用持續緩慢變色及流體扭曲；減少動態效果模式會跳過入口並預設暫停。
