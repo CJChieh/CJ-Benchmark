@@ -49,10 +49,24 @@ def get(url, params=None, binary=False, maxsize=8_000_000):
             if attempt==2: raise
             time.sleep(3*(attempt+1))
 
+
 def api(url, **params):
-    data=get(url,{'format':'json','formatversion':2,'maxlag':5,**params})
-    if 'error' in data: raise RuntimeError(str(data['error']))
-    return data
+    for attempt in range(6):
+        data = get(url, {
+            'format': 'json',
+            'formatversion': 2,
+            'maxlag': 5,
+            **params
+        })
+        if 'error' not in data:
+            return data
+        error = data['error']
+        if error.get('code') != 'maxlag' or attempt == 5:
+            raise RuntimeError(str(error))
+        delay = min(60, 10 * (2 ** attempt))
+        print(f"Wikidata busy. Retrying in {delay}s...")
+        time.sleep(delay)
+
 
 def norm(s):
     return ''.join(c for c in unicodedata.normalize('NFKD',s).casefold() if c.isalnum() and not unicodedata.combining(c))
