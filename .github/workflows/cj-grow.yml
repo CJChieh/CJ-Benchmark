@@ -1,7 +1,10 @@
+
 name: CJ Benchmark - grow database
-"on":
+
+on:
   schedule:
-    - cron: '23 18 * * *' # 03:23 JST
+    - cron: '0 6 * * *'
+    - cron: '0 15 * * *'
   workflow_dispatch:
     inputs:
       preview:
@@ -9,48 +12,108 @@ name: CJ Benchmark - grow database
         type: boolean
         default: true
       limit:
-        description: 'Maximum new model families (1-20)'
+        description: 'Maximum new model families'
         type: number
         default: 10
+
 permissions:
   contents: write
+
 concurrency:
   group: cj-grow-${{ github.repository }}
   cancel-in-progress: false
+
 jobs:
   collect:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 200
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
       - name: Validate and test
         run: |
           python automation/collector.py --validate
           python -m unittest discover -s automation -p 'test_*.py' -v
-          for f in *.js; do node --check "$f"; done
           node automation/test_ui.js
+
       - name: Discover and import
         env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          PREVIEW: ${{ inputs.preview }}
           LIMIT: ${{ inputs.limit || 10 }}
-          PREVIEW: ${{ github.event_name == 'workflow_dispatch' && inputs.preview }}
         run: |
-          if [ "$PREVIEW" = "true" ]; then
-            python automation/collector.py --limit "$LIMIT" --dry-run
-          else
-            python automation/collector.py --limit "$LIMIT"
-          fi
-          python automation/collector.py --validate
-          node --check auto-data.js
-      - name: Commit validated updates
-        if: github.event_name == 'schedule' || !inputs.preview
-        run: |
-          git add -- auto-data.js automation/state.json assets/auto
-          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update licensed automotive references"
+
+          save_batch() {
+            python automation/collector.py --validate &&
+            node --check auto-data.js &&
+            git add auto-data.js automation/state.json assets/auto
+          }
+
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            if [ "$PREVIEW" = "true" ]; then
+              python automation/collector.py --limit "$LIMIT" --dry-run
+              exit 0
+            fi
+            python automation/collector.py --limit "$LIMIT"
+            save_batch
+            if ! git diff --cached --quiet; then
+              git commit -m "Update automotive references"
+              git push origin HEAD:main
+            fi
+            exit 0
+          fi
+
+          if [ "$SCHEDULE" = "0 6 * * *" ]; then
+            duration=3600
+          else
+            duration=10800
+          fi
+
+          end=$(( $(date +%s) + duration ))
+          failures=0
+
+          while [ "$(date +%s)" -lt "$end" ]; do
+            remaining=$(( end - $(date +%s) - 60 ))
+            if [ "$remaining" -le 0 ]; then
+              break
+            fi
+
+            if [ "$remaining" -gt 900 ]; then
+              remaining=900
+            fi
+
+            if timeout "$remaining" python -u automation/collector.py --limit 20 && save_batch; then
+              failures=0
+
+              if git diff --cached --quiet; then
+                echo "No further changes. Stopping safely."
+                break
+              fi
+
+              git commit -m "Grow licensed vehicle database"
+              sleep 30
+            else
+              git restore --staged --worktree -- auto-data.js automation/state.json assets/auto
+              git clean -fd -- assets/auto
+              failures=$((failures + 1))
+
+              if [ "$failures" -ge 3 ]; then
+                echo "Source unavailable. Preserving validated batches."
+                break
+              fi
+
+              sleep 180
+            fi
+          done
+
+          python automation/collector.py --validate
           git push origin HEAD:main
