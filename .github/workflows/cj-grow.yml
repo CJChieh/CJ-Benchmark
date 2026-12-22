@@ -3,7 +3,7 @@ name: CJ Benchmark - grow database
 
 on:
   schedule:
-    - cron: '0 6 * * *'
+    - cron: '30 6 * * *'
     - cron: '0 15 * * *'
   workflow_dispatch:
     inputs:
@@ -72,7 +72,7 @@ jobs:
             exit 0
           fi
 
-          if [ "$SCHEDULE" = "0 6 * * *" ]; then
+          if [ "$SCHEDULE" = "30 6 * * *" ]; then
             duration=3600
           else
             duration=10800
