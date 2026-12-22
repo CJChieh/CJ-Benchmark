@@ -122,8 +122,30 @@ def classify(title):
     return []
 
 def depicted_titles(qid):
-    data=api(COMMONS,action='query',list='search',srsearch='haswbstatement:P180='+qid,srnamespace=6,srlimit=20,srprop='')
-    return [r['title'].removeprefix('File:') for r in data.get('query',{}).get('search',[]) if '|' not in r['title']]
+    try:
+        data = api(
+            COMMONS,
+            action='query',
+            list='search',
+            srsearch='haswbstatement:P180=' + qid,
+            srnamespace=6,
+            srlimit=20,
+            srprop=''
+        )
+        return [
+            r['title'].removeprefix('File:')
+            for r in data.get('query', {}).get('search', [])
+            if '|' not in r['title']
+        ]
+    except RuntimeError as error:
+        if (
+            'cirrussearch-too-busy-error' in str(error)
+            or 'maxlag' in str(error)
+            or 'ratelimited' in str(error)
+        ):
+            print('Search busy. Continuing with known images.')
+            return []
+        raise
 
 def info_for(titles):
     if not titles:return []
