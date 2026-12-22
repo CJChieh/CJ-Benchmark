@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>CJ Benchmark — Cat Dimension</title>
+<link rel="stylesheet" href="cat-world.css?v=1">
+</head>
+<body>
+<canvas id="tunnel" aria-hidden="true"></canvas>
+<main id="world" hidden aria-label="Cat meme gallery">
+<div id="memes" aria-live="off"></div>
+</main>
+<div id="portal" aria-label="Cat portal animation">
+  <div class="portal-orbit"></div>
+  <div class="portal-cat">
+    <img src="assets/cat-world/portal.gif" alt="Rainbow cat">
+    <div class="mouth" aria-hidden="true"></div>
+  </div>
+  <div class="portal-swallow" aria-hidden="true"></div>
+</div>
+<nav class="controls" aria-label="Gallery controls">
+<a id="return" href="index.html#discover">↖ EXIT</a>
+<button id="pause" type="button" hidden aria-pressed="false">Ⅱ PAUSE</button>
+</nav>
+<script src="cat-world.js?v=1" defer></script>
+</body>
+</html>

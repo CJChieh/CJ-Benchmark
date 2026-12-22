@@ -1,0 +1,24 @@
+CJ Benchmark — Cat Dimension 隱藏彩蛋
+======================================
+
+安裝（GitHub Desktop）
+1. 在 GitHub Desktop 選取 CJ-Benchmark，按 Fetch origin；有 Pull origin 就先按下同步。
+2. 在 GitHub Desktop 按 Show in Explorer，開啟本機網站資料夾。
+3. 解壓縮本 ZIP，把裡面所有檔案及 assets 資料夾合併複製到網站根目錄。
+   index.html 是以之前的「更新 GIF」版本為基礎，只增加一行 cat-easter-egg.js。
+   如果你之後還有手動修改 index.html，請保留你的版本，在 </body> 前新增：
+   <script src="cat-easter-egg.js?v=1" defer></script>
+   不必替換其他檔案。不要刪除原本 assets 裡的任何東西。
+4. 回到 GitHub Desktop，在 Summary 輸入 Add hidden cat dimension。
+5. 點 Commit to main，然後 Push origin。
+6. 等待 Cloudflare Pages 部署成功。重新整理網頁（Ctrl+F5）。
+7. 在左上角 CJ Benchmark Logo 快速點兩次，就會進入彩蛋。
+8. 點 EXIT 或按 Esc 返回網站，PAUSE 可暫停，RESUME 可繼續。
+   手機亦可快速點兩次 Logo（若側欄隱藏，先打開側欄）。
+
+正常單擊 Logo 保留原功能。
+不需要 API、帳號或額外付費；不會更改資料庫、GitHub Actions、原本人物動畫及語言。
+原始網站並未由我直接修改；需由你自行部署本更新包。
+貓咪迷因每 2 秒隨機出現，14 張輪播（不重複直到當輪播完）。
+來源：兩張由你提供的 GIF，加上 12 張原創生成的貓咪圖片，不包含網路上所有迷因。
+系統偏好減少動態效果時，會跳過旋轉入口，並預設暫停動畫。
