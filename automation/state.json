@@ -1,5 +1,5 @@
 {
-  "cursor": "Q100452262",
+  "cursor": "Q1025196",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -157,6 +157,106 @@
           "year": "Unspecified",
           "generation": "Unassigned",
           "source": "https://www.wikidata.org/wiki/Q10043877",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q100501786",
+      "qid": "Q100501786",
+      "brand": "Bedford Vehicles",
+      "model": "Bedford TA",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-d435ad7b928e7645802143068f8a28acf3afb8bc",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q100501786-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q100501786",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q101479666",
+      "qid": "Q101479666",
+      "brand": "Wuling Motors",
+      "model": "Wuling Hongguang Mini EV",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-eb104dd53b799c854a5666934db523186c2b79a2",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q101479666-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q101479666",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q102420042",
+      "qid": "Q102420042",
+      "brand": "Jawa",
+      "model": "Jawa 750",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-56869de99a314ce44a10ad781884dc3578216377",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q102420042-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q102420042",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q1025167",
+      "qid": "Q1025167",
+      "brand": "Cadillac",
+      "model": "Cadillac ELR",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-8ea0a99c91298b781c9f4b43edc7d4de7a4c2391",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q1025167-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q1025167",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q1025171",
+      "qid": "Q1025171",
+      "brand": "Cadillac",
+      "model": "Cadillac Presidential Limousine (2001)",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-ad1fd00b619a3281389af2c1315e5f03758f027a",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q1025171-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q1025171",
           "variants": []
         }
       ]
@@ -430,6 +530,150 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "46720ce394a08b27374d3c6cd75a0b8cc5d1efb7",
       "sha256": "5d8ba852e114d20d8a9a0196c38b1137b23d679e971b222aaba5f36a29196e7a"
+    },
+    {
+      "id": "wc-d435ad7b928e7645802143068f8a28acf3afb8bc",
+      "vehicleId": "wd-q100501786",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Bedford Vehicles",
+      "model": "Bedford TA",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [],
+      "detail": "Reference photograph",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a7a5636ff846fbe0338208b2ad7825412d17a8b8f46bc477c00920d16496e005.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:NB-92-02_Bedford_TA.jpg",
+      "sourceName": "File:NB-92-02 Bedford TA.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/18/NB-92-02_Bedford_TA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:NB-92-02 Bedford TA.jpg \u2014 Wouter Duijndam from Area 070, The Netherlands | NB-92-02 Chevrolet Uploaded by oxyman | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "d435ad7b928e7645802143068f8a28acf3afb8bc",
+      "sha256": "a7a5636ff846fbe0338208b2ad7825412d17a8b8f46bc477c00920d16496e005"
+    },
+    {
+      "id": "wc-eb104dd53b799c854a5666934db523186c2b79a2",
+      "vehicleId": "wd-q101479666",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Wuling Motors",
+      "model": "Wuling Hongguang Mini EV",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [],
+      "detail": "Reference photograph",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4ffc7ad1f412983cab5f88853c12444e405142a8f8bb2e755a7ad17b2f2a490d.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:FreZe_Nikrob.jpg",
+      "sourceName": "File:FreZe Nikrob.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/68/FreZe_Nikrob.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:FreZe Nikrob.jpg \u2014 Terminator216 | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "eb104dd53b799c854a5666934db523186c2b79a2",
+      "sha256": "4ffc7ad1f412983cab5f88853c12444e405142a8f8bb2e755a7ad17b2f2a490d"
+    },
+    {
+      "id": "wc-56869de99a314ce44a10ad781884dc3578216377",
+      "vehicleId": "wd-q102420042",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Jawa",
+      "model": "Jawa 750",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [],
+      "detail": "Reference photograph",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/615ac9506e96de86f8c95c210cfc044041423ef8adb3c1d36b25e3b0a2dad5b4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jawa_750_kup%C3%A9,_Autosalon_Praha_1935.jpg",
+      "sourceName": "File:Jawa 750 kup\u00e9, Autosalon Praha 1935.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/81/Jawa_750_kup%C3%A9%2C_Autosalon_Praha_1935.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Jawa 750 kup\u00e9, Autosalon Praha 1935.jpg \u2014 unknown/nezn\u00e1m\u00fd | Magazine Letem sv\u011btem, Vol. 10, No. 4, 1935-11-03, p. 6, https://www.digitalniknihovna.cz/mzk/view/uuid:cf1e9120-9b74-11ea-9ded-005056825209?page=uuid:cd753760-9bf7-11ea-a314-5ef3fc9bb22f | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "56869de99a314ce44a10ad781884dc3578216377",
+      "sha256": "615ac9506e96de86f8c95c210cfc044041423ef8adb3c1d36b25e3b0a2dad5b4"
+    },
+    {
+      "id": "wc-8ea0a99c91298b781c9f4b43edc7d4de7a4c2391",
+      "vehicleId": "wd-q1025167",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Cadillac",
+      "model": "Cadillac ELR",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [],
+      "detail": "Reference photograph",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a16477e9fc7033fc976ea9d010a0104f47c5cb435e17ece90c7512c1b16f0a81.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Several_Cadillac_ELRs.jpg",
+      "sourceName": "File:Several Cadillac ELRs.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/32/Several_Cadillac_ELRs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Several Cadillac ELRs.jpg \u2014 Dave S (as per the license, the image uploaded was trimmed to improve the image layout) | https://www.flickr.com/photos/that_chrysler_guy/12152238826/in/photolist-jvRpe5-izfx3f-izf7ba-izf6uv-izfLXB-hob4Ea-fgzopA-fgjZzk-e897Hh-e82zHo-e82zcY-e7BCsz-e7BCv2-e7HhvY-e7HhCC-e7BC1F-e7HhXN-dLMNC8-dLMNsp-dLTmTU-dLMNQK-dLMNyP-dLTmZo-dLMNDt | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "8ea0a99c91298b781c9f4b43edc7d4de7a4c2391",
+      "sha256": "a16477e9fc7033fc976ea9d010a0104f47c5cb435e17ece90c7512c1b16f0a81"
+    },
+    {
+      "id": "wc-ad1fd00b619a3281389af2c1315e5f03758f027a",
+      "vehicleId": "wd-q1025171",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Cadillac",
+      "model": "Cadillac Presidential Limousine (2001)",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [],
+      "detail": "Reference photograph",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e88aae4100cc41fbcafba76f75085cb9f4fb4944555f9a2c828897b6cc6d4f5a.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Obama-Madison.jpg",
+      "sourceName": "File:Obama-Madison.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Obama-Madison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Obama-Madison.jpg \u2014 AndyLindgren | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 3.0",
+      "licenseKey": "cc-by-sa-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "commonsSha": "ad1fd00b619a3281389af2c1315e5f03758f027a",
+      "sha256": "e88aae4100cc41fbcafba76f75085cb9f4fb4944555f9a2c828897b6cc6d4f5a"
+    },
+    {
+      "id": "wc-865caf3a7a7972fc1531ed2bfdf4e560d77cc91a",
+      "vehicleId": "wd-q1025171",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Cadillac",
+      "model": "Cadillac Presidential Limousine (2001)",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [],
+      "detail": "Reference photograph",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/9259eeca630fceba30bca540a6d2560db6ad50eb8529c247809ca9c088a70378.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bush_Zagreb_050408_(cropped).jpg",
+      "sourceName": "File:Bush Zagreb 050408 (cropped).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Bush_Zagreb_050408_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Bush Zagreb 050408 (cropped).jpg \u2014 Suradnik13 | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "865caf3a7a7972fc1531ed2bfdf4e560d77cc91a",
+      "sha256": "9259eeca630fceba30bca540a6d2560db6ad50eb8529c247809ca9c088a70378"
     }
   ]
 }
