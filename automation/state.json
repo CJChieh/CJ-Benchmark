@@ -27833,7 +27833,13 @@
       "licenseKey": "cc-by-3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "commonsSha": "600719f7e0514e0b71e0aadd3aeb4d86195c5528",
-      "sha256": "4312016b64bd539f9d8bc3bece11803018741020e05d547875df1da31c70f776"
+      "sha256": "4312016b64bd539f9d8bc3bece11803018741020e05d547875df1da31c70f776",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.489
+      }
     },
     {
       "id": "wc-904c84e689c369f8a1c4a3d69f21b5751f33ef52",
@@ -27846,9 +27852,11 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "HMI",
+        "Center display & UI"
       ],
-      "detail": "Interior",
+      "detail": "Center display & UI",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/59e3fa7b7eccc1ace1e802f23fc7a445cefcdc5f062417f5bf4b1feeba86401d.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:2023_Mercedes-Benz_EQS_SUV_interior.jpg",
@@ -27859,7 +27867,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "904c84e689c369f8a1c4a3d69f21b5751f33ef52",
-      "sha256": "59e3fa7b7eccc1ace1e802f23fc7a445cefcdc5f062417f5bf4b1feeba86401d"
+      "sha256": "59e3fa7b7eccc1ace1e802f23fc7a445cefcdc5f062417f5bf4b1feeba86401d",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.8869
+      }
     },
     {
       "id": "wc-c7f216625d09aa9c44e9f4207f04c42021a28f3f",
@@ -27872,9 +27890,11 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "Seats",
+        "Front seats"
       ],
-      "detail": "Interior",
+      "detail": "Front seats",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/7d71b836ed02714dc73ba4fd0a28cb99febf2e16e5bf41b76eff587567e0bb3b.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_EQS_450_4MATIC_SUV_(X296)_interior.jpg",
@@ -27885,7 +27905,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "c7f216625d09aa9c44e9f4207f04c42021a28f3f",
-      "sha256": "7d71b836ed02714dc73ba4fd0a28cb99febf2e16e5bf41b76eff587567e0bb3b"
+      "sha256": "7d71b836ed02714dc73ba4fd0a28cb99febf2e16e5bf41b76eff587567e0bb3b",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.9424
+      }
     },
     {
       "id": "wc-0c9705e1dd591ebd86dadf55254d6bb85a692ec9",
@@ -27898,9 +27928,11 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "Seats",
+        "Front seats"
       ],
-      "detail": "Interior",
+      "detail": "Front seats",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/89730fa55e2ff84872bf7022be83b35cf9af191a9333b7a859d36480b8863aba.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:The_interior_of_Mercedes-Benz_EQS_450_4MATIC_SUV_(X296).jpg",
@@ -27911,7 +27943,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "0c9705e1dd591ebd86dadf55254d6bb85a692ec9",
-      "sha256": "89730fa55e2ff84872bf7022be83b35cf9af191a9333b7a859d36480b8863aba"
+      "sha256": "89730fa55e2ff84872bf7022be83b35cf9af191a9333b7a859d36480b8863aba",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.864
+      }
     },
     {
       "id": "wc-773e7b9255098b61a3c52dbb8dfa9f3895d1fece",
@@ -27937,7 +27979,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "773e7b9255098b61a3c52dbb8dfa9f3895d1fece",
-      "sha256": "eb536dfe60e9ba80c21028316c820f2427527e4daff73798cc4f4a4168d0df59"
+      "sha256": "eb536dfe60e9ba80c21028316c820f2427527e4daff73798cc4f4a4168d0df59",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9911
+      }
     },
     {
       "id": "wc-03d97cb88c04fab22e8daee6adcf8e4b8dddf753",
@@ -27950,9 +27998,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Exterior",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/5c5ac5ff0aa43008adc93bb86b11a9ace09e9ff7950b48d6d0473cd970f9951e.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_EQS_450_4MATIC_SUV_(X296)_front.jpg",
@@ -27963,7 +28012,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "03d97cb88c04fab22e8daee6adcf8e4b8dddf753",
-      "sha256": "5c5ac5ff0aa43008adc93bb86b11a9ace09e9ff7950b48d6d0473cd970f9951e"
+      "sha256": "5c5ac5ff0aa43008adc93bb86b11a9ace09e9ff7950b48d6d0473cd970f9951e",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9696
+      }
     },
     {
       "id": "wc-fbbd002f1bbff90828f93a0996010efcfb24ad32",
@@ -27976,9 +28035,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Exterior",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/b9e157b2cc089ca4932468ecc4886e5f7a6fa6ce6479fe18c18f0d582d4e4590.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_EQS_450_4MATIC_SUV_(X296)_rear.jpg",
@@ -27989,7 +28049,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "fbbd002f1bbff90828f93a0996010efcfb24ad32",
-      "sha256": "b9e157b2cc089ca4932468ecc4886e5f7a6fa6ce6479fe18c18f0d582d4e4590"
+      "sha256": "b9e157b2cc089ca4932468ecc4886e5f7a6fa6ce6479fe18c18f0d582d4e4590",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9904
+      }
     },
     {
       "id": "wc-e50253de1d0a91c1a37769632226d9aedfbe2ba7",
@@ -28002,9 +28072,11 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "HMI",
+        "Center display & UI"
       ],
-      "detail": "Interior",
+      "detail": "Center display & UI",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/4387887d58511a2d5eba0a0eb91568aea7c83a7559cbaad1bf0e811506b8c0c1.png",
       "source": "https://commons.wikimedia.org/wiki/File:2022_Fiat_Pulse_Impetus_T200_(Brazil)_interior.png",
@@ -28015,7 +28087,17 @@
       "licenseKey": "cc-by-3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "commonsSha": "e50253de1d0a91c1a37769632226d9aedfbe2ba7",
-      "sha256": "4387887d58511a2d5eba0a0eb91568aea7c83a7559cbaad1bf0e811506b8c0c1"
+      "sha256": "4387887d58511a2d5eba0a0eb91568aea7c83a7559cbaad1bf0e811506b8c0c1",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.7295
+      }
     },
     {
       "id": "wc-f9fefbd039fefcc203b6f481ce834d9d400a96a7",
@@ -28028,9 +28110,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Exterior"
       ],
-      "detail": "Interior",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/982832b15057b35569ef1f3ccd2c9a8f664f86bab73cbd9881dffcea8e141e1e.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:2023_Fiat_Pulse_Impetus_(Colombia)_interior.jpg",
@@ -28041,7 +28123,17 @@
       "licenseKey": "cc-by-3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "commonsSha": "f9fefbd039fefcc203b6f481ce834d9d400a96a7",
-      "sha256": "982832b15057b35569ef1f3ccd2c9a8f664f86bab73cbd9881dffcea8e141e1e"
+      "sha256": "982832b15057b35569ef1f3ccd2c9a8f664f86bab73cbd9881dffcea8e141e1e",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.6831
+      }
     },
     {
       "id": "wc-8c700f8e12bf1d4f8f8eddd58c06a54502733295",
@@ -28067,7 +28159,13 @@
       "licenseKey": "cc-by-3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "commonsSha": "8c700f8e12bf1d4f8f8eddd58c06a54502733295",
-      "sha256": "1527ee456d91234d67aba28cd121a4c02ed9df4474cec69f3616090019c0b9a8"
+      "sha256": "1527ee456d91234d67aba28cd121a4c02ed9df4474cec69f3616090019c0b9a8",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8068
+      }
     },
     {
       "id": "wc-6c54a9a0b21a87616c47fb6e5d01dc897abf35a9",
@@ -28093,7 +28191,13 @@
       "licenseKey": "cc-by-3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "commonsSha": "6c54a9a0b21a87616c47fb6e5d01dc897abf35a9",
-      "sha256": "42099f24c43b491b81088a12e1051c3d5c1ee126edfaecf1502cd036fbcd1a3e"
+      "sha256": "42099f24c43b491b81088a12e1051c3d5c1ee126edfaecf1502cd036fbcd1a3e",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8818
+      }
     },
     {
       "id": "wc-ecdf3e2dd5f93e7da11e2669a139c3677b57df50",
@@ -28119,7 +28223,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "ecdf3e2dd5f93e7da11e2669a139c3677b57df50",
-      "sha256": "4844b08f7080648f30db8a3dca7f9d7dcdb62a58c4bbf557e1206b59a1d43e2d"
+      "sha256": "4844b08f7080648f30db8a3dca7f9d7dcdb62a58c4bbf557e1206b59a1d43e2d",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9416
+      }
     },
     {
       "id": "wc-b1f795671c81807da7a01f688165a24b9a06bc05",
@@ -28145,7 +28255,13 @@
       "licenseKey": "cc-by-2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "commonsSha": "b1f795671c81807da7a01f688165a24b9a06bc05",
-      "sha256": "25d9bc3b142842aed2a96f2dfd01453a1fec46a0b34247656c512322c06a74db"
+      "sha256": "25d9bc3b142842aed2a96f2dfd01453a1fec46a0b34247656c512322c06a74db",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.5514
+      }
     },
     {
       "id": "wc-f5abc40810a28c94f03bd3eabec69650387e1f8a",
@@ -28158,9 +28274,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Exterior",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/317a309a00ed180d19f6e81223df5deac5c9a3bce678703cd070e3ab35018339.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Cadillac-ELR_right-side-front_IAA2013_LWS2821.jpg",
@@ -28171,7 +28288,17 @@
       "licenseKey": "cc-by-sa-3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "commonsSha": "f5abc40810a28c94f03bd3eabec69650387e1f8a",
-      "sha256": "317a309a00ed180d19f6e81223df5deac5c9a3bce678703cd070e3ab35018339"
+      "sha256": "317a309a00ed180d19f6e81223df5deac5c9a3bce678703cd070e3ab35018339",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.981
+      }
     },
     {
       "id": "wc-456a00a6e921c3a0a52fc4d007f1ffe5dbac00d7",
@@ -28197,7 +28324,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "456a00a6e921c3a0a52fc4d007f1ffe5dbac00d7",
-      "sha256": "8021e79d8cc8529ffc4cafbaadb5ade63ddd4f2a525e047bf0d368b4767c258c"
+      "sha256": "8021e79d8cc8529ffc4cafbaadb5ade63ddd4f2a525e047bf0d368b4767c258c",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9759
+      }
     },
     {
       "id": "wc-8ad4ee0344d4ebf6e38ea94296889b1db581bb43",
@@ -28210,9 +28343,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Exterior",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/0a6e74e2324859a70ef9c29b503b5f3da6766a530c5d5e7b13d6ae3161c7b4d8.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:2016_Cadillac_ELR,_rear_left_(Cruisin%27_the_River_Lowellville_Car_Show,_June_19th,_2023).jpg",
@@ -28223,7 +28357,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "8ad4ee0344d4ebf6e38ea94296889b1db581bb43",
-      "sha256": "0a6e74e2324859a70ef9c29b503b5f3da6766a530c5d5e7b13d6ae3161c7b4d8"
+      "sha256": "0a6e74e2324859a70ef9c29b503b5f3da6766a530c5d5e7b13d6ae3161c7b4d8",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9688
+      }
     },
     {
       "id": "wc-547ca4654489dee7e7f60b278ebfe47e899a2170",
@@ -28249,7 +28393,13 @@
       "licenseKey": "cc-by-2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "commonsSha": "547ca4654489dee7e7f60b278ebfe47e899a2170",
-      "sha256": "fd7ae6b1b113dcd508326099ecf531291cbd5053f3c9d3c5798157a782dd376c"
+      "sha256": "fd7ae6b1b113dcd508326099ecf531291cbd5053f3c9d3c5798157a782dd376c",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.4912
+      }
     },
     {
       "id": "wc-c09d084b9f0e249a9ac7a0dc3ecee60bfebd84e4",
@@ -28262,9 +28412,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Exterior",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/d0b5a50308e6f8a3ac71fb0cd9ed365b0c2295c9b8b71ac73363789ecfb78466.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Cadillac_Sixteen_front.JPG",
@@ -28275,7 +28426,17 @@
       "licenseKey": "cc-by-sa-3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "commonsSha": "c09d084b9f0e249a9ac7a0dc3ecee60bfebd84e4",
-      "sha256": "d0b5a50308e6f8a3ac71fb0cd9ed365b0c2295c9b8b71ac73363789ecfb78466"
+      "sha256": "d0b5a50308e6f8a3ac71fb0cd9ed365b0c2295c9b8b71ac73363789ecfb78466",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.973
+      }
     },
     {
       "id": "wc-11a1bbfc47acd7bd2d247f5b40ef88487fe66d54",
@@ -28301,7 +28462,13 @@
       "licenseKey": "cc-by-2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "commonsSha": "11a1bbfc47acd7bd2d247f5b40ef88487fe66d54",
-      "sha256": "b8cdff3abd4615f28fb1598a260bfd7afe191381e899deb0d4c6584e17f2a6e9"
+      "sha256": "b8cdff3abd4615f28fb1598a260bfd7afe191381e899deb0d4c6584e17f2a6e9",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.7335
+      }
     },
     {
       "id": "wc-4adba1bea998eff5b1a85d64ea71a392ef1ebafe",
@@ -28314,9 +28481,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Grille"
       ],
-      "detail": "Exterior",
+      "detail": "Grille",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/67f242d7dcf2d4f2a5c88a544435d267c89e228f070add47d7162a855f1b7349.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:1951_Triumph_Mayflower_Saloon_-_Front.jpg",
@@ -28327,7 +28495,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "4adba1bea998eff5b1a85d64ea71a392ef1ebafe",
-      "sha256": "67f242d7dcf2d4f2a5c88a544435d267c89e228f070add47d7162a855f1b7349"
+      "sha256": "67f242d7dcf2d4f2a5c88a544435d267c89e228f070add47d7162a855f1b7349",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.7776
+      }
     },
     {
       "id": "wc-385205c0a70617f5f62cbd8b365606fa11787469",
@@ -28340,9 +28518,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Exterior",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/512b84918563d46747cf09e31124800989d2c03c58e3f9165d862268b5f1a522.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Tata_Prima_front.jpg",
@@ -28353,7 +28532,17 @@
       "licenseKey": "cc-by-sa-2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "commonsSha": "385205c0a70617f5f62cbd8b365606fa11787469",
-      "sha256": "512b84918563d46747cf09e31124800989d2c03c58e3f9165d862268b5f1a522"
+      "sha256": "512b84918563d46747cf09e31124800989d2c03c58e3f9165d862268b5f1a522",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9883
+      }
     },
     {
       "id": "wc-70ec873815c8e6ecdc0e615bf85214dda7c9049c",
@@ -28366,9 +28555,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Exterior",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/38e697824a41a64f9087f420e2b59321ddfdcb893c5565aacaf3e5c3f6f537a3.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Tata_Prima_rear.jpg",
@@ -28379,7 +28569,17 @@
       "licenseKey": "cc-by-sa-2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "commonsSha": "70ec873815c8e6ecdc0e615bf85214dda7c9049c",
-      "sha256": "38e697824a41a64f9087f420e2b59321ddfdcb893c5565aacaf3e5c3f6f537a3"
+      "sha256": "38e697824a41a64f9087f420e2b59321ddfdcb893c5565aacaf3e5c3f6f537a3",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9894
+      }
     },
     {
       "id": "wc-901db46ff75fb3dc9f94837f87ef4798c059b7c4",
@@ -28405,7 +28605,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "901db46ff75fb3dc9f94837f87ef4798c059b7c4",
-      "sha256": "1855c81da2ec5da7b9166c76cddd965c5d87976865f9b5e51b2c9ca57ad9709e"
+      "sha256": "1855c81da2ec5da7b9166c76cddd965c5d87976865f9b5e51b2c9ca57ad9709e",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.8134
+      }
     },
     {
       "id": "wc-475a83cc736b6234221abd0e39914b5ae93dbdfa",
@@ -28418,9 +28624,11 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "Seats",
+        "Front seats"
       ],
-      "detail": "Interior",
+      "detail": "Front seats",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/3ae1b14f2e72ca3e79eed020103b05c77b56f04200ea4d6c9de5c8ec669a54e2.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:MIAS_2024_-_2024_Hyundai_Staria_2.2_Premium_H-TRAC_AWD_(interior).jpg",
@@ -28431,7 +28639,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "475a83cc736b6234221abd0e39914b5ae93dbdfa",
-      "sha256": "3ae1b14f2e72ca3e79eed020103b05c77b56f04200ea4d6c9de5c8ec669a54e2"
+      "sha256": "3ae1b14f2e72ca3e79eed020103b05c77b56f04200ea4d6c9de5c8ec669a54e2",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.9901
+      }
     },
     {
       "id": "wc-0c49caa2bfcd07a8439fb2eef531eefafb0ff2e6",
@@ -28444,9 +28662,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Exterior",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/ca1b47e3f2cc1da4dc031d8edd41e6a0cc5510d90f4bbbf8c6031084991eca7f.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Staria_SEL_(Rear).jpg",
@@ -28457,7 +28676,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "0c49caa2bfcd07a8439fb2eef531eefafb0ff2e6",
-      "sha256": "ca1b47e3f2cc1da4dc031d8edd41e6a0cc5510d90f4bbbf8c6031084991eca7f"
+      "sha256": "ca1b47e3f2cc1da4dc031d8edd41e6a0cc5510d90f4bbbf8c6031084991eca7f",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9179
+      }
     },
     {
       "id": "wc-a8f8a85394b61b5a96890b7eab1ae8fe13c3f08f",
@@ -28484,7 +28713,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "a8f8a85394b61b5a96890b7eab1ae8fe13c3f08f",
-      "sha256": "41140a35fccbbc336d85867f8463695f870bedd30bb5373ed321e1d7afbdcc4d"
+      "sha256": "41140a35fccbbc336d85867f8463695f870bedd30bb5373ed321e1d7afbdcc4d",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.7613
+      }
     },
     {
       "id": "wc-ccc1708a8a3006ab7cfef3d1699193d69ef626df",
@@ -28510,7 +28745,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "ccc1708a8a3006ab7cfef3d1699193d69ef626df",
-      "sha256": "0dfc7a976b40761094615edf3927cc8c95e9c17f1b42d3191a64e65873ce3865"
+      "sha256": "0dfc7a976b40761094615edf3927cc8c95e9c17f1b42d3191a64e65873ce3865",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9775
+      }
     },
     {
       "id": "wc-9776f861d47970728afd22555713906d330d2dc9",
@@ -28536,7 +28777,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "9776f861d47970728afd22555713906d330d2dc9",
-      "sha256": "62cdb90c252058fe2bf90186f999d844d3931af5136bccd795ed9e4ee82434d2"
+      "sha256": "62cdb90c252058fe2bf90186f999d844d3931af5136bccd795ed9e4ee82434d2",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.9921
+      }
     },
     {
       "id": "wc-140c1e0e3790bb69daf8333f93d3e63ff1619999",
@@ -28562,7 +28809,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "140c1e0e3790bb69daf8333f93d3e63ff1619999",
-      "sha256": "dd79418d788ad5db05200856860c3301f0dad373039038a6f65d7f9d18699a9f"
+      "sha256": "dd79418d788ad5db05200856860c3301f0dad373039038a6f65d7f9d18699a9f",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9661
+      }
     },
     {
       "id": "wc-74b3d4eb3b3d985714edacf4bf25eec061700a10",
@@ -28575,9 +28828,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Exterior",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/6d83e8e9bed8eb5f7cb694c222b5b798eae8fe30829d8bf8df68b9fb2418c933.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Staria_2.2_Premium_H-TRAC_AWD_in_Abyss_Black,_rear_left,_07-04-2024.jpg",
@@ -28588,7 +28842,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "74b3d4eb3b3d985714edacf4bf25eec061700a10",
-      "sha256": "6d83e8e9bed8eb5f7cb694c222b5b798eae8fe30829d8bf8df68b9fb2418c933"
+      "sha256": "6d83e8e9bed8eb5f7cb694c222b5b798eae8fe30829d8bf8df68b9fb2418c933",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9123
+      }
     },
     {
       "id": "wc-14d64ccd1a5e640198d7e9efddfaa0373f4ba4f3",
@@ -28614,7 +28878,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "14d64ccd1a5e640198d7e9efddfaa0373f4ba4f3",
-      "sha256": "910b4bd8eac2ad718f1b6693942df24be695d5deedd6bdbe7a4353c5fee78e6c"
+      "sha256": "910b4bd8eac2ad718f1b6693942df24be695d5deedd6bdbe7a4353c5fee78e6c",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9481
+      }
     },
     {
       "id": "wc-7a38f232170c6d9ef129f4b5d9f6498d16c4ad4f",
@@ -28640,7 +28910,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "7a38f232170c6d9ef129f4b5d9f6498d16c4ad4f",
-      "sha256": "4b2de29d272f5933d90c31bcf031909ab5e2b49c37a50b37bbaaf51595fa5d0a"
+      "sha256": "4b2de29d272f5933d90c31bcf031909ab5e2b49c37a50b37bbaaf51595fa5d0a",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9467
+      }
     },
     {
       "id": "wc-fd16f9fc5f24c9a818e7127697859d19d64d904b",
@@ -28666,7 +28942,13 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "fd16f9fc5f24c9a818e7127697859d19d64d904b",
-      "sha256": "c34b19db66c2ef9ee15bca755288c1dcf24112dc3e967c416c30d150f8558bbb"
+      "sha256": "c34b19db66c2ef9ee15bca755288c1dcf24112dc3e967c416c30d150f8558bbb",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9649
+      }
     },
     {
       "id": "wc-38315d68a525dbf2f5765e213c10374af593de52",
@@ -28692,7 +28974,13 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "38315d68a525dbf2f5765e213c10374af593de52",
-      "sha256": "9ffad8c7637343f9bc38f034eb78a746bf119d1fcef3e3d054bba486f3ff6552"
+      "sha256": "9ffad8c7637343f9bc38f034eb78a746bf119d1fcef3e3d054bba486f3ff6552",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.7843
+      }
     },
     {
       "id": "wc-30275477d72b297068045391cfe64c02a99cb84b",
@@ -28718,7 +29006,13 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "30275477d72b297068045391cfe64c02a99cb84b",
-      "sha256": "ed1fe9d859f1858c90b4341f18005b7fff7a11581161bcbff33c1944edb66e31"
+      "sha256": "ed1fe9d859f1858c90b4341f18005b7fff7a11581161bcbff33c1944edb66e31",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9333
+      }
     },
     {
       "id": "wc-52ed6a2cea0f29948ee6d4eb8a94dc2e6b8e47c0",
@@ -28744,7 +29038,13 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "52ed6a2cea0f29948ee6d4eb8a94dc2e6b8e47c0",
-      "sha256": "3361ae6e6b3ab6d6f5d598c06a349ff2a82fed2fc309ecc840d7113517c777a7"
+      "sha256": "3361ae6e6b3ab6d6f5d598c06a349ff2a82fed2fc309ecc840d7113517c777a7",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.5742
+      }
     },
     {
       "id": "wc-01812fe40a4b928449a508faad5ac2b31fd300ee",
@@ -28770,7 +29070,13 @@
       "licenseKey": "cc-by-2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "commonsSha": "01812fe40a4b928449a508faad5ac2b31fd300ee",
-      "sha256": "702149a26ba2197aaa755d6e729ba16a092a8d801ab49262cb9efb8d8a2fd153"
+      "sha256": "702149a26ba2197aaa755d6e729ba16a092a8d801ab49262cb9efb8d8a2fd153",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Other",
+        "relativeScore": 0.6329
+      }
     },
     {
       "id": "wc-120eb3fe2de6b277e7d5a9b85931b35778fc4b09",
@@ -28796,7 +29102,13 @@
       "licenseKey": "cc-by-2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "commonsSha": "120eb3fe2de6b277e7d5a9b85931b35778fc4b09",
-      "sha256": "6c5b42d61a62798b1220826757cb85e8add3abe37ca1fa005ebd4b985a867bb1"
+      "sha256": "6c5b42d61a62798b1220826757cb85e8add3abe37ca1fa005ebd4b985a867bb1",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Other",
+        "relativeScore": 0.7048
+      }
     },
     {
       "id": "wc-01d66c96bd0dabce5d5a217a6b5e616419652708",
@@ -28822,7 +29134,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "01d66c96bd0dabce5d5a217a6b5e616419652708",
-      "sha256": "5a76d1fbf4968c6360a589c913cee91c734bce940d3c045c153cea7434dc8204"
+      "sha256": "5a76d1fbf4968c6360a589c913cee91c734bce940d3c045c153cea7434dc8204",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.6729
+      }
     },
     {
       "id": "wc-f3eaa81a8a3a4404fc440b281320030db6d8331d",
@@ -28848,7 +29166,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "f3eaa81a8a3a4404fc440b281320030db6d8331d",
-      "sha256": "7c3b9cf19887a18ff294c795ac7041ae2c09851d20dec0e328c71b1fbeb936a4"
+      "sha256": "7c3b9cf19887a18ff294c795ac7041ae2c09851d20dec0e328c71b1fbeb936a4",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Other",
+        "relativeScore": 0.6428
+      }
     },
     {
       "id": "wc-e8f301ba8fcad724a5ad273dfec4e0f54878a6bc",
@@ -28874,7 +29198,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "e8f301ba8fcad724a5ad273dfec4e0f54878a6bc",
-      "sha256": "a0ee7f88eca80d46742fcb49e275bd749e8ed97981e071de98e3356a4456866b"
+      "sha256": "a0ee7f88eca80d46742fcb49e275bd749e8ed97981e071de98e3356a4456866b",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Other",
+        "relativeScore": 0.6082
+      }
     },
     {
       "id": "wc-fe47c10ac7b365df3ef0df6965b31bb00517eca8",
@@ -28887,9 +29217,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Exterior",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/36524f6d203cccce2015ed22b982844bd491e8bdc11236d30c4124426878bf56.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:National_Technical_Museum_Prague_%E2%80%93_Jawa_750_coup%C3%A9_(1935)_side_view.jpg",
@@ -28900,7 +29231,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "fe47c10ac7b365df3ef0df6965b31bb00517eca8",
-      "sha256": "36524f6d203cccce2015ed22b982844bd491e8bdc11236d30c4124426878bf56"
+      "sha256": "36524f6d203cccce2015ed22b982844bd491e8bdc11236d30c4124426878bf56",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.684
+      }
     },
     {
       "id": "wc-842b318b107bb23791a1ecc429319bdef3f81e6b",
@@ -28926,7 +29267,13 @@
       "licenseKey": "cc-by-sa-3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "commonsSha": "842b318b107bb23791a1ecc429319bdef3f81e6b",
-      "sha256": "9888b17417334f3890f1e0e4c6cc35f4df307bd5311a8dcbd56617941b0dfddf"
+      "sha256": "9888b17417334f3890f1e0e4c6cc35f4df307bd5311a8dcbd56617941b0dfddf",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Other",
+        "relativeScore": 0.6394
+      }
     },
     {
       "id": "wc-335292d5bc0fc439eff9e831f3198730fcf0568a",
@@ -28952,7 +29299,13 @@
       "licenseKey": "cc-by-sa-3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "commonsSha": "335292d5bc0fc439eff9e831f3198730fcf0568a",
-      "sha256": "6a9ca95a51987ab2100f69768b34663c117a004ec86c05cc0d56e53d44a61b77"
+      "sha256": "6a9ca95a51987ab2100f69768b34663c117a004ec86c05cc0d56e53d44a61b77",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Other",
+        "relativeScore": 0.7391
+      }
     },
     {
       "id": "wc-47397777525821d32bcadc829999b3b2789f976f",
@@ -28965,9 +29318,11 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "HMI",
+        "Center display & UI"
       ],
-      "detail": "Interior",
+      "detail": "Center display & UI",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/ca3105f767a54cc4cafaf20c88f31d96647658a5348fc01b4308bd63197f825c.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Honda_e_at_IAA_2019_IMG_0736.jpg",
@@ -28978,7 +29333,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "47397777525821d32bcadc829999b3b2789f976f",
-      "sha256": "ca3105f767a54cc4cafaf20c88f31d96647658a5348fc01b4308bd63197f825c"
+      "sha256": "ca3105f767a54cc4cafaf20c88f31d96647658a5348fc01b4308bd63197f825c",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.9758
+      }
     },
     {
       "id": "wc-833a367b7f069f43bd8784cc0e620d1b801146f9",
@@ -28991,9 +29356,11 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "HMI",
+        "Center display & UI"
       ],
-      "detail": "Interior",
+      "detail": "Center display & UI",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/f5c5f0c138b8682ae09a064bb7e71b63d38c5b7a1a1e125095067300fd4fd3a4.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Honda_e_at_IAA_2019_IMG_0584.jpg",
@@ -29004,7 +29371,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "833a367b7f069f43bd8784cc0e620d1b801146f9",
-      "sha256": "f5c5f0c138b8682ae09a064bb7e71b63d38c5b7a1a1e125095067300fd4fd3a4"
+      "sha256": "f5c5f0c138b8682ae09a064bb7e71b63d38c5b7a1a1e125095067300fd4fd3a4",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.9573
+      }
     },
     {
       "id": "wc-a3a446d5d1fefd18a14f2a4d577fde3301cf818f",
@@ -29031,7 +29408,13 @@
       "licenseKey": "cc-by-sa-3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "commonsSha": "a3a446d5d1fefd18a14f2a4d577fde3301cf818f",
-      "sha256": "075f4a05c1c224d163e814ee4cf81b2f2ac2e544d780c37ef189daa958308779"
+      "sha256": "075f4a05c1c224d163e814ee4cf81b2f2ac2e544d780c37ef189daa958308779",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.9213
+      }
     },
     {
       "id": "wc-1689d3eaa1fd8e94a8b8e2f07b4b1020e166db8a",
@@ -29057,7 +29440,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "1689d3eaa1fd8e94a8b8e2f07b4b1020e166db8a",
-      "sha256": "85cbe0daae4afaa0fa141102740898bd2596fcf7a94b2943a27ad480840a7841"
+      "sha256": "85cbe0daae4afaa0fa141102740898bd2596fcf7a94b2943a27ad480840a7841",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.9153
+      }
     },
     {
       "id": "wc-344245bcc5a211ff72f2cecc6bad47e16a7027e6",
@@ -29070,9 +29459,13 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "HMI",
+        "Center display & UI",
+        "Seats",
+        "Front seats"
       ],
-      "detail": "Interior",
+      "detail": "Front seats",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/910e58ac6686278ab4a19839b1fed0d318bfb7a611b2211fd24c692a077b2e13.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Honda_e_Auto_Zuerich_2021_IMG_0465.jpg",
@@ -29083,7 +29476,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "344245bcc5a211ff72f2cecc6bad47e16a7027e6",
-      "sha256": "910e58ac6686278ab4a19839b1fed0d318bfb7a611b2211fd24c692a077b2e13"
+      "sha256": "910e58ac6686278ab4a19839b1fed0d318bfb7a611b2211fd24c692a077b2e13",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.944
+      }
     },
     {
       "id": "wc-0943112e218e649c7760099037f5850c939e8cc7",
@@ -29096,9 +29499,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Exterior"
       ],
-      "detail": "Interior",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/5b1a2500ade7ba91dcc44b795d97a7623ea343825471f0b8941b7a45dfe2e5e1.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ID.4_CROZZ_INTERIOR_(2).jpg",
@@ -29109,7 +29512,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "0943112e218e649c7760099037f5850c939e8cc7",
-      "sha256": "5b1a2500ade7ba91dcc44b795d97a7623ea343825471f0b8941b7a45dfe2e5e1"
+      "sha256": "5b1a2500ade7ba91dcc44b795d97a7623ea343825471f0b8941b7a45dfe2e5e1",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.67
+      }
     },
     {
       "id": "wc-9be4dccc30e6b118f2e8f58477075e14c2a63a1b",
@@ -29135,7 +29548,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "9be4dccc30e6b118f2e8f58477075e14c2a63a1b",
-      "sha256": "6507a6f7f25e46a941f2e60362b79e0eb9f3e2b07d51f716f0f040c66b738afa"
+      "sha256": "6507a6f7f25e46a941f2e60362b79e0eb9f3e2b07d51f716f0f040c66b738afa",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8183
+      }
     },
     {
       "id": "wc-25926d9baa6fa93454c352e88060abb337fcabf2",
@@ -29148,9 +29567,12 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "Seats",
+        "Rear cabin",
+        "Second-row seats"
       ],
-      "detail": "Interior",
+      "detail": "Second-row seats",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/a570973edf343bb75229418a852ec36d2219199931c53f428057ccd92bc02958.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ID.4_CROZZ_INTERIOR.jpg",
@@ -29161,7 +29583,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "25926d9baa6fa93454c352e88060abb337fcabf2",
-      "sha256": "a570973edf343bb75229418a852ec36d2219199931c53f428057ccd92bc02958"
+      "sha256": "a570973edf343bb75229418a852ec36d2219199931c53f428057ccd92bc02958",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.666
+      }
     },
     {
       "id": "wc-e5c6b84a9c40221667222a35c29adbdbc02c2d76",
@@ -29187,7 +29619,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "e5c6b84a9c40221667222a35c29adbdbc02c2d76",
-      "sha256": "444cd814f74017fba669bd113e5c5038344e089c487824d130d32f2691036439"
+      "sha256": "444cd814f74017fba669bd113e5c5038344e089c487824d130d32f2691036439",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9296
+      }
     },
     {
       "id": "wc-557c18d2cd14d5c7ed00337145b19bfced941c5b",
@@ -29200,9 +29638,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Exterior",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/a3cd307fdfa94df6ea1576b8ec6eb83725884eab1f894f2a708f4dbccbe9202f.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:(CHN-Shanghai)_Showcar_Avatr_07_No-plate_rear_2024-11-24.jpg",
@@ -29213,7 +29652,17 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "557c18d2cd14d5c7ed00337145b19bfced941c5b",
-      "sha256": "a3cd307fdfa94df6ea1576b8ec6eb83725884eab1f894f2a708f4dbccbe9202f"
+      "sha256": "a3cd307fdfa94df6ea1576b8ec6eb83725884eab1f894f2a708f4dbccbe9202f",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9955
+      }
     },
     {
       "id": "wc-1a3296f9a35f8973c20f71a189843118167b0e21",
@@ -29226,9 +29675,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Exterior",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/66b1e8a5e2e20d67faa318280601aecbd65e99ea1720550836d2382641b4c8f1.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:(CHN-Hubei)_Showcar_Avatr_07_No-plate_rear_2024-12-03.jpg",
@@ -29239,7 +29689,17 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "1a3296f9a35f8973c20f71a189843118167b0e21",
-      "sha256": "66b1e8a5e2e20d67faa318280601aecbd65e99ea1720550836d2382641b4c8f1"
+      "sha256": "66b1e8a5e2e20d67faa318280601aecbd65e99ea1720550836d2382641b4c8f1",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9897
+      }
     },
     {
       "id": "wc-b5338f192b86f0eb44f56bb85fe32a609f9f821c",
@@ -29252,9 +29712,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Exterior",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/bd414786f1f92082eb1d47c43506383506b1be6321b92c4af941fbb58e5eaa89.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Showcar_Avatr_07_No-plate_rear_2026-01-09.jpg",
@@ -29265,7 +29726,17 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "b5338f192b86f0eb44f56bb85fe32a609f9f821c",
-      "sha256": "bd414786f1f92082eb1d47c43506383506b1be6321b92c4af941fbb58e5eaa89"
+      "sha256": "bd414786f1f92082eb1d47c43506383506b1be6321b92c4af941fbb58e5eaa89",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8951
+      }
     },
     {
       "id": "wc-2e1f4452376ce71d393d8c043e8f204d317cf0a8",
@@ -29291,7 +29762,13 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "2e1f4452376ce71d393d8c043e8f204d317cf0a8",
-      "sha256": "7531b09550c7cab83cd834d9595907830d629a5121e4d50c4bcc984b76f9bae6"
+      "sha256": "7531b09550c7cab83cd834d9595907830d629a5121e4d50c4bcc984b76f9bae6",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9656
+      }
     },
     {
       "id": "wc-aac41a2357f750fb4ce47e7390012711698135cc",
@@ -29304,9 +29781,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Exterior",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/ca1725bccb420209c5f196e041c7db02bf120b39310483aac12be5fad4a06798.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_YU7_rear.jpg",
@@ -29317,7 +29795,17 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "aac41a2357f750fb4ce47e7390012711698135cc",
-      "sha256": "ca1725bccb420209c5f196e041c7db02bf120b39310483aac12be5fad4a06798"
+      "sha256": "ca1725bccb420209c5f196e041c7db02bf120b39310483aac12be5fad4a06798",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9538
+      }
     },
     {
       "id": "wc-73027241fb2018c661f4a6424100aff94a4e608f",
@@ -29343,7 +29831,13 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "73027241fb2018c661f4a6424100aff94a4e608f",
-      "sha256": "dc3b1db02258b627ce6e14b84b2c93eaef323947ffbfab3ccfbb111a3bfb38d3"
+      "sha256": "dc3b1db02258b627ce6e14b84b2c93eaef323947ffbfab3ccfbb111a3bfb38d3",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9745
+      }
     },
     {
       "id": "wc-f857ac9688748ab3038d46dc745b96d6f1967401",
@@ -29357,9 +29851,10 @@
       "type": "Unspecified",
       "categories": [
         "Interior",
-        "Dashboard"
+        "HMI",
+        "Instrument cluster & UI"
       ],
-      "detail": "Dashboard",
+      "detail": "Instrument cluster & UI",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/3983501c2d0db6610db9253f146a4d41bcf90a9f5d3c0385113d1972da661540.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Ford_Belina_L_1986_Dashboard.jpg",
@@ -29370,7 +29865,18 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "f857ac9688748ab3038d46dc745b96d6f1967401",
-      "sha256": "3983501c2d0db6610db9253f146a4d41bcf90a9f5d3c0385113d1972da661540"
+      "sha256": "3983501c2d0db6610db9253f146a4d41bcf90a9f5d3c0385113d1972da661540",
+      "visionOriginalCategories": [
+        "Interior",
+        "Dashboard"
+      ],
+      "visionOriginalDetail": "Dashboard",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.8328
+      }
     },
     {
       "id": "wc-020dd92ec1022ce561417c6264add8423ea3adc4",
@@ -29396,7 +29902,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "020dd92ec1022ce561417c6264add8423ea3adc4",
-      "sha256": "30ae8cd4b7990e2f00d4f54e0ddef4be74df4cbc9f424b2081dd1611324c9c24"
+      "sha256": "30ae8cd4b7990e2f00d4f54e0ddef4be74df4cbc9f424b2081dd1611324c9c24",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Other",
+        "relativeScore": 0.942
+      }
     },
     {
       "id": "wc-6a63f96bfd54175fff984312ee97ef060f5370ca",
@@ -29409,9 +29921,11 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "HMI",
+        "Center display & UI"
       ],
-      "detail": "Interior",
+      "detail": "Center display & UI",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/03108cf997e282d15c6c651cde64fbb796ec6be521eaab0d83c1d6b3536e9791.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Interior_of_a_GAC_Aion_vehicle_on_GD_highway_S32.jpg",
@@ -29422,7 +29936,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "6a63f96bfd54175fff984312ee97ef060f5370ca",
-      "sha256": "03108cf997e282d15c6c651cde64fbb796ec6be521eaab0d83c1d6b3536e9791"
+      "sha256": "03108cf997e282d15c6c651cde64fbb796ec6be521eaab0d83c1d6b3536e9791",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.7444
+      }
     },
     {
       "id": "wc-b11ca891724573a20feae43f18913e11395ec4c9",
@@ -29435,9 +29959,11 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "Seats",
+        "Front seats"
       ],
-      "detail": "Interior",
+      "detail": "Front seats",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/0356417b4bc06101fdee7dfaaad8833365eb7778aec745587d50ff61637bf11e.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX30_Ultra_Single_Motor_Extended_Range_(ZAA-2E400R)_interior.jpg",
@@ -29448,7 +29974,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "b11ca891724573a20feae43f18913e11395ec4c9",
-      "sha256": "0356417b4bc06101fdee7dfaaad8833365eb7778aec745587d50ff61637bf11e"
+      "sha256": "0356417b4bc06101fdee7dfaaad8833365eb7778aec745587d50ff61637bf11e",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.9316
+      }
     },
     {
       "id": "wc-7b3bf2f897283d47344f56c79646680e0d2737de",
@@ -29461,9 +29997,11 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "Center console",
+        "Console panel"
       ],
-      "detail": "Interior",
+      "detail": "Console panel",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/1262571fa2ffc50bf29950ad3c12fe393a2e8dd6d6de325a52f82a8b73d7ef7c.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX30_Ultra_P5_Long_Range_(interior)_at_EV_LIFE_KOBE_2026.jpg",
@@ -29474,7 +30012,17 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "7b3bf2f897283d47344f56c79646680e0d2737de",
-      "sha256": "1262571fa2ffc50bf29950ad3c12fe393a2e8dd6d6de325a52f82a8b73d7ef7c"
+      "sha256": "1262571fa2ffc50bf29950ad3c12fe393a2e8dd6d6de325a52f82a8b73d7ef7c",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.9041
+      }
     },
     {
       "id": "wc-198ed99638fea3c109dbba218fc25821f27bbc6d",
@@ -29500,7 +30048,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "198ed99638fea3c109dbba218fc25821f27bbc6d",
-      "sha256": "6087450c03d1e49d5e2db0ab242421a7f28dab1a9817ea7e8512d5aaf6fc09ff"
+      "sha256": "6087450c03d1e49d5e2db0ab242421a7f28dab1a9817ea7e8512d5aaf6fc09ff",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9756
+      }
     },
     {
       "id": "wc-2fae0f3887bbce4047fe5f898883d48d7ba7ac4c",
@@ -29526,7 +30080,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "2fae0f3887bbce4047fe5f898883d48d7ba7ac4c",
-      "sha256": "67b4cced816bcabfef5ffa9c8f357e6d25345b4badf39e5cec804d76bd5870bc"
+      "sha256": "67b4cced816bcabfef5ffa9c8f357e6d25345b4badf39e5cec804d76bd5870bc",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8748
+      }
     },
     {
       "id": "wc-44cf5df80139832f7ad8cdd183e2ce2e875717e5",
@@ -29552,7 +30112,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "44cf5df80139832f7ad8cdd183e2ce2e875717e5",
-      "sha256": "9d71e7ca0fc370814f7101fffeee6267b0e4107d7c9649db805ebacef9b263b3"
+      "sha256": "9d71e7ca0fc370814f7101fffeee6267b0e4107d7c9649db805ebacef9b263b3",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.7537
+      }
     },
     {
       "id": "wc-c1d85ca832860e4682def4c0b0f68518f991137a",
@@ -29565,9 +30131,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Exterior",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/acaac17ce332a5add97cb51e6f47f96d658abfadcc16a4bf14afd7a59bcc65e4.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:2025_Hyundai_Ioniq_9_(Front)_at_the_2025_NYC_Auto_Show.jpg",
@@ -29578,7 +30145,17 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "c1d85ca832860e4682def4c0b0f68518f991137a",
-      "sha256": "acaac17ce332a5add97cb51e6f47f96d658abfadcc16a4bf14afd7a59bcc65e4"
+      "sha256": "acaac17ce332a5add97cb51e6f47f96d658abfadcc16a4bf14afd7a59bcc65e4",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9724
+      }
     },
     {
       "id": "wc-5c67c9532126a907806aee517d6703e31702c439",
@@ -29604,7 +30181,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "5c67c9532126a907806aee517d6703e31702c439",
-      "sha256": "27c4ce496189d6cd9902db62728e0a5872953486739afec783558c89de4ebc10"
+      "sha256": "27c4ce496189d6cd9902db62728e0a5872953486739afec783558c89de4ebc10",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9252
+      }
     },
     {
       "id": "wc-0b757799ff93bf70f311f7d6c1ffa7cb204f4c47",
@@ -29630,7 +30213,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "0b757799ff93bf70f311f7d6c1ffa7cb204f4c47",
-      "sha256": "ef6f11514961cb15c1ab796e0bb1907f52edd9a9c03732b6d9c53c32a5a57d29"
+      "sha256": "ef6f11514961cb15c1ab796e0bb1907f52edd9a9c03732b6d9c53c32a5a57d29",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9904
+      }
     },
     {
       "id": "wc-bd7c0ccf6dfcb0f199a2819aaa83fa9d054c9601",
@@ -29656,7 +30245,13 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "bd7c0ccf6dfcb0f199a2819aaa83fa9d054c9601",
-      "sha256": "a74a082e6eaef10387994fe4e7a838f90862e9c0dc8252129488e2ffd7823b10"
+      "sha256": "a74a082e6eaef10387994fe4e7a838f90862e9c0dc8252129488e2ffd7823b10",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9637
+      }
     },
     {
       "id": "wc-6a1f0ca9c2f550a869fc968849d222a51927f7c0",
@@ -29669,9 +30264,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Exterior",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/73ce5434d698a621d834d2615d0128753a51e6dea20d56f3cfd0c5bae57c7007.png",
       "source": "https://commons.wikimedia.org/wiki/File:2026_Hyundai_Ioniq_3_N_Line_(Europe)_front_view_01.png",
@@ -29682,7 +30278,17 @@
       "licenseKey": "cc-by-3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "commonsSha": "6a1f0ca9c2f550a869fc968849d222a51927f7c0",
-      "sha256": "73ce5434d698a621d834d2615d0128753a51e6dea20d56f3cfd0c5bae57c7007"
+      "sha256": "73ce5434d698a621d834d2615d0128753a51e6dea20d56f3cfd0c5bae57c7007",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9528
+      }
     },
     {
       "id": "wc-df626722d6414007ad4338d8dd1a3bdc8bfb3a16",
@@ -29695,9 +30301,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Exterior",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/b1bfaa493940e4869214c8c039694c21fb221c6adbf2710785af4262ea92cb1a.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Showcar_IM_LS9_No-plate_rear_2026-12-13.jpg",
@@ -29708,7 +30315,17 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "df626722d6414007ad4338d8dd1a3bdc8bfb3a16",
-      "sha256": "b1bfaa493940e4869214c8c039694c21fb221c6adbf2710785af4262ea92cb1a"
+      "sha256": "b1bfaa493940e4869214c8c039694c21fb221c6adbf2710785af4262ea92cb1a",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8966
+      }
     },
     {
       "id": "wc-30f0d841e2c68d5a599dfc247b90ac656bcce99d",
@@ -29734,7 +30351,13 @@
       "licenseKey": "cc-by-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "30f0d841e2c68d5a599dfc247b90ac656bcce99d",
-      "sha256": "bf9ee17f1c7d820fd25d3f08a4307264260a344e563334422d8fa03582a3b379"
+      "sha256": "bf9ee17f1c7d820fd25d3f08a4307264260a344e563334422d8fa03582a3b379",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9579
+      }
     },
     {
       "id": "wc-93bd9bd6296eb57b2e5305dba6f07d63fecebab7",
@@ -29760,7 +30383,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "93bd9bd6296eb57b2e5305dba6f07d63fecebab7",
-      "sha256": "78fda56a41273e9cf4d50f43ddc28ac57fd34bde41fd82d5934faef3bab41565"
+      "sha256": "78fda56a41273e9cf4d50f43ddc28ac57fd34bde41fd82d5934faef3bab41565",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9854
+      }
     },
     {
       "id": "wc-53b3bcff477d5b1d1492ed5580d22f8c8daaaf09",
@@ -29773,9 +30402,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Front view"
       ],
-      "detail": "Exterior",
+      "detail": "Front view",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/b3a98e8de8bc42d21d60bb23b09df8bdc47b221653fb32f54f4aa78235e78e31.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:2015_Ford_Escort_(front).jpg",
@@ -29786,7 +30416,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "53b3bcff477d5b1d1492ed5580d22f8c8daaaf09",
-      "sha256": "b3a98e8de8bc42d21d60bb23b09df8bdc47b221653fb32f54f4aa78235e78e31"
+      "sha256": "b3a98e8de8bc42d21d60bb23b09df8bdc47b221653fb32f54f4aa78235e78e31",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8543
+      }
     },
     {
       "id": "wc-7de26116e8d76dea30f4064b7868e3ebb5d712f8",
@@ -29812,7 +30452,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "7de26116e8d76dea30f4064b7868e3ebb5d712f8",
-      "sha256": "13ed9d34252a9f61e86cc05543e391a9f26009849d5c180701c1e0fc87eeb2fc"
+      "sha256": "13ed9d34252a9f61e86cc05543e391a9f26009849d5c180701c1e0fc87eeb2fc",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.7137
+      }
     },
     {
       "id": "wc-2057f5a51bd64adb6d335b0ff1b6a6d472c76505",
@@ -29838,7 +30484,13 @@
       "licenseKey": "cc-by-2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "commonsSha": "2057f5a51bd64adb6d335b0ff1b6a6d472c76505",
-      "sha256": "dd10ddadfb93da4581062ad62707021302ed87f56650c66462035265565af2d7"
+      "sha256": "dd10ddadfb93da4581062ad62707021302ed87f56650c66462035265565af2d7",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.505
+      }
     },
     {
       "id": "wc-f74bd60522c9eb379a033880d55cf9708a8ad758",
@@ -29851,9 +30503,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Exterior",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/3a4f6236c8f42d7124c9e52e1dc52c9befe282d99ea181b5835da3278918c623.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Chevy_Camaro_Side_View.jpg",
@@ -29864,7 +30517,17 @@
       "licenseKey": "cc-by-2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "commonsSha": "f74bd60522c9eb379a033880d55cf9708a8ad758",
-      "sha256": "3a4f6236c8f42d7124c9e52e1dc52c9befe282d99ea181b5835da3278918c623"
+      "sha256": "3a4f6236c8f42d7124c9e52e1dc52c9befe282d99ea181b5835da3278918c623",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.7915
+      }
     },
     {
       "id": "wc-f75bac9b034e029ee1684411c71f66e185722a9d",
@@ -29890,7 +30553,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "f75bac9b034e029ee1684411c71f66e185722a9d",
-      "sha256": "9c33ad1eb5de07ed79a7cf5000ee8e695d994ea3931f23679e9d7b9acd1de315"
+      "sha256": "9c33ad1eb5de07ed79a7cf5000ee8e695d994ea3931f23679e9d7b9acd1de315",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.8075
+      }
     },
     {
       "id": "wc-30c96f3546a979ebda688b721a8b055adac405f4",
@@ -29903,9 +30572,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Exterior",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/93a1facedc087b1c7601bf8710c0fc3a5caf4f36c930d6acfbc1295058a5bbfd.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:2016-18_Chevrolet_Camaro_VI_rear,_7.20.19.jpg",
@@ -29916,7 +30586,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "30c96f3546a979ebda688b721a8b055adac405f4",
-      "sha256": "93a1facedc087b1c7601bf8710c0fc3a5caf4f36c930d6acfbc1295058a5bbfd"
+      "sha256": "93a1facedc087b1c7601bf8710c0fc3a5caf4f36c930d6acfbc1295058a5bbfd",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8543
+      }
     },
     {
       "id": "wc-12ed05b50c08e8626c9161c7e32eca2c4d811985",
@@ -29942,7 +30622,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "12ed05b50c08e8626c9161c7e32eca2c4d811985",
-      "sha256": "c3e778e07311dd70ae5362132b8324b6385caffba87df43d2e72986c3ab08312"
+      "sha256": "c3e778e07311dd70ae5362132b8324b6385caffba87df43d2e72986c3ab08312",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.8104
+      }
     },
     {
       "id": "wc-998ed995bab9b8a792a95eeb70937b63a0924b2f",
@@ -29968,7 +30654,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "998ed995bab9b8a792a95eeb70937b63a0924b2f",
-      "sha256": "089df54e21a9afc4a16f993202aadcb44ee25e7cd772b41245ecaeae237364b1"
+      "sha256": "089df54e21a9afc4a16f993202aadcb44ee25e7cd772b41245ecaeae237364b1",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9647
+      }
     },
     {
       "id": "wc-77e54a612731c6d2e093dfdbf1d2c010bd8a97bb",
@@ -29994,7 +30686,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "77e54a612731c6d2e093dfdbf1d2c010bd8a97bb",
-      "sha256": "0657e318f5dc3cce4195e0c8752612228a3962e94e3e31122f2aee2bd6060058"
+      "sha256": "0657e318f5dc3cce4195e0c8752612228a3962e94e3e31122f2aee2bd6060058",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.6341
+      }
     },
     {
       "id": "wc-00183e1fdc6b869ce70a6c8a186f4b7c428cd4b5",
@@ -30020,7 +30718,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "00183e1fdc6b869ce70a6c8a186f4b7c428cd4b5",
-      "sha256": "07f465942b57fdcfb5560e434581c2ebc9803ad93ffd480f9661ec4757d5a971"
+      "sha256": "07f465942b57fdcfb5560e434581c2ebc9803ad93ffd480f9661ec4757d5a971",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9573
+      }
     },
     {
       "id": "wc-4067e30b90cb515bde3235fcd98e3c8ae7c1dabf",
@@ -30033,9 +30737,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Exterior",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/8cad7f03e143399dda923301fa9019c6ed7ef8c0a409108631a38bd42eb160da.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:2020_Chevrolet_Camaro_LT1_1SS,_front_3.2.20.jpg",
@@ -30046,7 +30751,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "4067e30b90cb515bde3235fcd98e3c8ae7c1dabf",
-      "sha256": "8cad7f03e143399dda923301fa9019c6ed7ef8c0a409108631a38bd42eb160da"
+      "sha256": "8cad7f03e143399dda923301fa9019c6ed7ef8c0a409108631a38bd42eb160da",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9757
+      }
     },
     {
       "id": "wc-e9f2f5c749ae4f86faeadf36de3b5f68f17a9fbc",
@@ -30059,9 +30774,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Exterior",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/3e9959dc7c2e63a4b7b43554521b474122e848e868a385625900867a8bded947.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:2020_Chevrolet_Camaro_LT1_1SS,_rear_3.2.20.jpg",
@@ -30072,7 +30788,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "e9f2f5c749ae4f86faeadf36de3b5f68f17a9fbc",
-      "sha256": "3e9959dc7c2e63a4b7b43554521b474122e848e868a385625900867a8bded947"
+      "sha256": "3e9959dc7c2e63a4b7b43554521b474122e848e868a385625900867a8bded947",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.945
+      }
     },
     {
       "id": "wc-a936753b985dabd4e228dcf19cc47a8f4d174d0d",
@@ -30085,9 +30811,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Exterior",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/fc5138c27063650c923dffc562d6ac275cd3d97e3f22fcb1551120852c6a2ffc.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:2017_Chevrolet_Camaro_LT_Coupe,_front_left,_09-10-2022.jpg",
@@ -30098,7 +30825,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "a936753b985dabd4e228dcf19cc47a8f4d174d0d",
-      "sha256": "fc5138c27063650c923dffc562d6ac275cd3d97e3f22fcb1551120852c6a2ffc"
+      "sha256": "fc5138c27063650c923dffc562d6ac275cd3d97e3f22fcb1551120852c6a2ffc",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9868
+      }
     },
     {
       "id": "wc-971aa4840b6faa98d57e841be0c6de2efe149ada",
@@ -30124,7 +30861,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "971aa4840b6faa98d57e841be0c6de2efe149ada",
-      "sha256": "3759f78d158f7e59fc449108c7e183a02e0f82b8a8141cd879e4df26b6bc7ca9"
+      "sha256": "3759f78d158f7e59fc449108c7e183a02e0f82b8a8141cd879e4df26b6bc7ca9",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9837
+      }
     },
     {
       "id": "wc-6fdd0e4f65df546e1efc139731db920257dde6b7",
@@ -30137,9 +30880,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Exterior"
       ],
-      "detail": "Interior",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/605894a930b07ce9060b4852ebf5252f67473b4469abe224c453c5b267dea08a.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Luxgen_S3_interior.jpg",
@@ -30150,7 +30893,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "6fdd0e4f65df546e1efc139731db920257dde6b7",
-      "sha256": "605894a930b07ce9060b4852ebf5252f67473b4469abe224c453c5b267dea08a"
+      "sha256": "605894a930b07ce9060b4852ebf5252f67473b4469abe224c453c5b267dea08a",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.6685
+      }
     },
     {
       "id": "wc-fffe6ac878147afa523e82569a9bd8ccee5f7d0c",
@@ -30176,7 +30929,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "fffe6ac878147afa523e82569a9bd8ccee5f7d0c",
-      "sha256": "93364ae637503447b5d1f797cd9e938d962172250c808b075be28ad14e21f8be"
+      "sha256": "93364ae637503447b5d1f797cd9e938d962172250c808b075be28ad14e21f8be",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9825
+      }
     },
     {
       "id": "wc-abe87edc2e5bbfd086a704f49cbada8bae45d428",
@@ -30202,7 +30961,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "abe87edc2e5bbfd086a704f49cbada8bae45d428",
-      "sha256": "5911a147921cdb39e206685844c0641255a254265d1964e43a376c7b6fcd00d1"
+      "sha256": "5911a147921cdb39e206685844c0641255a254265d1964e43a376c7b6fcd00d1",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9513
+      }
     },
     {
       "id": "wc-cca421acee334e2ac7041c79bc5ed61868d8aeba",
@@ -30228,7 +30993,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "cca421acee334e2ac7041c79bc5ed61868d8aeba",
-      "sha256": "e151f5dc0fad194c47ae4bdcc11238f2b286d80550ea16dd930e68f0b43eead7"
+      "sha256": "e151f5dc0fad194c47ae4bdcc11238f2b286d80550ea16dd930e68f0b43eead7",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9893
+      }
     },
     {
       "id": "wc-7f1e70015b07929a503dae8e85de45057c31c296",
@@ -30254,7 +31025,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "7f1e70015b07929a503dae8e85de45057c31c296",
-      "sha256": "f417dd9273a5e47a68a53950c8a0d5ed5aab80577a670ed85ce734609c1951e4"
+      "sha256": "f417dd9273a5e47a68a53950c8a0d5ed5aab80577a670ed85ce734609c1951e4",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.8332
+      }
     },
     {
       "id": "wc-6beb8f8f7852f38f217068094a63ee6ae256ac96",
@@ -30280,7 +31057,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "6beb8f8f7852f38f217068094a63ee6ae256ac96",
-      "sha256": "b64cb22515baf8f108974cab418aeb5a8e2a6ef540a1ef8a126daa6cdd669f00"
+      "sha256": "b64cb22515baf8f108974cab418aeb5a8e2a6ef540a1ef8a126daa6cdd669f00",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9691
+      }
     },
     {
       "id": "wc-4727cab703d6e8c5f00911bfd63a86f38790987e",
@@ -30293,9 +31076,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Exterior",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/2da9c8b3dbe80773eed01c48b92d4ce8cf7f3acafeda74986fda960b54bc3445.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:2019_Volkswagen_Arteon_SEL,_Rear_Right,_04-18-2021.jpg",
@@ -30306,7 +31090,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "4727cab703d6e8c5f00911bfd63a86f38790987e",
-      "sha256": "2da9c8b3dbe80773eed01c48b92d4ce8cf7f3acafeda74986fda960b54bc3445"
+      "sha256": "2da9c8b3dbe80773eed01c48b92d4ce8cf7f3acafeda74986fda960b54bc3445",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9597
+      }
     }
   ],
   "modern_last_action": "enrich",
