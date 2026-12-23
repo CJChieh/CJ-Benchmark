@@ -22,6 +22,11 @@ WEBP_QUALITY = 88
 MAX_PIXELS = 12_000_000
 PILLOW_VERSION = "13.0.0"
 MODERN_MIN_YEAR = 2015
+PRIORITY_YEAR = 2020
+PRIORITY_CYCLE = 4
+SEARCH_BACKOFF_SECONDS = 1800
+_search_until = 0
+MAX_CATEGORY_NODES = 8
 PER_MODEL_TARGET = 30
 PER_SIDE_TARGET = 15
 MAX_CATCHUP_SIDE = 30
@@ -109,12 +114,55 @@ def entities(qids):
             for q in batch: result.update(api(WD,action='wbgetentities',ids=q,props='labels|claims',languages='en').get('entities',{}))
     return result
 
-def discover(cursor):
+def discover(cursor, recent=True):
     if cursor and not re.fullmatch(r'Q\d+',cursor): raise ValueError('Bad cursor')
+    floor=PRIORITY_YEAR if recent else MODERN_MIN_YEAR
+    # Earlier cohort must have a known earliest launch year from 2015 through 2019.
+    # The NOT EXISTS excludes classic families with newer secondary dates.
+    ceil='' if recent else f'FILTER(YEAR(?start) < {PRIORITY_YEAR})'
     filt=f'FILTER(STR(?item) > "http://www.wikidata.org/entity/{cursor}")' if cursor else ''
-    q=f'SELECT DISTINCT ?item WHERE {{ ?item wdt:P31 wd:Q3231690; wdt:P18 ?image. ?item (wdt:P571|wdt:P5204) ?start. FILTER(YEAR(?start) >= {MODERN_MIN_YEAR}) {filt} }} ORDER BY STR(?item) LIMIT 60'
+    q=f'SELECT DISTINCT ?item WHERE {{ ?item wdt:P31 wd:Q3231690; wdt:P18 ?image. ?item (wdt:P571|wdt:P5204) ?start. FILTER(YEAR(?start) >= {floor}) {ceil} FILTER NOT EXISTS {{ ?item (wdt:P571|wdt:P5204) ?old. FILTER(YEAR(?old) < {floor}) }} {filt} }} ORDER BY STR(?item) LIMIT 36'
     data=get(QUERY,{'query':q,'format':'json'})
     return [r['item']['value'].rsplit('/',1)[-1] for r in data['results']['bindings']]
+
+def recent_turn(cycle):
+    # Three of every four scheduled discovery/repair passes favor 2020+.
+    return cycle%PRIORITY_CYCLE!=PRIORITY_CYCLE-1
+
+def age_tier(year, curated=False):
+    if year is None:return 'recent' if curated else 'unknown'
+    if year<MODERN_MIN_YEAR:return 'ineligible'
+    return 'recent' if year>=PRIORITY_YEAR else 'earlier'
+
+def ordered_tiers(groups,cycle,offset):
+    first=('recent','unknown','earlier') if recent_turn(cycle) else ('earlier','recent','unknown')
+    result=[]
+    for tier in first:
+        items=groups.get(tier,[])
+        if items:
+            n=offset%len(items)
+            result.extend(items[n:]+items[:n])
+    return result
+
+def launch_year(entity):
+    # Earliest reliable inception/commercialization date, not a newer marketing date.
+    years=[]
+    for prop in ('P571','P5204'):
+        for value in claims(entity,prop):
+            if isinstance(value,dict) and value.get('precision',0)>=9:
+                match=re.match(r'^\+(\d{4})-',value.get('time',''))
+                if match:
+                    year=int(match.group(1))
+                    if year:years.append(year)
+    return min(years) if years else None
+
+def documented_year(vehicle):
+    years=[]
+    for e in vehicle.get('editions',[]):
+        # Only a single explicit year counts; never infer from QID or image upload date.
+        year=str(e.get('year',''))
+        if re.fullmatch(r'\d{4}',year):years.append(int(year))
+    return min(years) if years else None
 
 def meta(info,k): return clean(info.get('extmetadata',{}).get(k,{}).get('value',''))
 def classify(title):
@@ -136,26 +184,22 @@ def classify(title):
     return []
 
 def depicted_titles(qid):
-    try:
-        data=api(COMMONS,action='query',list='search',srsearch='haswbstatement:P180='+qid,srnamespace=6,srlimit=20,srprop='')
-        return [r['title'].removeprefix('File:') for r in data.get('query',{}).get('search',[]) if '|' not in r['title']]
-    except RuntimeError as error:
-        if isinstance(error,SourceUnavailable) or 'cirrussearch-too-busy-error' in str(error) or 'maxlag' in str(error) or 'ratelimited' in str(error):
-            print('Supplementary search unavailable; continuing with known images.',flush=True)
-            return []
-        raise
+    return model_search('haswbstatement:P180='+qid)
 
 # Search results remain restricted to a verified model QID or exact model category.
 INTERIOR_TERMS='interior OR dashboard OR cockpit OR steering OR seats OR cabin OR upholstery OR stitching OR innenraum OR intérieur'
 EXTERIOR_TERMS='exterior OR front OR rear OR side OR profile'
 def model_search(query):
+    global _search_until
+    if time.time()<_search_until:return []
     try:
         data=api(COMMONS,action='query',list='search',srsearch=query,srnamespace=6,srlimit=40,srprop='')
         return [r['title'].removeprefix('File:') for r in data.get('query',{}).get('search',[]) if '|' not in r['title']]
     except RuntimeError as exc:
-        if isinstance(exc,SourceUnavailable): raise
-        if 'cirrussearch-too-busy-error' not in str(exc): raise
-        print('Targeted search temporarily unavailable; using known model categories.',flush=True)
+        if isinstance(exc,SourceUnavailable):raise
+        if 'cirrussearch-too-busy-error' not in str(exc):raise
+        _search_until=int(time.time())+SEARCH_BACKOFF_SECONDS
+        print('Search temporarily busy; pausing targeted search for 30 minutes. Using model categories and known files.',flush=True)
         return []
 
 def paired_search(scope):
@@ -169,6 +213,7 @@ class TitleList(list):
 def title_tags(title,hints=None):
     tags=classify(title)
     hint=(hints or {}).get(title.removeprefix('File:').casefold(),[])
+    if domain(hint)=='Interior' and domain(tags)=='Exterior' and not re.search(r'\b(exterior|front view|rear view|side view)\b',title,re.I):return hint
     return tags or hint
 
 def page_tags(page):
@@ -209,6 +254,13 @@ def info_for(titles):
     result=api(COMMONS,action='query',titles='|'.join('File:'+t.removeprefix('File:') for t in titles),redirects=1,prop='imageinfo',iiprop='url|mime|sha1|size|extmetadata',iiurlwidth=960)
     return result.get('query',{}).get('pages',[])
 
+def matching_license(value,expected):
+    url=urlparse(value); canonical=urlparse(expected)
+    if url.scheme not in ('https','http') or url.netloc.lower()!='creativecommons.org' or url.query or url.fragment:return False
+    path=url.path.rstrip('/')
+    path=re.sub(r'/(?:deed|legalcode)(?:\.[a-zA-Z-]+)?$','',path)
+    return path==canonical.path.rstrip('/')
+
 def photo_candidate(page):
     def reject(reason):
         print('Skip file:',page.get('title','Unknown'),'-',reason,flush=True)
@@ -222,7 +274,7 @@ def photo_candidate(page):
     if not author or author.lower() in ('unknown','unknown author','not provided'):return reject('missing author')
     credit=' | '.join(filter(None,[meta(i,'Credit'),meta(i,'Attribution')]))
     declared=meta(i,'LicenseUrl')
-    if declared and declared.replace('http://','https://',1).rstrip('/')!=LICENSES[lic].rstrip('/'):return reject('license URL mismatch')
+    if declared and not matching_license(declared,LICENSES[lic]):return reject('license URL mismatch')
     title=page.get('title','')
     thumb=i.get('thumburl',''); original=i.get('url',''); source=i.get('descriptionurl','')
     if not all(urlparse(u).scheme=='https' and urlparse(u).hostname in hosts for u,hosts in [(thumb,('thumb.wikimedia.org','upload.wikimedia.org')),(original,('upload.wikimedia.org',)),(source,('commons.wikimedia.org',))]):
@@ -290,9 +342,8 @@ def make_vehicle(qid,e,related):
     if not brand or not model or not claims(e,'P18'):return None
     originids=ids(e,'P495')
     origin=label(related.get(originids[0],{})) if len(originids)==1 else ''
-    dates=claims(e,'P5204')
-    years={v['time'][1:5] for v in dates if isinstance(v,dict) and v.get('precision',0)>=9 and re.match(r'^\+\d{4}-',v.get('time',''))}
-    year=next(iter(years)) if len(years)==1 else 'Unspecified'
+    confirmed_year=launch_year(e)
+    year=str(confirmed_year) if confirmed_year else 'Unspecified'
     source='https://www.wikidata.org/wiki/'+qid
     vid='wd-'+qid.lower()
     return dict(id=vid,qid=qid,brand=brand,model=model,origin=origin or 'Unspecified',body='Unspecified',cover='',description='Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.',editions=[dict(id=vid+'-unknown',label='Model reference',year=year,generation='Unassigned',source=source,variants=[])])
@@ -330,11 +381,19 @@ def verify(state, original, assets=ASSETS, pending=None):
 
 # Checked model identities and exact Commons categories; no live Wikidata lookup
 # required during the seed pass. Categories are model-level, never trim assertions.
+EARLIER_CURATED_QIDS={'Q56307011','Q64151961'}
 SEEDS = [
+ ('Q56307011','Porsche','Taycan',('Porsche Taycan',),()),
+ ('Q106553049','Zeekr','001',('Zeekr 001',),()),
+ ('Q110123748','Lexus','RZ',('Lexus RZ',),()),
+ ('Q125545236','Kia','EV3',('Kia EV3',),()),
+ ('Q114665967','Volvo','EX90',('Volvo EX90',),()),
+ ('Q109654007','XPeng','G9',('XPeng G9',),()),
+ ('Q123485459','BYD','Sealion 7',('BYD Sealion 07 EV',),()),
+ ('Q114840014','Toyota','bZ3',('Toyota bZ3',),()),
  ('Q123498159','XPeng','X9',('XPeng X9','XPeng X9 (2025)','XPeng X9 (2026)'),()),
  ('Q114608144','Zeekr','009',('Zeekr 009',),()),
  ('Q65147581','Lexus','LM',('Lexus LM','Lexus LM (AH30)','Lexus LM (AW10)'),()),
- ('Q56307011','Porsche','Taycan',('Porsche Taycan',),()),
  ('Q101479666','Wuling Motors','Wuling Hongguang Mini EV',('Wuling Hongguang Mini EV','Wuling Hongguang Mini EV (2nd generation)'),()),
  ('Q127874036','Zeekr','7X',('Zeekr 7X',),()),
  ('Q113288890','Li Auto','L9',('Li L9',),()),
@@ -365,39 +424,64 @@ def seed_vehicle(seed):
       description='Curated model family from Commons category; exact year, generation and trim unconfirmed.',
       editions=[dict(id=vid+'-unknown',label='Model reference',year='Unspecified',generation='Unassigned',source=source,variants=[])])
 
+def category_members(category, kind, page_limit=2):
+    cont={}
+    for _ in range(page_limit):
+        d=api(COMMONS,action='query',list='categorymembers',cmtitle=category,cmtype=kind,cmlimit=100,**cont)
+        yield from d.get('query',{}).get('categorymembers',[])
+        cont=d.get('continue',{})
+        if not cont:break
+
+def relevant_child(child,brand,model):
+    name=child.removeprefix('Category:')
+    # Do not walk broad galleries, geographic categories or unrelated model families.
+    if re.search(r'\b(by country|by location|by colour|by color|maps|logos|diagrams|brochures|drawings)\b',name,re.I):return False
+    # A direct child describing this model's interior/exterior or a named generation.
+    # Model/brand tokens must both occur unless model already includes brand.
+    label=norm(name); b,m=key(brand,model)
+    if not b or not m or b not in label or m not in label:return False
+    return (domain(classify(name))!='Unknown' or bool(re.search(r'\b(generation|facelift|20[12]\d|concept|motor show|iaa|auto show)\b',name,re.I)))
+
+def scan_categories(cats,brand,model):
+    titles=[];hints={};seen=set()
+    queue=[('Category:'+cat,0,[]) for cat in cats if '"' not in cat and '|' not in cat]
+    while queue and len(seen)<MAX_CATEGORY_NODES:
+        cat,depth,inherited=queue.pop(0)
+        if cat in seen:continue
+        seen.add(cat)
+        direct=classify(cat)
+        tags=direct or inherited
+        for r in category_members(cat,'file',2 if depth==0 else 1):
+            if r.get('ns')!=6:continue
+            title=r['title'].removeprefix('File:');titles.append(title)
+            if tags:hints[title.casefold()]=tags
+        if depth>=2:continue
+        children=[r['title'] for r in category_members(cat,'subcat') if r.get('ns')==14 and relevant_child(r['title'],brand,model)]
+        # Explicit interior categories are always examined before general show/generation branches.
+        children.sort(key=lambda name: (domain(classify(name))!='Interior',domain(classify(name))=='Unknown',name))
+        queue.extend((sub,depth+1,tags) for sub in children[:6] if sub not in seen)
+        queue.sort(key=lambda item: (domain(classify(item[0]))!='Interior',item[1]))
+    return titles,hints
+
 def seed_titles(seed):
     q,brand,model,cats,preferred=seed
     titles=list(preferred); hints={}
     if not cats:
-        # Existing automatically collected families are identified by their saved QID.
         try:
             e=entities([q]).get(q,{})
             cats=tuple(x for x in claims(e,'P373') if isinstance(x,str) and x and '|' not in x)[:2]
-        except (SourceUnavailable,HTTPError,URLError,TimeoutError,ValueError) as exc:
+            titles.extend(t for prop in ('P5775','P18') for t in claims(e,prop) if isinstance(t,str) and '|' not in t)
+        except (HTTPError,URLError,TimeoutError,ValueError) as exc:
             print('Category lookup unavailable:',exc,flush=True)
     if not cats:
         titles.extend(paired_search('haswbstatement:P180='+q))
         titles.extend(depicted_titles(q))
-    for cat in cats:
-        if '"' in cat or '|' in cat:continue
-        titles.extend(paired_search('incategory:"'+cat+'"'))
-        # Scan exact category files and explicitly interior/exterior subcategories.
-        data=api(COMMONS,action='query',list='categorymembers',cmtitle='Category:'+cat,cmtype='file|subcat',cmlimit=100)
-        rows=data.get('query',{}).get('categorymembers',[])
-        titles.extend(r['title'].removeprefix('File:') for r in rows if r.get('ns')==6)
-        subs=[r['title'] for r in rows if r.get('ns')==14 and domain(classify(r['title']))!='Unknown']
-        for sub in subs[:4]:
-            subdata=api(COMMONS,action='query',list='categorymembers',cmtitle=sub,cmtype='file',cmlimit=100)
-            for r in subdata.get('query',{}).get('categorymembers',[]):
-                if r.get('ns')!=6:continue
-                title=r['title'].removeprefix('File:');titles.append(title)
-                hints[title.casefold()]=classify(sub)
-        continuation=data.get('continue',{})
-        for _ in range(2):
-            if not continuation:break
-            data=api(COMMONS,action='query',list='categorymembers',cmtitle='Category:'+cat,cmtype='file|subcat',cmlimit=100,**continuation)
-            titles.extend(r['title'].removeprefix('File:') for r in data.get('query',{}).get('categorymembers',[]) if r.get('ns')==6)
-            continuation=data.get('continue',{})
+    else:
+        # Category traversal works even when full-text search is unavailable.
+        files,hints=scan_categories(cats,brand,model)
+        titles.extend(files)
+        for cat in cats:
+            if '"' not in cat and '|' not in cat:titles.extend(paired_search('incategory:"'+cat+'"'))
     reject=r'\b(logo|diagram|drawing|rendering|comparison|prototype|versus|vs)\b'
     if q not in CONCEPT_QIDS: reject=r'\b(logo|diagram|drawing|rendering|comparison|prototype|concept|versus|vs)\b'
     return TitleList([t for t in dict.fromkeys(titles) if '|' not in t and re.search(r'\.(jpe?g|png|webp)$',t,re.I) and not re.search(reject,t,re.I)],hints)
@@ -418,8 +502,15 @@ def seed_candidate_pages(titles,used_names):
     return pages
 
 def run(limit,dry=False,seed_mode=False):
-    print('Collector V18 | 1 GB / 10000 photos | WebP optimization | Interior/exterior balance',flush=True)
+    global _search_until
+    print('Collector V19.1 | 2015+ eligible | 2020+ priority | Category fallback | Interior/exterior balance | 1 GB',flush=True)
     state=json.loads(STATE.read_text()); original=base(); verify(state,original)
+    _search_until=max(_search_until,int(state.get('search_backoff_until',0)))
+    curated_qids={seed[0] for seed in SEEDS}
+    modern_cache=state.get('model_year_cache',{})
+    retry_after={q:until for q,until in state.get('model_retry_after',{}).items() if until>time.time()}
+    if seed_mode and state.get('balance_generation')!='19.1':
+        state['balance_scan_offset']=0;state['balance_generation']='19.1'
     known={key(v['brand'],v['model']) for v in original['vehicles']+state['vehicles']}
     # Existing named variants are also protected from exact duplicate families.
     known.update(key(v['brand'],t['name']) for v in original['vehicles'] for e in v['editions'] for t in e['variants'])
@@ -441,30 +532,51 @@ def run(limit,dry=False,seed_mode=False):
     seed_map={}
     for seed in SEEDS:
         v=existing(seed)
-        if v and not needs_more(counts_for(v)): continue
+        if v and (not needs_more(counts_for(v)) or (documented_year(v) is not None and documented_year(v)<MODERN_MIN_YEAR)): continue
         if not v and key(seed[1],seed[2]) in known:continue
         seed_map[seed[0]]=seed
-    # Revisit ALL already collected Wikidata model families, not just the initial seed list.
+    # Revisit modern families, but do not keep backfilling documented classic cars.
     for v in state['vehicles']:
         q=v.get('qid')
-        if q and re.fullmatch(r'Q\d+',q) and needs_more(counts_for(v)):
+        verified=documented_year(v) or modern_cache.get(q)
+        if q and re.fullmatch(r'Q\d+',q) and needs_more(counts_for(v)) and (verified is None or verified>=MODERN_MIN_YEAR):
             seed_map.setdefault(q,(q,v['brand'],v['model'],(),()))
     if seed_mode:
         prefer_existing=state.get('modern_last_action')!='enrich'
         def priority(q):
             v=existing(seed_map[q]); co=counts_for(v)
             return (bool(v)!=prefer_existing, min(co.values()), -(co['Exterior']-co['Interior']))
-        qids=sorted(seed_map,key=priority)
-        # Rotate bounded scans across calls, so unavailable models cannot block all others.
-        if qids:
-            offset=state.get('balance_scan_offset',0)%len(qids)
-            qids=qids[offset:]+qids[:offset]
-        print('Balance queue:',len(qids),'models',flush=True)
+        groups={'recent':[],'unknown':[],'earlier':[]}
+        for q in sorted((q for q in seed_map if q not in retry_after),key=priority):
+            v=existing(seed_map[q])
+            year=(documented_year(v) or modern_cache.get(q)) if v else None
+            if year is None and q in EARLIER_CURATED_QIDS:year=2019
+            tier=age_tier(year,q in curated_qids)
+            if tier in groups:groups[tier].append(q)
+        cycle=state.get('balance_priority_cycle',0)
+        qids=ordered_tiers(groups,cycle,state.get('balance_scan_offset',0))
+        state['balance_priority_cycle']=cycle+1
+        print('Balance queue:',len(qids),'models | preference:', '2020+' if recent_turn(cycle) else '2015–2019',flush=True)
         ents={};related={}
-        if not qids: print('Seed queue exhausted');return 0
+        if not qids: print('Seed queue exhausted or cooling down');return 0
     else:
-        qids=discover(state['cursor'])
-        if not qids: state['cursor']=''
+        if state.get('discovery_generation')!='19.1':
+            # Preserve the V19 modern cursor; start an independent earlier cohort cursor.
+            if state.get('discovery_generation')!=19:state['cursor']=''
+            state['earlier_cursor']='';state['discovery_generation']='19.1'
+        cycle=state.get('discovery_priority_cycle',0)
+        is_recent=recent_turn(cycle)
+        cursor_key='cursor' if is_recent else 'earlier_cursor'
+        qids=discover(state.get(cursor_key,''),recent=is_recent)
+        if not qids:
+            state[cursor_key]=''
+            # If the preferred cohort is exhausted, try the other immediately.
+            is_recent=not is_recent
+            cursor_key='cursor' if is_recent else 'earlier_cursor'
+            qids=discover(state.get(cursor_key,''),recent=is_recent)
+            if not qids:state[cursor_key]=''
+        state['discovery_priority_cycle']=cycle+1
+        print('Discovery cohort:', '2020+' if is_recent else '2015–2019',flush=True)
         ents=entities(qids)
         mids=list(dict.fromkeys(q for e in ents.values() for p in ('P1716','P176','P495') for q in ids(e,p)))
         related=entities(mids)
@@ -482,11 +594,21 @@ def run(limit,dry=False,seed_mode=False):
         if scanned>=(6 if seed_mode else 12):break
         if added+enriched>=limit or (seed_mode and added+enriched>=1) or len(state['photos'])>=MAX_PHOTOS or total>=MAX_BYTES: break
         scanned+=1
-        if not seed_mode: state['cursor']=q
+        if not seed_mode: state[cursor_key]=q
+        if q in retry_after:continue
         e=ents.get(q,{})
         prior=existing(seed_map[q]) if seed_mode else None
         v=(prior or seed_vehicle(seed_map[q])) if seed_mode else make_vehicle(q,e,related)
         if not v:continue
+        if q not in curated_qids or (not seed_mode and launch_year(e) is not None):
+            year=(documented_year(prior) or modern_cache.get(q)) if prior else launch_year(e)
+            if seed_mode and year is None:
+                year=launch_year(entities([q]).get(q,{}))
+                if year is not None:
+                    modern_cache[q]=year;state['model_year_cache']=modern_cache
+            if year is None or year<MODERN_MIN_YEAR:
+                if year is None:retry_after[q]=int(time.time())+7200
+                print(f'Skip model without verified 2015+ date: {v["model"]}',flush=True);continue
         if not prior and (q in known_qids or key(v['brand'],v['model']) in known):continue
         counts=counts_for(prior)
         budget=PER_BATCH_PHOTOS
@@ -528,6 +650,9 @@ def run(limit,dry=False,seed_mode=False):
             p['sourceThumbnailSha256']=raw_sha
             photos.append(p); used_names.add(c['title'].removeprefix('File:').casefold())
         print(f'{v["brand"]} {v["model"]}: accepted {len(photos)} photos; now Interior={counts["Interior"]}, Exterior={counts["Exterior"]}',flush=True)
+        if not photos:retry_after[q]=int(time.time())+7200
+        else:
+            retry_after.pop(q,None)
         if photos:
             state['photos'].extend(photos)
             if prior:
@@ -538,6 +663,10 @@ def run(limit,dry=False,seed_mode=False):
                 if seed_mode: state['modern_last_action']='new'
     if seed_mode and len(qids)>6:
         state['balance_scan_offset']=state.get('balance_scan_offset',0)+scanned
+    if retry_after:state['model_retry_after']=retry_after
+    elif 'model_retry_after' in state:state.pop('model_retry_after')
+    if _search_until>time.time():state['search_backoff_until']=int(_search_until)
+    elif 'search_backoff_until' in state:state.pop('search_backoff_until')
     verify(state,original,pending=pending)
     print(f'Added {added} vehicle families / {len(pending)} photos; enriched {enriched} existing families; total {len(state["vehicles"])} families, {total:,} bytes; cursor {state["cursor"]}')
     print(f'WebP optimized: {compressed} images; saved {saved_bytes:,} bytes this batch; storage {total/MAX_BYTES*100:.2f}%',flush=True)
@@ -559,7 +688,10 @@ if __name__=='__main__':
         # attempting any other source in a later batch.
         try:
             seeded=run(args.limit,args.dry_run,seed_mode=True)
-        except (SourceUnavailable,HTTPError,URLError,TimeoutError) as exc:
+        except SourceUnavailable as exc:
+            print('Source load limit persists; ending this batch without changes:',exc,flush=True)
+            sys.exit(1)
+        except (HTTPError,URLError,TimeoutError) as exc:
             print('Commons seed source unavailable:',exc,flush=True)
-            seeded=0
+            sys.exit(1)
         if not seeded: run(args.limit,args.dry_run)

@@ -1,0 +1,15 @@
+CJ Benchmark V19.1 — 2015+ coverage, 2020+ priority
+===================================================
+Replaces V19 (or upgrades V18 directly). Same Wikimedia Commons collector.
+1. GitHub Desktop: Fetch origin, then Pull origin if offered.
+2. Back up the six automation Python files. Merge the six .py files from this ZIP's automation folder into the existing automation folder. Do not replace the entire folder.
+3. Commit "V19.1 2015+ coverage 2020+ priority", then Push origin.
+4. GitHub Actions > CJ Benchmark - grow database > Run workflow > main > Preview only checked > limit 20 > single. Confirm Collector V19.1. Then publish with Preview unchecked.
+5. No update to existing Cloudflare Cron triggers or workflow YAML needed.
+
+Changes:
+- 2015–2019 eligible; 2020 onward prioritized. General automatic discovery requires a verified earliest launch/inception year of at least 2015. Unverified dates are not guessed.
+- Three out of every four discovery passes prefer 2020+, the fourth prefers 2015–2019. Separate cursors prevent skips between these date ranges. If the selected group has no results, use the other group. Repair queue uses the same preference pattern within its independent pass counter. This is a priority on attempts, not a guaranteed proportion of successfully downloaded photos.
+- Previously collected older cars/photos are preserved, not deleted. Restore Porsche Taycan as curated design-reference candidate.
+- V19 search backoff/category fallback, interior/exterior balance, source verification, existing caps and WebP remain unchanged.
+- Offline tests: 33 collector tests plus 4 V15 classification tests. No deployment/live picture collection performed.

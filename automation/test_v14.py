@@ -34,6 +34,6 @@ class V14Tests(unittest.TestCase):
                 self.assertEqual(len(latest['photos']),1)
                 self.assertEqual(c.run(10,seed_mode=True),0)
                 after=json.loads(state.read_text())
-                self.assertEqual({k:v for k,v in after.items() if k!='balance_scan_offset'},{k:v for k,v in latest.items() if k!='balance_scan_offset'})
+                self.assertEqual({k:v for k,v in after.items() if k not in ('balance_scan_offset','model_retry_after','balance_priority_cycle')},{k:v for k,v in latest.items() if k not in ('balance_scan_offset','model_retry_after','balance_priority_cycle')})
                 self.assertEqual(js.read_text(),c.render_state(latest))
 if __name__=='__main__': unittest.main()

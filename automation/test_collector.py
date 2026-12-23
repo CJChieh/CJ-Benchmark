@@ -8,7 +8,7 @@ def entity(name,**claims):return {'labels':{'en':{'value':name}},'claims':{k:[cl
 def page(lic='cc-by-sa-4.0',sha='a'*31,author='Example photographer',title='File:Example car interior.jpg'):
     return {'title':title,'imageinfo':[{'mime':'image/jpeg','sha1':sha,'width':1000,'height':600,'thumburl':'https://upload.wikimedia.org/example.jpg','url':'https://upload.wikimedia.org/original.jpg','descriptionurl':'https://commons.wikimedia.org/wiki/File:Example.jpg','extmetadata':{k:{'value':v} for k,v in {'License':lic,'LicenseShortName':lic,'Artist':author,'Credit':'Own work'}.items()}}]}
 def fixture_entities(qids):
-    e={'Q1':entity('Fictional Model A',P176=[{'id':'Q8'}],P18=['Example car interior.jpg']), 'Q2':entity('Fictional Model B',P176=[{'id':'Q8'}],P18=['Example car interior.jpg']), 'Q8':entity('Fictional Manufacturer')}
+    e={'Q1':entity('Fictional Model A',P176=[{'id':'Q8'}],P571=[{'time':'+2024-01-01T00:00:00Z','precision':9}],P18=['Example car interior.jpg']), 'Q2':entity('Fictional Model B',P176=[{'id':'Q8'}],P571=[{'time':'+2024-01-01T00:00:00Z','precision':9}],P18=['Example car interior.jpg']), 'Q8':entity('Fictional Manufacturer')}
     return {q:e[q] for q in qids}
 # Tiny synthetic JPEG signature for offline pipeline unit tests only.
 JPEG=b'\xff\xd8\xfffixture\xff\xd9'
@@ -26,7 +26,7 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(c.classify('File:car.jpg'),[])
     def test_unknown_trim(self):
         v=c.make_vehicle('Q1',fixture_entities(['Q1'])['Q1'],fixture_entities(['Q8']))
-        self.assertEqual(v['editions'][0]['year'],'Unspecified')
+        self.assertEqual(v['editions'][0]['year'],'2024')
         self.assertEqual(v['editions'][0]['variants'],[])
     def test_normalization(self):
         self.assertEqual(c.key('BMW','BMW i7'),c.key('BMW','i7'))
@@ -49,11 +49,12 @@ class CollectorTests(unittest.TestCase):
                     self.assertEqual(result['cursor'],'Q2')
                     self.assertEqual(js.read_text(),c.render_state(result))
                     c.run(10)
-                    self.assertEqual(json.loads(state.read_text()),result)
+                    self.assertEqual({k:v for k,v in json.loads(state.read_text()).items() if k!='discovery_priority_cycle'},{k:v for k,v in result.items() if k!='discovery_priority_cycle'})
+                    result=json.loads(state.read_text())
                     # A failed remote request does not replace existing records.
                     with patch.object(c,'discover',side_effect=RuntimeError('network')):
                         with self.assertRaises(RuntimeError):c.run(10)
-                    self.assertEqual(json.loads(state.read_text()),result)
+                    self.assertEqual({k:v for k,v in json.loads(state.read_text()).items() if k!='discovery_priority_cycle'},{k:v for k,v in result.items() if k!='discovery_priority_cycle'})
                     # Corrupted local image must fail verification.
                     next(assets.iterdir()).write_bytes(b'invalid')
                     with self.assertRaises((AssertionError,ValueError)):c.run(10)
