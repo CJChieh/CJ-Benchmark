@@ -7,7 +7,7 @@ const safeUrl=v=>/^https?:\/\//i.test(v||'')?v:'';
 const imgUrl=v=>/^(assets\/|data:image\/|https?:\/\/)/i.test(v||'')?v:'';
 const stored=(key,def)=>{try{let x=JSON.parse(localStorage.getItem('formatlas-'+key));return x??def}catch{return def}};
 let saved=stored('saved',[]),boards=stored('boards',[]),personal=stored('personal',[]),notes=stored('notes',{}),posts=stored('posts',[]),compared=stored('compare',[]),density=stored('density','normal'),query='',cat='All',brand='All',year='All',kind='All',sort='Recommended',boardId=null,activeDetail=null;
-const pages={discover:'Discover',benchmark:'Benchmark Library',saved:'Saved References',collections:'My Moodboards',compare:'Compare'};
+const pages={discover:'Discover',benchmark:'Benchmark Library',brands:'Brand Garage',saved:'Saved References',collections:'My Moodboards',compare:'Compare'};
 let initialRoute=location.hash.slice(1).split('/');let page=initialRoute[0] in pages?initialRoute[0]:'discover';if(page==='benchmark'&&catalogVehicle(initialRoute[1]))CATALOG_STATE.vehicle=initialRoute[1];
 let categories=[['Interior','eqs'],['Exterior','genesis'],['CMF','door']];
 const all=()=>[...personal,...CATALOG_PHOTOS,...LINKED_SEED,...CONCEPTS], by=id=>all().find(x=>x.id===id);
@@ -34,6 +34,8 @@ function render(){
  c.innerHTML=head('Design starts here.','Discover automotive design references from around the world.','<span class="meta-counter">'+items.length+' curated references · '+new Set(items.map(x=>x.brand)).size+' brands</span>')+(!query?'<div class="hero"><div class="hero-image" style="'+imageBg(by('bentley'))+'"></div><div class="hero-content"><div class="hero-tag">In focus · Interior design</div><h2>Crafted for the senses.</h2><p>Explore the relationship between material, detail and automotive luxury.</p><button data-detail="bentley">Explore the Batur</button></div><div class="hero-credit">Bentley Batur Convertible</div></div>'+catTiles():'')+'<div class="section-head"><h2>'+(query?'Search results':'Latest references')+'</h2><button class="text-button" data-jump="benchmark">Open full library</button></div>'+filters(items)+countRow(results)+grid(results);
  } else if(page==='benchmark'){
  c.innerHTML=renderCatalog(items);
+ } else if(page==='brands'){
+ c.innerHTML=renderBrandGarage();
  } else if(page==='saved'){
  items=all().filter(x=>saved.includes(x.id));c.innerHTML=head('Saved References','Keep your most useful design references in one place.')+(items.length?filters(items)+countRow(getList(items))+grid(getList(items)):empty('Your library is empty','Use the bookmark on a reference to save it.','<button class="primary" data-jump="benchmark">Browse library</button>'));
  } else if(page==='inspiration'){
@@ -69,6 +71,8 @@ function upload(){activeDetail=null;modal('<form class="form-modal" id="upload-f
 function writePost(){activeDetail=null;modal('<form class="form-modal" id="post-form"><h2>New design entry</h2><p>Keep observations, project ideas or sketches here.</p><label class="field">Title<input name="title" required maxlength="100" placeholder="Design study"></label><label class="field">Notes<textarea name="body" required rows="5" placeholder="Describe your idea..."></textarea></label><label class="field">Image (optional, up to 2 MB)<input name="file" type="file" accept="image/*"></label><div class="form-end"><button class="outline" data-close type="button">Cancel</button><button class="primary" type="submit">Save entry</button></div></form>',true);$('#post-form').onsubmit=async e=>{e.preventDefault();let f=new FormData(e.target),file=f.get('file');if(file.size>2*1024*1024){toast('Choose an image smaller than 2 MB.');return}let p={id:'j'+Date.now(),title:f.get('title'),body:f.get('body'),date:new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'}),image:file.size?await fileData(file):''};if(!keep('posts',[p,...posts]))return;posts.unshift(p);closeModal();render();toast('Entry saved')}}
 document.addEventListener('click',e=>{
  let b=e.target.closest('button,[data-detail],[data-jump]');if(!b)return;let d=b.dataset;
+ if(d.bgPath){garageNavigate(d.bgPath);return}
+ if(d.bgLetter){document.getElementById('garage-letter-'+d.bgLetter)?.scrollIntoView({block:'start',behavior:'smooth'});return}
  if(catalogClick(d))return;
  if(b.closest('#modal-backdrop')&&d.close!==undefined){closeModal();return}
  if(d.save){toggleSave(d.save);return}if(d.compare){toggleCompare(d.compare);return}if(d.detail){openDetail(d.detail);return}
@@ -86,7 +90,7 @@ document.addEventListener('click',e=>{
  if(b.id==='menu-toggle')$('#sidebar').classList.toggle('open');
 });
 document.addEventListener('change',e=>{const t=e.target;if(catalogChange(t))return;if(t.id==='brand-filter'){brand=t.value;render()}if(t.id==='year-filter'){year=t.value;render()}if(t.id==='part-filter'){taxPick(t.value);render()}if(t.id==='sort-filter'){sort=t.value;render()}if(t.dataset.note){notes[t.dataset.note]=t.value;keep('notes',notes)}});
-$('#search').addEventListener('input',e=>{query=window.cjSearchQuery?window.cjSearchQuery(e.target.value.trim()):e.target.value.trim();if(!['discover','benchmark','saved'].includes(page)){navigate('benchmark',true)}render()});document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();$('#search').focus()}if(e.key==='Escape'){closeModal();$('#sidebar').classList.remove('open')}if(e.key==='Enter'&&e.target.dataset.detail)openDetail(e.target.dataset.detail)});
+$('#search').addEventListener('input',e=>{query=window.cjSearchQuery?window.cjSearchQuery(e.target.value.trim()):e.target.value.trim();if(!['discover','benchmark','brands','saved'].includes(page)){navigate('benchmark',true)}render()});document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();$('#search').focus()}if(e.key==='Escape'){closeModal();$('#sidebar').classList.remove('open')}if(e.key==='Enter'&&e.target.dataset.detail)openDetail(e.target.dataset.detail)});
 $('#modal-backdrop').addEventListener('click',e=>{if(e.target.id==='modal-backdrop')closeModal()});
-window.addEventListener('hashchange',()=>{let [p,id]=location.hash.slice(1).split('/');if(p==='benchmark'&&id&&catalogVehicle(id)){if(CATALOG_STATE.vehicle!==id||page!==p)enterVehicle(id)}else if(p==='benchmark'&&CATALOG_STATE.vehicle){CATALOG_STATE.vehicle=null;render()}else if(p in pages&&p!==page)navigate(p)});
+window.addEventListener('hashchange',()=>{let [p,id]=location.hash.slice(1).split('/');if(p==='brands'){if(page!=='brands'){query='';$('#search').value=''}page='brands';render();return}if(p==='benchmark'&&id&&catalogVehicle(id)){if(CATALOG_STATE.vehicle!==id||page!==p)enterVehicle(id)}else if(p==='benchmark'&&CATALOG_STATE.vehicle){CATALOG_STATE.vehicle=null;page='benchmark';render()}else if(p in pages&&p!==page)navigate(p)});
 $$('[data-icon]').forEach(x=>x.innerHTML=icon(x.dataset.icon));render();

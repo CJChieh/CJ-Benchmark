@@ -1,0 +1,43 @@
+/* Brand Garage follows the archive theme; its layout is independent of source sites. */
+.garage{--gg-edge:var(--line);--gg-panel:var(--paper);--gg-dim:var(--muted);--gg-ink:var(--text);min-width:0}
+.garage-overview{display:flex;gap:20px;flex-wrap:wrap;margin:14px 0 25px;align-items:center}
+.garage-count{display:inline-flex;align-items:baseline;gap:5px;color:var(--gg-dim);font-size:13px;white-space:nowrap}
+.garage-count b{color:var(--gg-ink);font-weight:700;font-variant-numeric:tabular-nums}
+.garage-overview>.garage-count{padding-right:20px;border-right:1px solid var(--gg-edge)}
+.garage-overview>.garage-count:last-child{border-right:0;padding-right:0}
+.garage-overview>.garage-count b{font-size:25px}
+.garage-alphabet{display:flex;gap:5px;flex-wrap:wrap;padding:12px 0 17px;border-bottom:1px solid var(--gg-edge);margin-bottom:22px}
+.garage-alphabet button{border:1px solid var(--gg-edge);border-radius:6px;min-width:32px;height:32px;padding:3px;font-size:13px;font-weight:650;color:var(--gg-ink)}
+.garage-alphabet button:not(:disabled):hover{border-color:var(--accent);color:var(--accent)}
+.garage-alphabet button:disabled{opacity:.27;cursor:default}
+.garage-letter-section{margin-bottom:23px;scroll-margin-top:92px}.garage-letter-section h2{font-size:15px;letter-spacing:.06em;color:var(--gg-dim);margin:0 0 10px}
+.garage-brand-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.garage-brand{display:flex;min-width:0;justify-content:space-between;align-items:center;text-align:left;background:var(--gg-panel);border:1px solid var(--gg-edge);border-radius:7px;min-height:70px;padding:12px 15px;gap:8px;transition:border-color .15s,transform .15s}
+.garage-brand:hover,.garage-model-card:hover,.garage-version-card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.garage-brand strong{font-size:16px;font-weight:650;display:block;overflow-wrap:anywhere;margin-bottom:4px}
+.garage-brand .garage-count{font-size:11px}.garage-arrow{font-size:24px;color:var(--accent);line-height:1;flex:none}
+.garage-crumb{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:var(--gg-dim);font-size:13px;margin-bottom:18px}
+.garage-crumb button{padding:0;font-weight:600;color:var(--gg-ink)}.garage-crumb button:hover{text-decoration:underline}.garage-crumb b{color:var(--gg-ink)}
+.garage-model-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.garage-model-card{min-width:0;text-align:left;border:1px solid var(--gg-edge);background:var(--gg-panel);border-radius:8px;padding:0;overflow:hidden;transition:border-color .15s,transform .15s}
+.garage-cover{position:relative;aspect-ratio:16/10;background:color-mix(in srgb,var(--gg-panel) 85%,var(--gg-dim));overflow:hidden}
+.garage-cover img,.garage-cover .concept-art,.garage-version-image img,.garage-version-image .concept-art{width:100%;height:100%;object-fit:cover;display:block}
+.garage-year{position:absolute;top:9px;left:9px;background:#151819dc;color:#fff;padding:4px 7px;border-radius:4px;font-size:12px;font-weight:650}
+.garage-model-copy{padding:13px 14px}.garage-model-copy h3{font-size:17px;margin:0 0 9px;line-height:1.25;overflow-wrap:anywhere}
+.garage-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.garage-meta .garage-count{font-size:11px}.garage-meta .garage-arrow{margin-left:auto}
+.garage-no-photo{display:grid;place-items:center;width:100%;height:100%;color:var(--gg-dim)}.garage-no-photo svg{width:32px;height:32px;opacity:.64}
+.garage-model-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--gg-edge);border-radius:10px;background:var(--gg-panel);overflow:hidden;margin-bottom:25px}
+.garage-model-hero>div+div{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:26px}
+.garage-model-hero h1{font-size:clamp(26px,3vw,40px);margin:0 0 5px;line-height:1.1;overflow-wrap:anywhere}
+.garage-brand-caption{color:var(--gg-dim);font-size:13px;margin:0 0 10px;letter-spacing:.03em}
+.garage-model-hero .garage-overview{margin:12px 0 20px}
+.garage-section-title{font-size:22px;margin:0 0 20px}
+.garage-release{margin-bottom:24px}.garage-release-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding-bottom:10px;border-bottom:1px solid var(--gg-edge);margin-bottom:10px}
+.garage-release-heading h3{font-size:16px;margin:0}.garage-release-heading span{font-size:12px;color:var(--gg-dim)}
+.garage-version-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.garage-version-card{display:flex;gap:12px;align-items:center;min-width:0;text-align:left;background:var(--gg-panel);border:1px solid var(--gg-edge);border-radius:7px;overflow:hidden;padding:0 12px 0 0;transition:border-color .15s,transform .15s}
+.garage-version-image{width:116px;align-self:stretch;min-height:92px;aspect-ratio:4/3;flex:none;background:color-mix(in srgb,var(--gg-panel) 85%,var(--gg-dim))}
+.garage-version-copy{flex:1;min-width:0;padding:10px 0}.garage-version-copy h3{margin:0 0 5px;font-size:14px;overflow-wrap:anywhere}.garage-version-copy p{margin:0 0 4px;color:var(--gg-dim);font-size:11px;overflow-wrap:anywhere}.garage-version-copy .garage-count{font-size:11px}
+@media(max-width:1200px){.garage-model-grid,.garage-brand-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:850px){.garage-model-grid,.garage-brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.garage-version-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.garage-model-hero{grid-template-columns:1fr}.garage-model-hero>div+div{padding:18px}.garage-model-grid{gap:9px}.garage-model-copy{padding:10px}.garage-model-copy h3{font-size:14px}.garage-brand{min-height:60px;padding:10px}.garage-brand strong{font-size:14px}.garage-overview{gap:10px}.garage-overview>.garage-count{padding-right:10px}.garage-overview>.garage-count b{font-size:21px}.garage-meta{gap:5px}.garage-meta .garage-count{font-size:10px}.garage-alphabet button{min-width:28px;height:29px}.garage-version-image{width:100px}}

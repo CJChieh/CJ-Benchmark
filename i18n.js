@@ -2,6 +2,24 @@
 (function(){
  const rows=`
 Discover|探索|探索|탐색
+Brand Garage|品牌車庫|ブランドガレージ|브랜드 차고
+Browse your automotive archive by brand, model and version.|依品牌、車型和版本瀏覽汽車資料庫。|ブランド・車種・仕様別に自動車資料を閲覧。|브랜드, 차종 및 버전별로 자동차 자료를 탐색하세요.
+Brands|品牌|ブランド|브랜드
+Models|車型|車種|차종
+Photos|照片|写真|사진
+Versions|版本|仕様|버전
+Releases|年式|発表|출시
+Brand index|品牌索引|ブランド索引|브랜드 색인
+Browse model families.|瀏覽各個車系。|車種を閲覧。|차종을 탐색하세요.
+No matching brands|沒有符合的品牌|該当ブランドなし|일치하는 브랜드 없음
+No matching models|沒有符合的車型|該当車種なし|일치하는 차종 없음
+Try another search.|請嘗試其他搜尋。|別の検索をお試しください。|다른 검색어를 사용해 보세요.
+View all photos|查看所有照片|すべての写真を表示|모든 사진 보기
+No documented versions|尚無已記錄版本|記録済み仕様なし|기록된 버전 없음
+More releases will appear when imported.|新增年式後會自動顯示。|追加の発表情報はインポート後に表示されます。|추가 출시 정보는 가져온 후 표시됩니다.
+This version has no confirmed matching images.|這個版本尚無確認對應的圖片。|この仕様に確認済みの画像はありません。|이 버전에 확인된 이미지가 없습니다.
+Year or version not documented|年份或版本未確認|年式または仕様未確認|연식 또는 버전 미확인
+Documented release|已記錄年式|記録済み発表|기록된 출시
 Benchmark Library|標竿資料庫|ベンチマークライブラリ|벤치마크 라이브러리
 EXPLORE|探索|探索|탐색
 YOUR LIBRARY|我的資料庫|マイライブラリ|내 라이브러리

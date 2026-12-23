@@ -1,0 +1,17 @@
+CJ Benchmark V16 — Brand Garage
+================================
+安裝（保留已累積的資料）：
+1. 先在 GitHub Desktop 點 Fetch origin，若有 Pull origin 就先拉取。
+2. 備份目前 repository 的 index.html、app.js、i18n.js。
+3. 解壓縮後只將以下五個檔案複製到 CJ-Benchmark 根目錄：
+   index.html、app.js、i18n.js、brand-garage.js、brand-garage.css
+4. GitHub Desktop 應顯示五個檔案的變動。Commit to main，再 Push origin。
+5. Cloudflare Pages 自動部署完成後刷新網站，點 Benchmark Library 下的 Brand Garage。
+
+注意：本補丁不包含且不覆蓋 auto-data.js、automation/state.json、assets、.github 工作流程或任何機密設定。
+保留原有收藏、Moodboards、Compare，並讀取同一份車款和圖片資料庫。
+若稍後手動修改過 index.html、app.js 或 i18n.js，應先合併變動，不要直接覆蓋。
+僅在目前資料庫有已確認的年份、世代和版本時才列出。未確認的自動收錄圖片放在 Unconfirmed，
+不將它們錯標為特定年式或版本。不同車身衍生型（例如 Q5 與 Q5 Sportback）維持各自獨立。
+測試：JavaScript 語法、實際本地資料與模擬自動收錄資料的分類/去重/路由/搜尋已通過。
+目前執行環境缺少 Chromium，因此未完成視覺與實際瀏覽器測試。
