@@ -14,12 +14,15 @@ ASSETS = ROOT/'assets/auto'
 WD = 'https://www.wikidata.org/w/api.php'
 COMMONS = 'https://commons.wikimedia.org/w/api.php'
 QUERY = 'https://query.wikidata.org/sparql'
-UA = 'CJBenchmarkCollector/1.4.2.1 (https://github.com/CJChieh/CJ-Benchmark; Wikimedia licensed reference archive)'
+UA = 'CJBenchmarkCollector/1.4.2 (https://github.com/CJChieh/CJ-Benchmark; Wikimedia licensed reference archive)'
 LIMIT = 10
 MAX_BYTES = 150_000_000
 MAX_PHOTOS = 3000
 MODERN_MIN_YEAR = 2015
 PER_MODEL_TARGET = 30
+PER_SIDE_TARGET = 15
+MAX_CATCHUP_SIDE = 30
+MAX_UNPAIRED = 3
 PER_BATCH_PHOTOS = 12
 LICENSES = {'cc0':'https://creativecommons.org/publicdomain/zero/1.0/'}
 for family in ('by','by-sa'):
@@ -92,29 +95,16 @@ def label(e):
     return clean(e.get('labels',{}).get('en',{}).get('value',''))
 def ids(e,p):
     return [v['id'] for v in claims(e,p) if isinstance(v,dict) and re.fullmatch(r'Q\d+',v.get('id',''))]
-def entities(qids, props='labels|claims'):
-    result = {}
-
-    def collect(batch):
-        if not batch:
-            return
+def entities(qids):
+    result={}
+    for i in range(0,len(qids),8):
+        batch=qids[i:i+8]
         try:
-            data = api(WD, action='wbgetentities', ids='|'.join(batch),
-                       props=props, languages='en')
-            result.update(data.get('entities', {}))
+            result.update(api(WD,action='wbgetentities',ids='|'.join(batch),props='labels|claims',languages='en').get('entities',{}))
         except ValueError as exc:
-            if 'Response exceeds size limit' not in str(exc) or len(batch) == 1:
-                raise
-            middle = len(batch) // 2
-            print(f'Wikidata response too large; splitting {len(batch)} entities',
-                  flush=True)
-            collect(batch[:middle])
-            collect(batch[middle:])
-
-    for i in range(0, len(qids), 10):
-        collect(qids[i:i+10])
+            if 'Response exceeds size limit' not in str(exc) or len(batch)==1: raise
+            for q in batch: result.update(api(WD,action='wbgetentities',ids=q,props='labels|claims',languages='en').get('entities',{}))
     return result
-
 
 def discover(cursor):
     if cursor and not re.fullmatch(r'Q\d+',cursor): raise ValueError('Bad cursor')
@@ -131,12 +121,12 @@ def classify(title):
       (r'\b(dashboard|cockpit|instrument panel)\b',['Interior','Dashboard']),
       (r'\b(door panel|door trim)\b',['Interior','Door panel']),
       (r'\b(center console|centre console)\b',['Interior','Center console']),
-      (r'\b(seats?|seating)\b',['Interior','Seats']),
+      (r'\b(seats|seating|front seat|rear seat|seat upholstery|seat cushion|seat backrest)\b',['Interior','Seats']),
       (r'\b(ambient lighting|ambient light)\b',['Interior','Lighting','Ambient lighting']),
       (r'\b(headliner|roof lining)\b',['Interior','Headliner']),
       (r'\b(central screen|center display|infotainment|instrument cluster|head.up display)\b',['Interior','HMI']),
-      (r'\b(upholstery|stitching)\b',['Interior','CMF']),
-      (r'\b(interior|cabin)\b',['Interior']),
+      (r'\b(upholstery|stitching|leather|fabric texture|seat material)\b',['Interior','CMF']),
+      (r'\b(interiors?|cabin|innenraum|innenansicht|interieur|intérieur|habitáculo|habitaculo)\b|内装|內裝|内饰|內飾',['Interior']),
       (r'\b(exterior|front view|rear view|side view|three.quarter|front|rear|side)\b',['Exterior'])]
     for pattern,tags in patterns:
         if re.search(pattern,title): return tags
@@ -151,6 +141,65 @@ def depicted_titles(qid):
             print('Supplementary search unavailable; continuing with known images.',flush=True)
             return []
         raise
+
+# Search results remain restricted to a verified model QID or exact model category.
+INTERIOR_TERMS='interior OR dashboard OR cockpit OR steering OR seats OR cabin OR upholstery OR stitching OR innenraum OR intérieur'
+EXTERIOR_TERMS='exterior OR front OR rear OR side OR profile'
+def model_search(query):
+    try:
+        data=api(COMMONS,action='query',list='search',srsearch=query,srnamespace=6,srlimit=40,srprop='')
+        return [r['title'].removeprefix('File:') for r in data.get('query',{}).get('search',[]) if '|' not in r['title']]
+    except RuntimeError as exc:
+        if isinstance(exc,SourceUnavailable): raise
+        if 'cirrussearch-too-busy-error' not in str(exc): raise
+        print('Targeted search temporarily unavailable; using known model categories.',flush=True)
+        return []
+
+def paired_search(scope):
+    # Always ask separately for both domains; never use only general photos.
+    return model_search(scope+' ('+INTERIOR_TERMS+')')+model_search(scope+' ('+EXTERIOR_TERMS+')')
+
+class TitleList(list):
+    def __init__(self,items=(),hints=None):
+        super().__init__(items); self.hints=hints or {}
+
+def title_tags(title,hints=None):
+    tags=classify(title)
+    hint=(hints or {}).get(title.removeprefix('File:').casefold(),[])
+    return tags or hint
+
+def page_tags(page):
+    return title_tags(page.get('title',''),page.get('_cj_hints'))
+
+def domain(tags):
+    if 'Interior' in tags:return 'Interior'
+    if 'Exterior' in tags:return 'Exterior'
+    if 'CMF' in tags:return 'Interior'
+    return 'Unknown'
+
+def side_counts(photos):
+    return {d:sum(domain(p.get('categories',[]))==d for p in photos) for d in ('Interior','Exterior')}
+
+def needs_more(counts):
+    i,e=counts['Interior'],counts['Exterior']
+    return i<max(PER_SIDE_TARGET,min(MAX_CATCHUP_SIDE,e)) or e<max(PER_SIDE_TARGET,min(MAX_CATCHUP_SIDE,i))
+
+def allowed_side(counts, side):
+    if side not in ('Interior','Exterior'):return False
+    other='Exterior' if side=='Interior' else 'Interior'
+    # Reserve space for the missing side, even when a model already exceeded 30 photos.
+    target=max(PER_SIDE_TARGET,min(MAX_CATCHUP_SIDE,counts[other]))
+    return counts[side]<target and counts[side]<counts[other]+MAX_UNPAIRED
+
+def balanced_pages(pages, counts):
+    pools={d:[] for d in ('Interior','Exterior','Unknown')}
+    for p in pages: pools[domain(page_tags(p))].append(p)
+    # Counts are updated by the caller only after a photo is accepted.
+    while pools['Interior'] or pools['Exterior']:
+        order=sorted(('Interior','Exterior'),key=lambda d:(counts[d],d!='Interior'))
+        side=next((d for d in order if pools[d] and allowed_side(counts,d)),None)
+        if side is None:break
+        yield pools[side].pop(0)
 
 def info_for(titles):
     if not titles:return []
@@ -177,7 +226,7 @@ def photo_candidate(page):
         return reject('missing or unapproved image/source host: '+str(urlparse(thumb).hostname))
     if i.get('mime') not in ('image/jpeg','image/png','image/webp') or not re.fullmatch(r'[a-z0-9]{20,64}',i.get('sha1','')):return reject('unsupported MIME or missing checksum')
     if i.get('width',0)<400 or i.get('height',0)<250:return reject('dimensions too small')
-    return dict(title=title,thumb=thumb,original=original,source=source,author=author,credit=credit,license=meta(i,'LicenseShortName') or lic,licenseKey=lic,licenseUrl=LICENSES[lic],commonsSha=i['sha1'],categories=classify(title))
+    return dict(title=title,thumb=thumb,original=original,source=source,author=author,credit=credit,license=meta(i,'LicenseShortName') or lic,licenseKey=lic,licenseUrl=LICENSES[lic],commonsSha=i['sha1'],categories=page_tags(page))
 
 def ext_for(data):
     if data.startswith(b'\xff\xd8\xff') and data.endswith(b'\xff\xd9'):return 'jpg'
@@ -267,46 +316,58 @@ def seed_vehicle(seed):
 
 def seed_titles(seed):
     q,brand,model,cats,preferred=seed
-    titles=list(preferred)
-    # Use exact, checked Commons categories. Search is optional, so a busy
-    # CirrusSearch endpoint is not required to collect the known model.
-    for cat in cats:
+    titles=list(preferred); hints={}
+    if not cats:
+        # Existing automatically collected families are identified by their saved QID.
         try:
-            data=api(COMMONS,action='query',list='search',srsearch='incategory:"'+cat+'" (interior OR dashboard OR cockpit OR steering OR seats)',srnamespace=6,srlimit=30,srprop='')
-            titles.extend(r['title'].removeprefix('File:') for r in data.get('query',{}).get('search',[]))
-        except RuntimeError as exc:
-            if isinstance(exc,SourceUnavailable): raise
-            if 'cirrussearch-too-busy-error' not in str(exc): raise
-            print('Interior search unavailable; using exact category listing',flush=True)
-        # Category pages can have hundreds of photos. Read up to three pages
-        # with the API-provided continuation, without traversing arbitrary subcategories.
-        continuation={}
-        for _ in range(3):
-            data=api(COMMONS,action='query',list='categorymembers',cmtitle='Category:'+cat,cmtype='file',cmlimit=100,**continuation)
-            rows=data.get('query',{}).get('categorymembers',[])
-            titles.extend(r['title'].removeprefix('File:') for r in rows if r.get('ns')==6)
-            continuation=data.get('continue',{})
+            e=entities([q]).get(q,{})
+            cats=tuple(x for x in claims(e,'P373') if isinstance(x,str) and x and '|' not in x)[:2]
+        except (SourceUnavailable,HTTPError,URLError,TimeoutError,ValueError) as exc:
+            print('Category lookup unavailable:',exc,flush=True)
+    if not cats:
+        titles.extend(paired_search('haswbstatement:P180='+q))
+        titles.extend(depicted_titles(q))
+    for cat in cats:
+        if '"' in cat or '|' in cat:continue
+        titles.extend(paired_search('incategory:"'+cat+'"'))
+        # Scan exact category files and explicitly interior/exterior subcategories.
+        data=api(COMMONS,action='query',list='categorymembers',cmtitle='Category:'+cat,cmtype='file|subcat',cmlimit=100)
+        rows=data.get('query',{}).get('categorymembers',[])
+        titles.extend(r['title'].removeprefix('File:') for r in rows if r.get('ns')==6)
+        subs=[r['title'] for r in rows if r.get('ns')==14 and domain(classify(r['title']))!='Unknown']
+        for sub in subs[:4]:
+            subdata=api(COMMONS,action='query',list='categorymembers',cmtitle=sub,cmtype='file',cmlimit=100)
+            for r in subdata.get('query',{}).get('categorymembers',[]):
+                if r.get('ns')!=6:continue
+                title=r['title'].removeprefix('File:');titles.append(title)
+                hints[title.casefold()]=classify(sub)
+        continuation=data.get('continue',{})
+        for _ in range(2):
             if not continuation:break
+            data=api(COMMONS,action='query',list='categorymembers',cmtitle='Category:'+cat,cmtype='file|subcat',cmlimit=100,**continuation)
+            titles.extend(r['title'].removeprefix('File:') for r in data.get('query',{}).get('categorymembers',[]) if r.get('ns')==6)
+            continuation=data.get('continue',{})
     reject=r'\b(logo|diagram|drawing|rendering|comparison|prototype|versus|vs)\b'
     if q not in CONCEPT_QIDS: reject=r'\b(logo|diagram|drawing|rendering|comparison|prototype|concept|versus|vs)\b'
-    titles=[t for t in dict.fromkeys(titles) if '|' not in t and re.search(r'\.(jpe?g|png|webp)$',t,re.I)
-            and not re.search(reject,t,re.I)]
-    return sorted(titles,key=lambda t: (0 if 'Interior' in classify(t) else 1,0 if t in preferred else 1))
+    return TitleList([t for t in dict.fromkeys(titles) if '|' not in t and re.search(r'\.(jpe?g|png|webp)$',t,re.I) and not re.search(reject,t,re.I)],hints)
 
 def seed_candidate_pages(titles,used_names):
     # Already downloaded filenames are excluded BEFORE requesting metadata.
     # Sample from interior and exterior separately so each model gets variety.
     fresh=[t for t in titles if t.removeprefix('File:').casefold() not in used_names]
-    interior=[t for t in fresh if 'Interior' in classify(t)]
-    other=[t for t in fresh if 'Interior' not in classify(t)]
-    selection=interior[:36]+other[:24]
-    if len(selection)<60: selection+= [t for t in fresh if t not in selection][:60-len(selection)]
+    hints=getattr(titles,'hints',{})
+    interior=[t for t in fresh if domain(title_tags(t,hints))=='Interior']
+    exterior=[t for t in fresh if domain(title_tags(t,hints))=='Exterior']
+    selection=interior[:40]+exterior[:20]
     pages=[]
     for i in range(0,len(selection),20): pages+=info_for(selection[i:i+20])
+    for p in pages:
+        t=p.get('title','').removeprefix('File:').casefold()
+        if t in hints:p['_cj_hints']={t:hints[t]}
     return pages
 
 def run(limit,dry=False,seed_mode=False):
-    print('Collector V14.2.1 | Modern-first 2015+ | Photo enrichment',flush=True)
+    print('Collector V17 | Per-model interior/exterior balance | Modern-first 2015+',flush=True)
     state=json.loads(STATE.read_text()); original=base(); verify(state,original)
     known={key(v['brand'],v['model']) for v in original['vehicles']+state['vehicles']}
     # Existing named variants are also protected from exact duplicate families.
@@ -324,18 +385,30 @@ def run(limit,dry=False,seed_mode=False):
         return by_qid.get(seed[0]) or by_key.get(key(seed[1],seed[2]))
     def photo_count(v):
         return sum(p.get('vehicleId')==v['id'] for p in all_photos) if v else 0
+    def counts_for(v):
+        return side_counts([p for p in all_photos if v and p.get('vehicleId')==v['id']])
     seed_map={}
     for seed in SEEDS:
         v=existing(seed)
-        if v and photo_count(v)>=PER_MODEL_TARGET: continue
+        if v and not needs_more(counts_for(v)): continue
         if not v and key(seed[1],seed[2]) in known:continue
         seed_map[seed[0]]=seed
+    # Revisit ALL already collected Wikidata model families, not just the initial seed list.
+    for v in state['vehicles']:
+        q=v.get('qid')
+        if q and re.fullmatch(r'Q\d+',q) and needs_more(counts_for(v)):
+            seed_map.setdefault(q,(q,v['brand'],v['model'],(),()))
     if seed_mode:
-        # Alternate new model discovery and enrichment after successful seed batches.
-        # On an unavailable candidate, the other queue remains eligible.
-        prefer_existing=state.get('modern_last_action')=='new'
-        qids=sorted(seed_map,key=lambda q:(bool(existing(seed_map[q]))!=prefer_existing,photo_count(existing(seed_map[q]))))
-        print('Seed queue:', ', '.join(x[1]+' '+x[2] for x in seed_map.values()),flush=True)
+        prefer_existing=state.get('modern_last_action')!='enrich'
+        def priority(q):
+            v=existing(seed_map[q]); co=counts_for(v)
+            return (bool(v)!=prefer_existing, min(co.values()), -(co['Exterior']-co['Interior']))
+        qids=sorted(seed_map,key=priority)
+        # Rotate bounded scans across calls, so unavailable models cannot block all others.
+        if qids:
+            offset=state.get('balance_scan_offset',0)%len(qids)
+            qids=qids[offset:]+qids[:offset]
+        print('Balance queue:',len(qids),'models',flush=True)
         ents={};related={}
         if not qids: print('Seed queue exhausted');return 0
     else:
@@ -343,7 +416,7 @@ def run(limit,dry=False,seed_mode=False):
         if not qids: state['cursor']=''
         ents=entities(qids)
         mids=list(dict.fromkeys(q for e in ents.values() for p in ('P1716','P176','P495') for q in ids(e,p)))
-        related=entities(mids, props='labels')
+        related=entities(mids)
     seen={p['commonsSha'] for p in state['photos']}; hashes={p['sha256'] for p in state['photos']}
     for p in original['photos']:
         if p.get('image','').startswith('assets/') and (ROOT/p['image']).is_file(): hashes.add(hashlib.sha256((ROOT/p['image']).read_bytes()).hexdigest())
@@ -351,31 +424,30 @@ def run(limit,dry=False,seed_mode=False):
     used_names={p.get('sourceName','').removeprefix('File:').casefold() for p in state['photos']}
     total=sum((ASSETS/Path(p['image']).name).stat().st_size for p in state['photos'])
     known_qids={v['qid'] for v in state['vehicles']}
+    scanned=0
     for q in qids:
+        if scanned>=(6 if seed_mode else 12):break
         if added+enriched>=limit or (seed_mode and added+enriched>=1) or len(state['photos'])>=MAX_PHOTOS or total>=MAX_BYTES: break
+        scanned+=1
         if not seed_mode: state['cursor']=q
         e=ents.get(q,{})
         prior=existing(seed_map[q]) if seed_mode else None
         v=(prior or seed_vehicle(seed_map[q])) if seed_mode else make_vehicle(q,e,related)
         if not v:continue
         if not prior and (q in known_qids or key(v['brand'],v['model']) in known):continue
-        budget=min(PER_BATCH_PHOTOS,PER_MODEL_TARGET-photo_count(prior)) if seed_mode else PER_BATCH_PHOTOS
-        if budget<=0:continue
+        counts=counts_for(prior)
+        budget=PER_BATCH_PHOTOS
         if seed_mode:
             titles=seed_titles(seed_map[q])
         else:
             titles=[t for prop in ('P5775','P18') for t in claims(e,prop) if isinstance(t,str) and '|' not in t][:5]
-            titles=list(dict.fromkeys(titles+depicted_titles(q)))[:24]
-        pages=seed_candidate_pages(titles,used_names) if seed_mode else info_for(titles)
-        print(f'{v["brand"]} {v["model"]}: {len(titles)} candidate titles; {len(pages)} metadata results',flush=True)
-        pages.sort(key=lambda page: ('Interior' not in classify(page.get('title','')), not bool(classify(page.get('title','')))))
+            cats=tuple(t for t in claims(e,'P373') if isinstance(t,str) and '|' not in t)[:2]
+            extra=seed_titles((q,v['brand'],v['model'],cats,()))
+            titles=TitleList(dict.fromkeys(titles+extra),getattr(extra,'hints',{}))
+        pages=seed_candidate_pages(titles,used_names)
+        print(f'{v["brand"]} {v["model"]}: existing Interior={counts["Interior"]}, Exterior={counts["Exterior"]}; {len(titles)} candidates',flush=True)
         photos=[]
-        if seed_mode:
-            interior_pages=[p for p in pages if 'Interior' in classify(p.get('title',''))]
-            exterior_pages=[p for p in pages if 'Interior' not in classify(p.get('title',''))]
-            # Reserve two early slots for non-interior candidates where available.
-            pages=interior_pages[:max(0,budget-2)]+exterior_pages[:2]+interior_pages[max(0,budget-2):]+exterior_pages[2:]
-        for page in pages:
+        for page in balanced_pages(pages,counts):
             c=photo_candidate(page)
             if len(photos)>=budget:break
             if not c:continue
@@ -389,10 +461,12 @@ def run(limit,dry=False,seed_mode=False):
             if sha in hashes or total+len(data)>MAX_BYTES:continue
             fn=sha+'.'+ext; pending[fn]=data; total+=len(data); hashes.add(sha);seen.add(c['commonsSha'])
             categories=c['categories']
+            side=domain(categories)
+            counts[side]+=1
             credit=f"{c['title']} — {c['author']}" + (f" | {c['credit']}" if c['credit'] else '') + ' | Wikimedia Commons; thumbnail resized'
-            p=dict(id='wc-'+c['commonsSha'],vehicleId=v['id'],editionId=None,variantId=None,brand=v['brand'],model=v['model'],year='Unspecified' if prior else v['editions'][0]['year'],kind='Concept' if q in CONCEPT_QIDS else 'Reference',type=v['body'],categories=categories,detail=categories[-1] if categories else 'Reference photograph',description='Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title evidence only; exact generation, trim and photo year are unconfirmed.',image='assets/auto/'+fn,source=c['source'],sourceName=c['title'],imageSource=c['original'],credit=credit,license=c['license'],licenseKey=c['licenseKey'],licenseUrl=c['licenseUrl'],commonsSha=c['commonsSha'],sha256=sha)
+            p=dict(id='wc-'+c['commonsSha'],vehicleId=v['id'],editionId=None,variantId=None,brand=v['brand'],model=v['model'],year='Unspecified' if prior else v['editions'][0]['year'],kind='Concept' if q in CONCEPT_QIDS else 'Reference',type=v['body'],categories=categories,detail=categories[-1] if categories else 'Reference photograph',description='Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.',image='assets/auto/'+fn,source=c['source'],sourceName=c['title'],imageSource=c['original'],credit=credit,license=c['license'],licenseKey=c['licenseKey'],licenseUrl=c['licenseUrl'],commonsSha=c['commonsSha'],sha256=sha)
             photos.append(p); used_names.add(c['title'].removeprefix('File:').casefold())
-        print(f'{v["brand"]} {v["model"]}: accepted {len(photos)} photos',flush=True)
+        print(f'{v["brand"]} {v["model"]}: accepted {len(photos)} photos; now Interior={counts["Interior"]}, Exterior={counts["Exterior"]}',flush=True)
         if photos:
             state['photos'].extend(photos)
             if prior:
@@ -401,6 +475,8 @@ def run(limit,dry=False,seed_mode=False):
             else:
                 v['cover']=photos[0]['id'];state['vehicles'].append(v);known.add(key(v['brand'],v['model']));known_qids.add(q);added+=1
                 if seed_mode: state['modern_last_action']='new'
+    if seed_mode and len(qids)>6:
+        state['balance_scan_offset']=state.get('balance_scan_offset',0)+scanned
     verify(state,original,pending=pending)
     print(f'Added {added} vehicle families / {len(pending)} photos; enriched {enriched} existing families; total {len(state["vehicles"])} families, {total:,} bytes; cursor {state["cursor"]}')
     if dry:return added+enriched

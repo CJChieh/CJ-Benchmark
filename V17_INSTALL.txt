@@ -1,0 +1,18 @@
+CJ Benchmark V17 — Interior / Exterior Balance
+================================================
+Based on the V14.2.1 Wikimedia collector supplied in this conversation; compatible with the V15 visual classifier and V16 Brand Garage. If you are using the optional V14.3 Autohome-only collector instead, do not overwrite it with this patch: this patch uses Wikimedia Commons.
+1. GitHub Desktop: Fetch origin, then Pull origin if offered.
+2. Back up automation/collector.py, automation/test_collector.py, automation/test_v14.py.
+3. Copy the four files in this ZIP's automation folder into the existing repository's automation folder. Do not replace the whole directory.
+4. Commit and Push origin.
+5. GitHub Actions > CJ Benchmark - grow database > Run workflow > Preview only checked, limit 10, single. Check “Collector V17”, and existing/now Interior and Exterior counts for each model. Preview never writes photo files/state.
+6. Then run again with Preview only unchecked. Existing nightly/afternoon Cloudflare timings and automatic AI classification remain unchanged.
+
+How it works:
+- Each car is searched independently for interior and exterior images, restricted to the verified model's Commons categories or Wikidata QID.
+- New models normally accept 6 interior + 6 exterior images per 12-image batch if both are available. Asymmetry is bounded: an otherwise missing side can leave at most 3 extra images on the available side. Existing uneven models are not deleted or force-reclassified.
+- Revisit already collected Wikidata models (including those beyond the original seed list) and favor the lacking side. Aim for 15 each; allow catch-up to 30 on one side if the other already has more. Shortfalls remain eligible for later runs; scan rotation avoids repeatedly checking the same shortlist.
+- Interior queries include dashboard, cockpit, seats, steering, materials/CMF, upholstery and other cabin terms. Exterior queries include front, rear, side and exterior. Category or filename evidence required before acceptance, with existing license checks and V15 visual classification retained.
+- A missing or busy source may yield fewer than 12 new photos. The quota is a collection policy, not a guarantee of actual source coverage. Existing storage caps (3,000 automatic photos, 150 MB) unchanged and may limit catch-up.
+- Offline tests: 17 collector/legacy/balance + 4 existing V15 classification tests passed. Live Commons and deployed GitHub workflow were not executed.
+- Never copy state.json, auto-data.js, assets/auto, or any .github workflow from old versions. This ZIP intentionally excludes them. Original photos, saved references, Brand Garage, classification files and scheduling are unchanged.
