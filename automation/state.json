@@ -28341,8 +28341,60 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "7a38f232170c6d9ef129f4b5d9f6498d16c4ad4f",
       "sha256": "4b2de29d272f5933d90c31bcf031909ab5e2b49c37a50b37bbaaf51595fa5d0a"
+    },
+    {
+      "id": "wc-fd16f9fc5f24c9a818e7127697859d19d64d904b",
+      "vehicleId": "wd-q122700951",
+      "editionId": null,
+      "variantId": null,
+      "brand": "DR Automobiles Groupe",
+      "model": "DR 1.0",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c34b19db66c2ef9ee15bca755288c1dcf24112dc3e967c416c30d150f8558bbb.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:DR_1.0_front.jpg",
+      "sourceName": "File:DR 1.0 front.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e9/DR_1.0_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:DR 1.0 front.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "fd16f9fc5f24c9a818e7127697859d19d64d904b",
+      "sha256": "c34b19db66c2ef9ee15bca755288c1dcf24112dc3e967c416c30d150f8558bbb"
+    },
+    {
+      "id": "wc-38315d68a525dbf2f5765e213c10374af593de52",
+      "vehicleId": "wd-q122700951",
+      "editionId": null,
+      "variantId": null,
+      "brand": "DR Automobiles Groupe",
+      "model": "DR 1.0",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/9ffad8c7637343f9bc38f034eb78a746bf119d1fcef3e3d054bba486f3ff6552.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:DR_1.0_EV_rear.jpg",
+      "sourceName": "File:DR 1.0 EV rear.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/20/DR_1.0_EV_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:DR 1.0 EV rear.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "38315d68a525dbf2f5765e213c10374af593de52",
+      "sha256": "9ffad8c7637343f9bc38f034eb78a746bf119d1fcef3e3d054bba486f3ff6552"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 23
+  "balance_scan_offset": 28
 }
