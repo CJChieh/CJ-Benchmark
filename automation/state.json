@@ -31737,12 +31737,39 @@
       "commonsSha": "62819c38954ad6b55cb07b79c7aba6eb66894642",
       "sha256": "6630ceb0814e7b924db6f277424c2cf202a7e3d0d6d36067ec0958fa4629577f",
       "sourceThumbnailSha256": "9f25f3b3aa8e0cf7b428e866dc0079d73dbf73d784266a3a46a840d78a69938f"
+    },
+    {
+      "id": "wc-873ef502d564e8dea156b0a5aa643c9f9d3d5793",
+      "vehicleId": "wd-q99342695",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f45bcea7f7d9a7902080b1f23d300d50a2d59f4b48abc38381461ab9afadff4b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ5_interior_in_Japan.jpg",
+      "sourceName": "File:Hyundai IONIQ5 interior in Japan.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Hyundai_IONIQ5_interior_in_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai IONIQ5 interior in Japan.jpg \u2014 \u6771\u7d4c\u5f85\u6a5f | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "873ef502d564e8dea156b0a5aa643c9f9d3d5793",
+      "sha256": "f45bcea7f7d9a7902080b1f23d300d50a2d59f4b48abc38381461ab9afadff4b",
+      "sourceThumbnailSha256": "317246228bd6c2049914a82f46e9d1cebb58da290959d60659038320ff5b01a8"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 23,
+  "balance_scan_offset": 24,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 6,
+  "balance_priority_cycle": 7,
   "search_backoff_until": 1798012292,
   "model_retry_after": {
     "Q113288890": 1798017731,
