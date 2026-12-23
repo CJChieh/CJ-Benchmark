@@ -1700,6 +1700,26 @@
           "variants": []
         }
       ]
+    },
+    {
+      "id": "wd-q123485459",
+      "qid": "Q123485459",
+      "brand": "BYD",
+      "model": "Sealion 7",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-0177f27129f4d819afe7305e60681fdf6dc5a603",
+      "description": "Curated model family from Commons category; exact year, generation and trim unconfirmed.",
+      "editions": [
+        {
+          "id": "wd-q123485459-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://commons.wikimedia.org/wiki/Category:BYD_Sealion_07_EV",
+          "variants": []
+        }
+      ]
     }
   ],
   "photos": [
@@ -32055,12 +32075,66 @@
       "commonsSha": "0192a7d39e24de2a398a5767dcdadedab2818946",
       "sha256": "abd63b6e4748d7624f3b0da3a3f33a96bba1552bd8cd4d8c8c01ae01d481649f",
       "sourceThumbnailSha256": "7bf484af2f15ad02402c7d89b3ceec2917da8aaa0d5a167a2fb129e33a704bce"
+    },
+    {
+      "id": "wc-0177f27129f4d819afe7305e60681fdf6dc5a603",
+      "vehicleId": "wd-q123485459",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Sealion 7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e6a60020bdac181e0963bc0e4b9638d022d06e0c3059365271f7a4fa826541b5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Sea_Lion_EV_front_quarter,_Guangzhou,_202311191703.jpg",
+      "sourceName": "File:BYD Sea Lion EV front quarter, Guangzhou, 202311191703.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/dd/BYD_Sea_Lion_EV_front_quarter%2C_Guangzhou%2C_202311191703.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Sea Lion EV front quarter, Guangzhou, 202311191703.jpg \u2014 Gaganrawat6374 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "0177f27129f4d819afe7305e60681fdf6dc5a603",
+      "sha256": "e6a60020bdac181e0963bc0e4b9638d022d06e0c3059365271f7a4fa826541b5",
+      "sourceThumbnailSha256": "f1b70df5df89d7ba48607e14de9bd9d5aa55d9158bd16fba191c73a3f0ef5fe7"
+    },
+    {
+      "id": "wc-168f98266c582fb999e705a221d647bb2a81d063",
+      "vehicleId": "wd-q123485459",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Sealion 7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/511824b98eff57bc6d49d1374b280c880616fd0c72118f80c278c1bbd2b6a58b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Sea_Lion_EV_front_quarter,_Guangzhou,_202311191704.jpg",
+      "sourceName": "File:BYD Sea Lion EV front quarter, Guangzhou, 202311191704.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b2/BYD_Sea_Lion_EV_front_quarter%2C_Guangzhou%2C_202311191704.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Sea Lion EV front quarter, Guangzhou, 202311191704.jpg \u2014 Gaganrawat6374 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "168f98266c582fb999e705a221d647bb2a81d063",
+      "sha256": "511824b98eff57bc6d49d1374b280c880616fd0c72118f80c278c1bbd2b6a58b",
+      "sourceThumbnailSha256": "7912ffcd3298676bf582d17425b6a0a8ef1366e41e37b49677c16534767ba7b8"
     }
   ],
-  "modern_last_action": "enrich",
-  "balance_scan_offset": 45,
+  "modern_last_action": "new",
+  "balance_scan_offset": 49,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 12,
+  "balance_priority_cycle": 13,
   "search_backoff_until": 1798012292,
   "model_retry_after": {
     "Q113288890": 1798017731,
@@ -32098,7 +32172,10 @@
     "Q118120953": 1798018064,
     "Q110114350": 1798018102,
     "Q86663388": 1798018104,
-    "Q106481505": 1798018144
+    "Q106481505": 1798018144,
+    "Q123498159": 1798018182,
+    "Q105975708": 1798018185,
+    "Q112577811": 1798018187
   },
   "earlier_cursor": "",
   "discovery_generation": "19.1",
