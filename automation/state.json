@@ -31156,8 +31156,62 @@
       "commonsSha": "f39e3d050165ad725b277168467982da65e16b4f",
       "sha256": "818a6e75330c145c37ab1449dc31cd33320a548068d32fe692a7bde66a40d210",
       "sourceThumbnailSha256": "8c9e863668c48953d7a4067046b4caef3fa600de626086a8671fa57a3e476ea6"
+    },
+    {
+      "id": "wc-affb37958aa98462b14fd4d0f671828202275e9d",
+      "vehicleId": "wd-q131293474",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Ioniq 9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c11435e0c8517c9d801a5eec632299745f19f5563a29ed0801256a9ac16bd656.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_9_ME1_Calligraphy_Long_Range_HTRAC_AWD_interior.jpg",
+      "sourceName": "File:Hyundai Ioniq 9 ME1 Calligraphy Long Range HTRAC AWD interior.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/63/Hyundai_Ioniq_9_ME1_Calligraphy_Long_Range_HTRAC_AWD_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai Ioniq 9 ME1 Calligraphy Long Range HTRAC AWD interior.jpg \u2014 Ethan Llamas | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "affb37958aa98462b14fd4d0f671828202275e9d",
+      "sha256": "c11435e0c8517c9d801a5eec632299745f19f5563a29ed0801256a9ac16bd656",
+      "sourceThumbnailSha256": "e7298d8e377bea31c7a55002a4f9f219b21dd0d4a2439cf6c7af6caaa8131b41"
+    },
+    {
+      "id": "wc-85f64f1f0cc65efbb682318184839d6e95895293",
+      "vehicleId": "wd-q131293474",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Ioniq 9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/efbca873fc9663b3c34b975b4e0a262c0eceb55e600e80db69e4bfae3d752df6.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Hyundai_IONIQ_9_Preferred_AWD%2B_Ultimate_Calligraphy_Package_in_Celadon_Grey,_front_right,_2025-09-07.jpg",
+      "sourceName": "File:2026 Hyundai IONIQ 9 Preferred AWD+ Ultimate Calligraphy Package in Celadon Grey, front right, 2025-09-07.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7e/2026_Hyundai_IONIQ_9_Preferred_AWD%2B_Ultimate_Calligraphy_Package_in_Celadon_Grey%2C_front_right%2C_2025-09-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2026 Hyundai IONIQ 9 Preferred AWD+ Ultimate Calligraphy Package in Celadon Grey, front right, 2025-09-07.jpg \u2014 Elise240SX | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "85f64f1f0cc65efbb682318184839d6e95895293",
+      "sha256": "efbca873fc9663b3c34b975b4e0a262c0eceb55e600e80db69e4bfae3d752df6",
+      "sourceThumbnailSha256": "399c547dbe7b4f329c370d80505fb1a093987b16e5ca4ac431a3ca1be593b5e8"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 102
+  "balance_scan_offset": 106
 }
