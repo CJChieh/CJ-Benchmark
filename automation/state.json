@@ -1720,6 +1720,26 @@
           "variants": []
         }
       ]
+    },
+    {
+      "id": "wd-q114840014",
+      "qid": "Q114840014",
+      "brand": "Toyota",
+      "model": "bZ3",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-36796369bcf7525d1fc4302a680fbd21cdad0750",
+      "description": "Curated model family from Commons category; exact year, generation and trim unconfirmed.",
+      "editions": [
+        {
+          "id": "wd-q114840014-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://commons.wikimedia.org/wiki/Category:Toyota_bZ3",
+          "variants": []
+        }
+      ]
     }
   ],
   "photos": [
@@ -32129,12 +32149,39 @@
       "commonsSha": "168f98266c582fb999e705a221d647bb2a81d063",
       "sha256": "511824b98eff57bc6d49d1374b280c880616fd0c72118f80c278c1bbd2b6a58b",
       "sourceThumbnailSha256": "7912ffcd3298676bf582d17425b6a0a8ef1366e41e37b49677c16534767ba7b8"
+    },
+    {
+      "id": "wc-36796369bcf7525d1fc4302a680fbd21cdad0750",
+      "vehicleId": "wd-q114840014",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Toyota",
+      "model": "bZ3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/b2c6ce015a87a3b1bbcbf3510251d1fb75036e2bf7df3ff25c93e8ebd6b0762c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_FAW-Toyota_bZ3_Vogue_interior.jpg",
+      "sourceName": "File:2023 FAW-Toyota bZ3 Vogue interior.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/2c/2023_FAW-Toyota_bZ3_Vogue_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2023 FAW-Toyota bZ3 Vogue interior.jpg \u2014 User 3204 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "36796369bcf7525d1fc4302a680fbd21cdad0750",
+      "sha256": "b2c6ce015a87a3b1bbcbf3510251d1fb75036e2bf7df3ff25c93e8ebd6b0762c",
+      "sourceThumbnailSha256": "91c98549988fa470632ad8279d768a880745a41a46f6b8be584aa1fb59d33840"
     }
   ],
   "modern_last_action": "new",
-  "balance_scan_offset": 49,
+  "balance_scan_offset": 50,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 13,
+  "balance_priority_cycle": 14,
   "search_backoff_until": 1798012292,
   "model_retry_after": {
     "Q113288890": 1798017731,
