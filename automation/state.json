@@ -1,5 +1,5 @@
 {
-  "cursor": "Q134455869",
+  "cursor": "Q140322232",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -1477,6 +1477,66 @@
           "year": "2024",
           "generation": "Unassigned",
           "source": "https://www.wikidata.org/wiki/Q133828814",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q135412223",
+      "qid": "Q135412223",
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Ioniq 3",
+      "origin": "South Korea",
+      "body": "Unspecified",
+      "cover": "wc-6a1f0ca9c2f550a869fc968849d222a51927f7c0",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q135412223-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q135412223",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q135557750",
+      "qid": "Q135557750",
+      "brand": "IM Motors",
+      "model": "IM LS9",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-df626722d6414007ad4338d8dd1a3bdc8bfb3a16",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q135557750-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q135557750",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q137921385",
+      "qid": "Q137921385",
+      "brand": "Zeekr",
+      "model": "Zeekr 8X",
+      "origin": "People's Republic of China",
+      "body": "Unspecified",
+      "cover": "wc-30f0d841e2c68d5a599dfc247b90ac656bcce99d",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q137921385-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q137921385",
           "variants": []
         }
       ]
@@ -29477,8 +29537,86 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "bd7c0ccf6dfcb0f199a2819aaa83fa9d054c9601",
       "sha256": "a74a082e6eaef10387994fe4e7a838f90862e9c0dc8252129488e2ffd7823b10"
+    },
+    {
+      "id": "wc-6a1f0ca9c2f550a869fc968849d222a51927f7c0",
+      "vehicleId": "wd-q135412223",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Ioniq 3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/73ce5434d698a621d834d2615d0128753a51e6dea20d56f3cfd0c5bae57c7007.png",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Hyundai_Ioniq_3_N_Line_(Europe)_front_view_01.png",
+      "sourceName": "File:2026 Hyundai Ioniq 3 N Line (Europe) front view 01.png",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/14/2026_Hyundai_Ioniq_3_N_Line_%28Europe%29_front_view_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2026 Hyundai Ioniq 3 N Line (Europe) front view 01.png \u2014 AutoGids | https://www.youtube.com/watch?v=IDgbtMUs5UQ | AutoGids | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 3.0",
+      "licenseKey": "cc-by-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "commonsSha": "6a1f0ca9c2f550a869fc968849d222a51927f7c0",
+      "sha256": "73ce5434d698a621d834d2615d0128753a51e6dea20d56f3cfd0c5bae57c7007"
+    },
+    {
+      "id": "wc-df626722d6414007ad4338d8dd1a3bdc8bfb3a16",
+      "vehicleId": "wd-q135557750",
+      "editionId": null,
+      "variantId": null,
+      "brand": "IM Motors",
+      "model": "IM LS9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/b1bfaa493940e4869214c8c039694c21fb221c6adbf2710785af4262ea92cb1a.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Showcar_IM_LS9_No-plate_rear_2026-12-13.jpg",
+      "sourceName": "File:(CHN-Guangdong) Showcar IM LS9 No-plate rear 2026-12-13.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%28CHN-Guangdong%29_Showcar_IM_LS9_No-plate_rear_2026-12-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:(CHN-Guangdong) Showcar IM LS9 No-plate rear 2026-12-13.jpg \u2014 S5A-0043 | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "df626722d6414007ad4338d8dd1a3bdc8bfb3a16",
+      "sha256": "b1bfaa493940e4869214c8c039694c21fb221c6adbf2710785af4262ea92cb1a"
+    },
+    {
+      "id": "wc-30f0d841e2c68d5a599dfc247b90ac656bcce99d",
+      "vehicleId": "wd-q137921385",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "Zeekr 8X",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/bf9ee17f1c7d820fd25d3f08a4307264260a344e563334422d8fa03582a3b379.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Showcar_Zeekr_8X_No-plate_rear_2026-12-09.jpg",
+      "sourceName": "File:(CHN-Guangdong) Showcar Zeekr 8X No-plate rear 2026-12-09.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/fb/%28CHN-Guangdong%29_Showcar_Zeekr_8X_No-plate_rear_2026-12-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:(CHN-Guangdong) Showcar Zeekr 8X No-plate rear 2026-12-09.jpg \u2014 S5A-0043 | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "30f0d841e2c68d5a599dfc247b90ac656bcce99d",
+      "sha256": "bf9ee17f1c7d820fd25d3f08a4307264260a344e563334422d8fa03582a3b379"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 61
+  "balance_scan_offset": 67
 }
