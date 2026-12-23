@@ -29104,8 +29104,61 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "73027241fb2018c661f4a6424100aff94a4e608f",
       "sha256": "dc3b1db02258b627ce6e14b84b2c93eaef323947ffbfab3ccfbb111a3bfb38d3"
+    },
+    {
+      "id": "wc-f857ac9688748ab3038d46dc745b96d6f1967401",
+      "vehicleId": "wd-q10283405",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford Motor Company",
+      "model": "Ford Belina",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior",
+        "Dashboard"
+      ],
+      "detail": "Dashboard",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3983501c2d0db6610db9253f146a4d41bcf90a9f5d3c0385113d1972da661540.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Belina_L_1986_Dashboard.jpg",
+      "sourceName": "File:Ford Belina L 1986 Dashboard.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ford_Belina_L_1986_Dashboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Ford Belina L 1986 Dashboard.jpg \u2014 Toshinoce | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f857ac9688748ab3038d46dc745b96d6f1967401",
+      "sha256": "3983501c2d0db6610db9253f146a4d41bcf90a9f5d3c0385113d1972da661540"
+    },
+    {
+      "id": "wc-020dd92ec1022ce561417c6264add8423ea3adc4",
+      "vehicleId": "wd-q10283405",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford Motor Company",
+      "model": "Ford Belina",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/30ae8cd4b7990e2f00d4f54e0ddef4be74df4cbc9f424b2081dd1611324c9c24.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Belina_L_1986_front_grille.jpg",
+      "sourceName": "File:Ford Belina L 1986 front grille.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ford_Belina_L_1986_front_grille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Ford Belina L 1986 front grille.jpg \u2014 Toshinoce | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "020dd92ec1022ce561417c6264add8423ea3adc4",
+      "sha256": "30ae8cd4b7990e2f00d4f54e0ddef4be74df4cbc9f424b2081dd1611324c9c24"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 47
+  "balance_scan_offset": 51
 }
