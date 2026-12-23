@@ -4,8 +4,8 @@ import collector as c
 
 class StorageTests(unittest.TestCase):
     def test_limits(self):
-        self.assertEqual(c.MAX_BYTES,1_000_000_000)
-        self.assertEqual(c.MAX_PHOTOS,10_000)
+        self.assertEqual(c.MAX_BYTES,3_000_000_000)
+        self.assertEqual(c.MAX_PHOTOS,19_000)
 
 @unittest.skipUnless(importlib.util.find_spec('PIL'), 'Pillow installed automatically before collection')
 class EncodingTests(unittest.TestCase):

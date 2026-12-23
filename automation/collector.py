@@ -16,8 +16,8 @@ COMMONS = 'https://commons.wikimedia.org/w/api.php'
 QUERY = 'https://query.wikidata.org/sparql'
 UA = 'CJBenchmarkCollector/1.4.2 (https://github.com/CJChieh/CJ-Benchmark; Wikimedia licensed reference archive)'
 LIMIT = 10
-MAX_BYTES = 1_000_000_000
-MAX_PHOTOS = 10_000
+MAX_BYTES = 3_000_000_000
+MAX_PHOTOS = 19_000
 WEBP_QUALITY = 88
 MAX_PIXELS = 12_000_000
 PILLOW_VERSION = "13.0.0"
@@ -503,7 +503,7 @@ def seed_candidate_pages(titles,used_names):
 
 def run(limit,dry=False,seed_mode=False):
     global _search_until
-    print('Collector V19.1 | 2015+ eligible | 2020+ priority | Category fallback | Interior/exterior balance | 1 GB',flush=True)
+    print('Collector V19.2 | 2015+ eligible | 2020+ priority | Category fallback | Interior/exterior balance | 3 GB / 19000 photos',flush=True)
     state=json.loads(STATE.read_text()); original=base(); verify(state,original)
     _search_until=max(_search_until,int(state.get('search_backoff_until',0)))
     curated_qids={seed[0] for seed in SEEDS}
