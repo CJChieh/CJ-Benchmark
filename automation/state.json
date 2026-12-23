@@ -31210,8 +31210,62 @@
       "commonsSha": "85f64f1f0cc65efbb682318184839d6e95895293",
       "sha256": "efbca873fc9663b3c34b975b4e0a262c0eceb55e600e80db69e4bfae3d752df6",
       "sourceThumbnailSha256": "399c547dbe7b4f329c370d80505fb1a093987b16e5ca4ac431a3ca1be593b5e8"
+    },
+    {
+      "id": "wc-a75f0090079edab13977d25947e0561d79715239",
+      "vehicleId": "wd-q10263733",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Daihatsu",
+      "model": "Daihatsu Max",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/68e737e6e4db56b58160fb402ff76683029acb01358178a4fca17980d033c5f6.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Daihatsu_MAX_X_Limited_(UA-L950S)_rear.jpg",
+      "sourceName": "File:Daihatsu MAX X Limited (UA-L950S) rear.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/49/Daihatsu_MAX_X_Limited_%28UA-L950S%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Daihatsu MAX X Limited (UA-L950S) rear.jpg \u2014 Tokumeigakarinoaoshima | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "a75f0090079edab13977d25947e0561d79715239",
+      "sha256": "68e737e6e4db56b58160fb402ff76683029acb01358178a4fca17980d033c5f6",
+      "sourceThumbnailSha256": "8055fec4bddc1b98be121d1961bda551c1e83537d529eea98f7af4f55fd6f5ac"
+    },
+    {
+      "id": "wc-e4662810143c596c7c915523ef4c38b4734cce8b",
+      "vehicleId": "wd-q10263733",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Daihatsu",
+      "model": "Daihatsu Max",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2532c33406bf503172af0cc884bca8edafa236fc6baf5c33295b14902175b753.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Daihatsu_MAX_X_Limited_(UA-L950S)_front.jpg",
+      "sourceName": "File:Daihatsu MAX X Limited (UA-L950S) front.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Daihatsu_MAX_X_Limited_%28UA-L950S%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Daihatsu MAX X Limited (UA-L950S) front.jpg \u2014 Tokumeigakarinoaoshima | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "e4662810143c596c7c915523ef4c38b4734cce8b",
+      "sha256": "2532c33406bf503172af0cc884bca8edafa236fc6baf5c33295b14902175b753",
+      "sourceThumbnailSha256": "0c0985ec66d75651ae1d906ac27f711ee9f7750bb157abd6b9e7f735d584af9e"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 112
+  "balance_scan_offset": 116
 }
