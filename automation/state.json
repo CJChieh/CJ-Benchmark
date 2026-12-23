@@ -1680,6 +1680,26 @@
           "variants": []
         }
       ]
+    },
+    {
+      "id": "wd-q109654007",
+      "qid": "Q109654007",
+      "brand": "XPeng",
+      "model": "G9",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-08898b3806daadbc09b5fe2ca934be3782ba26c9",
+      "description": "Curated model family from Commons category; exact year, generation and trim unconfirmed.",
+      "editions": [
+        {
+          "id": "wd-q109654007-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://commons.wikimedia.org/wiki/Category:XPeng_G9",
+          "variants": []
+        }
+      ]
     }
   ],
   "photos": [
@@ -31764,12 +31784,93 @@
       "commonsSha": "873ef502d564e8dea156b0a5aa643c9f9d3d5793",
       "sha256": "f45bcea7f7d9a7902080b1f23d300d50a2d59f4b48abc38381461ab9afadff4b",
       "sourceThumbnailSha256": "317246228bd6c2049914a82f46e9d1cebb58da290959d60659038320ff5b01a8"
+    },
+    {
+      "id": "wc-08898b3806daadbc09b5fe2ca934be3782ba26c9",
+      "vehicleId": "wd-q109654007",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "G9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7fbed7d3ab31e650a379ec668118a5d034d93ba898d5b5b3c130dbdb1e33c539.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_G9_rear_quarter_at_the_2021_Guangzhou_Auto_Show.jpg",
+      "sourceName": "File:XPeng G9 rear quarter at the 2021 Guangzhou Auto Show.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e0/XPeng_G9_rear_quarter_at_the_2021_Guangzhou_Auto_Show.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng G9 rear quarter at the 2021 Guangzhou Auto Show.jpg \u2014 GZrex | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "08898b3806daadbc09b5fe2ca934be3782ba26c9",
+      "sha256": "7fbed7d3ab31e650a379ec668118a5d034d93ba898d5b5b3c130dbdb1e33c539",
+      "sourceThumbnailSha256": "12c06645691f7d79db76e9b3aa3f95e5b5c0bd421960d0d64c82d8a5a540646d"
+    },
+    {
+      "id": "wc-26f95bd34cdc682def273f1dc16e7d364be054c9",
+      "vehicleId": "wd-q109654007",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "G9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f7ed4798122ae3a0d1eab95d9e1772b3711653cc361c49223b40b8d2aa7230eb.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_G9_front_left_quarter_view.jpg",
+      "sourceName": "File:XPeng G9 front left quarter view.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d1/XPeng_G9_front_left_quarter_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng G9 front left quarter view.jpg \u2014 Xiao Peng cars | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "26f95bd34cdc682def273f1dc16e7d364be054c9",
+      "sha256": "f7ed4798122ae3a0d1eab95d9e1772b3711653cc361c49223b40b8d2aa7230eb",
+      "sourceThumbnailSha256": "c59ba9aa59583da17e99ca05860faa4be71430e4a7d8396fc788d71ba71753a0"
+    },
+    {
+      "id": "wc-ca7e0d304f63071f8e9b01a8c3ac059f2ae46b6e",
+      "vehicleId": "wd-q109654007",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "G9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1cfc7d6f0303bd65bdb1ce9114e62183beae2f9bb1851ec5a4d06d21f4d5f508.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_G9_rear_left_quarter_view.jpg",
+      "sourceName": "File:XPeng G9 rear left quarter view.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/88/XPeng_G9_rear_left_quarter_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng G9 rear left quarter view.jpg \u2014 Xiao Peng cars | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ca7e0d304f63071f8e9b01a8c3ac059f2ae46b6e",
+      "sha256": "1cfc7d6f0303bd65bdb1ce9114e62183beae2f9bb1851ec5a4d06d21f4d5f508",
+      "sourceThumbnailSha256": "59ed847bac99fe0d7c9e2e28290a595f7c30b55e870a7469784723305fef0e12"
     }
   ],
-  "modern_last_action": "enrich",
-  "balance_scan_offset": 24,
+  "modern_last_action": "new",
+  "balance_scan_offset": 28,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 7,
+  "balance_priority_cycle": 8,
   "search_backoff_until": 1798012292,
   "model_retry_after": {
     "Q113288890": 1798017731,
@@ -31790,7 +31891,10 @@
     "Q109967114": 1798017829,
     "Q116044540": 1798017897,
     "Q56307011": 1798017900,
-    "Q114608144": 1798017901
+    "Q114608144": 1798017901,
+    "Q99342695": 1798017970,
+    "Q110123748": 1798017971,
+    "Q125545236": 1798017972
   },
   "earlier_cursor": "",
   "discovery_generation": "19.1",
