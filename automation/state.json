@@ -27976,8 +27976,60 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "commonsSha": "c09d084b9f0e249a9ac7a0dc3ecee60bfebd84e4",
       "sha256": "d0b5a50308e6f8a3ac71fb0cd9ed365b0c2295c9b8b71ac73363789ecfb78466"
+    },
+    {
+      "id": "wc-11a1bbfc47acd7bd2d247f5b40ef88487fe66d54",
+      "vehicleId": "wd-q1029670",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Triumph",
+      "model": "Triumph Mayflower",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/b8cdff3abd4615f28fb1598a260bfd7afe191381e899deb0d4c6584e17f2a6e9.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1950TriumphMayflower-rear.jpg",
+      "sourceName": "File:1950TriumphMayflower-rear.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/62/1950TriumphMayflower-rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:1950TriumphMayflower-rear.jpg \u2014 dave_7 | originally posted to Flickr as 1950 Triumph Mayflower | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "11a1bbfc47acd7bd2d247f5b40ef88487fe66d54",
+      "sha256": "b8cdff3abd4615f28fb1598a260bfd7afe191381e899deb0d4c6584e17f2a6e9"
+    },
+    {
+      "id": "wc-4adba1bea998eff5b1a85d64ea71a392ef1ebafe",
+      "vehicleId": "wd-q1029670",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Triumph",
+      "model": "Triumph Mayflower",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/67f242d7dcf2d4f2a5c88a544435d267c89e228f070add47d7162a855f1b7349.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1951_Triumph_Mayflower_Saloon_-_Front.jpg",
+      "sourceName": "File:1951 Triumph Mayflower Saloon - Front.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/0e/1951_Triumph_Mayflower_Saloon_-_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:1951 Triumph Mayflower Saloon - Front.jpg \u2014 Shaunak Modi | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "4adba1bea998eff5b1a85d64ea71a392ef1ebafe",
+      "sha256": "67f242d7dcf2d4f2a5c88a544435d267c89e228f070add47d7162a855f1b7349"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 18
+  "balance_scan_offset": 19
 }
