@@ -29183,8 +29183,60 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "6a63f96bfd54175fff984312ee97ef060f5370ca",
       "sha256": "03108cf997e282d15c6c651cde64fbb796ec6be521eaab0d83c1d6b3536e9791"
+    },
+    {
+      "id": "wc-b11ca891724573a20feae43f18913e11395ec4c9",
+      "vehicleId": "wd-q116769123",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volvo",
+      "model": "Volvo EX30",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/0356417b4bc06101fdee7dfaaad8833365eb7778aec745587d50ff61637bf11e.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX30_Ultra_Single_Motor_Extended_Range_(ZAA-2E400R)_interior.jpg",
+      "sourceName": "File:Volvo EX30 Ultra Single Motor Extended Range (ZAA-2E400R) interior.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Volvo_EX30_Ultra_Single_Motor_Extended_Range_%28ZAA-2E400R%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volvo EX30 Ultra Single Motor Extended Range (ZAA-2E400R) interior.jpg \u2014 Tokumeigakarinoaoshima | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "b11ca891724573a20feae43f18913e11395ec4c9",
+      "sha256": "0356417b4bc06101fdee7dfaaad8833365eb7778aec745587d50ff61637bf11e"
+    },
+    {
+      "id": "wc-7b3bf2f897283d47344f56c79646680e0d2737de",
+      "vehicleId": "wd-q116769123",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volvo",
+      "model": "Volvo EX30",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1262571fa2ffc50bf29950ad3c12fe393a2e8dd6d6de325a52f82a8b73d7ef7c.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX30_Ultra_P5_Long_Range_(interior)_at_EV_LIFE_KOBE_2026.jpg",
+      "sourceName": "File:Volvo EX30 Ultra P5 Long Range (interior) at EV LIFE KOBE 2026.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/86/Volvo_EX30_Ultra_P5_Long_Range_%28interior%29_at_EV_LIFE_KOBE_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volvo EX30 Ultra P5 Long Range (interior) at EV LIFE KOBE 2026.jpg \u2014 Aos.1905 | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "7b3bf2f897283d47344f56c79646680e0d2737de",
+      "sha256": "1262571fa2ffc50bf29950ad3c12fe393a2e8dd6d6de325a52f82a8b73d7ef7c"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 54
+  "balance_scan_offset": 55
 }
