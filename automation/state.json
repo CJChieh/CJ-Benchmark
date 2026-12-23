@@ -32028,12 +32028,39 @@
       "commonsSha": "3f75e90c53ce81d085c5559dca9a84656d2a6308",
       "sha256": "e10e03293ea5867b956aca21a4b09384eb6614be6436616bd9b595f5d8c7864d",
       "sourceThumbnailSha256": "7c05045772aab3ee371d8ae315517bf8fc152a61b89fe29e713e0662024cb340"
+    },
+    {
+      "id": "wc-0192a7d39e24de2a398a5767dcdadedab2818946",
+      "vehicleId": "wd-q112577811",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/abd63b6e4748d7624f3b0da3a3f33a96bba1552bd8cd4d8c8c01ae01d481649f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Ioniq_6_77kWh_First_Edition_AWD_(Rear).jpg",
+      "sourceName": "File:2023 Hyundai Ioniq 6 77kWh First Edition AWD (Rear).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b5/2023_Hyundai_Ioniq_6_77kWh_First_Edition_AWD_%28Rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2023 Hyundai Ioniq 6 77kWh First Edition AWD (Rear).jpg \u2014 MoCars | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "0192a7d39e24de2a398a5767dcdadedab2818946",
+      "sha256": "abd63b6e4748d7624f3b0da3a3f33a96bba1552bd8cd4d8c8c01ae01d481649f",
+      "sourceThumbnailSha256": "7bf484af2f15ad02402c7d89b3ceec2917da8aaa0d5a167a2fb129e33a704bce"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 43,
+  "balance_scan_offset": 45,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 11,
+  "balance_priority_cycle": 12,
   "search_backoff_until": 1798012292,
   "model_retry_after": {
     "Q113288890": 1798017731,
@@ -32070,7 +32097,8 @@
     "Q107357059": 1798018062,
     "Q118120953": 1798018064,
     "Q110114350": 1798018102,
-    "Q86663388": 1798018104
+    "Q86663388": 1798018104,
+    "Q106481505": 1798018144
   },
   "earlier_cursor": "",
   "discovery_generation": "19.1",
