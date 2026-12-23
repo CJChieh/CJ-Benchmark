@@ -27508,8 +27508,34 @@
         "suggestedDomain": "Interior",
         "relativeScore": 0.7827
       }
+    },
+    {
+      "id": "wc-600719f7e0514e0b71e0aadd3aeb4d86195c5528",
+      "vehicleId": "wd-q108120003",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mahindra & Mahindra",
+      "model": "Mahindra XUV700",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4312016b64bd539f9d8bc3bece11803018741020e05d547875df1da31c70f776.png",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_Mahindra_XUV700_2.2_AX7_(India)_interior.png",
+      "sourceName": "File:2021 Mahindra XUV700 2.2 AX7 (India) interior.png",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/3e/2021_Mahindra_XUV700_2.2_AX7_%28India%29_interior.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2021 Mahindra XUV700 2.2 AX7 (India) interior.png \u2014 DriveSpark | YouTube : https://www.youtube.com/watch?v=Le1z1MPF-RU \u2013 View/save archived versions on archive.org | Kannada DriveSpark | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 3.0",
+      "licenseKey": "cc-by-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "commonsSha": "600719f7e0514e0b71e0aadd3aeb4d86195c5528",
+      "sha256": "4312016b64bd539f9d8bc3bece11803018741020e05d547875df1da31c70f776"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4
+  "balance_scan_offset": 8
 }
