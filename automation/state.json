@@ -1,5 +1,5 @@
 {
-  "cursor": "Q122774173",
+  "cursor": "Q129177268",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -1737,6 +1737,46 @@
           "year": "Unspecified",
           "generation": "Unassigned",
           "source": "https://commons.wikimedia.org/wiki/Category:Toyota_bZ3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q125961985",
+      "qid": "Q125961985",
+      "brand": "Arcfox",
+      "model": "Arcfox \u03b1S5",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-bc46ecf806535d0328f51162f0e05870d31bdf05",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q125961985-unknown",
+          "label": "Model reference",
+          "year": "2024",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q125961985",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q126689663",
+      "qid": "Q126689663",
+      "brand": "Volga",
+      "model": "Volga K40",
+      "origin": "Russia",
+      "body": "Unspecified",
+      "cover": "wc-79f9751b882517a782a631be6c87d7c574f17ef5",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q126689663-unknown",
+          "label": "Model reference",
+          "year": "2024",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q126689663",
           "variants": []
         }
       ]
@@ -32176,12 +32216,174 @@
       "commonsSha": "36796369bcf7525d1fc4302a680fbd21cdad0750",
       "sha256": "b2c6ce015a87a3b1bbcbf3510251d1fb75036e2bf7df3ff25c93e8ebd6b0762c",
       "sourceThumbnailSha256": "91c98549988fa470632ad8279d768a880745a41a46f6b8be584aa1fb59d33840"
+    },
+    {
+      "id": "wc-bc46ecf806535d0328f51162f0e05870d31bdf05",
+      "vehicleId": "wd-q125961985",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Arcfox",
+      "model": "Arcfox \u03b1S5",
+      "year": "2024",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/fff880be4af8421bb5fcb472f46e1e4a375507ba010ab2ba7e3d31785ebfeaa9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arcfox_%CE%B1S5,_Rear_View,_Shenzhen_Auto_Show_2025.jpg",
+      "sourceName": "File:Arcfox \u03b1S5, Rear View, Shenzhen Auto Show 2025.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Arcfox_%CE%B1S5%2C_Rear_View%2C_Shenzhen_Auto_Show_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Arcfox \u03b1S5, Rear View, Shenzhen Auto Show 2025.jpg \u2014 LKS1990 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "bc46ecf806535d0328f51162f0e05870d31bdf05",
+      "sha256": "fff880be4af8421bb5fcb472f46e1e4a375507ba010ab2ba7e3d31785ebfeaa9",
+      "sourceThumbnailSha256": "ef6b36372d50af59e0d16b219a0dfc97f72c00bac0243dea68244ace15313446"
+    },
+    {
+      "id": "wc-79f9751b882517a782a631be6c87d7c574f17ef5",
+      "vehicleId": "wd-q126689663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volga",
+      "model": "Volga K40",
+      "year": "2024",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e28de45ab41f248a561958613861adbe2fea396ea20b559d82d40e64c1525d48.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Volga_K40_Premium_silver_interior.jpg",
+      "sourceName": "File:2026 Volga K40 Premium silver interior.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/10/2026_Volga_K40_Premium_silver_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2026 Volga K40 Premium silver interior.jpg \u2014 Throwawayacc222 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "79f9751b882517a782a631be6c87d7c574f17ef5",
+      "sha256": "e28de45ab41f248a561958613861adbe2fea396ea20b559d82d40e64c1525d48",
+      "sourceThumbnailSha256": "aae2011db982dfa3ff86b63f5453763be853db3ce5c444da0a2c58895466faf5"
+    },
+    {
+      "id": "wc-c3719447a04eadb14575c5b0d79ff7a218ad0784",
+      "vehicleId": "wd-q126689663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volga",
+      "model": "Volga K40",
+      "year": "2024",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/319784dcaefeafc3c7d9a2fe2ace9dcad5a4f2660ed8310ec8cbf46ff3934636.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Volga_K40_Premium_silver_rear.jpg",
+      "sourceName": "File:2026 Volga K40 Premium silver rear.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/9c/2026_Volga_K40_Premium_silver_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2026 Volga K40 Premium silver rear.jpg \u2014 Throwawayacc222 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "c3719447a04eadb14575c5b0d79ff7a218ad0784",
+      "sha256": "319784dcaefeafc3c7d9a2fe2ace9dcad5a4f2660ed8310ec8cbf46ff3934636",
+      "sourceThumbnailSha256": "51408a8230e4121de0a029a872a002b93c949f8683376f62e49fceccb8bb0f3a"
+    },
+    {
+      "id": "wc-74da643669e1208694179d2224b29927bbc4c7d6",
+      "vehicleId": "wd-q126689663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volga",
+      "model": "Volga K40",
+      "year": "2024",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c4d6a5e1af8dbfa75469f26afd9c26de4965d8d60912ba8788b2cb6c253ebb58.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Volga_K40_Standart_black_rear.jpg",
+      "sourceName": "File:2026 Volga K40 Standart black rear.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7a/2026_Volga_K40_Standart_black_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2026 Volga K40 Standart black rear.jpg \u2014 Throwawayacc222 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "74da643669e1208694179d2224b29927bbc4c7d6",
+      "sha256": "c4d6a5e1af8dbfa75469f26afd9c26de4965d8d60912ba8788b2cb6c253ebb58",
+      "sourceThumbnailSha256": "37cc4c58005b354102e64362da20aa674f5e31ec5b844396851aabe9dac18112"
+    },
+    {
+      "id": "wc-abef97117af60031767a3fa398b4fbe6c7b132cc",
+      "vehicleId": "wd-q126689663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volga",
+      "model": "Volga K40",
+      "year": "2024",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/01e644a27ba61c807ed16572aea6253c3261b62a18f734ad61d9962232e7aaa9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Volga_K40_white_rear.jpg",
+      "sourceName": "File:2026 Volga K40 white rear.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/50/2026_Volga_K40_white_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2026 Volga K40 white rear.jpg \u2014 Throwawayacc222 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "abef97117af60031767a3fa398b4fbe6c7b132cc",
+      "sha256": "01e644a27ba61c807ed16572aea6253c3261b62a18f734ad61d9962232e7aaa9",
+      "sourceThumbnailSha256": "bda42aa318bb4a9b6ee951d08ba387e87f85eb83730df0d3efdb29bb56370304"
+    },
+    {
+      "id": "wc-e165e1b0a4f2faba1d60b8f3f5c56f25f15efe9e",
+      "vehicleId": "wd-q126689663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volga",
+      "model": "Volga K40",
+      "year": "2024",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7e3410ad3a8e6802a4a1295237aa3fed6e12a9f08033d7a38f69290c1c8ed9b7.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Volga_K40_test_drive_green_grey_front.jpg",
+      "sourceName": "File:2026 Volga K40 test drive green grey front.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/cf/2026_Volga_K40_test_drive_green_grey_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2026 Volga K40 test drive green grey front.jpg \u2014 Throwawayacc222 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "e165e1b0a4f2faba1d60b8f3f5c56f25f15efe9e",
+      "sha256": "7e3410ad3a8e6802a4a1295237aa3fed6e12a9f08033d7a38f69290c1c8ed9b7",
+      "sourceThumbnailSha256": "cbd4887fab199a16f0efe95d70a5283bf855ee252be22c8456415c8ab5ef2d3f"
     }
   ],
   "modern_last_action": "new",
-  "balance_scan_offset": 62,
+  "balance_scan_offset": 68,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 16,
+  "balance_priority_cycle": 17,
   "search_backoff_until": 1798012292,
   "model_retry_after": {
     "Q113288890": 1798017731,
@@ -32238,15 +32440,30 @@
     "Q130526133": 1798018314,
     "Q124796254": 1798018324,
     "Q21207407": 1798018325,
-    "Q24732059": 1798018326
+    "Q24732059": 1798018326,
+    "Q135557750": 1798018359,
+    "Q137921385": 1798018360,
+    "Q23058524": 1798018362,
+    "Q1002352": 1798018362,
+    "Q1002373": 1798018363,
+    "Q1002399": 1798018363,
+    "Q122780476": 1798018373,
+    "Q124302862": 1798018374,
+    "Q125491308": 1798018375,
+    "Q127425702": 1798018381,
+    "Q127604610": 1798018382,
+    "Q129177268": 1798018383
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 4,
+  "discovery_priority_cycle": 5,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
     "Q127792241": 2025,
-    "Q130526133": 2024
+    "Q130526133": 2024,
+    "Q135557750": 2025,
+    "Q137921385": 2026,
+    "Q23058524": 2019
   }
 }
