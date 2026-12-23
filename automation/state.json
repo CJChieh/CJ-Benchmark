@@ -28549,8 +28549,60 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "f3eaa81a8a3a4404fc440b281320030db6d8331d",
       "sha256": "7c3b9cf19887a18ff294c795ac7041ae2c09851d20dec0e328c71b1fbeb936a4"
+    },
+    {
+      "id": "wc-e8f301ba8fcad724a5ad273dfec4e0f54878a6bc",
+      "vehicleId": "wd-q102420042",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Jawa",
+      "model": "Jawa 750",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a0ee7f88eca80d46742fcb49e275bd749e8ed97981e071de98e3356a4456866b.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Technical_Museum_Prague_%E2%80%93_Jawa_750_coup%C3%A9_(1935)_front_view.jpg",
+      "sourceName": "File:National Technical Museum Prague \u2013 Jawa 750 coup\u00e9 (1935) front view.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6c/National_Technical_Museum_Prague_%E2%80%93_Jawa_750_coup%C3%A9_%281935%29_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:National Technical Museum Prague \u2013 Jawa 750 coup\u00e9 (1935) front view.jpg \u2014 Punteador | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "e8f301ba8fcad724a5ad273dfec4e0f54878a6bc",
+      "sha256": "a0ee7f88eca80d46742fcb49e275bd749e8ed97981e071de98e3356a4456866b"
+    },
+    {
+      "id": "wc-fe47c10ac7b365df3ef0df6965b31bb00517eca8",
+      "vehicleId": "wd-q102420042",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Jawa",
+      "model": "Jawa 750",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/36524f6d203cccce2015ed22b982844bd491e8bdc11236d30c4124426878bf56.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Technical_Museum_Prague_%E2%80%93_Jawa_750_coup%C3%A9_(1935)_side_view.jpg",
+      "sourceName": "File:National Technical Museum Prague \u2013 Jawa 750 coup\u00e9 (1935) side view.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/3f/National_Technical_Museum_Prague_%E2%80%93_Jawa_750_coup%C3%A9_%281935%29_side_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:National Technical Museum Prague \u2013 Jawa 750 coup\u00e9 (1935) side view.jpg \u2014 Punteador | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "fe47c10ac7b365df3ef0df6965b31bb00517eca8",
+      "sha256": "36524f6d203cccce2015ed22b982844bd491e8bdc11236d30c4124426878bf56"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 34
+  "balance_scan_offset": 35
 }
