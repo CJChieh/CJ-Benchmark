@@ -1,5 +1,5 @@
 {
-  "cursor": "Q25158719",
+  "cursor": "Q54850424",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -1617,6 +1617,46 @@
           "year": "Unspecified",
           "generation": "Unassigned",
           "source": "https://www.wikidata.org/wiki/Q24514423",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q26186522",
+      "qid": "Q26186522",
+      "brand": "Nissan",
+      "model": "Nissan Kicks",
+      "origin": "Japan",
+      "body": "Unspecified",
+      "cover": "wc-cca421acee334e2ac7041c79bc5ed61868d8aeba",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q26186522-unknown",
+          "label": "Model reference",
+          "year": "2016",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q26186522",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q28064385",
+      "qid": "Q28064385",
+      "brand": "Volkswagen",
+      "model": "Volkswagen Arteon",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-7f1e70015b07929a503dae8e85de45057c31c296",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q28064385-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q28064385",
           "variants": []
         }
       ]
@@ -30163,8 +30203,112 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "abe87edc2e5bbfd086a704f49cbada8bae45d428",
       "sha256": "5911a147921cdb39e206685844c0641255a254265d1964e43a376c7b6fcd00d1"
+    },
+    {
+      "id": "wc-cca421acee334e2ac7041c79bc5ed61868d8aeba",
+      "vehicleId": "wd-q26186522",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Nissan",
+      "model": "Nissan Kicks",
+      "year": "2016",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e151f5dc0fad194c47ae4bdcc11238f2b286d80550ea16dd930e68f0b43eead7.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Nissan_Kicks_SR,_front_4.12.25.jpg",
+      "sourceName": "File:2025 Nissan Kicks SR, front 4.12.25.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/5c/2025_Nissan_Kicks_SR%2C_front_4.12.25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2025 Nissan Kicks SR, front 4.12.25.jpg \u2014 Kevauto | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "cca421acee334e2ac7041c79bc5ed61868d8aeba",
+      "sha256": "e151f5dc0fad194c47ae4bdcc11238f2b286d80550ea16dd930e68f0b43eead7"
+    },
+    {
+      "id": "wc-7f1e70015b07929a503dae8e85de45057c31c296",
+      "vehicleId": "wd-q28064385",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Arteon",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f417dd9273a5e47a68a53950c8a0d5ed5aab80577a670ed85ce734609c1951e4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Arteon_Interior.jpg",
+      "sourceName": "File:2017 Volkswagen Arteon Interior.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/2017_Volkswagen_Arteon_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2017 Volkswagen Arteon Interior.jpg \u2014 Vauxford | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "7f1e70015b07929a503dae8e85de45057c31c296",
+      "sha256": "f417dd9273a5e47a68a53950c8a0d5ed5aab80577a670ed85ce734609c1951e4"
+    },
+    {
+      "id": "wc-6beb8f8f7852f38f217068094a63ee6ae256ac96",
+      "vehicleId": "wd-q28064385",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Arteon",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/b64cb22515baf8f108974cab418aeb5a8e2a6ef540a1ef8a126daa6cdd669f00.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Arteon_Rear.jpg",
+      "sourceName": "File:2017 Volkswagen Arteon Rear.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/35/2017_Volkswagen_Arteon_Rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2017 Volkswagen Arteon Rear.jpg \u2014 Vauxford | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6beb8f8f7852f38f217068094a63ee6ae256ac96",
+      "sha256": "b64cb22515baf8f108974cab418aeb5a8e2a6ef540a1ef8a126daa6cdd669f00"
+    },
+    {
+      "id": "wc-4727cab703d6e8c5f00911bfd63a86f38790987e",
+      "vehicleId": "wd-q28064385",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Arteon",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2da9c8b3dbe80773eed01c48b92d4ce8cf7f3acafeda74986fda960b54bc3445.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_Volkswagen_Arteon_SEL,_Rear_Right,_04-18-2021.jpg",
+      "sourceName": "File:2019 Volkswagen Arteon SEL, Rear Right, 04-18-2021.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/5d/2019_Volkswagen_Arteon_SEL%2C_Rear_Right%2C_04-18-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2019 Volkswagen Arteon SEL, Rear Right, 04-18-2021.jpg \u2014 SsmIntrigue | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "4727cab703d6e8c5f00911bfd63a86f38790987e",
+      "sha256": "2da9c8b3dbe80773eed01c48b92d4ce8cf7f3acafeda74986fda960b54bc3445"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 73
+  "balance_scan_offset": 79
 }
