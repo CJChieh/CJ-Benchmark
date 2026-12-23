@@ -7,12 +7,30 @@ def claim(x):return {'mainsnak':{'datavalue':{'value':x}}}
 def entity(name,**claims):return {'labels':{'en':{'value':name}},'claims':{k:[claim(x) for x in v] for k,v in claims.items()}}
 def page(lic='cc-by-sa-4.0',sha='a'*31,author='Example photographer',title='File:Example car interior.jpg'):
     return {'title':title,'imageinfo':[{'mime':'image/jpeg','sha1':sha,'width':1000,'height':600,'thumburl':'https://upload.wikimedia.org/example.jpg','url':'https://upload.wikimedia.org/original.jpg','descriptionurl':'https://commons.wikimedia.org/wiki/File:Example.jpg','extmetadata':{k:{'value':v} for k,v in {'License':lic,'LicenseShortName':lic,'Artist':author,'Credit':'Own work'}.items()}}]}
-def fixture_entities(qids):
+def fixture_entities(qids, props="labels|claims"):
     e={'Q1':entity('Fictional Model A',P176=[{'id':'Q8'}],P18=['Example.jpg']), 'Q2':entity('Fictional Model B',P176=[{'id':'Q8'}],P18=['Example.jpg']), 'Q8':entity('Fictional Manufacturer')}
-    return {q:e[q] for q in qids}
+    return {q:({k:v for k,v in e[q].items() if k=='labels'} if props=='labels' else e[q]) for q in qids}
 # Tiny synthetic JPEG signature for offline pipeline unit tests only.
 JPEG=b'\xff\xd8\xfffixture\xff\xd9'
 class CollectorTests(unittest.TestCase):
+    def test_entity_response_splitting(self):
+        qids=['Q'+str(n) for n in range(1,24)]
+        def fake_api(url, **kwargs):
+            ids=kwargs['ids'].split('|')
+            if len(ids)>3:
+                raise ValueError('Response exceeds size limit')
+            return {'entities':{q:{'props':kwargs['props']} for q in ids}}
+        with patch.object(c,'api',side_effect=fake_api) as call:
+            result=c.entities(qids,props='labels')
+            self.assertEqual(list(result),qids)
+            self.assertTrue(all(v['props']=='labels' for v in result.values()))
+            self.assertLessEqual(max(len(x.kwargs['ids'].split('|')) for x in call.call_args_list),10)
+
+    def test_entity_unrelated_error_propagates(self):
+        with patch.object(c,'api',side_effect=ValueError('unrelated')):
+            with self.assertRaisesRegex(ValueError,'unrelated'):
+                c.entities(['Q1','Q2'])
+
     def test_license(self):
         self.assertIsNotNone(c.photo_candidate(page()))
         self.assertIsNone(c.photo_candidate(page('cc-by-nc-4.0')))

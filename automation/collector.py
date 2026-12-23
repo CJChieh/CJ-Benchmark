@@ -14,7 +14,7 @@ ASSETS = ROOT/'assets/auto'
 WD = 'https://www.wikidata.org/w/api.php'
 COMMONS = 'https://commons.wikimedia.org/w/api.php'
 QUERY = 'https://query.wikidata.org/sparql'
-UA = 'CJBenchmarkCollector/1.4.2 (https://github.com/CJChieh/CJ-Benchmark; Wikimedia licensed reference archive)'
+UA = 'CJBenchmarkCollector/1.4.2.1 (https://github.com/CJChieh/CJ-Benchmark; Wikimedia licensed reference archive)'
 LIMIT = 10
 MAX_BYTES = 150_000_000
 MAX_PHOTOS = 3000
@@ -92,11 +92,29 @@ def label(e):
     return clean(e.get('labels',{}).get('en',{}).get('value',''))
 def ids(e,p):
     return [v['id'] for v in claims(e,p) if isinstance(v,dict) and re.fullmatch(r'Q\d+',v.get('id',''))]
-def entities(qids):
-    result={}
-    for i in range(0,len(qids),40):
-        result.update(api(WD,action='wbgetentities',ids='|'.join(qids[i:i+40]),props='labels|claims',languages='en').get('entities',{}))
+def entities(qids, props='labels|claims'):
+    result = {}
+
+    def collect(batch):
+        if not batch:
+            return
+        try:
+            data = api(WD, action='wbgetentities', ids='|'.join(batch),
+                       props=props, languages='en')
+            result.update(data.get('entities', {}))
+        except ValueError as exc:
+            if 'Response exceeds size limit' not in str(exc) or len(batch) == 1:
+                raise
+            middle = len(batch) // 2
+            print(f'Wikidata response too large; splitting {len(batch)} entities',
+                  flush=True)
+            collect(batch[:middle])
+            collect(batch[middle:])
+
+    for i in range(0, len(qids), 10):
+        collect(qids[i:i+10])
     return result
+
 
 def discover(cursor):
     if cursor and not re.fullmatch(r'Q\d+',cursor): raise ValueError('Bad cursor')
@@ -288,7 +306,7 @@ def seed_candidate_pages(titles,used_names):
     return pages
 
 def run(limit,dry=False,seed_mode=False):
-    print('Collector V14.2 | Modern-first 2015+ | Photo enrichment',flush=True)
+    print('Collector V14.2.1 | Modern-first 2015+ | Photo enrichment',flush=True)
     state=json.loads(STATE.read_text()); original=base(); verify(state,original)
     known={key(v['brand'],v['model']) for v in original['vehicles']+state['vehicles']}
     # Existing named variants are also protected from exact duplicate families.
@@ -325,7 +343,7 @@ def run(limit,dry=False,seed_mode=False):
         if not qids: state['cursor']=''
         ents=entities(qids)
         mids=list(dict.fromkeys(q for e in ents.values() for p in ('P1716','P176','P495') for q in ids(e,p)))
-        related=entities(mids)
+        related=entities(mids, props='labels')
     seen={p['commonsSha'] for p in state['photos']}; hashes={p['sha256'] for p in state['photos']}
     for p in original['photos']:
         if p.get('image','').startswith('assets/') and (ROOT/p['image']).is_file(): hashes.add(hashlib.sha256((ROOT/p['image']).read_bytes()).hexdigest())
