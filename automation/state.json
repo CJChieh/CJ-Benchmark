@@ -28393,8 +28393,34 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "38315d68a525dbf2f5765e213c10374af593de52",
       "sha256": "9ffad8c7637343f9bc38f034eb78a746bf119d1fcef3e3d054bba486f3ff6552"
+    },
+    {
+      "id": "wc-30275477d72b297068045391cfe64c02a99cb84b",
+      "vehicleId": "wd-q122774173",
+      "editionId": null,
+      "variantId": null,
+      "brand": "DR Automobiles Groupe",
+      "model": "DR 6.0",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/ed1fe9d859f1858c90b4341f18005b7fff7a11581161bcbff33c1944edb66e31.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:DR_6.0_rear.jpg",
+      "sourceName": "File:DR 6.0 rear.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/12/DR_6.0_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:DR 6.0 rear.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "30275477d72b297068045391cfe64c02a99cb84b",
+      "sha256": "ed1fe9d859f1858c90b4341f18005b7fff7a11581161bcbff33c1944edb66e31"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 28
+  "balance_scan_offset": 29
 }
