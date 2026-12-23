@@ -28601,8 +28601,60 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "fe47c10ac7b365df3ef0df6965b31bb00517eca8",
       "sha256": "36524f6d203cccce2015ed22b982844bd491e8bdc11236d30c4124426878bf56"
+    },
+    {
+      "id": "wc-842b318b107bb23791a1ecc429319bdef3f81e6b",
+      "vehicleId": "wd-q1025201",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Cadillac",
+      "model": "Cadillac Model Thirty",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/9888b17417334f3890f1e0e4c6cc35f4df307bd5311a8dcbd56617941b0dfddf.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1911_Cadillac_Model_30_Fore-door_Touring,_rear_right.jpg",
+      "sourceName": "File:1911 Cadillac Model 30 Fore-door Touring, rear right.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/18/1911_Cadillac_Model_30_Fore-door_Touring%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:1911 Cadillac Model 30 Fore-door Touring, rear right.jpg \u2014 Mr.choppers | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 3.0",
+      "licenseKey": "cc-by-sa-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "commonsSha": "842b318b107bb23791a1ecc429319bdef3f81e6b",
+      "sha256": "9888b17417334f3890f1e0e4c6cc35f4df307bd5311a8dcbd56617941b0dfddf"
+    },
+    {
+      "id": "wc-335292d5bc0fc439eff9e831f3198730fcf0568a",
+      "vehicleId": "wd-q1025201",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Cadillac",
+      "model": "Cadillac Model Thirty",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/6a9ca95a51987ab2100f69768b34663c117a004ec86c05cc0d56e53d44a61b77.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1911_Cadillac_Model_30_Fore-door_Touring,_front_right.jpg",
+      "sourceName": "File:1911 Cadillac Model 30 Fore-door Touring, front right.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/1911_Cadillac_Model_30_Fore-door_Touring%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:1911 Cadillac Model 30 Fore-door Touring, front right.jpg \u2014 Mr.choppers | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 3.0",
+      "licenseKey": "cc-by-sa-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "commonsSha": "335292d5bc0fc439eff9e831f3198730fcf0568a",
+      "sha256": "6a9ca95a51987ab2100f69768b34663c117a004ec86c05cc0d56e53d44a61b77"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 35
+  "balance_scan_offset": 37
 }
