@@ -32000,12 +32000,40 @@
       "commonsSha": "165f6cb37359609d2530a4d5eefaa0f5107df621",
       "sha256": "c4edf96b2d080018a238f4f216db12fd7c0d57e1479f3a1c6114042298a83ac4",
       "sourceThumbnailSha256": "c8532e1129870cab650659d67cd0ac2017e588b800813339a6e053c2650cb45b"
+    },
+    {
+      "id": "wc-3f75e90c53ce81d085c5559dca9a84656d2a6308",
+      "vehicleId": "wd-q106481505",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Toyota",
+      "model": "bZ4X",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior",
+        "Dashboard"
+      ],
+      "detail": "Dashboard",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e10e03293ea5867b956aca21a4b09384eb6614be6436616bd9b595f5d8c7864d.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota_bZ4X_E-Four_dashboard.jpg",
+      "sourceName": "File:Toyota bZ4X E-Four dashboard.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/81/Toyota_bZ4X_E-Four_dashboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Toyota bZ4X E-Four dashboard.jpg \u2014 TTTNIS | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "3f75e90c53ce81d085c5559dca9a84656d2a6308",
+      "sha256": "e10e03293ea5867b956aca21a4b09384eb6614be6436616bd9b595f5d8c7864d",
+      "sourceThumbnailSha256": "7c05045772aab3ee371d8ae315517bf8fc152a61b89fe29e713e0662024cb340"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 40,
+  "balance_scan_offset": 43,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 10,
+  "balance_priority_cycle": 11,
   "search_backoff_until": 1798012292,
   "model_retry_after": {
     "Q113288890": 1798017731,
@@ -32040,7 +32068,9 @@
     "Q122774173": 1798018060,
     "Q104904487": 1798018061,
     "Q107357059": 1798018062,
-    "Q118120953": 1798018064
+    "Q118120953": 1798018064,
+    "Q110114350": 1798018102,
+    "Q86663388": 1798018104
   },
   "earlier_cursor": "",
   "discovery_generation": "19.1",
