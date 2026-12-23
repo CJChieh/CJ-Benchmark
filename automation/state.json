@@ -29157,8 +29157,34 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "020dd92ec1022ce561417c6264add8423ea3adc4",
       "sha256": "30ae8cd4b7990e2f00d4f54e0ddef4be74df4cbc9f424b2081dd1611324c9c24"
+    },
+    {
+      "id": "wc-6a63f96bfd54175fff984312ee97ef060f5370ca",
+      "vehicleId": "wd-q104872169",
+      "editionId": null,
+      "variantId": null,
+      "brand": "GAC Aion",
+      "model": "Aion Y",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/03108cf997e282d15c6c651cde64fbb796ec6be521eaab0d83c1d6b3536e9791.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Interior_of_a_GAC_Aion_vehicle_on_GD_highway_S32.jpg",
+      "sourceName": "File:Interior of a GAC Aion vehicle on GD highway S32.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/03/Interior_of_a_GAC_Aion_vehicle_on_GD_highway_S32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Interior of a GAC Aion vehicle on GD highway S32.jpg \u2014 Evan0512 | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6a63f96bfd54175fff984312ee97ef060f5370ca",
+      "sha256": "03108cf997e282d15c6c651cde64fbb796ec6be521eaab0d83c1d6b3536e9791"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 51
+  "balance_scan_offset": 54
 }
