@@ -31128,7 +31128,13 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "2912ef94a36f8915e17a1c91d2258e6896682b58",
       "sha256": "1760571e508e6af4122e8c37540ac32e93a32cea4d1795e5e6861e577540587d",
-      "sourceThumbnailSha256": "17801094515bd87231a5e2a53aa96d5a4434aff807d18965190bd13f60207032"
+      "sourceThumbnailSha256": "17801094515bd87231a5e2a53aa96d5a4434aff807d18965190bd13f60207032",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.7366
+      }
     },
     {
       "id": "wc-f39e3d050165ad725b277168467982da65e16b4f",
@@ -31141,9 +31147,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Exterior",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/818a6e75330c145c37ab1449dc31cd33320a548068d32fe692a7bde66a40d210.webp",
       "source": "https://commons.wikimedia.org/wiki/File:2026_Audi_Q9_front_-_Autowizja.jpg",
@@ -31155,7 +31162,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "f39e3d050165ad725b277168467982da65e16b4f",
       "sha256": "818a6e75330c145c37ab1449dc31cd33320a548068d32fe692a7bde66a40d210",
-      "sourceThumbnailSha256": "8c9e863668c48953d7a4067046b4caef3fa600de626086a8671fa57a3e476ea6"
+      "sourceThumbnailSha256": "8c9e863668c48953d7a4067046b4caef3fa600de626086a8671fa57a3e476ea6",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.7687
+      }
     },
     {
       "id": "wc-affb37958aa98462b14fd4d0f671828202275e9d",
@@ -31168,9 +31185,11 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "Seats",
+        "Front seats"
       ],
-      "detail": "Interior",
+      "detail": "Front seats",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/c11435e0c8517c9d801a5eec632299745f19f5563a29ed0801256a9ac16bd656.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_9_ME1_Calligraphy_Long_Range_HTRAC_AWD_interior.jpg",
@@ -31182,7 +31201,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "affb37958aa98462b14fd4d0f671828202275e9d",
       "sha256": "c11435e0c8517c9d801a5eec632299745f19f5563a29ed0801256a9ac16bd656",
-      "sourceThumbnailSha256": "e7298d8e377bea31c7a55002a4f9f219b21dd0d4a2439cf6c7af6caaa8131b41"
+      "sourceThumbnailSha256": "e7298d8e377bea31c7a55002a4f9f219b21dd0d4a2439cf6c7af6caaa8131b41",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.9586
+      }
     },
     {
       "id": "wc-85f64f1f0cc65efbb682318184839d6e95895293",
@@ -31209,7 +31238,13 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "85f64f1f0cc65efbb682318184839d6e95895293",
       "sha256": "efbca873fc9663b3c34b975b4e0a262c0eceb55e600e80db69e4bfae3d752df6",
-      "sourceThumbnailSha256": "399c547dbe7b4f329c370d80505fb1a093987b16e5ca4ac431a3ca1be593b5e8"
+      "sourceThumbnailSha256": "399c547dbe7b4f329c370d80505fb1a093987b16e5ca4ac431a3ca1be593b5e8",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8645
+      }
     },
     {
       "id": "wc-a75f0090079edab13977d25947e0561d79715239",
@@ -31236,7 +31271,13 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "a75f0090079edab13977d25947e0561d79715239",
       "sha256": "68e737e6e4db56b58160fb402ff76683029acb01358178a4fca17980d033c5f6",
-      "sourceThumbnailSha256": "8055fec4bddc1b98be121d1961bda551c1e83537d529eea98f7af4f55fd6f5ac"
+      "sourceThumbnailSha256": "8055fec4bddc1b98be121d1961bda551c1e83537d529eea98f7af4f55fd6f5ac",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8028
+      }
     },
     {
       "id": "wc-e4662810143c596c7c915523ef4c38b4734cce8b",
@@ -31263,7 +31304,13 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "e4662810143c596c7c915523ef4c38b4734cce8b",
       "sha256": "2532c33406bf503172af0cc884bca8edafa236fc6baf5c33295b14902175b753",
-      "sourceThumbnailSha256": "0c0985ec66d75651ae1d906ac27f711ee9f7750bb157abd6b9e7f735d584af9e"
+      "sourceThumbnailSha256": "0c0985ec66d75651ae1d906ac27f711ee9f7750bb157abd6b9e7f735d584af9e",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Other",
+        "relativeScore": 0.5619
+      }
     }
   ],
   "modern_last_action": "enrich",
