@@ -1,0 +1,12 @@
+CJ Benchmark V15 — AI visual classification (add-on patch for V14.2.1)
+
+Install only the three new files, keeping all existing files, especially state.json, auto-data.js, assets/auto, collector.py, and cj-grow.yml. Do not replace the repository folder with the ZIP folder. First Pull origin using GitHub Desktop.
+1. Copy automation/classify_images.py and automation/test_classify_images.py into the existing automation folder.
+2. Copy .github/workflows/cj-classify.yml into the existing .github/workflows folder.
+3. Commit and push. On GitHub Actions choose CJ Benchmark - AI classify images.
+4. Select main, preview=true, limit=60, Run workflow. Download the classification-report artifact from the completed run; compare Before/After columns with the source photos. Scores are relative, not calibrated probabilities. Preview does not write database files.
+5. If acceptable, run again with preview=false and limit=1000. This processes up to 1000 previously unclassified photos. Repeat if more remain. Images marked review retain their previous tags. Domain-only means a part is not confident; same-domain original labels are retained.
+6. To auto-classify after successful CJ Database Publish runs, go to repository Settings > Secrets and variables > Actions > Variables > New repository variable, name CJ_AI_CLASSIFY_AUTO, value true. To stop auto-processing set it false. This does not edit the existing Cloudflare cron or grow workflow. The existing concurrency group serializes jobs; GitHub may replace pending runs, but any later run will pick up unclassified photos.
+7. No images, vehicle identity, metadata source or license data are changed. AI does not infer model-year or variant. Original classification is saved before replacement. Curated/manual photos are not altered.
+
+The model uses local CPU inference (no paid inference API) and downloads weights from Hugging Face. Runner minutes, storage and external network limits still apply. Offline unit tests and YAML validation passed; the actual CLIP model and live GitHub Actions run were not executed in the development environment. Use preview first.
