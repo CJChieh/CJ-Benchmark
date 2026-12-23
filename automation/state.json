@@ -28028,8 +28028,60 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "4adba1bea998eff5b1a85d64ea71a392ef1ebafe",
       "sha256": "67f242d7dcf2d4f2a5c88a544435d267c89e228f070add47d7162a855f1b7349"
+    },
+    {
+      "id": "wc-385205c0a70617f5f62cbd8b365606fa11787469",
+      "vehicleId": "wd-q10378311",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Tata Daewoo",
+      "model": "Tata Prima",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/512b84918563d46747cf09e31124800989d2c03c58e3f9165d862268b5f1a522.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tata_Prima_front.jpg",
+      "sourceName": "File:Tata Prima front.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Tata_Prima_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Tata Prima front.jpg \u2014 https://www.flickr.com/photos/davidvillarreal/ | https://www.flickr.com/photos/davidvillarreal/4181856146/ | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "385205c0a70617f5f62cbd8b365606fa11787469",
+      "sha256": "512b84918563d46747cf09e31124800989d2c03c58e3f9165d862268b5f1a522"
+    },
+    {
+      "id": "wc-70ec873815c8e6ecdc0e615bf85214dda7c9049c",
+      "vehicleId": "wd-q10378311",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Tata Daewoo",
+      "model": "Tata Prima",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/38e697824a41a64f9087f420e2b59321ddfdcb893c5565aacaf3e5c3f6f537a3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tata_Prima_rear.jpg",
+      "sourceName": "File:Tata Prima rear.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Tata_Prima_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Tata Prima rear.jpg \u2014 https://www.flickr.com/photos/davidvillarreal/ | https://www.flickr.com/photos/davidvillarreal/4181857330/in/set-72157622867478927/ | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "70ec873815c8e6ecdc0e615bf85214dda7c9049c",
+      "sha256": "38e697824a41a64f9087f420e2b59321ddfdcb893c5565aacaf3e5c3f6f537a3"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 19
+  "balance_scan_offset": 20
 }
