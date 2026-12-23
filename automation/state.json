@@ -1,5 +1,5 @@
 {
-  "cursor": "Q97120015",
+  "cursor": "Q99643351",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -1977,6 +1977,46 @@
           "year": "2023",
           "generation": "Unassigned",
           "source": "https://www.wikidata.org/wiki/Q96472452",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q97159640",
+      "qid": "Q97159640",
+      "brand": "BMW",
+      "model": "BMW iX3",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-2b6039dd5e3cfaecc1e2beb006915d580008f935",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q97159640-unknown",
+          "label": "Model reference",
+          "year": "2020",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q97159640",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q99643351",
+      "qid": "Q99643351",
+      "brand": "Ford",
+      "model": "Ford Maverick pickup",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-b7ada2ad684228ed009965d44489eb08b958ce65",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q99643351-unknown",
+          "label": "Model reference",
+          "year": "2021",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q99643351",
           "variants": []
         }
       ]
@@ -34279,12 +34319,228 @@
       "commonsSha": "aa9f2c1f74737a43fdcda751c9ee3ae53ae0e8b7",
       "sha256": "2624b2bc890926da52348f3dd5be4d63d033b39d514ef09ee39f8b13993438bd",
       "sourceThumbnailSha256": "d253eccf5d280a8b8c09ca1293361afb3a556ce4b868659fb84a3e1f4353aae0"
+    },
+    {
+      "id": "wc-2b6039dd5e3cfaecc1e2beb006915d580008f935",
+      "vehicleId": "wd-q97159640",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BMW",
+      "model": "BMW iX3",
+      "year": "2020",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f57dc75955069d3b1982feecb17a2224e4bb32f7d3333faf1c6d05713c89d269.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_BMW_iX3_M_Sport_(Rear).jpg",
+      "sourceName": "File:2021 BMW iX3 M Sport (Rear).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/94/2021_BMW_iX3_M_Sport_%28Rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2021 BMW iX3 M Sport (Rear).jpg \u2014 Chanokchon | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "2b6039dd5e3cfaecc1e2beb006915d580008f935",
+      "sha256": "f57dc75955069d3b1982feecb17a2224e4bb32f7d3333faf1c6d05713c89d269",
+      "sourceThumbnailSha256": "cda5d418b074df13ccd56b2f7c14f157945799e5d6b2382f700202eb38365ece"
+    },
+    {
+      "id": "wc-a0a9b118e30ab15a4e33fca0abd742271e733f92",
+      "vehicleId": "wd-q97159640",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BMW",
+      "model": "BMW iX3",
+      "year": "2020",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8218df90dca30d1829476d488beaa9242197997a732d317c4279975f6e9b4313.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_iX3_M_Sport_(G08)_rear.jpg",
+      "sourceName": "File:BMW iX3 M Sport (G08) rear.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/BMW_iX3_M_Sport_%28G08%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BMW iX3 M Sport (G08) rear.jpg \u2014 Tokumeigakarinoaoshima | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "a0a9b118e30ab15a4e33fca0abd742271e733f92",
+      "sha256": "8218df90dca30d1829476d488beaa9242197997a732d317c4279975f6e9b4313",
+      "sourceThumbnailSha256": "6cdee2e2fee1fe52101e5f045639a8a9ad80e3b09b2e6205f2dd05187a50990f"
+    },
+    {
+      "id": "wc-ab388c81d26f9c766c9da810a1b420c422eff887",
+      "vehicleId": "wd-q97159640",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BMW",
+      "model": "BMW iX3",
+      "year": "2020",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/85485013f72cb6a9689edd1e1641e8eee28b8fe489a54346b36bbfa11c04dbb9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_iX3_M_Sport_(G08)_front.jpg",
+      "sourceName": "File:BMW iX3 M Sport (G08) front.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f2/BMW_iX3_M_Sport_%28G08%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BMW iX3 M Sport (G08) front.jpg \u2014 Tokumeigakarinoaoshima | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ab388c81d26f9c766c9da810a1b420c422eff887",
+      "sha256": "85485013f72cb6a9689edd1e1641e8eee28b8fe489a54346b36bbfa11c04dbb9",
+      "sourceThumbnailSha256": "06cef3ed896c3c1275655ae67fad6dc7c80ed7ccd54a8f5d52f4a0b5b1c75801"
+    },
+    {
+      "id": "wc-b7ada2ad684228ed009965d44489eb08b958ce65",
+      "vehicleId": "wd-q99643351",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford",
+      "model": "Ford Maverick pickup",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/92da05c1949f2bb1066912a112263ece850873411b28fd5966d0f297154cbd21.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_interior.jpg",
+      "sourceName": "File:2022 Ford Maverick interior.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7d/2022_Ford_Maverick_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Ford Maverick interior.jpg \u2014 deathpallie325 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "b7ada2ad684228ed009965d44489eb08b958ce65",
+      "sha256": "92da05c1949f2bb1066912a112263ece850873411b28fd5966d0f297154cbd21",
+      "sourceThumbnailSha256": "3bceda004509cfeb6618f0c6fe94f58979aa3c6b1491800428aaf7489bb22fb2"
+    },
+    {
+      "id": "wc-a508dc2c398c006228ed4a5a06b3ceb06413a79b",
+      "vehicleId": "wd-q99643351",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford",
+      "model": "Ford Maverick pickup",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/b797f0dfb2390027fc25017a59113a9d5c0d6e6f94726bef1ed742ddd21638a2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_XL,_front_5.4.22.jpg",
+      "sourceName": "File:2022 Ford Maverick XL, front 5.4.22.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2022_Ford_Maverick_XL%2C_front_5.4.22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Ford Maverick XL, front 5.4.22.jpg \u2014 Kevauto | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "a508dc2c398c006228ed4a5a06b3ceb06413a79b",
+      "sha256": "b797f0dfb2390027fc25017a59113a9d5c0d6e6f94726bef1ed742ddd21638a2",
+      "sourceThumbnailSha256": "729271ad67d58c511b7a6e54397145b1d353b41c6c1fda24a4c5a1e218a7201b"
+    },
+    {
+      "id": "wc-8b3f9676b3de0866fe244733959a5ed13adb1b85",
+      "vehicleId": "wd-q99643351",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford",
+      "model": "Ford Maverick pickup",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/ad92252005abcb50185da9e0572f546fca13797a8fbee96a16040764748c502b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_XL,_rear_5.4.22.jpg",
+      "sourceName": "File:2022 Ford Maverick XL, rear 5.4.22.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a3/2022_Ford_Maverick_XL%2C_rear_5.4.22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Ford Maverick XL, rear 5.4.22.jpg \u2014 Kevauto | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "8b3f9676b3de0866fe244733959a5ed13adb1b85",
+      "sha256": "ad92252005abcb50185da9e0572f546fca13797a8fbee96a16040764748c502b",
+      "sourceThumbnailSha256": "0fb66631ed86438e17ab0d34c749c60640a343d463f57dddfb05710c0156e8e2"
+    },
+    {
+      "id": "wc-739be6ac57031ca69e7d9da63c4049fe4afd22bd",
+      "vehicleId": "wd-q99643351",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford",
+      "model": "Ford Maverick pickup",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7fb71e24411b553d85cb93c5bf71c69ec4b3f559f9fcd3a97cfac6874a1f04af.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_XL,_Area_51_(front_right).jpg",
+      "sourceName": "File:2022 Ford Maverick XL, Area 51 (front right).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2022_Ford_Maverick_XL%2C_Area_51_%28front_right%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Ford Maverick XL, Area 51 (front right).jpg \u2014 Mr.choppers | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 3.0",
+      "licenseKey": "cc-by-sa-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "commonsSha": "739be6ac57031ca69e7d9da63c4049fe4afd22bd",
+      "sha256": "7fb71e24411b553d85cb93c5bf71c69ec4b3f559f9fcd3a97cfac6874a1f04af",
+      "sourceThumbnailSha256": "d6940b7531196d36836baeac8636229cba82f7371b6becb0699cf47749680478"
+    },
+    {
+      "id": "wc-78e3e18c16241d2de7fc12235be0cdbf8a397f63",
+      "vehicleId": "wd-q99643351",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford",
+      "model": "Ford Maverick pickup",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/fb709f737abc37a79d46bdc8173c3f74e35c7b00d6934ca82514e41fed2b2cd3.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_XL_in_Shadow_Black,_Front_Left,_06-26-2022.jpg",
+      "sourceName": "File:2022 Ford Maverick XL in Shadow Black, Front Left, 06-26-2022.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c8/2022_Ford_Maverick_XL_in_Shadow_Black%2C_Front_Left%2C_06-26-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Ford Maverick XL in Shadow Black, Front Left, 06-26-2022.jpg \u2014 Elise240SX | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "78e3e18c16241d2de7fc12235be0cdbf8a397f63",
+      "sha256": "fb709f737abc37a79d46bdc8173c3f74e35c7b00d6934ca82514e41fed2b2cd3",
+      "sourceThumbnailSha256": "e44ffedde3679c7a92580baac265e4d15582b011b2380d21ffbda3a7745faa5a"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 114,
+  "balance_scan_offset": 120,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 26,
+  "balance_priority_cycle": 27,
   "search_backoff_until": 1798012292,
   "model_retry_after": {
     "Q113288890": 1798017731,
@@ -34417,11 +34673,18 @@
     "Q85793017": 1798018810,
     "Q114257197": 1798018812,
     "Q116821965": 1798018847,
-    "Q106793330": 1798018849
+    "Q106793330": 1798018849,
+    "Q118288024": 1798018885,
+    "Q107994801": 1798018887,
+    "Q113960878": 1798018889,
+    "Q105642743": 1798018890,
+    "Q107571089": 1798018893,
+    "Q1025201": 1798018894,
+    "Q97171485": 1798018902
   },
   "earlier_cursor": "Q48756503",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 9,
+  "discovery_priority_cycle": 10,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -34450,6 +34713,10 @@
     "Q114257197": 2024,
     "Q116821965": 2023,
     "Q106793330": 2024,
-    "Q118288024": 2023
+    "Q118288024": 2023,
+    "Q107994801": 2022,
+    "Q113960878": 2022,
+    "Q105642743": 2021,
+    "Q107571089": 2018
   }
 }
