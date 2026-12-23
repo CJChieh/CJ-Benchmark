@@ -1,5 +1,5 @@
 {
-  "cursor": "Q127792241",
+  "cursor": "Q134455869",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -1417,6 +1417,66 @@
           "year": "Unspecified",
           "generation": "Unassigned",
           "source": "https://www.wikidata.org/wiki/Q127792241",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q130526133",
+      "qid": "Q130526133",
+      "brand": "Volkswagen",
+      "model": "Volkswagen Tayron I",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-198ed99638fea3c109dbba218fc25821f27bbc6d",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q130526133-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q130526133",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q131293474",
+      "qid": "Q131293474",
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Ioniq 9",
+      "origin": "South Korea",
+      "body": "Unspecified",
+      "cover": "wc-c1d85ca832860e4682def4c0b0f68518f991137a",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q131293474-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q131293474",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q133828814",
+      "qid": "Q133828814",
+      "brand": "EVO",
+      "model": "EVO 6 (2024)",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-bd7c0ccf6dfcb0f199a2819aaa83fa9d054c9601",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q133828814-unknown",
+          "label": "Model reference",
+          "year": "2024",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q133828814",
           "variants": []
         }
       ]
@@ -29235,8 +29295,190 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "7b3bf2f897283d47344f56c79646680e0d2737de",
       "sha256": "1262571fa2ffc50bf29950ad3c12fe393a2e8dd6d6de325a52f82a8b73d7ef7c"
+    },
+    {
+      "id": "wc-198ed99638fea3c109dbba218fc25821f27bbc6d",
+      "vehicleId": "wd-q130526133",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Tayron I",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/6087450c03d1e49d5e2db0ab242421a7f28dab1a9817ea7e8512d5aaf6fc09ff.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_FAW-Volkswagen_Tayron_380_TSI_(front).jpg",
+      "sourceName": "File:2018 FAW-Volkswagen Tayron 380 TSI (front).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/86/2018_FAW-Volkswagen_Tayron_380_TSI_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2018 FAW-Volkswagen Tayron 380 TSI (front).jpg \u2014 User 3204 | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "198ed99638fea3c109dbba218fc25821f27bbc6d",
+      "sha256": "6087450c03d1e49d5e2db0ab242421a7f28dab1a9817ea7e8512d5aaf6fc09ff"
+    },
+    {
+      "id": "wc-2fae0f3887bbce4047fe5f898883d48d7ba7ac4c",
+      "vehicleId": "wd-q130526133",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Tayron I",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/67b4cced816bcabfef5ffa9c8f357e6d25345b4badf39e5cec804d76bd5870bc.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_FAW-Volkswagen_Tayron_380_TSI_(rear).jpg",
+      "sourceName": "File:2018 FAW-Volkswagen Tayron 380 TSI (rear).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2018_FAW-Volkswagen_Tayron_380_TSI_%28rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2018 FAW-Volkswagen Tayron 380 TSI (rear).jpg \u2014 User 3204 | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "2fae0f3887bbce4047fe5f898883d48d7ba7ac4c",
+      "sha256": "67b4cced816bcabfef5ffa9c8f357e6d25345b4badf39e5cec804d76bd5870bc"
+    },
+    {
+      "id": "wc-44cf5df80139832f7ad8cdd183e2ce2e875717e5",
+      "vehicleId": "wd-q130526133",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Tayron I",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/9d71e7ca0fc370814f7101fffeee6267b0e4107d7c9649db805ebacef9b263b3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_FAW-Volkswagen_Tayron_300TSI_(facelift,_front).jpg",
+      "sourceName": "File:2023 FAW-Volkswagen Tayron 300TSI (facelift, front).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/20/2023_FAW-Volkswagen_Tayron_300TSI_%28facelift%2C_front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2023 FAW-Volkswagen Tayron 300TSI (facelift, front).jpg \u2014 User 3204 | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "44cf5df80139832f7ad8cdd183e2ce2e875717e5",
+      "sha256": "9d71e7ca0fc370814f7101fffeee6267b0e4107d7c9649db805ebacef9b263b3"
+    },
+    {
+      "id": "wc-c1d85ca832860e4682def4c0b0f68518f991137a",
+      "vehicleId": "wd-q131293474",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Ioniq 9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/acaac17ce332a5add97cb51e6f47f96d658abfadcc16a4bf14afd7a59bcc65e4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Hyundai_Ioniq_9_(Front)_at_the_2025_NYC_Auto_Show.jpg",
+      "sourceName": "File:2025 Hyundai Ioniq 9 (Front) at the 2025 NYC Auto Show.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/0b/2025_Hyundai_Ioniq_9_%28Front%29_at_the_2025_NYC_Auto_Show.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2025 Hyundai Ioniq 9 (Front) at the 2025 NYC Auto Show.jpg \u2014 Raszbeary | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "c1d85ca832860e4682def4c0b0f68518f991137a",
+      "sha256": "acaac17ce332a5add97cb51e6f47f96d658abfadcc16a4bf14afd7a59bcc65e4"
+    },
+    {
+      "id": "wc-5c67c9532126a907806aee517d6703e31702c439",
+      "vehicleId": "wd-q131293474",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Ioniq 9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/27c4ce496189d6cd9902db62728e0a5872953486739afec783558c89de4ebc10.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Hyundai_Ioniq_9,_front_NYIAS_2025.jpg",
+      "sourceName": "File:2026 Hyundai Ioniq 9, front NYIAS 2025.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a4/2026_Hyundai_Ioniq_9%2C_front_NYIAS_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2026 Hyundai Ioniq 9, front NYIAS 2025.jpg \u2014 Kevauto | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "5c67c9532126a907806aee517d6703e31702c439",
+      "sha256": "27c4ce496189d6cd9902db62728e0a5872953486739afec783558c89de4ebc10"
+    },
+    {
+      "id": "wc-0b757799ff93bf70f311f7d6c1ffa7cb204f4c47",
+      "vehicleId": "wd-q131293474",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Ioniq 9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/ef6f11514961cb15c1ab796e0bb1907f52edd9a9c03732b6d9c53c32a5a57d29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Hyundai_Ioniq_9,_rear_NYIAS_2025.jpg",
+      "sourceName": "File:2026 Hyundai Ioniq 9, rear NYIAS 2025.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/1d/2026_Hyundai_Ioniq_9%2C_rear_NYIAS_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2026 Hyundai Ioniq 9, rear NYIAS 2025.jpg \u2014 Kevauto | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "0b757799ff93bf70f311f7d6c1ffa7cb204f4c47",
+      "sha256": "ef6f11514961cb15c1ab796e0bb1907f52edd9a9c03732b6d9c53c32a5a57d29"
+    },
+    {
+      "id": "wc-bd7c0ccf6dfcb0f199a2819aaa83fa9d054c9601",
+      "vehicleId": "wd-q133828814",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO 6 (2024)",
+      "year": "2024",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a74a082e6eaef10387994fe4e7a838f90862e9c0dc8252129488e2ffd7823b10.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Evo_6_2024_rear_1.5_Turbo.jpg",
+      "sourceName": "File:Evo 6 2024 rear 1.5 Turbo.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/79/Evo_6_2024_rear_1.5_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Evo 6 2024 rear 1.5 Turbo.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "bd7c0ccf6dfcb0f199a2819aaa83fa9d054c9601",
+      "sha256": "a74a082e6eaef10387994fe4e7a838f90862e9c0dc8252129488e2ffd7823b10"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 55
+  "balance_scan_offset": 61
 }
