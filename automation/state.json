@@ -1,5 +1,5 @@
 {
-  "cursor": "Q129177268",
+  "cursor": "Q134455872",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -1777,6 +1777,26 @@
           "year": "2024",
           "generation": "Unassigned",
           "source": "https://www.wikidata.org/wiki/Q126689663",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q130527663",
+      "qid": "Q130527663",
+      "brand": "XPeng",
+      "model": "XPeng P7+",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-389dfc135938f0b36701a2c3d03f8f5c86187bd8",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q130527663-unknown",
+          "label": "Model reference",
+          "year": "2024",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q130527663",
           "variants": []
         }
       ]
@@ -32378,12 +32398,39 @@
       "commonsSha": "e165e1b0a4f2faba1d60b8f3f5c56f25f15efe9e",
       "sha256": "7e3410ad3a8e6802a4a1295237aa3fed6e12a9f08033d7a38f69290c1c8ed9b7",
       "sourceThumbnailSha256": "cbd4887fab199a16f0efe95d70a5283bf855ee252be22c8456415c8ab5ef2d3f"
+    },
+    {
+      "id": "wc-389dfc135938f0b36701a2c3d03f8f5c86187bd8",
+      "vehicleId": "wd-q130527663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "XPeng P7+",
+      "year": "2024",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/0ff0483a0be886da94b5412c3b1f0fa2f731b25dc0f211623d240278578f3be1.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:(CHN-Hubei)_Showcar_XPeng_P7%2B_No-plate_rear_2024-12-03.jpg",
+      "sourceName": "File:(CHN-Hubei) Showcar XPeng P7+ No-plate rear 2024-12-03.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%28CHN-Hubei%29_Showcar_XPeng_P7%2B_No-plate_rear_2024-12-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:(CHN-Hubei) Showcar XPeng P7+ No-plate rear 2024-12-03.jpg \u2014 S5A-0043 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "389dfc135938f0b36701a2c3d03f8f5c86187bd8",
+      "sha256": "0ff0483a0be886da94b5412c3b1f0fa2f731b25dc0f211623d240278578f3be1",
+      "sourceThumbnailSha256": "2ea83ee6d3aace9d2b53be1d487e723bdfd43ce19e2a6ed81a63437a37a9ada8"
     }
   ],
   "modern_last_action": "new",
-  "balance_scan_offset": 68,
+  "balance_scan_offset": 74,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 17,
+  "balance_priority_cycle": 18,
   "search_backoff_until": 1798012292,
   "model_retry_after": {
     "Q113288890": 1798017731,
@@ -32452,11 +32499,25 @@
     "Q125491308": 1798018375,
     "Q127425702": 1798018381,
     "Q127604610": 1798018382,
-    "Q129177268": 1798018383
+    "Q129177268": 1798018383,
+    "Q125961985": 1798018415,
+    "Q126689663": 1798018416,
+    "Q1025167": 1798018417,
+    "Q120278400": 1798018419,
+    "Q131293474": 1798018422,
+    "Q1025245": 1798018422,
+    "Q130223132": 1798018432,
+    "Q131190341": 1798018436,
+    "Q133829013": 1798018437,
+    "Q134112843": 1798018437,
+    "Q134275568": 1798018438,
+    "Q134375827": 1798018439,
+    "Q134455869": 1798018440,
+    "Q134455872": 1798018440
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 5,
+  "discovery_priority_cycle": 6,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -32464,6 +32525,8 @@
     "Q130526133": 2024,
     "Q135557750": 2025,
     "Q137921385": 2026,
-    "Q23058524": 2019
+    "Q23058524": 2019,
+    "Q120278400": 2025,
+    "Q131293474": 2024
   }
 }
