@@ -27924,8 +27924,60 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "8ad4ee0344d4ebf6e38ea94296889b1db581bb43",
       "sha256": "0a6e74e2324859a70ef9c29b503b5f3da6766a530c5d5e7b13d6ae3161c7b4d8"
+    },
+    {
+      "id": "wc-547ca4654489dee7e7f60b278ebfe47e899a2170",
+      "vehicleId": "wd-q1025245",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Cadillac",
+      "model": "Cadillac Sixteen",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/fd7ae6b1b113dcd508326099ecf531291cbd5053f3c9d3c5798157a782dd376c.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:GM_Heritage_Center_-_021_-_Cars_-_Cadillac_Sixteen_Interior.jpg",
+      "sourceName": "File:GM Heritage Center - 021 - Cars - Cadillac Sixteen Interior.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/57/GM_Heritage_Center_-_021_-_Cars_-_Cadillac_Sixteen_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:GM Heritage Center - 021 - Cars - Cadillac Sixteen Interior.jpg \u2014 Tino Rossini | Flickr : Cadillac Sixteen Interior | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "547ca4654489dee7e7f60b278ebfe47e899a2170",
+      "sha256": "fd7ae6b1b113dcd508326099ecf531291cbd5053f3c9d3c5798157a782dd376c"
+    },
+    {
+      "id": "wc-c09d084b9f0e249a9ac7a0dc3ecee60bfebd84e4",
+      "vehicleId": "wd-q1025245",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Cadillac",
+      "model": "Cadillac Sixteen",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d0b5a50308e6f8a3ac71fb0cd9ed365b0c2295c9b8b71ac73363789ecfb78466.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cadillac_Sixteen_front.JPG",
+      "sourceName": "File:Cadillac Sixteen front.JPG",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Cadillac_Sixteen_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Cadillac Sixteen front.JPG \u2014 BrokenSphere | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 3.0",
+      "licenseKey": "cc-by-sa-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "commonsSha": "c09d084b9f0e249a9ac7a0dc3ecee60bfebd84e4",
+      "sha256": "d0b5a50308e6f8a3ac71fb0cd9ed365b0c2295c9b8b71ac73363789ecfb78466"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 17
+  "balance_scan_offset": 18
 }
