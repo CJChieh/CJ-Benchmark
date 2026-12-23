@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Bounded, fail-closed Wikimedia import. No credentials or paid APIs."""
-import argparse, hashlib, html, json, os, re, subprocess, time, unicodedata
+import argparse, hashlib, html, io, json, os, re, subprocess, sys, time, unicodedata
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlencode, urlparse, unquote, quote
@@ -16,8 +16,11 @@ COMMONS = 'https://commons.wikimedia.org/w/api.php'
 QUERY = 'https://query.wikidata.org/sparql'
 UA = 'CJBenchmarkCollector/1.4.2 (https://github.com/CJChieh/CJ-Benchmark; Wikimedia licensed reference archive)'
 LIMIT = 10
-MAX_BYTES = 150_000_000
-MAX_PHOTOS = 3000
+MAX_BYTES = 1_000_000_000
+MAX_PHOTOS = 10_000
+WEBP_QUALITY = 88
+MAX_PIXELS = 12_000_000
+PILLOW_VERSION = "13.0.0"
 MODERN_MIN_YEAR = 2015
 PER_MODEL_TARGET = 30
 PER_SIDE_TARGET = 15
@@ -234,6 +237,53 @@ def ext_for(data):
     if data.startswith(b'RIFF') and data[8:12]==b'WEBP' and int.from_bytes(data[4:8],'little')+8==len(data):return 'webp'
     raise ValueError('Unsupported or truncated image')
 
+def ensure_image_runtime():
+    """Install the pinned image encoder once on the Actions runner, not during validation."""
+    try:
+        import importlib.metadata as metadata
+        if metadata.version('Pillow') == PILLOW_VERSION:
+            return
+    except metadata.PackageNotFoundError:
+        pass
+    print('Installing pinned image encoder Pillow '+PILLOW_VERSION,flush=True)
+    subprocess.check_call([sys.executable,'-m','pip','install','--disable-pip-version-check',
+                           '--only-binary=:all:', 'Pillow=='+PILLOW_VERSION])
+
+def optimize_thumbnail(data):
+    """Keep existing dimensions, orientation, and color profiles; use WebP only if smaller."""
+    from PIL import Image, ImageOps
+    original_ext=ext_for(data)
+    try:
+        with Image.open(io.BytesIO(data)) as source:
+            if source.width*source.height>MAX_PIXELS or min(source.size)<1:
+                raise ValueError('Thumbnail pixel limit exceeded')
+            if getattr(source,'n_frames',1)!=1:
+                raise ValueError('Animated source is not a reference photograph')
+            source.load()
+            # Existing WebP is already compressed. Validate its actual content.
+            if original_ext=='webp':
+                return data, original_ext
+            image=ImageOps.exif_transpose(source)
+            # Preserve embedded RGB profiles, but don't convert non-RGB ICC data incorrectly.
+            if image.mode not in ('RGB','RGBA','L','LA','P'):
+                return data,original_ext
+            icc=image.info.get('icc_profile')
+            if icc and image.mode not in ('RGB','RGBA'):
+                return data,original_ext
+            has_alpha=image.mode in ('RGBA','LA') or 'transparency' in image.info
+            image=image.convert('RGBA' if has_alpha else 'RGB')
+            enc=io.BytesIO()
+            kwargs={'icc_profile':icc} if icc else {}
+            image.save(enc,format='WEBP',quality=WEBP_QUALITY,method=4,**kwargs)
+            result=enc.getvalue()
+            if len(result)>=len(data):
+                return data, original_ext
+            if ext_for(result)!='webp':
+                raise ValueError('Encoder returned an invalid WebP')
+            return result,'webp'
+    except (OSError, Image.DecompressionBombError, SyntaxError) as exc:
+        raise ValueError('Invalid or unsafe image: '+str(exc)) from exc
+
 def make_vehicle(qid,e,related):
     mid=ids(e,'P1716') or ids(e,'P176')
     model=label(e); brand=label(related.get(mid[0],{})) if len(mid)==1 else ''
@@ -266,6 +316,7 @@ def verify(state, original, assets=ASSETS, pending=None):
         assert p['vehicleId'] in vmap and p['editionId'] is None and p['variantId'] is None
         assert p['licenseKey'] in LICENSES and p['licenseUrl']==LICENSES[p['licenseKey']] and p['credit']
         assert urlparse(p['source']).hostname=='commons.wikimedia.org' and urlparse(p['source']).scheme=='https'
+        if 'sourceThumbnailSha256' in p: assert re.fullmatch(r'[a-f0-9]{64}',p['sourceThumbnailSha256'])
         assert p['commonsSha'] not in commons and p['sha256'] not in hashes
         commons.add(p['commonsSha']);hashes.add(p['sha256'])
         assert re.fullmatch(r'assets/auto/[a-f0-9]{64}\.(jpg|png|webp)',p['image'])
@@ -367,7 +418,7 @@ def seed_candidate_pages(titles,used_names):
     return pages
 
 def run(limit,dry=False,seed_mode=False):
-    print('Collector V17 | Per-model interior/exterior balance | Modern-first 2015+',flush=True)
+    print('Collector V18 | 1 GB / 10000 photos | WebP optimization | Interior/exterior balance',flush=True)
     state=json.loads(STATE.read_text()); original=base(); verify(state,original)
     known={key(v['brand'],v['model']) for v in original['vehicles']+state['vehicles']}
     # Existing named variants are also protected from exact duplicate families.
@@ -376,7 +427,7 @@ def run(limit,dry=False,seed_mode=False):
     # Editorial families have combined or alternate names.
     known.update(key(b,m) for b,m in [('BMW','7 Series'),('BMW','i7'),('Mercedes-Benz','EQS'),('Zeekr','009'),('XPeng','X9'),('Bentley','Batur'),('Land Rover','Range Rover'),('Range Rover','Range Rover')])
     if len(state['photos'])>=MAX_PHOTOS or sum((ASSETS/Path(p['image']).name).stat().st_size for p in state['photos'])>=MAX_BYTES:
-        print('Storage cap reached; no changes');return
+        print('Storage cap reached; no changes');return 0
     all_vehicles=original['vehicles']+state['vehicles']
     by_key={key(v['brand'],v['model']):v for v in all_vehicles}
     by_qid={v.get('qid'):v for v in state['vehicles'] if v.get('qid')}
@@ -420,9 +471,11 @@ def run(limit,dry=False,seed_mode=False):
     seen={p['commonsSha'] for p in state['photos']}; hashes={p['sha256'] for p in state['photos']}
     for p in original['photos']:
         if p.get('image','').startswith('assets/') and (ROOT/p['image']).is_file(): hashes.add(hashlib.sha256((ROOT/p['image']).read_bytes()).hexdigest())
-    pending={}; added=0; enriched=0
+    raw_hashes=hashes | {p.get('sourceThumbnailSha256',p['sha256']) for p in state['photos']}
+    pending={}; added=0; enriched=0; saved_bytes=0; compressed=0
     used_names={p.get('sourceName','').removeprefix('File:').casefold() for p in state['photos']}
     total=sum((ASSETS/Path(p['image']).name).stat().st_size for p in state['photos'])
+    print(f'Storage before: {total:,} / {MAX_BYTES:,} bytes | {len(state["photos"])} / {MAX_PHOTOS} photos',flush=True)
     known_qids={v['qid'] for v in state['vehicles']}
     scanned=0
     for q in qids:
@@ -453,18 +506,26 @@ def run(limit,dry=False,seed_mode=False):
             if not c:continue
             if c['commonsSha'] in seen: print('Skip duplicate:',c['title']);continue
             if len(state['photos'])+len(photos)>=MAX_PHOTOS:break
-            try: data=get(c['thumb'],binary=True,maxsize=650_000); ext=ext_for(data)
+            try:
+                raw=get(c['thumb'],binary=True,maxsize=650_000)
+                raw_sha=hashlib.sha256(raw).hexdigest()
+                if raw_sha in raw_hashes:continue
+                data,ext=optimize_thumbnail(raw)
             except (ValueError,HTTPError) as ex:
                 if isinstance(ex,HTTPError) and ex.code!=404:raise
                 print('Image skipped:',c['title'],str(ex),flush=True);continue
             sha=hashlib.sha256(data).hexdigest()
             if sha in hashes or total+len(data)>MAX_BYTES:continue
+            raw_hashes.add(raw_sha)
+            if data!=raw:
+                saved_bytes+=len(raw)-len(data); compressed+=1
             fn=sha+'.'+ext; pending[fn]=data; total+=len(data); hashes.add(sha);seen.add(c['commonsSha'])
             categories=c['categories']
             side=domain(categories)
             counts[side]+=1
-            credit=f"{c['title']} — {c['author']}" + (f" | {c['credit']}" if c['credit'] else '') + ' | Wikimedia Commons; thumbnail resized'
+            credit=f"{c['title']} — {c['author']}" + (f" | {c['credit']}" if c['credit'] else '') + ' | Wikimedia Commons; thumbnail resized' + ('; re-encoded to WebP' if data!=raw else '')
             p=dict(id='wc-'+c['commonsSha'],vehicleId=v['id'],editionId=None,variantId=None,brand=v['brand'],model=v['model'],year='Unspecified' if prior else v['editions'][0]['year'],kind='Concept' if q in CONCEPT_QIDS else 'Reference',type=v['body'],categories=categories,detail=categories[-1] if categories else 'Reference photograph',description='Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.',image='assets/auto/'+fn,source=c['source'],sourceName=c['title'],imageSource=c['original'],credit=credit,license=c['license'],licenseKey=c['licenseKey'],licenseUrl=c['licenseUrl'],commonsSha=c['commonsSha'],sha256=sha)
+            p['sourceThumbnailSha256']=raw_sha
             photos.append(p); used_names.add(c['title'].removeprefix('File:').casefold())
         print(f'{v["brand"]} {v["model"]}: accepted {len(photos)} photos; now Interior={counts["Interior"]}, Exterior={counts["Exterior"]}',flush=True)
         if photos:
@@ -479,6 +540,7 @@ def run(limit,dry=False,seed_mode=False):
         state['balance_scan_offset']=state.get('balance_scan_offset',0)+scanned
     verify(state,original,pending=pending)
     print(f'Added {added} vehicle families / {len(pending)} photos; enriched {enriched} existing families; total {len(state["vehicles"])} families, {total:,} bytes; cursor {state["cursor"]}')
+    print(f'WebP optimized: {compressed} images; saved {saved_bytes:,} bytes this batch; storage {total/MAX_BYTES*100:.2f}%',flush=True)
     if dry:return added+enriched
     ASSETS.mkdir(parents=True,exist_ok=True)
     for name,data in pending.items(): (ASSETS/name).write_bytes(data)
@@ -492,6 +554,7 @@ if __name__=='__main__':
     if args.validate:
         state=json.loads(STATE.read_text());verify(state,base());assert JS.read_text()==render_state(state);print('Database validated')
     else:
+        ensure_image_runtime()
         # Seed pass is independent of the Wikidata API. Persist success before
         # attempting any other source in a later batch.
         try:

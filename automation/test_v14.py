@@ -24,7 +24,7 @@ class V14Tests(unittest.TestCase):
             initial={'cursor':'Q777','vehicles':[],'photos':[]}
             state.write_text(json.dumps(initial));js.write_text(c.render_state(initial))
             verify=c.verify
-            with patch.multiple(c,STATE=state,JS=js,ASSETS=assets), patch.object(c,'base',return_value={'vehicles':[],'photos':[]}),patch.object(c,'discover',side_effect=AssertionError('Must not query WD')),patch.object(c,'entities',side_effect=AssertionError('Must not query WD')),patch.object(c,'seed_titles',return_value=['Example car interior.jpg']),patch.object(c,'info_for',return_value=[page()]),patch.object(c,'get',return_value=JPEG),patch.object(c,'verify',side_effect=lambda s,o,**kw:verify(s,o,assets=assets,**kw)):
+            with patch.multiple(c,STATE=state,JS=js,ASSETS=assets), patch.object(c,'base',return_value={'vehicles':[],'photos':[]}),patch.object(c,'discover',side_effect=AssertionError('Must not query WD')),patch.object(c,'entities',side_effect=AssertionError('Must not query WD')),patch.object(c,'seed_titles',return_value=['Example car interior.jpg']),patch.object(c,'info_for',return_value=[page()]),patch.object(c,'get',return_value=JPEG),patch.object(c,'optimize_thumbnail',return_value=(JPEG,'jpg')),patch.object(c,'verify',side_effect=lambda s,o,**kw:verify(s,o,assets=assets,**kw)):
                 self.assertEqual(c.run(10,dry=True,seed_mode=True),1)
                 self.assertEqual(json.loads(state.read_text()),initial)
                 self.assertEqual(c.run(10,seed_mode=True),1)

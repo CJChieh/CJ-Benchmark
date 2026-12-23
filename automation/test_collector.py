@@ -35,7 +35,7 @@ class CollectorTests(unittest.TestCase):
             d=Path(d);state=d/'state.json';js=d/'auto-data.js';assets=d/'assets';assets.mkdir()
             initial={'cursor':'','vehicles':[],'photos':[]}
             state.write_text(json.dumps(initial));js.write_text(c.render_state(initial))
-            with patch.multiple(c,STATE=state,JS=js,ASSETS=assets), patch.object(c,'base',return_value={'vehicles':[],'photos':[]}),patch.object(c,'discover',return_value=['Q1','Q2']),patch.object(c,'entities',side_effect=fixture_entities),patch.object(c,'seed_titles',return_value=[]),patch.object(c,'depicted_titles',return_value=[]),patch.object(c,'info_for',return_value=[page()]),patch.object(c,'get',return_value=JPEG):
+            with patch.multiple(c,STATE=state,JS=js,ASSETS=assets), patch.object(c,'base',return_value={'vehicles':[],'photos':[]}),patch.object(c,'discover',return_value=['Q1','Q2']),patch.object(c,'entities',side_effect=fixture_entities),patch.object(c,'seed_titles',return_value=[]),patch.object(c,'depicted_titles',return_value=[]),patch.object(c,'info_for',return_value=[page()]),patch.object(c,'get',return_value=JPEG),patch.object(c,'optimize_thumbnail',return_value=(JPEG,'jpg')):
                 # verify default argument points to real assets, so inject temporary path for tests.
                 original_verify=c.verify
                 with patch.object(c,'verify',side_effect=lambda s,o,**kw:original_verify(s,o,assets=assets,**kw)):

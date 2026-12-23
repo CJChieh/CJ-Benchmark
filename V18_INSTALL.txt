@@ -1,0 +1,23 @@
+CJ Benchmark V18 — Storage expansion + WebP
+============================================
+Based on V17 Wikimedia Commons collector. Do not use for V14.3 Autohome-only collector.
+
+Install:
+1. GitHub Desktop: Fetch origin, then Pull origin if offered. Back up existing automation/collector.py, test_collector.py, test_v14.py, test_balance.py.
+2. Copy the five Python files inside this patch's automation folder into the existing automation folder. Merge files only; do not replace the whole folder or delete other files.
+3. Commit "V18 Storage and WebP optimization", then Push origin.
+4. Actions > CJ Benchmark - grow database > Run workflow > main > Preview only checked > limit 20 > single. In Discover and import look for "Collector V18" and "Storage before".
+5. On successful preview, run again with Preview only unchecked. Choose single for short test, or night for the existing longer duration. No schedule edits are needed.
+   The first collection run installs pinned Pillow 13.0.0 automatically on the GitHub runner if needed. No secrets or paid APIs are needed for this change. Package download failure stops collection rather than overwriting data.
+
+Changes:
+- Collector's own storage cap: 150,000,000 -> 1,000,000,000 bytes (decimal GB); 3,000 -> 10,000 automatic photo records.
+- New images only: validate decoding, preserve orientation and dimensions, retain RGB ICC profiles and transparency, WebP quality 88, keep original format if re-encoding does not shrink it or would jeopardize its color profile. Existing WebP is not re-encoded.
+- Existing files are untouched. Every newly stored image retains source, license, image ID, credit and original thumbnail hash; hash of stored file is regenerated for integrity. Photo de-duplication uses source and content hashes.
+- Existing V17 per-model interior/exterior balance and search logic retained. V15 AI classification remains compatible.
+- Batch logs show bytes saved and current storage use.
+- No state.json, auto-data.js, assets, .github workflows, HTML, tokens or settings in this ZIP.
+- Offline validated: 24 collector/balance/storage tests and 4 V15 classification tests. No live collection or deployment performed.
+
+Limits:
+This is an interim expansion, not unlimited storage. The cap concerns tracked automatic images only, not the whole git repository/history. Cloudflare Pages Free has a 20,000-file site ceiling and 25 MiB per asset. GitHub recommends keeping repositories ideally below 1 GB. A future larger archive should move image storage out of Git, e.g. to object storage, after planning migration and cost. Actual image count depends on size, source availability, hosting limits and CI quotas. Existing assets are kept byte-for-byte; no immediate savings from old images are claimed.
