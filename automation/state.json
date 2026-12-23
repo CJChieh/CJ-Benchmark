@@ -1660,6 +1660,26 @@
           "variants": []
         }
       ]
+    },
+    {
+      "id": "wd-q106553049",
+      "qid": "Q106553049",
+      "brand": "Zeekr",
+      "model": "001",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-6adc37f2c689c5694cd615523668aacd3d4373b7",
+      "description": "Curated model family from Commons category; exact year, generation and trim unconfirmed.",
+      "editions": [
+        {
+          "id": "wd-q106553049-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://commons.wikimedia.org/wiki/Category:Zeekr_001",
+          "variants": []
+        }
+      ]
     }
   ],
   "photos": [
@@ -31311,8 +31331,146 @@
         "suggestedDomain": "Other",
         "relativeScore": 0.5619
       }
+    },
+    {
+      "id": "wc-6adc37f2c689c5694cd615523668aacd3d4373b7",
+      "vehicleId": "wd-q106553049",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "001",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/6b4f0c47d3e4fe240b1b63acff24235b534d88a8f7b94ca94c2205d32edc974e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeekr_001_interior.jpg",
+      "sourceName": "File:Zeekr 001 interior.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Zeekr_001_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Zeekr 001 interior.jpg \u2014 User 3204 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6adc37f2c689c5694cd615523668aacd3d4373b7",
+      "sha256": "6b4f0c47d3e4fe240b1b63acff24235b534d88a8f7b94ca94c2205d32edc974e",
+      "sourceThumbnailSha256": "0535ca2932582a334a3516428b978161026836e776f0526a0968265ec6550c03"
+    },
+    {
+      "id": "wc-2d89245bc16480977e2fa420514607165fd3c8a6",
+      "vehicleId": "wd-q106553049",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "001",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f562c255ffcb5f197d3b6806da59acaec99c2ee0515fc6fc7ff66c1bac2fa9a2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeekr_001_rear_quarter.jpg",
+      "sourceName": "File:Zeekr 001 rear quarter.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/11/Zeekr_001_rear_quarter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Zeekr 001 rear quarter.jpg \u2014 GZrex | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "2d89245bc16480977e2fa420514607165fd3c8a6",
+      "sha256": "f562c255ffcb5f197d3b6806da59acaec99c2ee0515fc6fc7ff66c1bac2fa9a2",
+      "sourceThumbnailSha256": "9d1a53d78a6d0ea6e3f52678f48c030e778f999a813cd54ffe532c1578238962"
+    },
+    {
+      "id": "wc-45c1cf15e1e55d424d5a7b5e6c4ffa56bd445930",
+      "vehicleId": "wd-q106553049",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "001",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/0c84c3d364e8f684c1e8a7833b8295a1bd876861779e0649c28eda4e9100aa9c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeekr_001_rear.jpg",
+      "sourceName": "File:Zeekr 001 rear.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/da/Zeekr_001_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Zeekr 001 rear.jpg \u2014 bfishadow | https://www.flickr.com/photos/bfishadow/51665126960/ | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "45c1cf15e1e55d424d5a7b5e6c4ffa56bd445930",
+      "sha256": "0c84c3d364e8f684c1e8a7833b8295a1bd876861779e0649c28eda4e9100aa9c",
+      "sourceThumbnailSha256": "4e1df0c74c2d83b711acde56afba6460629c3735580fb7d5d197de632bfd3bdd"
+    },
+    {
+      "id": "wc-eb00d837b7b495e5837b216f4564e67f8813379c",
+      "vehicleId": "wd-q106553049",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "001",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/19a7b4a6ae096991c3e609fe9fe8334402d3abbc7f04689c8728b9c32b68587f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeekr_001_front.jpg",
+      "sourceName": "File:Zeekr 001 front.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Zeekr_001_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Zeekr 001 front.jpg \u2014 bfishadow | https://www.flickr.com/photos/bfishadow/51664482533/ | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "eb00d837b7b495e5837b216f4564e67f8813379c",
+      "sha256": "19a7b4a6ae096991c3e609fe9fe8334402d3abbc7f04689c8728b9c32b68587f",
+      "sourceThumbnailSha256": "ae52e3dc8989965874ad65fcf43ba00c94e60abcc55d7563855e6020063064c6"
+    },
+    {
+      "id": "wc-cf77e9a46d57ffc6e4213a7bf552b8fd8bca2a83",
+      "vehicleId": "wd-q106553049",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "001",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/643ad913ae450279599e70af7f243c6a1036d0624a28156d71bc08d889b3bdc9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Zeekr_001_(front).jpg",
+      "sourceName": "File:2022 Zeekr 001 (front).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/0a/2022_Zeekr_001_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Zeekr 001 (front).jpg \u2014 User 3204 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "cf77e9a46d57ffc6e4213a7bf552b8fd8bca2a83",
+      "sha256": "643ad913ae450279599e70af7f243c6a1036d0624a28156d71bc08d889b3bdc9",
+      "sourceThumbnailSha256": "6c7402a4c963f67b9f85f45683f0eea3410d9a4b713911a0e3fba35dda4dc2ee"
     }
   ],
-  "modern_last_action": "enrich",
-  "balance_scan_offset": 134
+  "modern_last_action": "new",
+  "balance_scan_offset": 1,
+  "balance_generation": "19.1",
+  "balance_priority_cycle": 1,
+  "search_backoff_until": 1798012292
 }
