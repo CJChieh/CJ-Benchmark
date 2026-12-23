@@ -27820,8 +27820,112 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "ecdf3e2dd5f93e7da11e2669a139c3677b57df50",
       "sha256": "4844b08f7080648f30db8a3dca7f9d7dcdb62a58c4bbf557e1206b59a1d43e2d"
+    },
+    {
+      "id": "wc-b1f795671c81807da7a01f688165a24b9a06bc05",
+      "vehicleId": "wd-q1025167",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Cadillac",
+      "model": "Cadillac ELR",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/25d9bc3b142842aed2a96f2dfd01453a1fec46a0b34247656c512322c06a74db.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cadillac_ELR_interior.jpg",
+      "sourceName": "File:Cadillac ELR interior.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/76/Cadillac_ELR_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Cadillac ELR interior.jpg \u2014 Yahya S. from United States | Cadillac ELR interior | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "b1f795671c81807da7a01f688165a24b9a06bc05",
+      "sha256": "25d9bc3b142842aed2a96f2dfd01453a1fec46a0b34247656c512322c06a74db"
+    },
+    {
+      "id": "wc-f5abc40810a28c94f03bd3eabec69650387e1f8a",
+      "vehicleId": "wd-q1025167",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Cadillac",
+      "model": "Cadillac ELR",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/317a309a00ed180d19f6e81223df5deac5c9a3bce678703cd070e3ab35018339.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cadillac-ELR_right-side-front_IAA2013_LWS2821.jpg",
+      "sourceName": "File:Cadillac-ELR right-side-front IAA2013 LWS2821.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/80/Cadillac-ELR_right-side-front_IAA2013_LWS2821.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Cadillac-ELR right-side-front IAA2013 LWS2821.jpg \u2014 L.Willms | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 3.0",
+      "licenseKey": "cc-by-sa-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "commonsSha": "f5abc40810a28c94f03bd3eabec69650387e1f8a",
+      "sha256": "317a309a00ed180d19f6e81223df5deac5c9a3bce678703cd070e3ab35018339"
+    },
+    {
+      "id": "wc-456a00a6e921c3a0a52fc4d007f1ffe5dbac00d7",
+      "vehicleId": "wd-q1025167",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Cadillac",
+      "model": "Cadillac ELR",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8021e79d8cc8529ffc4cafbaadb5ade63ddd4f2a525e047bf0d368b4767c258c.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2016_Cadillac_ELR,_front_right_(Cruisin%27_the_River_Lowellville_Car_Show,_June_19th,_2023).jpg",
+      "sourceName": "File:2016 Cadillac ELR, front right (Cruisin' the River Lowellville Car Show, June 19th, 2023).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/59/2016_Cadillac_ELR%2C_front_right_%28Cruisin%27_the_River_Lowellville_Car_Show%2C_June_19th%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2016 Cadillac ELR, front right (Cruisin' the River Lowellville Car Show, June 19th, 2023).jpg \u2014 MercurySable99 | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "456a00a6e921c3a0a52fc4d007f1ffe5dbac00d7",
+      "sha256": "8021e79d8cc8529ffc4cafbaadb5ade63ddd4f2a525e047bf0d368b4767c258c"
+    },
+    {
+      "id": "wc-8ad4ee0344d4ebf6e38ea94296889b1db581bb43",
+      "vehicleId": "wd-q1025167",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Cadillac",
+      "model": "Cadillac ELR",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/0a6e74e2324859a70ef9c29b503b5f3da6766a530c5d5e7b13d6ae3161c7b4d8.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2016_Cadillac_ELR,_rear_left_(Cruisin%27_the_River_Lowellville_Car_Show,_June_19th,_2023).jpg",
+      "sourceName": "File:2016 Cadillac ELR, rear left (Cruisin' the River Lowellville Car Show, June 19th, 2023).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e7/2016_Cadillac_ELR%2C_rear_left_%28Cruisin%27_the_River_Lowellville_Car_Show%2C_June_19th%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2016 Cadillac ELR, rear left (Cruisin' the River Lowellville Car Show, June 19th, 2023).jpg \u2014 MercurySable99 | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "8ad4ee0344d4ebf6e38ea94296889b1db581bb43",
+      "sha256": "0a6e74e2324859a70ef9c29b503b5f3da6766a530c5d5e7b13d6ae3161c7b4d8"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 14
+  "balance_scan_offset": 17
 }
