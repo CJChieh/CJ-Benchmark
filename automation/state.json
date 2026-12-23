@@ -31101,8 +31101,63 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9597
       }
+    },
+    {
+      "id": "wc-2912ef94a36f8915e17a1c91d2258e6896682b58",
+      "vehicleId": "wd-q120278400",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Audi AG",
+      "model": "Audi Q9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior",
+        "Dashboard"
+      ],
+      "detail": "Dashboard",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1760571e508e6af4122e8c37540ac32e93a32cea4d1795e5e6861e577540587d.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Audi_Q9_dashboard_-_Autowizja.jpg",
+      "sourceName": "File:2026 Audi Q9 dashboard - Autowizja.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/48/2026_Audi_Q9_dashboard_-_Autowizja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2026 Audi Q9 dashboard - Autowizja.jpg \u2014 Autowizja | https://www.youtube.com/watch?v=l0X-FMjq4No | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "2912ef94a36f8915e17a1c91d2258e6896682b58",
+      "sha256": "1760571e508e6af4122e8c37540ac32e93a32cea4d1795e5e6861e577540587d",
+      "sourceThumbnailSha256": "17801094515bd87231a5e2a53aa96d5a4434aff807d18965190bd13f60207032"
+    },
+    {
+      "id": "wc-f39e3d050165ad725b277168467982da65e16b4f",
+      "vehicleId": "wd-q120278400",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Audi AG",
+      "model": "Audi Q9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/818a6e75330c145c37ab1449dc31cd33320a548068d32fe692a7bde66a40d210.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Audi_Q9_front_-_Autowizja.jpg",
+      "sourceName": "File:2026 Audi Q9 front - Autowizja.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/bf/2026_Audi_Q9_front_-_Autowizja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2026 Audi Q9 front - Autowizja.jpg \u2014 Autowizja | https://www.youtube.com/watch?v=l0X-FMjq4No | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "f39e3d050165ad725b277168467982da65e16b4f",
+      "sha256": "818a6e75330c145c37ab1449dc31cd33320a548068d32fe692a7bde66a40d210",
+      "sourceThumbnailSha256": "8c9e863668c48953d7a4067046b4caef3fa600de626086a8671fa57a3e476ea6"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 97
+  "balance_scan_offset": 102
 }
