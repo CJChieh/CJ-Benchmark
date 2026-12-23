@@ -27344,9 +27344,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "Ambient lighting"
       ],
-      "detail": "Interior",
+      "detail": "Ambient lighting",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/4d431e10effb29364edf1eb06213b57a6e5a54dabb5882f4aeb530d9fb37227b.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:VW_ID7_-_interior_(4).jpg",
@@ -27357,7 +27358,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "2cbea9583234051a2c15bd63e5b92002061947d8",
-      "sha256": "4d431e10effb29364edf1eb06213b57a6e5a54dabb5882f4aeb530d9fb37227b"
+      "sha256": "4d431e10effb29364edf1eb06213b57a6e5a54dabb5882f4aeb530d9fb37227b",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.815
+      }
     },
     {
       "id": "wc-30bdccb4a6bf2264a54b0218c34b3bf13a10feec",
@@ -27383,7 +27394,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "30bdccb4a6bf2264a54b0218c34b3bf13a10feec",
-      "sha256": "43ea2042203fea6d412dac968b1af788f60018e333158f102341172d0ed9e58d"
+      "sha256": "43ea2042203fea6d412dac968b1af788f60018e333158f102341172d0ed9e58d",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.7333
+      }
     },
     {
       "id": "wc-59b1c19e89562992b5c7ca5f955ab7d3c947e402",
@@ -27396,9 +27413,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "Ambient lighting"
       ],
-      "detail": "Interior",
+      "detail": "Ambient lighting",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/dd439cd8fcb01945140a3bd4ce23031ceb1df0e108b32b90e21d188b23d99edd.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:VW_ID7_-_interior_(2).jpg",
@@ -27409,7 +27427,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "59b1c19e89562992b5c7ca5f955ab7d3c947e402",
-      "sha256": "dd439cd8fcb01945140a3bd4ce23031ceb1df0e108b32b90e21d188b23d99edd"
+      "sha256": "dd439cd8fcb01945140a3bd4ce23031ceb1df0e108b32b90e21d188b23d99edd",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.9756
+      }
     },
     {
       "id": "wc-6b11ba0cc478034d5ae33c86d00eb1dff2ebaa0c",
@@ -27435,7 +27463,13 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "6b11ba0cc478034d5ae33c86d00eb1dff2ebaa0c",
-      "sha256": "409d82fb819734b4d797920351834d7db9463068a3edbdfa5e6d14d330c6edcc"
+      "sha256": "409d82fb819734b4d797920351834d7db9463068a3edbdfa5e6d14d330c6edcc",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.6252
+      }
     },
     {
       "id": "wc-55c92d15ac9a36dab73b9f54c2db0aa45b71f299",
@@ -27448,9 +27482,11 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Interior"
+        "Interior",
+        "Center console",
+        "Console panel"
       ],
-      "detail": "Interior",
+      "detail": "Console panel",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/416b89a5008229d2405c2084246de1e5eae6fb93c21e412619a5a47810fbdbf4.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:2024_VW_ID.7,_interior.jpg",
@@ -27461,7 +27497,17 @@
       "licenseKey": "cc-by-sa-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "55c92d15ac9a36dab73b9f54c2db0aa45b71f299",
-      "sha256": "416b89a5008229d2405c2084246de1e5eae6fb93c21e412619a5a47810fbdbf4"
+      "sha256": "416b89a5008229d2405c2084246de1e5eae6fb93c21e412619a5a47810fbdbf4",
+      "visionOriginalCategories": [
+        "Interior"
+      ],
+      "visionOriginalDetail": "Interior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.7827
+      }
     }
   ],
   "modern_last_action": "enrich",
