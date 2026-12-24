@@ -1,5 +1,6 @@
 name: CJ Benchmark - grow database
 run-name: ${{ inputs.preview && 'CJ Database Preview' || 'CJ Database Publish' }}
+
 on:
   workflow_dispatch:
     inputs:
@@ -19,104 +20,258 @@ on:
           - single
           - afternoon
           - night
+
 permissions:
   contents: write
+
 concurrency:
   group: cj-grow-${{ github.repository }}
   cancel-in-progress: false
+
 jobs:
   collect:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 200
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
       - name: Validate and test
         run: |
           python automation/collector.py --validate
           python -m unittest discover -s automation -p 'test_*.py' -v
           node --check auto-data.js
           node automation/test_ui.js
+
       - name: Discover and import
         env:
           PREVIEW: ${{ inputs.preview }}
           LIMIT: ${{ inputs.limit || 10 }}
           MODE: ${{ inputs.mode }}
+
         run: |
           set -euo pipefail
+
           cp automation/state.json "$RUNNER_TEMP/cj-before.json"
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           if [ "$PREVIEW" = "true" ]; then
             python -u automation/collector.py --limit "$LIMIT" --dry-run
             exit 0
           fi
+
           case "$MODE" in
             single) duration=900 ;;
             afternoon) duration=3600 ;;
             night) duration=10800 ;;
             *) echo "Invalid mode: $MODE"; exit 1 ;;
           esac
-          end=$(( $(date +%s) + duration ))
+
+          start=$(date +%s)
+          end=$((start + duration))
+
           attempts=0
           good=0
           failures=0
           empty=0
+          total_empty=0
+          total_failures=0
+
+          echo "========================================"
+          echo "CJ BENCHMARK DATABASE UPDATE"
+          echo "Mode: $MODE"
+          echo "Duration: $duration seconds"
+          echo "Batch limit: $LIMIT"
+          echo "Continuous collection enabled"
+          echo "========================================"
+
           while [ "$(date +%s)" -lt "$end" ]; do
+
             remaining=$((end - $(date +%s) - 60))
-            if [ "$remaining" -le 0 ]; then break; fi
-            if [ "$remaining" -gt 900 ]; then remaining=900; fi
+
+            if [ "$remaining" -le 0 ]; then
+              echo "Collection time completed."
+              break
+            fi
+
+            batch_timeout=$remaining
+
+            if [ "$batch_timeout" -gt 900 ]; then
+              batch_timeout=900
+            fi
+
             attempts=$((attempts+1))
+
+            echo "========================================"
+            echo "Starting batch #$attempts"
+            echo "Remaining time: $remaining seconds"
+            echo "Successful batches: $good"
+            echo "Consecutive empty batches: $empty"
+            echo "========================================"
+
             before=$(python -c 'import json; s=json.load(open("automation/state.json")); print(len(s["vehicles"]),len(s["photos"]))')
-            if timeout "$remaining" python -u automation/collector.py --limit "$LIMIT" &&
-               python automation/collector.py --validate && node --check auto-data.js; then
+
+            if timeout --kill-after=10s "$batch_timeout" python -u automation/collector.py --limit "$LIMIT" &&
+               python automation/collector.py --validate &&
+               node --check auto-data.js; then
+
               good=$((good+1))
               failures=0
+
               after=$(python -c 'import json; s=json.load(open("automation/state.json")); print(len(s["vehicles"]),len(s["photos"]))')
+
               git add -- auto-data.js automation/state.json assets/auto
+
               if ! git diff --cached --quiet; then
-                git commit -m "Grow automotive reference database"
+                git commit -m "Grow automotive reference database - batch $attempts"
               fi
+
               if [ "$before" = "$after" ]; then
+
                 empty=$((empty+1))
+                total_empty=$((total_empty+1))
+
                 echo "No new vehicles or photos this batch."
-                if [ "$empty" -ge 3 ]; then break; fi
+                echo "Continuing database search."
+
+                delay=30
+
+                if [ "$empty" -ge 3 ]; then
+                  delay=60
+                fi
+
               else
+
                 empty=0
+                delay=15
+
+                echo "New data collected successfully."
+                echo "Before: $before"
+                echo "After: $after"
+
               fi
-              if [ "$MODE" = "single" ]; then break; fi
-              sleep 30
+
+              if [ "$MODE" = "single" ]; then
+                break
+              fi
+
+              remaining=$((end - $(date +%s) - 60))
+
+              if [ "$remaining" -le 0 ]; then
+                break
+              fi
+
+              if [ "$delay" -gt "$remaining" ]; then
+                delay=$remaining
+              fi
+
+              echo "Next batch in $delay seconds."
+              sleep "$delay"
+
             else
+
               git restore --staged --worktree -- auto-data.js automation/state.json assets/auto
               git clean -fd -- assets/auto
+
               failures=$((failures+1))
-              echo "::warning::Source failed or batch timed out; preserved committed batches. Retry after backoff."
-              if [ "$MODE" = "single" ]; then break; fi
+              total_failures=$((total_failures+1))
+
+              echo "::warning::Collection failed or timed out. Retrying automatically."
+
+              if [ "$MODE" = "single" ]; then
+                break
+              fi
+
               remaining=$((end - $(date +%s) - 60))
-              if [ "$remaining" -le 0 ]; then break; fi
+
+              if [ "$remaining" -le 0 ]; then
+                break
+              fi
+
               delay=$((60 * failures))
-              if [ "$delay" -gt 300 ]; then delay=300; fi
-              if [ "$delay" -gt "$remaining" ]; then delay=$remaining; fi
+
+              if [ "$delay" -gt 300 ]; then
+                delay=300
+              fi
+
+              if [ "$delay" -gt "$remaining" ]; then
+                delay=$remaining
+              fi
+
+              echo "Retrying in $delay seconds."
               sleep "$delay"
+
             fi
+
           done
+
+          echo "========================================"
+          echo "FINAL DATABASE VALIDATION"
+          echo "========================================"
+
           python automation/collector.py --validate
           node --check auto-data.js
+
           git push origin HEAD:main
+
+          elapsed=$(($(date +%s) - start))
+
+          echo "========================================"
+          echo "CJ BENCHMARK UPDATE COMPLETED"
+          echo "Total runtime: $elapsed seconds"
+          echo "Total batches: $attempts"
+          echo "Successful batches: $good"
+          echo "Empty batches: $total_empty"
+          echo "Failed batches: $total_failures"
+          echo "========================================"
+
+          export ATTEMPTS="$attempts"
+          export GOOD="$good"
+          export EMPTY="$total_empty"
+          export FAILED="$total_failures"
+          export ELAPSED="$elapsed"
+
           python - "$RUNNER_TEMP/cj-before.json" <<'PY'
           import json, os, sys
-          a=json.load(open(sys.argv[1])); b=json.load(open("automation/state.json"))
-          v=len(b["vehicles"])-len(a["vehicles"]); p=len(b["photos"])-len(a["photos"])
+
+          a=json.load(open(sys.argv[1]))
+          b=json.load(open("automation/state.json"))
+
+          v=len(b["vehicles"])-len(a["vehicles"])
+          p=len(b["photos"])-len(a["photos"])
+
           message=f"New vehicle families: {v}; new photos: {p}. Total automated families: {len(b['vehicles'])}; photos: {len(b['photos'])}."
+
           print(message)
+
           with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
-              f.write("## CJ Benchmark update\n\n"+message+"\n")
-              if not (v or p): f.write("\nNo new data published. Review source and storage logs.\n")
-          if not (v or p): print("::warning::No new data published")
+              f.write("## CJ Benchmark Database Update\n\n")
+              f.write("| Item | Result |\n")
+              f.write("|---|---:|\n")
+              f.write(f"| New vehicle families | {v} |\n")
+              f.write(f"| New photos | {p} |\n")
+              f.write(f"| Total vehicle families | {len(b['vehicles'])} |\n")
+              f.write(f"| Total photos | {len(b['photos'])} |\n")
+              f.write(f"| Total batches | {os.environ['ATTEMPTS']} |\n")
+              f.write(f"| Successful batches | {os.environ['GOOD']} |\n")
+              f.write(f"| Empty batches | {os.environ['EMPTY']} |\n")
+              f.write(f"| Failed batches | {os.environ['FAILED']} |\n")
+              f.write(f"| Runtime | {int(os.environ['ELAPSED'])/60:.1f} minutes |\n")
+
+              if not (v or p):
+                  f.write("\nNo new data published. Review collection logs.\n")
+
+          if not (v or p):
+              print("::warning::No new data published")
           PY
+
           if [ "$good" -eq 0 ]; then
             echo "::error::No successful collection batch"
             exit 1
