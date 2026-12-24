@@ -1,5 +1,5 @@
 {
-  "cursor": "Q99643351",
+  "cursor": "",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -36833,9 +36833,9 @@
     "Q97120015": 1798140390,
     "Q97171485": 1798140455
   },
-  "earlier_cursor": "Q74955156",
+  "earlier_cursor": "Q97370281",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 236,
+  "discovery_priority_cycle": 237,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
