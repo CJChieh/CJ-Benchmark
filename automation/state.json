@@ -41270,12 +41270,66 @@
       "commonsSha": "610692ec0d56a0c003afbad4cf5fe06cb5687cd3",
       "sha256": "f2ea21947a23e5488d2090679f59e4c756fe9e1d93f2dccb81ff913c6ce1d672",
       "sourceThumbnailSha256": "5ce4f1562092230eb8485f8bbc146aa1e3e24621d3f4b44f8f71649673186b05"
+    },
+    {
+      "id": "wc-ed0dc3296f35b99f54b758875fdf7f5114915b63",
+      "vehicleId": "wd-q116769123",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volvo",
+      "model": "Volvo EX30",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/020755ead8948edaa3d2e3a86a09e576d3b4eaa837a69c5be73d10f0dd46099e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX30_rl.jpg",
+      "sourceName": "File:Volvo EX30 rl.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/be/Volvo_EX30_rl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volvo EX30 rl.jpg \u2014 Herranderssvensson | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 3.0",
+      "licenseKey": "cc-by-sa-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "commonsSha": "ed0dc3296f35b99f54b758875fdf7f5114915b63",
+      "sha256": "020755ead8948edaa3d2e3a86a09e576d3b4eaa837a69c5be73d10f0dd46099e",
+      "sourceThumbnailSha256": "c05aceda808474c58aa9de8b7c25aa63c93ebaed32e825a4dcda6093ceef67bf"
+    },
+    {
+      "id": "wc-879e511407e8bbd43e8f22efccb883b773cb9fe0",
+      "vehicleId": "wd-q116769123",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volvo",
+      "model": "Volvo EX30",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/060bc7406c02ed947aa0e1c8e6155fc8850b911392402e5a3dd607eaf99aa051.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX30_Ultra_SEA_Cloud_Blue_(1).jpg",
+      "sourceName": "File:Volvo EX30 Ultra SEA Cloud Blue (1).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/50/Volvo_EX30_Ultra_SEA_Cloud_Blue_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volvo EX30 Ultra SEA Cloud Blue (1).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "879e511407e8bbd43e8f22efccb883b773cb9fe0",
+      "sha256": "060bc7406c02ed947aa0e1c8e6155fc8850b911392402e5a3dd607eaf99aa051",
+      "sourceThumbnailSha256": "398304cd4a411b4e44b390066e759ecec60b78ae1317b95689b0f15eecf86500"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1124,
+  "balance_scan_offset": 1126,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 294,
+  "balance_priority_cycle": 295,
   "model_retry_after": {
     "Q115676404": 1798199814,
     "Q133828814": 1798199816,
@@ -41353,7 +41407,8 @@
     "Q110114350": 1798213580,
     "Q86663388": 1798213584,
     "Q106481505": 1798213590,
-    "Q109654007": 1798213595
+    "Q109654007": 1798213595,
+    "Q127874036": 1798213620
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
