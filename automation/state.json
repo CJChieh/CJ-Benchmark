@@ -39259,12 +39259,66 @@
       "commonsSha": "91a00437ef46203d6403accab25f7eff38451af2",
       "sha256": "3e72e8b12d37476d20ba368e5a2eb281aadcf6307bc1335191c6d59466aa161e",
       "sourceThumbnailSha256": "e0dbb47a54ea972bb7f4b9a6134af17c7902bf92f7fc896a10cffb1623e71a8b"
+    },
+    {
+      "id": "wc-ce98298482929940c537fb05e874f8ed670d4629",
+      "vehicleId": "wd-q114840014",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Toyota",
+      "model": "bZ3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a967d634e732a13d1a8afdcb99f94f35c89f2564b1f9c6c2305d368f102c5629.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:FAW-Toyota_BZ3_For_Guangzhou_International_Auto_Show_2022.jpg",
+      "sourceName": "File:FAW-Toyota BZ3 For Guangzhou International Auto Show 2022.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/88/FAW-Toyota_BZ3_For_Guangzhou_International_Auto_Show_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:FAW-Toyota BZ3 For Guangzhou International Auto Show 2022.jpg \u2014 Nissangeniss | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ce98298482929940c537fb05e874f8ed670d4629",
+      "sha256": "a967d634e732a13d1a8afdcb99f94f35c89f2564b1f9c6c2305d368f102c5629",
+      "sourceThumbnailSha256": "2e9d5e72e1404bcae8ef289928f372382d143230aa01324a8311402116eff6b4"
+    },
+    {
+      "id": "wc-2be969c35b0adcd2e5953827770b4a155ba65a8b",
+      "vehicleId": "wd-q114840014",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Toyota",
+      "model": "bZ3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/04a5ad2675b52e1138b571188e680018c00b13313cae2b71443dece03ff4ddb6.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:FAW-Toyota_BZ3_For_Guangzhou_International_Auto_Show_2022_(cropped).jpg",
+      "sourceName": "File:FAW-Toyota BZ3 For Guangzhou International Auto Show 2022 (cropped).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7e/FAW-Toyota_BZ3_For_Guangzhou_International_Auto_Show_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:FAW-Toyota BZ3 For Guangzhou International Auto Show 2022 (cropped).jpg \u2014 Nissangeniss | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "2be969c35b0adcd2e5953827770b4a155ba65a8b",
+      "sha256": "04a5ad2675b52e1138b571188e680018c00b13313cae2b71443dece03ff4ddb6",
+      "sourceThumbnailSha256": "82f182d978ef93a7d2f19354c45373059eafe4ff67244cfb0c037f43b7c1c0a1"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1045,
+  "balance_scan_offset": 1047,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 257,
+  "balance_priority_cycle": 258,
   "model_retry_after": {
     "Q115676404": 1798199814,
     "Q133828814": 1798199816,
@@ -39299,11 +39353,12 @@
     "Q60771088": 1798211418,
     "Q63036057": 1798211423,
     "Q65147581": 1798211460,
-    "Q118120953": 1798211462
+    "Q118120953": 1798211462,
+    "Q106859601": 1798211484
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 620,
+  "discovery_priority_cycle": 648,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
