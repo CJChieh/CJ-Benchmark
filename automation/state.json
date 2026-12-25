@@ -40973,12 +40973,39 @@
       "commonsSha": "d548214ef4c4143efc560ac13a709dc63495f287",
       "sha256": "408b38556431a8b0ee74e9b9fd9bd701ff1186ed332f5d4f59ca68620f15be8c",
       "sourceThumbnailSha256": "ce5f0b371cfe864805861de9b5056541337d7dd0a2613aca8d734f4ed3125ec0"
+    },
+    {
+      "id": "wc-160619a47bc22cdb9f1ca6e15bd993c38b26a783",
+      "vehicleId": "wd-q127874036",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "7X",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/88f3d0b90c14458d327d299cee6befbdf98ce9e6965588f2b7d35aaa5a014833.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeekr_7X_002.jpg",
+      "sourceName": "File:Zeekr 7X 002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Zeekr_7X_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Zeekr 7X 002.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "160619a47bc22cdb9f1ca6e15bd993c38b26a783",
+      "sha256": "88f3d0b90c14458d327d299cee6befbdf98ce9e6965588f2b7d35aaa5a014833",
+      "sourceThumbnailSha256": "0357b1188be25792603a1191728a62943bea06afc58ddfc1d9fa43f31180c1fc"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1106,
+  "balance_scan_offset": 1110,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 288,
+  "balance_priority_cycle": 289,
   "model_retry_after": {
     "Q115676404": 1798199814,
     "Q133828814": 1798199816,
@@ -41044,7 +41071,10 @@
     "Q30753091": 1798213419,
     "Q61986597": 1798213423,
     "Q107571089": 1798213426,
-    "Q16944129": 1798213429
+    "Q16944129": 1798213429,
+    "Q110184725": 1798213455,
+    "Q106793330": 1798213457,
+    "Q111666705": 1798213460
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
