@@ -1,5 +1,5 @@
 {
-  "cursor": "Q125251713",
+  "cursor": "Q134375827",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -2517,6 +2517,246 @@
           "year": "2021",
           "generation": "Unassigned",
           "source": "https://www.wikidata.org/wiki/Q107211543",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q122780476",
+      "qid": "Q122780476",
+      "brand": "ICH-X",
+      "model": "ICH-X K2",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-5997ff35947b13eab9d4f84862ad859565e75927",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q122780476-unknown",
+          "label": "Model reference",
+          "year": "2022",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q122780476",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q124302862",
+      "qid": "Q124302862",
+      "brand": "Sportequipe",
+      "model": "Sportequipe 8",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-c58cc5c6ad6fc45f40a431c7c2c582efd3252b74",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q124302862-unknown",
+          "label": "Model reference",
+          "year": "2023",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q124302862",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q125491308",
+      "qid": "Q125491308",
+      "brand": "Arcfox",
+      "model": "Arcfox Alpha T5",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-9f0fc6e15853df5fb020fbf381d017d3ea668190",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q125491308-unknown",
+          "label": "Model reference",
+          "year": "2023",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q125491308",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q127425702",
+      "qid": "Q127425702",
+      "brand": "DR Automobiles Groupe",
+      "model": "DR PK8",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-bbd4b42645cef1b05599b8fffc187f9a66fbfa31",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q127425702-unknown",
+          "label": "Model reference",
+          "year": "2023",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q127425702",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q127604610",
+      "qid": "Q127604610",
+      "brand": "EVO",
+      "model": "EVO 7",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-5a51de4b167f63b2fca923babfad408f05f2bb2c",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q127604610-unknown",
+          "label": "Model reference",
+          "year": "2023",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q127604610",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q129177268",
+      "qid": "Q129177268",
+      "brand": "JAC Group",
+      "model": "JAC Yiwei 3",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-b1dc333108d66678b35d0775f65fd53cc2ff8b83",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q129177268-unknown",
+          "label": "Model reference",
+          "year": "2023",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q129177268",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q130223132",
+      "qid": "Q130223132",
+      "brand": "\u0160koda Auto",
+      "model": "\u0160koda Kylaq",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-9844022053fc29c5affe9f31ba098365e92b4949",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q130223132-unknown",
+          "label": "Model reference",
+          "year": "2024",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q130223132",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q131190341",
+      "qid": "Q131190341",
+      "brand": "Dongfeng Nissan Passenger Vehicle Company",
+      "model": "Nissan N7",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-2c1b32fac6f66e1697c33756de3bc8cb7be88165",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q131190341-unknown",
+          "label": "Model reference",
+          "year": "2025",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q131190341",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q133829013",
+      "qid": "Q133829013",
+      "brand": "EVO",
+      "model": "EVO Cross 4",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-fbbccbb62127ddaf75c1ec8a8feb5e27b4cf2b07",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q133829013-unknown",
+          "label": "Model reference",
+          "year": "2022",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q133829013",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q134112843",
+      "qid": "Q134112843",
+      "brand": "Deepal",
+      "model": "Deepal S09",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-1d03ee0cefbef5cee98900c4955e357d0cc79406",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q134112843-unknown",
+          "label": "Model reference",
+          "year": "2025",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q134112843",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q134275568",
+      "qid": "Q134275568",
+      "brand": "ICH-X",
+      "model": "ICH-X K3",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-bb9a824c5637deae2152cddff01fa7ac45823ebb",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q134275568-unknown",
+          "label": "Model reference",
+          "year": "2025",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q134275568",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q134375827",
+      "qid": "Q134375827",
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Elexio",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-a9e0c4cce893311de1748d0beb6029b68a17888f",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q134375827-unknown",
+          "label": "Model reference",
+          "year": "2025",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q134375827",
           "variants": []
         }
       ]
@@ -44922,12 +45162,633 @@
       "commonsSha": "49e4a8be1cbc1bda607a72537f1c85e5e9f1f8e8",
       "sha256": "c92b564df76b55d7750befca623e64eae3458ebabdf911fbeb7fcf8499c9c81e",
       "sourceThumbnailSha256": "ae846d9b866e34482d7ae4222dd6ee759db4bde89160e2b5de52908ec02a9cd5"
+    },
+    {
+      "id": "wc-57679e4eb29f82e4018c132c12e25a3d0da5bf2b",
+      "vehicleId": "wd-q135557750",
+      "editionId": null,
+      "variantId": null,
+      "brand": "IM Motors",
+      "model": "IM LS9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/275a955b4bcec4c90560d4545f185d315a3a6996406ce861cf3cb6f208b28b34.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:IM_LS9_MY2025_IMG02.jpg",
+      "sourceName": "File:IM LS9 MY2025 IMG02.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7a/IM_LS9_MY2025_IMG02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:IM LS9 MY2025 IMG02.jpg \u2014 Poprace | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "57679e4eb29f82e4018c132c12e25a3d0da5bf2b",
+      "sha256": "275a955b4bcec4c90560d4545f185d315a3a6996406ce861cf3cb6f208b28b34",
+      "sourceThumbnailSha256": "062e97ee1a6ebaf18c67b7fad716312da2d9e0b149a1116690d80e95341203cf"
+    },
+    {
+      "id": "wc-baf5e37dc74e000e6fd15c8fe807e9a7e33c8e68",
+      "vehicleId": "wd-q135557750",
+      "editionId": null,
+      "variantId": null,
+      "brand": "IM Motors",
+      "model": "IM LS9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8f28969c8dec6570b2c89151c97cb7e177c9778e085c42daf080f3aefbfb1a63.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:IM_LS9_MY2025_IMG01.jpg",
+      "sourceName": "File:IM LS9 MY2025 IMG01.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/19/IM_LS9_MY2025_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:IM LS9 MY2025 IMG01.jpg \u2014 Poprace | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "baf5e37dc74e000e6fd15c8fe807e9a7e33c8e68",
+      "sha256": "8f28969c8dec6570b2c89151c97cb7e177c9778e085c42daf080f3aefbfb1a63",
+      "sourceThumbnailSha256": "7b9cb69ab1410079a8306ac7f423a15f3750c9f7f53fea1090c5b97bc852a987"
+    },
+    {
+      "id": "wc-5997ff35947b13eab9d4f84862ad859565e75927",
+      "vehicleId": "wd-q122780476",
+      "editionId": null,
+      "variantId": null,
+      "brand": "ICH-X",
+      "model": "ICH-X K2",
+      "year": "2022",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e1c70aa1e6a03c94671122b777d3cb0b4d539fc2d74ec0a8c6c3c2ff926df803.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:ICH-X_K2_2.0_Turbo_Diesel.jpg",
+      "sourceName": "File:ICH-X K2 2.0 Turbo Diesel.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/de/ICH-X_K2_2.0_Turbo_Diesel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:ICH-X K2 2.0 Turbo Diesel.jpg \u2014 Seqistar | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "5997ff35947b13eab9d4f84862ad859565e75927",
+      "sha256": "e1c70aa1e6a03c94671122b777d3cb0b4d539fc2d74ec0a8c6c3c2ff926df803",
+      "sourceThumbnailSha256": "5628bb900f8fa0f73be57b861d3d0af5cad3dc7b47e080aaafc1bcaf7cd70dfb"
+    },
+    {
+      "id": "wc-c58cc5c6ad6fc45f40a431c7c2c582efd3252b74",
+      "vehicleId": "wd-q124302862",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Sportequipe",
+      "model": "Sportequipe 8",
+      "year": "2023",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/ca91ad8b58316bf14d10cd39be34a799de3c6b831341411dd3a2cb1cd5d513bf.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sportequipe_S8_PHEV_1.jpg",
+      "sourceName": "File:Sportequipe S8 PHEV 1.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/97/Sportequipe_S8_PHEV_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Sportequipe S8 PHEV 1.jpg \u2014 Seqistar | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "c58cc5c6ad6fc45f40a431c7c2c582efd3252b74",
+      "sha256": "ca91ad8b58316bf14d10cd39be34a799de3c6b831341411dd3a2cb1cd5d513bf",
+      "sourceThumbnailSha256": "aa4a0c524d61e6becb053323c0f604f98d15e7eb88f1e4085dd607b2f6505c07"
+    },
+    {
+      "id": "wc-9f0fc6e15853df5fb020fbf381d017d3ea668190",
+      "vehicleId": "wd-q125491308",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Arcfox",
+      "model": "Arcfox Alpha T5",
+      "year": "2023",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/71bc40c1541455431e1c1128f1c739dd8f74c9d251a31c2d0c2caa1b03287381.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arcfox_%CE%B1-T5_002.jpg",
+      "sourceName": "File:Arcfox \u03b1-T5 002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Arcfox_%CE%B1-T5_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Arcfox \u03b1-T5 002.jpg \u2014 Zoerides | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "9f0fc6e15853df5fb020fbf381d017d3ea668190",
+      "sha256": "71bc40c1541455431e1c1128f1c739dd8f74c9d251a31c2d0c2caa1b03287381",
+      "sourceThumbnailSha256": "efd08cbeca88c84f0b9548dd30a497c9c7082050f70e55abe1f624b51a4c2536"
+    },
+    {
+      "id": "wc-bda21889dabe3ea9f675a6efe73d00cd7365d628",
+      "vehicleId": "wd-q125491308",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Arcfox",
+      "model": "Arcfox Alpha T5",
+      "year": "2023",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1cb227d4d3af0293dcf7e4bf3b9f0bab5cdb36098adab12cae729840e4496fa1.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arcfox_%CE%B1-T5_003.jpg",
+      "sourceName": "File:Arcfox \u03b1-T5 003.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Arcfox_%CE%B1-T5_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Arcfox \u03b1-T5 003.jpg \u2014 Zoerides | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "bda21889dabe3ea9f675a6efe73d00cd7365d628",
+      "sha256": "1cb227d4d3af0293dcf7e4bf3b9f0bab5cdb36098adab12cae729840e4496fa1",
+      "sourceThumbnailSha256": "45d8a03ae18b031df7a0a83e08370d82873c0b03efab32464ca0468cdbb3e046"
+    },
+    {
+      "id": "wc-bbd4b42645cef1b05599b8fffc187f9a66fbfa31",
+      "vehicleId": "wd-q127425702",
+      "editionId": null,
+      "variantId": null,
+      "brand": "DR Automobiles Groupe",
+      "model": "DR PK8",
+      "year": "2023",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8aa3e47db1cdd5a2cbb6df64cbac8d55a77340cf64cb03c96bfe18f8e790be9c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DR_PK8.jpg",
+      "sourceName": "File:DR PK8.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b5/DR_PK8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:DR PK8.jpg \u2014 Seqistar | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "bbd4b42645cef1b05599b8fffc187f9a66fbfa31",
+      "sha256": "8aa3e47db1cdd5a2cbb6df64cbac8d55a77340cf64cb03c96bfe18f8e790be9c",
+      "sourceThumbnailSha256": "46ffd20c73afaeaeed3d9a52c9be2aa296716a0d0b253011d006c15dba5e74fa"
+    },
+    {
+      "id": "wc-9e85f82a8bd9f459220b4337efb2673cd62b5059",
+      "vehicleId": "wd-q127425702",
+      "editionId": null,
+      "variantId": null,
+      "brand": "DR Automobiles Groupe",
+      "model": "DR PK8",
+      "year": "2023",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3dacac348c171170fdad011881af5bd17fb7bb725cd41118ec8a397df73a4cc7.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_DR_PK8.jpg",
+      "sourceName": "File:2024 DR PK8.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/50/2024_DR_PK8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2024 DR PK8.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "9e85f82a8bd9f459220b4337efb2673cd62b5059",
+      "sha256": "3dacac348c171170fdad011881af5bd17fb7bb725cd41118ec8a397df73a4cc7",
+      "sourceThumbnailSha256": "bb78972f03a4fab5be7ac626a2e037668ed7bd516a6a6d2f9a997442266de4fa"
+    },
+    {
+      "id": "wc-5a51de4b167f63b2fca923babfad408f05f2bb2c",
+      "vehicleId": "wd-q127604610",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO 7",
+      "year": "2023",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/6d6983b9e346af7c301f0fa23d9610895bd2462f501c4f884b916f8cd33b7bcd.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:EVO_7_1.5_Turbo_DCT.jpg",
+      "sourceName": "File:EVO 7 1.5 Turbo DCT.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e7/EVO_7_1.5_Turbo_DCT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:EVO 7 1.5 Turbo DCT.jpg \u2014 AbacRiot | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "5a51de4b167f63b2fca923babfad408f05f2bb2c",
+      "sha256": "6d6983b9e346af7c301f0fa23d9610895bd2462f501c4f884b916f8cd33b7bcd",
+      "sourceThumbnailSha256": "590724907d7a361ede0c3a056a887a130096c6e79f402e5e458f2697ffb81c73"
+    },
+    {
+      "id": "wc-d06eaece2b592df7dd1b071ff0ed3ccdcfe9d203",
+      "vehicleId": "wd-q127604610",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO 7",
+      "year": "2023",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/839b40f81360b69eb1d9afc55bca90fd9d50a63507b67ee0aa5a22b2f7a713cd.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:EVO_7.jpg",
+      "sourceName": "File:EVO 7.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/45/EVO_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:EVO 7.jpg \u2014 Seqistar | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d06eaece2b592df7dd1b071ff0ed3ccdcfe9d203",
+      "sha256": "839b40f81360b69eb1d9afc55bca90fd9d50a63507b67ee0aa5a22b2f7a713cd",
+      "sourceThumbnailSha256": "fea05104c45a295d1b3234fff273c785dfeaa03c15b80f39320492ff7861a466"
+    },
+    {
+      "id": "wc-b1dc333108d66678b35d0775f65fd53cc2ff8b83",
+      "vehicleId": "wd-q129177268",
+      "editionId": null,
+      "variantId": null,
+      "brand": "JAC Group",
+      "model": "JAC Yiwei 3",
+      "year": "2023",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/9927b9ebcd28058c4ab1b6da58202f4af080c78c879a7cace0cd5b26de920ef0.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:JAC_Yiwei_3_001.jpg",
+      "sourceName": "File:JAC Yiwei 3 001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7a/JAC_Yiwei_3_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:JAC Yiwei 3 001.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "b1dc333108d66678b35d0775f65fd53cc2ff8b83",
+      "sha256": "9927b9ebcd28058c4ab1b6da58202f4af080c78c879a7cace0cd5b26de920ef0",
+      "sourceThumbnailSha256": "41895e4765da47966003fb649f5141fb8b9282288f1019577c188064f124731c"
+    },
+    {
+      "id": "wc-688b6b9e5ea9ec1cb2b1a75dec6f87940a256ebd",
+      "vehicleId": "wd-q129177268",
+      "editionId": null,
+      "variantId": null,
+      "brand": "JAC Group",
+      "model": "JAC Yiwei 3",
+      "year": "2023",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/46d81400ddbedf8d6879fa850bcfa3e36a2a22ffc1f22d5aa678f8d1e6d14be7.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:JAC_Yiwei_3_002.jpg",
+      "sourceName": "File:JAC Yiwei 3 002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d3/JAC_Yiwei_3_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:JAC Yiwei 3 002.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "688b6b9e5ea9ec1cb2b1a75dec6f87940a256ebd",
+      "sha256": "46d81400ddbedf8d6879fa850bcfa3e36a2a22ffc1f22d5aa678f8d1e6d14be7",
+      "sourceThumbnailSha256": "d7bd717ca00b7aa3628699d78acf7b920fbc9fc4c06942207a632bdcbf4a8803"
+    },
+    {
+      "id": "wc-9844022053fc29c5affe9f31ba098365e92b4949",
+      "vehicleId": "wd-q130223132",
+      "editionId": null,
+      "variantId": null,
+      "brand": "\u0160koda Auto",
+      "model": "\u0160koda Kylaq",
+      "year": "2024",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4d894a2fc11fccd4c15d2dd05d28b878a56f09457f515b033e294b6d233dce8a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_81.jpg",
+      "sourceName": "File:4th International Auto Show, Bangalore (2025) 81.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/19/4th_International_Auto_Show%2C_Bangalore_%282025%29_81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:4th International Auto Show, Bangalore (2025) 81.jpg \u2014 Gpkp | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "9844022053fc29c5affe9f31ba098365e92b4949",
+      "sha256": "4d894a2fc11fccd4c15d2dd05d28b878a56f09457f515b033e294b6d233dce8a",
+      "sourceThumbnailSha256": "68d8858755d98f542b76d660f8a7760bcf3fd41574501b04b5861e3cbd576f1d"
+    },
+    {
+      "id": "wc-2c1b32fac6f66e1697c33756de3bc8cb7be88165",
+      "vehicleId": "wd-q131190341",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Dongfeng Nissan Passenger Vehicle Company",
+      "model": "Nissan N7",
+      "year": "2025",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3a03003d2aa6fd82221f1f40ba6933ca4357c7d60ace528dbc2a41cc35465b3f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_N7_001.jpg",
+      "sourceName": "File:Nissan N7 001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/44/Nissan_N7_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Nissan N7 001.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "2c1b32fac6f66e1697c33756de3bc8cb7be88165",
+      "sha256": "3a03003d2aa6fd82221f1f40ba6933ca4357c7d60ace528dbc2a41cc35465b3f",
+      "sourceThumbnailSha256": "86b29afc93627d12168c729a6f02213d532287398b4ebf7c1d3113f008ecc581"
+    },
+    {
+      "id": "wc-414222cc42a968a52dbd3cfbf0b77143bb2861c8",
+      "vehicleId": "wd-q131190341",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Dongfeng Nissan Passenger Vehicle Company",
+      "model": "Nissan N7",
+      "year": "2025",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5c182857276d19ed48759fd019abf4a02943f8b8da9c0a3d0ec7b7947af82aea.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_N7_002.jpg",
+      "sourceName": "File:Nissan N7 002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/11/Nissan_N7_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Nissan N7 002.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "414222cc42a968a52dbd3cfbf0b77143bb2861c8",
+      "sha256": "5c182857276d19ed48759fd019abf4a02943f8b8da9c0a3d0ec7b7947af82aea",
+      "sourceThumbnailSha256": "af7c4f9082ffb23d3db41b456e08b6fba50dd92d961f2febbbb48ebe5b39780f"
+    },
+    {
+      "id": "wc-fbbccbb62127ddaf75c1ec8a8feb5e27b4cf2b07",
+      "vehicleId": "wd-q133829013",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO Cross 4",
+      "year": "2022",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5d4e891fec21c85cc2e8a1b96c14fb3d6fb4a584a6a0f4f4ca02f786c7236519.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:EVO_Cross_4.jpg",
+      "sourceName": "File:EVO Cross 4.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/33/EVO_Cross_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:EVO Cross 4.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "fbbccbb62127ddaf75c1ec8a8feb5e27b4cf2b07",
+      "sha256": "5d4e891fec21c85cc2e8a1b96c14fb3d6fb4a584a6a0f4f4ca02f786c7236519",
+      "sourceThumbnailSha256": "5139190abc14d0f4a19b55510101de67e35d7cd1d3a38125ea29e513a1bf2ee2"
+    },
+    {
+      "id": "wc-435c2a1d98ffa0745bc0f5e357d2685e1e7041e6",
+      "vehicleId": "wd-q133829013",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO Cross 4",
+      "year": "2022",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/75286456f24e23d606641cb6aff8362f593d52108777d751b6825ef0891c61f0.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Evo_Cross_4_2024.jpg",
+      "sourceName": "File:Evo Cross 4 2024.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/16/Evo_Cross_4_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Evo Cross 4 2024.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "435c2a1d98ffa0745bc0f5e357d2685e1e7041e6",
+      "sha256": "75286456f24e23d606641cb6aff8362f593d52108777d751b6825ef0891c61f0",
+      "sourceThumbnailSha256": "2d068c2f9077ef44ecd40d55127808b46f01d0a272bbc9d50f4c68e8e7faa7eb"
+    },
+    {
+      "id": "wc-1d03ee0cefbef5cee98900c4955e357d0cc79406",
+      "vehicleId": "wd-q134112843",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Deepal",
+      "model": "Deepal S09",
+      "year": "2025",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/938ee4e30675100d074d1e3d11c110c8256e4ff2b15247caf743a85ad6cc8e01.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Deepal_S09_001.jpg",
+      "sourceName": "File:Deepal S09 001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/08/Deepal_S09_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Deepal S09 001.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "1d03ee0cefbef5cee98900c4955e357d0cc79406",
+      "sha256": "938ee4e30675100d074d1e3d11c110c8256e4ff2b15247caf743a85ad6cc8e01",
+      "sourceThumbnailSha256": "6f1923b859e44c0199823867afb78f46aa95f7f2ab7eec16f6041c99667e2500"
+    },
+    {
+      "id": "wc-55c4e5a7f4cce45398ba75ce07121a8f52186e8b",
+      "vehicleId": "wd-q134112843",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Deepal",
+      "model": "Deepal S09",
+      "year": "2025",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e506d65c08d380d018f1732bfb1d1a482c4183b1c5a6ca4a292a4a9129a498a7.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Deepal_S09_002.jpg",
+      "sourceName": "File:Deepal S09 002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/14/Deepal_S09_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Deepal S09 002.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "55c4e5a7f4cce45398ba75ce07121a8f52186e8b",
+      "sha256": "e506d65c08d380d018f1732bfb1d1a482c4183b1c5a6ca4a292a4a9129a498a7",
+      "sourceThumbnailSha256": "05dcfa6e2d8236fcb8a0431dda9a6811afd554c0fc99b8678185c72cd6c3d7b2"
+    },
+    {
+      "id": "wc-bb9a824c5637deae2152cddff01fa7ac45823ebb",
+      "vehicleId": "wd-q134275568",
+      "editionId": null,
+      "variantId": null,
+      "brand": "ICH-X",
+      "model": "ICH-X K3",
+      "year": "2025",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/10c0947b9e965b65d80bcfc9dfc553f9d98f612281483b260af19c94ea76d3af.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:ICH-X_K3_Salone_di_Torino_1.jpg",
+      "sourceName": "File:ICH-X K3 Salone di Torino 1.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/db/ICH-X_K3_Salone_di_Torino_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:ICH-X K3 Salone di Torino 1.jpg \u2014 Sequipe | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "bb9a824c5637deae2152cddff01fa7ac45823ebb",
+      "sha256": "10c0947b9e965b65d80bcfc9dfc553f9d98f612281483b260af19c94ea76d3af",
+      "sourceThumbnailSha256": "1923fc6b7189cb40ff58416884bc5e4748220408ce8d3982ddc2f14c09647ffd"
+    },
+    {
+      "id": "wc-c8f632d7f9fe3baa65d63eb06ec84cdeec2f8c3e",
+      "vehicleId": "wd-q134275568",
+      "editionId": null,
+      "variantId": null,
+      "brand": "ICH-X",
+      "model": "ICH-X K3",
+      "year": "2025",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/0c5b56f015da87df806d4204d7d850c87d7b95f66697747b27f7c99614dcdea9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:ICH-X_K3_Salone_di_Torino_2.jpg",
+      "sourceName": "File:ICH-X K3 Salone di Torino 2.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/38/ICH-X_K3_Salone_di_Torino_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:ICH-X K3 Salone di Torino 2.jpg \u2014 Sequipe | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "c8f632d7f9fe3baa65d63eb06ec84cdeec2f8c3e",
+      "sha256": "0c5b56f015da87df806d4204d7d850c87d7b95f66697747b27f7c99614dcdea9",
+      "sourceThumbnailSha256": "82624db2edd58d3ae3e8033836c1a623195bec4190930208eabe4e734d769c5a"
+    },
+    {
+      "id": "wc-a9e0c4cce893311de1748d0beb6029b68a17888f",
+      "vehicleId": "wd-q134375827",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Elexio",
+      "year": "2025",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8f43aeb76d6ef35c0bb1a4da4ac2d2c5f14e90872a323624cd2d1a270a63872d.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Elexio_002.jpg",
+      "sourceName": "File:Hyundai Elexio 002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Hyundai_Elexio_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai Elexio 002.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "a9e0c4cce893311de1748d0beb6029b68a17888f",
+      "sha256": "8f43aeb76d6ef35c0bb1a4da4ac2d2c5f14e90872a323624cd2d1a270a63872d",
+      "sourceThumbnailSha256": "bfda375dc99a5889abcbaa43ad76f1f537d1209112aefd7a737eefcfa68c5698"
+    },
+    {
+      "id": "wc-848123438516081833972b8de8b70abf4ec7b5dd",
+      "vehicleId": "wd-q134375827",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Elexio",
+      "year": "2025",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5ad0093133799e64e4d3a11e882defc133ae6b56de66641d6e320f1348416a6e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Elexio_001.jpg",
+      "sourceName": "File:Hyundai Elexio 001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/26/Hyundai_Elexio_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai Elexio 001.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "848123438516081833972b8de8b70abf4ec7b5dd",
+      "sha256": "5ad0093133799e64e4d3a11e882defc133ae6b56de66641d6e320f1348416a6e",
+      "sourceThumbnailSha256": "36993428f01c047325747854c009e6e9889c1cb3628eb0fc3c6e28e4282b6f44"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1207,
+  "balance_scan_offset": 1208,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 325,
+  "balance_priority_cycle": 326,
   "model_retry_after": {
     "Q114344844": 1798210858,
     "Q104904487": 1798210879,
@@ -45041,7 +45902,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 1580,
+  "discovery_priority_cycle": 1585,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -45194,7 +46055,7 @@
       "until": 1798225292
     },
     "direct-2020+": {
-      "cursor": "Q120562322",
+      "cursor": "Q134375827",
       "until": 0
     },
     "brand-2015-19": {
