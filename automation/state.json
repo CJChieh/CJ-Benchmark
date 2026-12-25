@@ -51824,16 +51824,67 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9414
       }
+    },
+    {
+      "id": "wc-0c7c45590dd752ee7d95cce051da11e11ce15e7d",
+      "vehicleId": "wd-q130527663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "XPeng P7+",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d0ce4b7a0b911d43f33b1eccc6abedda1af43bf29ebd8e08aacba44d1fa7461a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7%2B_in_a_parking_garage.jpg",
+      "sourceName": "File:XPeng P7+ in a parking garage.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/dd/XPeng_P7%2B_in_a_parking_garage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng P7+ in a parking garage.jpg \u2014 GZrex | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "0c7c45590dd752ee7d95cce051da11e11ce15e7d",
+      "sha256": "d0ce4b7a0b911d43f33b1eccc6abedda1af43bf29ebd8e08aacba44d1fa7461a",
+      "sourceThumbnailSha256": "800062b3268af39738d6149e9c259ba4578c984fdfa88ff27248466c55a6ccd1"
+    },
+    {
+      "id": "wc-9da6d5c6b291708baf0e6d0bdc32a988b3ae994f",
+      "vehicleId": "wd-q130527663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "XPeng P7+",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/25643e1d301b8abae4efc32653c439633b69e7910bfeee9a76b48e25d5edb875.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7%2B_005.jpg",
+      "sourceName": "File:XPeng P7+ 005.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b9/XPeng_P7%2B_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng P7+ 005.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "9da6d5c6b291708baf0e6d0bdc32a988b3ae994f",
+      "sha256": "25643e1d301b8abae4efc32653c439633b69e7910bfeee9a76b48e25d5edb875",
+      "sourceThumbnailSha256": "503f1033d1e4de748b26d7ad8d095417381dcc7ded6ba06f4d347c454a8f5ec7"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1396,
+  "balance_scan_offset": 1397,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 413,
+  "balance_priority_cycle": 414,
   "model_retry_after": {
-    "Q21233131": 1798214375,
-    "Q64151961": 1798214377,
-    "Q24514423": 1798214380,
     "Q120562322": 1798225300,
     "Q107211543": 1798225317,
     "Q124790537": 1798225348,
@@ -51986,7 +52037,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 4344,
+  "discovery_priority_cycle": 4372,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -52178,5 +52229,5 @@
     "Q24732059",
     "Q99643351"
   ],
-  "search_backoff_until": 1798214459
+  "search_backoff_until": 1798219840
 }
