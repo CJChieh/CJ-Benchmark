@@ -55398,12 +55398,39 @@
       "commonsSha": "ffff2df40e6a8aa9f19242dcba20779af97135e1",
       "sha256": "bf7abbe09664d228fc5757eadf6742f09e2547a500e994872b5e087167fc56e3",
       "sourceThumbnailSha256": "e92ff0c1e27fa10657eff7359305855bbb8c17e28a6a078915c1c0e748a2f7fa"
+    },
+    {
+      "id": "wc-5a48b7eed3bb871b41bd8aa2fe7ff5cc2093dece",
+      "vehicleId": "wd-q25379342",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mazda",
+      "model": "Mazda Koeru",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/778e56930788eefcf3c96cf126b2a9765af16a6df88251e1b204c4aec26a9100.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_44th_Tokyo_Motor_Show_2015_7_(22546402530).jpg",
+      "sourceName": "File:The 44th Tokyo Motor Show 2015 7 (22546402530).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/50/The_44th_Tokyo_Motor_Show_2015_7_%2822546402530%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:The 44th Tokyo Motor Show 2015 7 (22546402530).jpg \u2014 TAKA@P.P.R.S | The 44th Tokyo Motor Show 2015_7 | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "5a48b7eed3bb871b41bd8aa2fe7ff5cc2093dece",
+      "sha256": "778e56930788eefcf3c96cf126b2a9765af16a6df88251e1b204c4aec26a9100",
+      "sourceThumbnailSha256": "7dec24839fe6d3e05b35ec2d34701e5eadc14c92091c5936dbefa2d761229a64"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1550,
+  "balance_scan_offset": 1551,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 487,
+  "balance_priority_cycle": 488,
   "model_retry_after": {
     "Q111210349": 1798235846,
     "Q118288024": 1798235848,
@@ -55506,7 +55533,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 7456,
+  "discovery_priority_cycle": 7484,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
