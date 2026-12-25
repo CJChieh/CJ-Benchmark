@@ -49258,14 +49258,40 @@
       "commonsSha": "768c6f6a9f31972b916fe5794b550484613f5bf5",
       "sha256": "3dd945985deba23783fd0c624aafe884d87ea0825cc394b87737603828c2e798",
       "sourceThumbnailSha256": "ab430bc60183a4bb52018858abc19040c9f37be58d1be759936ba3ca118e5a59"
+    },
+    {
+      "id": "wc-0de0b686998e2be939887898089a55f4c044bba0",
+      "vehicleId": "wd-q106793330",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Audi AG",
+      "model": "Audi A6 e-tron",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c531ce86b5d925c70035bb390dad168b186ca411fc4b3d6d127607c66a73281f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Audi_A6L_e-tron_MY2026_IMG02.jpg",
+      "sourceName": "File:Audi A6L e-tron MY2026 IMG02.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Audi_A6L_e-tron_MY2026_IMG02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Audi A6L e-tron MY2026 IMG02.jpg \u2014 Poprace | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "0de0b686998e2be939887898089a55f4c044bba0",
+      "sha256": "c531ce86b5d925c70035bb390dad168b186ca411fc4b3d6d127607c66a73281f",
+      "sourceThumbnailSha256": "0b7aaf622b5bd2f902e425314951f8fabb9680692f5d382c6a0044678bc85240"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 1346,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 381,
+  "balance_priority_cycle": 382,
   "model_retry_after": {
-    "Q113380367": 1798213481,
     "Q54850424": 1798213525,
     "Q99342695": 1798213550,
     "Q113288890": 1798213552,
@@ -49436,7 +49462,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 3896,
+  "discovery_priority_cycle": 3924,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
