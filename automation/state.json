@@ -47605,14 +47605,40 @@
       "commonsSha": "745aa8e46f668f96b287285ebed7ab48cb5c087b",
       "sha256": "be7830ff3b09bb1d2cb14fbd556d1bcddd21c4867e9fce9f8bce836efe3cd5f9",
       "sourceThumbnailSha256": "b306040d0793d21cd51c8d53b14766342f9eb184dcac34abbff6c54179752a98"
+    },
+    {
+      "id": "wc-dc7858ecf2378772528e6a5c5e810c991e6dd2ea",
+      "vehicleId": "volvoex90",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volvo",
+      "model": "EX90",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric SUV",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/45222d8c4d8d3dedca38b9d2ca815eabec76fdade25d6c588c9076279bede69a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:At_World_of_Volvo_2026_360.jpg",
+      "sourceName": "File:At World of Volvo 2026 360.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/90/At_World_of_Volvo_2026_360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:At World of Volvo 2026 360.jpg \u2014 Photograph by Mike Peel ( www.mikepeel.net ). | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "dc7858ecf2378772528e6a5c5e810c991e6dd2ea",
+      "sha256": "45222d8c4d8d3dedca38b9d2ca815eabec76fdade25d6c588c9076279bede69a",
+      "sourceThumbnailSha256": "c58a9326046dee1ef0e816fdbaaf4df8e8657663fe36f5bc4a06c55718c0c15c"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 1268,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 341,
+  "balance_priority_cycle": 342,
   "model_retry_after": {
-    "Q114344844": 1798210858,
     "Q104904487": 1798210879,
     "Q109535581": 1798210891,
     "Q111924369": 1798210898,
@@ -47785,7 +47811,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 3000,
+  "discovery_priority_cycle": 3028,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
