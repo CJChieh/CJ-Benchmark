@@ -53946,12 +53946,39 @@
       "commonsSha": "d73b74320b7c78f5e41c1cca9253e8da2b03b5b4",
       "sha256": "32047db68a381f41b454d23563264315c68d0a369708eb47120e9a58851b844a",
       "sourceThumbnailSha256": "9bbd281c6fda79a8bbdfc13674e250d363c3b96806b5ae3f2558c7ed1e9bf403"
+    },
+    {
+      "id": "wc-1724be963b7e5c0a50786e1fa00dfa853079e8d5",
+      "vehicleId": "wd-q133828814",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO 6 (2024)",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/456d961a6736bf9e4af0f76476232a5eb1dd5aab4485555accf249f96a3714b1.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:EVO_6_Salone_di_Torino_1.jpg",
+      "sourceName": "File:EVO 6 Salone di Torino 1.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/10/EVO_6_Salone_di_Torino_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:EVO 6 Salone di Torino 1.jpg \u2014 Sequipe | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "1724be963b7e5c0a50786e1fa00dfa853079e8d5",
+      "sha256": "456d961a6736bf9e4af0f76476232a5eb1dd5aab4485555accf249f96a3714b1",
+      "sourceThumbnailSha256": "eb77a3c7cc9fa0660b922fb0ec934f717cd2473f9ce5400ab63492730ff15780"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1480,
+  "balance_scan_offset": 1481,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 458,
+  "balance_priority_cycle": 459,
   "model_retry_after": {
     "Q114344844": 1798232488,
     "Q104904487": 1798232489,
