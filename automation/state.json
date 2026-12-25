@@ -40487,12 +40487,66 @@
       "commonsSha": "1b12e58c5f7876684d1f3f2d9bc1f57450fcdcf6",
       "sha256": "80a44a63438a7ca71f53f24d923817cce5c911e509471d0a81d38af2eff4ec5d",
       "sourceThumbnailSha256": "587f0bf8576dba50b2a975614d85abde3f37c1fed62f2de695b7751035740b3a"
+    },
+    {
+      "id": "wc-55b6d187264f203e5ae310fc8d6617e574a5cf43",
+      "vehicleId": "wd-q29993764",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Sc\u00e9nic IV",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/931e14890dcbe6ff4ce9543a791e1e53d6acd88e16308e03f697ce9de7df10a5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2016-03-01_Geneva_Motor_Show_1291.JPG",
+      "sourceName": "File:2016-03-01 Geneva Motor Show 1291.JPG",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/08/2016-03-01_Geneva_Motor_Show_1291.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2016-03-01 Geneva Motor Show 1291.JPG \u2014 Norbert Aepli, Switzerland ( User:Noebu ) | Own work | Norbert Aepli, Switzerland | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "55b6d187264f203e5ae310fc8d6617e574a5cf43",
+      "sha256": "931e14890dcbe6ff4ce9543a791e1e53d6acd88e16308e03f697ce9de7df10a5",
+      "sourceThumbnailSha256": "7bde058c3058e3bf1cafc480611ffaec6c34014995afe9778a9d59469d1b3011"
+    },
+    {
+      "id": "wc-fe3ba82a03b86f4e544cdb63948caecb7ef67d14",
+      "vehicleId": "wd-q29993764",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Sc\u00e9nic IV",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/89818f813ee1b6cd9e8162589105cc4012cd1e3b7b296c7a841ea5a5c3bfece5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2016-03-01_Geneva_Motor_Show_1293.JPG",
+      "sourceName": "File:2016-03-01 Geneva Motor Show 1293.JPG",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/16/2016-03-01_Geneva_Motor_Show_1293.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2016-03-01 Geneva Motor Show 1293.JPG \u2014 Norbert Aepli, Switzerland ( User:Noebu ) | Own work | Norbert Aepli, Switzerland | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "fe3ba82a03b86f4e544cdb63948caecb7ef67d14",
+      "sha256": "89818f813ee1b6cd9e8162589105cc4012cd1e3b7b296c7a841ea5a5c3bfece5",
+      "sourceThumbnailSha256": "6122729b4710c28ee089e8d80f97186e8b7dd44afd886a6d3611b98393f5f3df"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1089,
+  "balance_scan_offset": 1091,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 279,
+  "balance_priority_cycle": 280,
   "model_retry_after": {
     "Q115676404": 1798199814,
     "Q133828814": 1798199816,
@@ -40550,11 +40604,12 @@
     "Q101479666": 1798212498,
     "Q107140450": 1798212499,
     "Q126855590": 1798212524,
-    "Q121436393": 1798212526
+    "Q121436393": 1798212526,
+    "Q45273105": 1798212550
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 928,
+  "discovery_priority_cycle": 956,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
