@@ -54885,12 +54885,39 @@
       "commonsSha": "e639cf088cb0efbe48ddbbb6d64d1675765b3e17",
       "sha256": "b6e7595d1517775ac6630129da3f72511f8e4f4962bd9091780c07ce8ecb2caa",
       "sourceThumbnailSha256": "27d5958ef7099df433fff4fb324d673366fde942bc3233460628a22a57d582bf"
+    },
+    {
+      "id": "wc-8a52372c816b53cd3c0c6c11b603777cf56f24a2",
+      "vehicleId": "wd-q118120953",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Toyota",
+      "model": "Crown Sport",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/ef20ab76d6f256f1aa1abc0b12b05688293b42c2505f09a84dc83a55d90fd336.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota_Crown_Sport_Z.jpg",
+      "sourceName": "File:Toyota Crown Sport Z.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Toyota_Crown_Sport_Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Toyota Crown Sport Z.jpg \u2014 TTTNIS | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "8a52372c816b53cd3c0c6c11b603777cf56f24a2",
+      "sha256": "ef20ab76d6f256f1aa1abc0b12b05688293b42c2505f09a84dc83a55d90fd336",
+      "sourceThumbnailSha256": "8d6d582cff82fb26b3e59215e2fe31cbfdd3a97c883f670dd33ca1d2fa2fb786"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1526,
+  "balance_scan_offset": 1531,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 476,
+  "balance_priority_cycle": 477,
   "model_retry_after": {
     "Q26186522": 1798234078,
     "Q124796254": 1798234079,
@@ -55019,7 +55046,11 @@
     "Q135557750": 1798247839,
     "Q114344844": 1798254118,
     "Q104904487": 1798254122,
-    "Q136388844": 1798255654
+    "Q136388844": 1798255654,
+    "Q106859601": 1798255672,
+    "Q109967114": 1798255674,
+    "Q116821965": 1798255676,
+    "Q65147581": 1798255679
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
