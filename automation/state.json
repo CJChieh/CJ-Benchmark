@@ -48772,15 +48772,40 @@
       "commonsSha": "1054cc1c09ce31ad25eb2da609f123ab6962b806",
       "sha256": "aa4f5136e84e629f185bc0d1715bf1e0ded34b7bf676527e6c95b3084e4d104d",
       "sourceThumbnailSha256": "ffdf96db72e85e25a0184585ebd655a14478dc5a2d37cb3e2f91daea2ad7fae1"
+    },
+    {
+      "id": "wc-cb630f8b93d4a8edebdb5060dc3717bec29c22b3",
+      "vehicleId": "wd-q121436393",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-AMG",
+      "model": "Mercedes-AMG C192",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/bbea111d1389b3943fcb77a36b54623fb3ff84eb4a7ba2831bc68296478efbe7.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT,_EMS_2024,_Essen_(P1032112).jpg",
+      "sourceName": "File:Mercedes-AMG GT, EMS 2024, Essen (P1032112).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Mercedes-AMG_GT%2C_EMS_2024%2C_Essen_%28P1032112%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Mercedes-AMG GT, EMS 2024, Essen (P1032112).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "cb630f8b93d4a8edebdb5060dc3717bec29c22b3",
+      "sha256": "bbea111d1389b3943fcb77a36b54623fb3ff84eb4a7ba2831bc68296478efbe7",
+      "sourceThumbnailSha256": "27bb10c75e4791ba16742980d9a5cd19b9c2e2d1b5d1bf1aaab77fbd10e0e6df"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1323,
+  "balance_scan_offset": 1327,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 369,
+  "balance_priority_cycle": 370,
   "model_retry_after": {
-    "Q126855590": 1798212524,
-    "Q121436393": 1798212526,
     "Q45273105": 1798212550,
     "Q106553049": 1798212668,
     "Q122700951": 1798212689,
@@ -48934,11 +48959,14 @@
     "Q26186522": 1798234078,
     "Q124796254": 1798234079,
     "Q113960878": 1798234105,
-    "Q105642743": 1798234107
+    "Q105642743": 1798234107,
+    "Q123485459": 1798234128,
+    "Q107140450": 1798234129,
+    "Q85793017": 1798234130
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 3420,
+  "discovery_priority_cycle": 3448,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
