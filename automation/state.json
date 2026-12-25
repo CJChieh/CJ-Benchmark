@@ -1,5 +1,5 @@
 {
-  "cursor": "Q142393756",
+  "cursor": "Q74955156",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -55020,16 +55020,67 @@
       "commonsSha": "dfadeb1412805aba1feab1ffa92c56abc6f646ce",
       "sha256": "a8cdb6609d964d5f3b3317a958498b487188c7a8e74b7fb6247338ec42639c0d",
       "sourceThumbnailSha256": "fe99878e1e5c890fe976c1e5cf220819e2d202ec152dbabc99794cc9995ee883"
+    },
+    {
+      "id": "wc-867da824d91debdfefb6a82e91e1963ceb7465d5",
+      "vehicleId": "wd-q55523987",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO 4",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/64a861536a80485fdd700d3f1519a95a33d31f651f35e061f353e02610be05ce.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DR_Automobiles,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0486).jpg",
+      "sourceName": "File:DR Automobiles, GIMS 2019, Le Grand-Saconnex (GIMS0486).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/ca/DR_Automobiles%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0486%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:DR Automobiles, GIMS 2019, Le Grand-Saconnex (GIMS0486).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "867da824d91debdfefb6a82e91e1963ceb7465d5",
+      "sha256": "64a861536a80485fdd700d3f1519a95a33d31f651f35e061f353e02610be05ce",
+      "sourceThumbnailSha256": "f1615546d0ddb31a0c29a7d21d82f1cfa22111165a08af802ec51be18549384e"
+    },
+    {
+      "id": "wc-7ebe55c21b9f96b77ee5dd923750e65c7353438f",
+      "vehicleId": "wd-q55523987",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO 4",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/30f1e73284cde438ec52670502e3a543aa40b2b1f99b3d902270c91dd2d5d120.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DR_4_Genf_2019_1Y7A5048.jpg",
+      "sourceName": "File:DR 4 Genf 2019 1Y7A5048.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/4e/DR_4_Genf_2019_1Y7A5048.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:DR 4 Genf 2019 1Y7A5048.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "7ebe55c21b9f96b77ee5dd923750e65c7353438f",
+      "sha256": "30f1e73284cde438ec52670502e3a543aa40b2b1f99b3d902270c91dd2d5d120",
+      "sourceThumbnailSha256": "1b9ed1b39107f156e1b63b34f787b59bfe99623ae1d68cf019ae937d9071668c"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1533,
+  "balance_scan_offset": 1537,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 479,
+  "balance_priority_cycle": 480,
   "model_retry_after": {
-    "Q108120003": 1798234155,
-    "Q114840014": 1798234157,
-    "Q110123748": 1798234158,
     "Q101479666": 1798234160,
     "Q97159640": 1798234212,
     "Q121436393": 1798234213,
@@ -55157,11 +55208,14 @@
     "Q125739580": 1798255713,
     "Q126689651": 1798255714,
     "Q126689657": 1798255714,
-    "Q135532758": 1798255715
+    "Q135532758": 1798255715,
+    "Q26186522": 1798255753,
+    "Q60771088": 1798255753,
+    "Q24732059": 1798255755
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 7383,
+  "discovery_priority_cycle": 7388,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -55338,11 +55392,11 @@
     },
     "nested-2015-19": {
       "cursor": "",
-      "until": 1798232719
+      "until": 1798255759
     },
     "direct-2015-19": {
-      "cursor": "",
-      "until": 1798232976
+      "cursor": "Q74955156",
+      "until": 0
     },
     "subclass-2015-19": {
       "cursor": "",
