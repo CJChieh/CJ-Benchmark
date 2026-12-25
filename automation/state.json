@@ -52175,12 +52175,39 @@
       "commonsSha": "3906a6dc54dcd3c36f17db7429a14e69e2960451",
       "sha256": "e4e5f2a9a7cf25718a764b0669f08a0ad74371cfb4943afe7149f6085608532e",
       "sourceThumbnailSha256": "d9425aea989d71b30a214060cd367ba03082a24061eebca17c422a464ab2fb1a"
+    },
+    {
+      "id": "wc-7b11d98ee7bd8e2b1fd1d314d833a5154f4b0fd9",
+      "vehicleId": "taycan",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Porsche",
+      "model": "Taycan",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric sports car",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2fb499d3d009a2b867953054acfac1bc1efdb2ce37050dc1a0a1390e13c24368.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan,_06-02-2024.jpg",
+      "sourceName": "File:2024 Porsche Taycan, 06-02-2024.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/1d/2024_Porsche_Taycan%2C_06-02-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2024 Porsche Taycan, 06-02-2024.jpg \u2014 Ethan Llamas | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "7b11d98ee7bd8e2b1fd1d314d833a5154f4b0fd9",
+      "sha256": "2fb499d3d009a2b867953054acfac1bc1efdb2ce37050dc1a0a1390e13c24368",
+      "sourceThumbnailSha256": "9b1e865cdc1dd8d2fbfe7f4015a988181aabef5e886508763df33faa59336d3c"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1404,
+  "balance_scan_offset": 1405,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 420,
+  "balance_priority_cycle": 421,
   "model_retry_after": {
     "Q120562322": 1798225300,
     "Q107211543": 1798225317,
