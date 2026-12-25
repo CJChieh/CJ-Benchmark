@@ -1,5 +1,5 @@
 {
-  "cursor": "Q99643351",
+  "cursor": "Q31836809",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -36672,9 +36672,9 @@
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1002,
+  "balance_scan_offset": 1008,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 234,
+  "balance_priority_cycle": 235,
   "model_retry_after": {
     "Q21233131": 1798184404,
     "Q64151961": 1798184408,
@@ -36704,11 +36704,18 @@
     "Q105975708": 1798184959,
     "Q110114350": 1798184961,
     "Q86663388": 1798184964,
-    "Q97171485": 1798184967
+    "Q97171485": 1798184967,
+    "Q115676404": 1798199814,
+    "Q133828814": 1798199816,
+    "Q135412223": 1798199818,
+    "Q135557750": 1798199819,
+    "Q137921385": 1798199821,
+    "Q125961985": 1798199823,
+    "Q31836809": 1798199827
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 426,
+  "discovery_priority_cycle": 428,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -36743,5 +36750,29 @@
     "Q105642743": 2021,
     "Q107571089": 2018
   },
-  "search_backoff_until": 1798179008
+  "search_backoff_until": 1798179008,
+  "v20_pending_models": {
+    "Q31836809": {
+      "brand": "Mini Hatch",
+      "model": "Mini John Cooper Works Rally",
+      "year": 2016,
+      "category": "Mini John Cooper Works Rally",
+      "reason": "no accepted photo",
+      "checked": 0
+    }
+  },
+  "v20_lanes": {
+    "subclass-2020+": {
+      "cursor": "",
+      "until": 1798199823
+    },
+    "category-2015-19": {
+      "cursor": "",
+      "until": 1798199823
+    }
+  },
+  "v20_initial_positions": [
+    "Q24732059",
+    "Q99643351"
+  ]
 }
