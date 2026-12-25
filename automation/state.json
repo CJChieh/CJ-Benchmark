@@ -52148,12 +52148,39 @@
       "commonsSha": "4d57d4f2cd3b1178fa43482e096173c672c47866",
       "sha256": "ccf317d307df5d2c5c6a9ee425b57b53b8f95bae35a5523b99e98b1962224962",
       "sourceThumbnailSha256": "076fbecd39fd1a74257f53a809dbb3c6a9412b23f325a1baf5d3a7a36e2a2dc9"
+    },
+    {
+      "id": "wc-3906a6dc54dcd3c36f17db7429a14e69e2960451",
+      "vehicleId": "wd-q28064385",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Arteon",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e4e5f2a9a7cf25718a764b0669f08a0ad74371cfb4943afe7149f6085608532e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Arteon_FL_IMG_3583.jpg",
+      "sourceName": "File:Volkswagen Arteon FL IMG 3583.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/09/Volkswagen_Arteon_FL_IMG_3583.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen Arteon FL IMG 3583.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "3906a6dc54dcd3c36f17db7429a14e69e2960451",
+      "sha256": "e4e5f2a9a7cf25718a764b0669f08a0ad74371cfb4943afe7149f6085608532e",
+      "sourceThumbnailSha256": "d9425aea989d71b30a214060cd367ba03082a24061eebca17c422a464ab2fb1a"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1403,
+  "balance_scan_offset": 1404,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 419,
+  "balance_priority_cycle": 420,
   "model_retry_after": {
     "Q120562322": 1798225300,
     "Q107211543": 1798225317,
@@ -52308,7 +52335,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 4428,
+  "discovery_priority_cycle": 4456,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
