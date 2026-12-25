@@ -1,5 +1,5 @@
 {
-  "cursor": "Q134375827",
+  "cursor": "Q142282231",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -2757,6 +2757,186 @@
           "year": "2025",
           "generation": "Unassigned",
           "source": "https://www.wikidata.org/wiki/Q134375827",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q134455869",
+      "qid": "Q134455869",
+      "brand": "Sportequipe",
+      "model": "Sportequipe 7 GTW",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-231a3e51716b5f615eeb089eca0e69f939e526fc",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q134455869-unknown",
+          "label": "Model reference",
+          "year": "2024",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q134455869",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q134455872",
+      "qid": "Q134455872",
+      "brand": "Sportequipe",
+      "model": "Sportequipe 6 GT",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-f910cc66e746425ef4aabc07941cdf8c0b051afa",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q134455872-unknown",
+          "label": "Model reference",
+          "year": "2024",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q134455872",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q135084540",
+      "qid": "Q135084540",
+      "brand": "Volvo",
+      "model": "Volvo EX60",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-a7ea2668888f71317b1c66ac6db97d8dbe2cd63c",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q135084540-unknown",
+          "label": "Model reference",
+          "year": "2025",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q135084540",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q136088543",
+      "qid": "Q136088543",
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID. Polo",
+      "origin": "Germany",
+      "body": "Unspecified",
+      "cover": "wc-5f09885b4ae49a5252748a9d88e89349585e2612",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q136088543-unknown",
+          "label": "Model reference",
+          "year": "2026",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q136088543",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q137477579",
+      "qid": "Q137477579",
+      "brand": "EVO",
+      "model": "EVO Spazio",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-a52ff58b96b8d02bcdf5f20b6f58e090830f7076",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q137477579-unknown",
+          "label": "Model reference",
+          "year": "2025",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q137477579",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q137579308",
+      "qid": "Q137579308",
+      "brand": "Zeekr",
+      "model": "Zeekr RT",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-0047df28fe62e2cc5a948332709856130c4b9b72",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q137579308-unknown",
+          "label": "Model reference",
+          "year": "2024",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q137579308",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q140044619",
+      "qid": "Q140044619",
+      "brand": "Fiat",
+      "model": "Fiat Grizzly",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-80034f144d9ccd6ad9f424f1a86fd05d791823d4",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q140044619-unknown",
+          "label": "Model reference",
+          "year": "2026",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q140044619",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q140322232",
+      "qid": "Q140322232",
+      "brand": "OSCA",
+      "model": "OSCA MT6",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-16bb43b2e719922b1d15420310012c968e328235",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q140322232-unknown",
+          "label": "Model reference",
+          "year": "2026",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q140322232",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q142282231",
+      "qid": "Q142282231",
+      "brand": "Sportequipe",
+      "model": "Sportequipe 5",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-4eb0147f96a696784652cd382cebe6da8ba383fd",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q142282231-unknown",
+          "label": "Model reference",
+          "year": "2023",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q142282231",
           "variants": []
         }
       ]
@@ -45783,12 +45963,336 @@
       "commonsSha": "848123438516081833972b8de8b70abf4ec7b5dd",
       "sha256": "5ad0093133799e64e4d3a11e882defc133ae6b56de66641d6e320f1348416a6e",
       "sourceThumbnailSha256": "36993428f01c047325747854c009e6e9889c1cb3628eb0fc3c6e28e4282b6f44"
+    },
+    {
+      "id": "wc-231a3e51716b5f615eeb089eca0e69f939e526fc",
+      "vehicleId": "wd-q134455869",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Sportequipe",
+      "model": "Sportequipe 7 GTW",
+      "year": "2024",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2b4a7552464fad5ecdb7e5a079fdb53077577c483bccc2a5a85432938048d572.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sportequipe_S7_(2024)_Salone_di_Torino_1.jpg",
+      "sourceName": "File:Sportequipe S7 (2024) Salone di Torino 1.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Sportequipe_S7_%282024%29_Salone_di_Torino_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Sportequipe S7 (2024) Salone di Torino 1.jpg \u2014 Sequipe | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "231a3e51716b5f615eeb089eca0e69f939e526fc",
+      "sha256": "2b4a7552464fad5ecdb7e5a079fdb53077577c483bccc2a5a85432938048d572",
+      "sourceThumbnailSha256": "8eada9fa6e7bd40390bc1c4b480e8a6bc958fdf737e8f966abc2dbc33a281e4e"
+    },
+    {
+      "id": "wc-f910cc66e746425ef4aabc07941cdf8c0b051afa",
+      "vehicleId": "wd-q134455872",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Sportequipe",
+      "model": "Sportequipe 6 GT",
+      "year": "2024",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c02f5aac3595c4a76bd626f6e31cee017b547d07824a2044b343d15da195aa3a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sportequipe_S6_(2024)_Salone_di_Torino_1.jpg",
+      "sourceName": "File:Sportequipe S6 (2024) Salone di Torino 1.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/47/Sportequipe_S6_%282024%29_Salone_di_Torino_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Sportequipe S6 (2024) Salone di Torino 1.jpg \u2014 Sequipe | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f910cc66e746425ef4aabc07941cdf8c0b051afa",
+      "sha256": "c02f5aac3595c4a76bd626f6e31cee017b547d07824a2044b343d15da195aa3a",
+      "sourceThumbnailSha256": "939f1144654f100edd71ddef7b1b6bf333640b9a02c685f0b72ff72a9ed47673"
+    },
+    {
+      "id": "wc-a7ea2668888f71317b1c66ac6db97d8dbe2cd63c",
+      "vehicleId": "wd-q135084540",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volvo",
+      "model": "Volvo EX60",
+      "year": "2025",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e4f886b9f51dc216479e2c73648db774584890229ae0e2e76d2656cf8185e2bd.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX60_dash.jpg",
+      "sourceName": "File:Volvo EX60 dash.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Volvo_EX60_dash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volvo EX60 dash.jpg \u2014 Herranderssvensson | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "a7ea2668888f71317b1c66ac6db97d8dbe2cd63c",
+      "sha256": "e4f886b9f51dc216479e2c73648db774584890229ae0e2e76d2656cf8185e2bd",
+      "sourceThumbnailSha256": "45415a9a838fb2ab1eff784a724dc66e055b274cb85a9549b00f07deed85dd1d"
+    },
+    {
+      "id": "wc-738cf72e92fdc94e468a36b1155836c76a20e80a",
+      "vehicleId": "wd-q135084540",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volvo",
+      "model": "Volvo EX60",
+      "year": "2025",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1c241b86d0e94669284baa208d1d6f8bc1cb902187cd565bd212c4711391c414.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX60_frontseat.jpg",
+      "sourceName": "File:Volvo EX60 frontseat.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/50/Volvo_EX60_frontseat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volvo EX60 frontseat.jpg \u2014 Herranderssvensson | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "738cf72e92fdc94e468a36b1155836c76a20e80a",
+      "sha256": "1c241b86d0e94669284baa208d1d6f8bc1cb902187cd565bd212c4711391c414",
+      "sourceThumbnailSha256": "d9bfb164674e1dbfddc47a836c26c25bfb2973ce39a1125369c2ffa06ba0973c"
+    },
+    {
+      "id": "wc-5f09885b4ae49a5252748a9d88e89349585e2612",
+      "vehicleId": "wd-q136088543",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID. Polo",
+      "year": "2026",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a1071d14d5a7166ca685a030486b15e62c1e20222409afe33a28eb73854f3717.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Polo_IAA_2025_DSC_1387.jpg",
+      "sourceName": "File:Volkswagen ID. Polo IAA 2025 DSC 1387.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Volkswagen_ID._Polo_IAA_2025_DSC_1387.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID. Polo IAA 2025 DSC 1387.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "5f09885b4ae49a5252748a9d88e89349585e2612",
+      "sha256": "a1071d14d5a7166ca685a030486b15e62c1e20222409afe33a28eb73854f3717",
+      "sourceThumbnailSha256": "41551851aff72d13b4f39fdded5ec3efcee52989781a321a82fab5ecee9685c2"
+    },
+    {
+      "id": "wc-63ed038812c42569411de6ca8643f4a1cea679ba",
+      "vehicleId": "wd-q136088543",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID. Polo",
+      "year": "2026",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/b101b4e778d7d290d6b57cd15802110da82b6701a9267f7345cb44921d2bd417.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Polo_IAA_2025_DSC_1385.jpg",
+      "sourceName": "File:Volkswagen ID. Polo IAA 2025 DSC 1385.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Volkswagen_ID._Polo_IAA_2025_DSC_1385.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID. Polo IAA 2025 DSC 1385.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "63ed038812c42569411de6ca8643f4a1cea679ba",
+      "sha256": "b101b4e778d7d290d6b57cd15802110da82b6701a9267f7345cb44921d2bd417",
+      "sourceThumbnailSha256": "8abf07f07fc0062c4abc67e8e5b9c0e6beb7bd79b52bc478aef1846c9c2f5c2e"
+    },
+    {
+      "id": "wc-a52ff58b96b8d02bcdf5f20b6f58e090830f7076",
+      "vehicleId": "wd-q137477579",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO Spazio",
+      "year": "2025",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8ace149e0e4d035c0ee22a88d1fce8f5b386ea2a603b0d7d02a32eaa5f5e6cf3.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:EVO_Spazio_Salone_di_Torino_1.jpg",
+      "sourceName": "File:EVO Spazio Salone di Torino 1.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/3e/EVO_Spazio_Salone_di_Torino_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:EVO Spazio Salone di Torino 1.jpg \u2014 Sequipe | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "a52ff58b96b8d02bcdf5f20b6f58e090830f7076",
+      "sha256": "8ace149e0e4d035c0ee22a88d1fce8f5b386ea2a603b0d7d02a32eaa5f5e6cf3",
+      "sourceThumbnailSha256": "72decd262f7e69c10c93ffad96a259a8bd49159aeab98e3351e16c2943f359ee"
+    },
+    {
+      "id": "wc-0047df28fe62e2cc5a948332709856130c4b9b72",
+      "vehicleId": "wd-q137579308",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "Zeekr RT",
+      "year": "2024",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e5fcb9c0b77638a70a7eec2cfb1a1ba19ecd55643953b4384e890ad3a624c233.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Second_Generation_Waymo_Driverless_Car_Petersen_Automotive_Museum.jpg",
+      "sourceName": "File:Second Generation Waymo Driverless Car Petersen Automotive Museum.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/63/Second_Generation_Waymo_Driverless_Car_Petersen_Automotive_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Second Generation Waymo Driverless Car Petersen Automotive Museum.jpg \u2014 TaurusEmerald | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "0047df28fe62e2cc5a948332709856130c4b9b72",
+      "sha256": "e5fcb9c0b77638a70a7eec2cfb1a1ba19ecd55643953b4384e890ad3a624c233",
+      "sourceThumbnailSha256": "7f95a234346caeb82c5f22b5963052bd9ee8f2c40f44e135c6b176fdc2d19a12"
+    },
+    {
+      "id": "wc-80034f144d9ccd6ad9f424f1a86fd05d791823d4",
+      "vehicleId": "wd-q140044619",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Fiat",
+      "model": "Fiat Grizzly",
+      "year": "2026",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d14e0d25bf45dc745f0778c2762ba07db083484b98af50f54c352df8243cae11.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fiat_Grizzly.jpg",
+      "sourceName": "File:Fiat Grizzly.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Fiat_Grizzly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Fiat Grizzly.jpg \u2014 Bagnole55 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "80034f144d9ccd6ad9f424f1a86fd05d791823d4",
+      "sha256": "d14e0d25bf45dc745f0778c2762ba07db083484b98af50f54c352df8243cae11",
+      "sourceThumbnailSha256": "e5cbadbc227bf3132114320584381d93ccac4b7a9d219dd9fd8f7d25884418b2"
+    },
+    {
+      "id": "wc-9fe61c099baf6ea37e9a52a20cc114a053e906dd",
+      "vehicleId": "wd-q140044619",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Fiat",
+      "model": "Fiat Grizzly",
+      "year": "2026",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/dcaf15fc99744287a3928e6f67ae44f4752de511979159140793a319084ae14a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fiat_Grizzly_2026.jpg",
+      "sourceName": "File:Fiat Grizzly 2026.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Fiat_Grizzly_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Fiat Grizzly 2026.jpg \u2014 Bagnole55 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "9fe61c099baf6ea37e9a52a20cc114a053e906dd",
+      "sha256": "dcaf15fc99744287a3928e6f67ae44f4752de511979159140793a319084ae14a",
+      "sourceThumbnailSha256": "0ec9f6f9843b8a8ae84eb1641cf6b00657319c2975f271ddaac7f40d6c2d55bc"
+    },
+    {
+      "id": "wc-16bb43b2e719922b1d15420310012c968e328235",
+      "vehicleId": "wd-q140322232",
+      "editionId": null,
+      "variantId": null,
+      "brand": "OSCA",
+      "model": "OSCA MT6",
+      "year": "2026",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/28b865729e5b217e89189c4afd3ca610aa4c0163af0ed7ece571c72dfc759fa2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Osca_MT6_(Changan_UNI-T).jpg",
+      "sourceName": "File:Osca MT6 (Changan UNI-T).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/45/Osca_MT6_%28Changan_UNI-T%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Osca MT6 (Changan UNI-T).jpg \u2014 Oschissima | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "16bb43b2e719922b1d15420310012c968e328235",
+      "sha256": "28b865729e5b217e89189c4afd3ca610aa4c0163af0ed7ece571c72dfc759fa2",
+      "sourceThumbnailSha256": "a8a6b46fa311144569b5f735b65ace34b9ba6aef8084669b4fa90621866b5136"
+    },
+    {
+      "id": "wc-4eb0147f96a696784652cd382cebe6da8ba383fd",
+      "vehicleId": "wd-q142282231",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Sportequipe",
+      "model": "Sportequipe 5",
+      "year": "2023",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/b1111483b73034e759c9e96b950a26bf8bf248f85af71fcbea323fdeb292b835.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sportequipe_S5_MIMO_2022.jpg",
+      "sourceName": "File:Sportequipe S5 MIMO 2022.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/52/Sportequipe_S5_MIMO_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Sportequipe S5 MIMO 2022.jpg \u2014 Saggittarius A | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "4eb0147f96a696784652cd382cebe6da8ba383fd",
+      "sha256": "b1111483b73034e759c9e96b950a26bf8bf248f85af71fcbea323fdeb292b835",
+      "sourceThumbnailSha256": "11bc0e7f872b6369058aa962f18d4e2b2441b003c5e9b018d351516b00414e11"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1208,
+  "balance_scan_offset": 1214,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 326,
+  "balance_priority_cycle": 327,
   "model_retry_after": {
     "Q114344844": 1798210858,
     "Q104904487": 1798210879,
@@ -45898,11 +46402,17 @@
     "Q120562322": 1798225300,
     "Q107211543": 1798225317,
     "Q124790537": 1798225348,
-    "Q125251713": 1798225349
+    "Q125251713": 1798225349,
+    "Q129177268": 1798225443,
+    "Q130223132": 1798225445,
+    "Q131190341": 1798225447,
+    "Q133829013": 1798225448,
+    "Q134112843": 1798225450,
+    "Q134275568": 1798225451
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 1585,
+  "discovery_priority_cycle": 1599,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -46055,7 +46565,7 @@
       "until": 1798225292
     },
     "direct-2020+": {
-      "cursor": "Q134375827",
+      "cursor": "Q142282231",
       "until": 0
     },
     "brand-2015-19": {
