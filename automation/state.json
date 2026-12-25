@@ -42161,12 +42161,39 @@
       "commonsSha": "1bb077704f80a83c1320eb2d084e2692f4feb749",
       "sha256": "be19b0b13b5751e827f03cebefad017591790743dd885a1aff908123c79d1255",
       "sourceThumbnailSha256": "f3d6a4e61e3c8b2fddc9ab85b8bc922be711cbbe9e5c1d5e67e623460cf16043"
+    },
+    {
+      "id": "wc-6d6c16fe940e4cf3a9b7c865b97b2ff61803e276",
+      "vehicleId": "wd-q105975708",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/38de52a83fb5065ea554e98fd752f8c479d08291322048e88b24d1f2b5b8a718.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Kia_EV6_(red).jpg",
+      "sourceName": "File:2022 Kia EV6 (red).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/9f/2022_Kia_EV6_%28red%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Kia EV6 (red).jpg \u2014 DestinationFearFan | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6d6c16fe940e4cf3a9b7c865b97b2ff61803e276",
+      "sha256": "38de52a83fb5065ea554e98fd752f8c479d08291322048e88b24d1f2b5b8a718",
+      "sourceThumbnailSha256": "00dfe5a62d5a2ff0f776c0b8a3463f5ade05f33a333d7c34d390be2e150cc676"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1151,
+  "balance_scan_offset": 1152,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 308,
+  "balance_priority_cycle": 309,
   "model_retry_after": {
     "Q115676404": 1798199814,
     "Q133828814": 1798199816,
