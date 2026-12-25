@@ -50473,12 +50473,39 @@
       "commonsSha": "3ce6c5eca8e83a76d1de414020822a3b64efa3e0",
       "sha256": "9077a4d48291d86c871f26952bbe8d2b441d1937944a4b3c921baba4fe521ae4",
       "sourceThumbnailSha256": "6580cde5509fa3ad426bbdc3a17907ce412b4f9f4ce20ea95de6c5ac472e8ea0"
+    },
+    {
+      "id": "wc-d5981ccfc09314e8133def85e7c95942436c3b3a",
+      "vehicleId": "wd-q28064385",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Arteon",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2835077f0e9b4b3322dbcc8087e1144075cfc7471026a5fd40f083e789124978.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Arteon_2.0_TDI_Prestige_Manganese_Gray_Metallic_(1).jpg",
+      "sourceName": "File:Volkswagen Arteon 2.0 TDI Prestige Manganese Gray Metallic (1).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Volkswagen_Arteon_2.0_TDI_Prestige_Manganese_Gray_Metallic_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen Arteon 2.0 TDI Prestige Manganese Gray Metallic (1).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d5981ccfc09314e8133def85e7c95942436c3b3a",
+      "sha256": "2835077f0e9b4b3322dbcc8087e1144075cfc7471026a5fd40f083e789124978",
+      "sourceThumbnailSha256": "236a07cec52f88d3fc38f1c82ca1e9023d912f18d91433439fd40ebc4f3199cb"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1383,
+  "balance_scan_offset": 1384,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 407,
+  "balance_priority_cycle": 408,
   "model_retry_after": {
     "Q21233131": 1798214375,
     "Q64151961": 1798214377,
@@ -50627,7 +50654,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 4260,
+  "discovery_priority_cycle": 4288,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
