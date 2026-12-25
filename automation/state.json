@@ -52202,12 +52202,39 @@
       "commonsSha": "7b11d98ee7bd8e2b1fd1d314d833a5154f4b0fd9",
       "sha256": "2fb499d3d009a2b867953054acfac1bc1efdb2ce37050dc1a0a1390e13c24368",
       "sourceThumbnailSha256": "9b1e865cdc1dd8d2fbfe7f4015a988181aabef5e886508763df33faa59336d3c"
+    },
+    {
+      "id": "wc-30426a590ba0fdec0421a39b89857865096a32d6",
+      "vehicleId": "xpengx9",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "X9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric MPV",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/09dec62566dac9a988699daa68ee8bab887e815a604305af56d49f653a475377.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_X9_at_Auto_Guangzhou_2023_20231126-A.jpg",
+      "sourceName": "File:XPeng X9 at Auto Guangzhou 2023 20231126-A.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/45/XPeng_X9_at_Auto_Guangzhou_2023_20231126-A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng X9 at Auto Guangzhou 2023 20231126-A.jpg \u2014 Tim Wu | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "30426a590ba0fdec0421a39b89857865096a32d6",
+      "sha256": "09dec62566dac9a988699daa68ee8bab887e815a604305af56d49f653a475377",
+      "sourceThumbnailSha256": "70937ef8b7fbcc667fcd7f0ec35dedcd023dc6135b72d0080aa869ac8116fdad"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1405,
+  "balance_scan_offset": 1406,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 421,
+  "balance_priority_cycle": 422,
   "model_retry_after": {
     "Q120562322": 1798225300,
     "Q107211543": 1798225317,
@@ -52362,7 +52389,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 4456,
+  "discovery_priority_cycle": 4484,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
