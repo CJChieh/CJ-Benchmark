@@ -1,5 +1,5 @@
 {
-  "cursor": "Q97370281",
+  "cursor": "Q31836809",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -2477,6 +2477,26 @@
           "year": "Unspecified",
           "generation": "Unassigned",
           "source": "https://commons.wikimedia.org/wiki/Category:Kia_EV3",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q31836809",
+      "qid": "Q31836809",
+      "brand": "Mini Hatch",
+      "model": "Mini John Cooper Works Rally",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-c87a88a41807f2a3575d58519ce99eda38926ecf",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q31836809-unknown",
+          "label": "Model reference",
+          "year": "2016",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q31836809",
           "variants": []
         }
       ]
@@ -44504,22 +44524,121 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9615
       }
+    },
+    {
+      "id": "wc-81498b8ea0b6d5bd65eb3ed039b0570f987bb851",
+      "vehicleId": "wd-q44954423",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Chery",
+      "model": "Chery Tiggo 7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/b925ebf17145478881c51aad8165ec5f43d3d05ac7709689438e9634ee0ce738.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chery_Tiggo_7_02_China_2017-03-25.jpg",
+      "sourceName": "File:Chery Tiggo 7 02 China 2017-03-25.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Chery_Tiggo_7_02_China_2017-03-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Chery Tiggo 7 02 China 2017-03-25.jpg \u2014 Navigator84 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "81498b8ea0b6d5bd65eb3ed039b0570f987bb851",
+      "sha256": "b925ebf17145478881c51aad8165ec5f43d3d05ac7709689438e9634ee0ce738",
+      "sourceThumbnailSha256": "451f7905403fd8680449e8dad946917b773d72f0e8446a7f17c0ebbc3ac026f7"
+    },
+    {
+      "id": "wc-d78068fb07a287e593b9a9c0f9dc70ec3be5de49",
+      "vehicleId": "wd-q44954423",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Chery",
+      "model": "Chery Tiggo 7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/84a83cf01acc497336fe4e49d2402014f66b1c0dd95c69c7b078857de7a696b9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chery_Tiggo_7_02_China_2017-03-30.jpg",
+      "sourceName": "File:Chery Tiggo 7 02 China 2017-03-30.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/da/Chery_Tiggo_7_02_China_2017-03-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Chery Tiggo 7 02 China 2017-03-30.jpg \u2014 Navigator84 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d78068fb07a287e593b9a9c0f9dc70ec3be5de49",
+      "sha256": "84a83cf01acc497336fe4e49d2402014f66b1c0dd95c69c7b078857de7a696b9",
+      "sourceThumbnailSha256": "e75e75a45adcb0fd956778ce547812eca66bacc9ef8986ff691103d9dfc47810"
+    },
+    {
+      "id": "wc-c87a88a41807f2a3575d58519ce99eda38926ecf",
+      "vehicleId": "wd-q31836809",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mini Hatch",
+      "model": "Mini John Cooper Works Rally",
+      "year": "2016",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/092d96829634669b89fdc20d2ce953f94ed655f3b2f00aaf9eaf2259bacbb294.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:X-Raid_%22Mini%22_(55058277404).jpg",
+      "sourceName": "File:X-Raid \"Mini\" (55058277404).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/ba/X-Raid_%22Mini%22_%2855058277404%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:X-Raid \"Mini\" (55058277404).jpg \u2014 Thomas Vogt from Paderborn, Deutschland | X-Raid \"Mini\" | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "c87a88a41807f2a3575d58519ce99eda38926ecf",
+      "sha256": "092d96829634669b89fdc20d2ce953f94ed655f3b2f00aaf9eaf2259bacbb294",
+      "sourceThumbnailSha256": "1041251f4ca1056e6124b522154af384751a30fde2359cffb91faef575663569"
+    },
+    {
+      "id": "wc-67162ab319a7260fcc3f393a695bb0d3f4337658",
+      "vehicleId": "wd-q31836809",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mini Hatch",
+      "model": "Mini John Cooper Works Rally",
+      "year": "2016",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/703b75ebd2e0e1b9de50c90578f6e039df1483b8eadc5a05e1fd9a5a49d68e41.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:X-Raid_%22Mini%22_(55058206878).jpg",
+      "sourceName": "File:X-Raid \"Mini\" (55058206878).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/2a/X-Raid_%22Mini%22_%2855058206878%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:X-Raid \"Mini\" (55058206878).jpg \u2014 Thomas Vogt from Paderborn, Deutschland | X-Raid \"Mini\" | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "67162ab319a7260fcc3f393a695bb0d3f4337658",
+      "sha256": "703b75ebd2e0e1b9de50c90578f6e039df1483b8eadc5a05e1fd9a5a49d68e41",
+      "sourceThumbnailSha256": "8d036f3d38fc68055a8565cb39252f6b1208d162a70bef4957cd63e7d90dd6f2"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1200,
+  "balance_scan_offset": 1201,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 319,
+  "balance_priority_cycle": 320,
   "model_retry_after": {
-    "Q115676404": 1798199814,
-    "Q133828814": 1798199816,
-    "Q135412223": 1798199818,
-    "Q135557750": 1798199819,
-    "Q137921385": 1798199821,
-    "Q125961985": 1798199823,
-    "Q31836809": 1798199827,
-    "Q124790537": 1798203630,
-    "Q125251713": 1798203631,
     "Q114344844": 1798210858,
     "Q104904487": 1798210879,
     "Q109535581": 1798210891,
@@ -44622,33 +44741,13 @@
     "Q131293474": 1798214154,
     "Q116044540": 1798214157,
     "Q56307011": 1798214160,
-    "Q1002399": 1798199761,
-    "Q1025245": 1798199795,
-    "Q10283405": 1798199796,
-    "Q10263733": 1798199797,
-    "Q1029670": 1798199797,
-    "Q10378311": 1798199798,
-    "Q10043877": 1798199798,
-    "Q102420042": 1798199892,
-    "Q1025201": 1798199892,
-    "Q1002869": 1798199893,
-    "Q1025211": 1798199893,
-    "Q1002352": 1798199894,
-    "Q1002373": 1798199894,
-    "Q1025167": 1798199928,
-    "Q1002780": 1798199929,
-    "Q100501786": 1798199929,
-    "Q1025171": 1798199930,
-    "Q1025222": 1798199930,
-    "Q103839807": 1798199931,
-    "Q1002874": 1798199965,
     "Q21233131": 1798214375,
     "Q64151961": 1798214377,
     "Q24514423": 1798214380
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 1572,
+  "discovery_priority_cycle": 1576,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -44687,16 +44786,8 @@
     "Q111924369": 2022,
     "Q136388844": 2025
   },
-  "search_backoff_until": 1798192867,
+  "search_backoff_until": 1798205442,
   "v20_pending_models": {
-    "Q31836809": {
-      "brand": "Mini Hatch",
-      "model": "Mini John Cooper Works Rally",
-      "year": 2016,
-      "category": "Mini John Cooper Works Rally",
-      "reason": "no accepted photo",
-      "checked": 0
-    },
     "Q124790537": {
       "brand": "Geely",
       "model": "Geely Emgrand EV450",
@@ -44789,11 +44880,11 @@
   "v20_lanes": {
     "subclass-2020+": {
       "cursor": "",
-      "until": 1798199823
+      "until": 1798225244
     },
     "category-2015-19": {
       "cursor": "",
-      "until": 1798199823
+      "until": 1798225244
     },
     "subtype-2020+": {
       "cursor": "",
