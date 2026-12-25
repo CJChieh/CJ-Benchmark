@@ -2440,6 +2440,26 @@
           "variants": []
         }
       ]
+    },
+    {
+      "id": "wd-q110123748",
+      "qid": "Q110123748",
+      "brand": "Lexus",
+      "model": "RZ",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-b2ff9647deff78a69aba35bc0880071317b67b0d",
+      "description": "Curated model family from Commons category; exact year, generation and trim unconfirmed.",
+      "editions": [
+        {
+          "id": "wd-q110123748-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://commons.wikimedia.org/wiki/Category:Lexus_RZ",
+          "variants": []
+        }
+      ]
     }
   ],
   "photos": [
@@ -39637,12 +39657,66 @@
       "commonsSha": "581e021e484b5715dc649cb584ce876af2902d3e",
       "sha256": "7c8813d990d1a6ef73b95441aacf57b6a0a9a33830823d4bddd5f92b1e18545f",
       "sourceThumbnailSha256": "69d12bafa63c7b7bde482cd590349e57b0f00f069ebd27e09f829ae16e5058f4"
+    },
+    {
+      "id": "wc-b2ff9647deff78a69aba35bc0880071317b67b0d",
+      "vehicleId": "wd-q110123748",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lexus",
+      "model": "RZ",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7b346269f3aa8fca627be1ea0533f45158be1b0feac564ec19663dbb623eac21.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2023-RuinDig_602.jpg",
+      "sourceName": "File:Japan-Mobility-Show-2023-RuinDig 602.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/18/Japan-Mobility-Show-2023-RuinDig_602.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Japan-Mobility-Show-2023-RuinDig 602.jpg \u2014 RuinDig/Yuki Uchida | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "b2ff9647deff78a69aba35bc0880071317b67b0d",
+      "sha256": "7b346269f3aa8fca627be1ea0533f45158be1b0feac564ec19663dbb623eac21",
+      "sourceThumbnailSha256": "f20b5884a613bbda6bbca3d6410749832d02ba56eddd8c778d90c0ed6916c157"
+    },
+    {
+      "id": "wc-a7bdbeb5a8520c6b7f4ab115a6b87e9d542f5cb1",
+      "vehicleId": "wd-q110123748",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lexus",
+      "model": "RZ",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4906ece4539758b2c47d7169a0f6aa064033a9c8bbfc8e646d749f9cb508fcb1.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2023-RuinDig_601.jpg",
+      "sourceName": "File:Japan-Mobility-Show-2023-RuinDig 601.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/00/Japan-Mobility-Show-2023-RuinDig_601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Japan-Mobility-Show-2023-RuinDig 601.jpg \u2014 RuinDig/Yuki Uchida | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "a7bdbeb5a8520c6b7f4ab115a6b87e9d542f5cb1",
+      "sha256": "4906ece4539758b2c47d7169a0f6aa064033a9c8bbfc8e646d749f9cb508fcb1",
+      "sourceThumbnailSha256": "2c342ff1d0fdb2dc1c12a616a429e06960759267e3ed267c2e4ffe0b18c39980"
     }
   ],
-  "modern_last_action": "enrich",
-  "balance_scan_offset": 1063,
+  "modern_last_action": "new",
+  "balance_scan_offset": 1065,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 266,
+  "balance_priority_cycle": 267,
   "model_retry_after": {
     "Q115676404": 1798199814,
     "Q133828814": 1798199816,
@@ -39687,7 +39761,8 @@
     "Q65147399": 1798211537,
     "Q114608144": 1798211573,
     "Q127792241": 1798211620,
-    "Q130526133": 1798211623
+    "Q130526133": 1798211623,
+    "Q112577811": 1798211715
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
