@@ -1,5 +1,5 @@
 {
-  "cursor": "Q125251713",
+  "cursor": "Q136388844",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -2137,6 +2137,86 @@
           "year": "2018",
           "generation": "Unassigned",
           "source": "https://www.wikidata.org/wiki/Q90020491",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q106859601",
+      "qid": "Q106859601",
+      "brand": "Automobili Estrema",
+      "model": "Estrema Fulminea",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-517dd96673cfe18f55639d6a5d2a6d9b2a0f90fa",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q106859601-unknown",
+          "label": "Model reference",
+          "year": "2021",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q106859601",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q111594172",
+      "qid": "Q111594172",
+      "brand": "Lamborghini",
+      "model": "Lamborghini Hurac\u00e1n Tecnica",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-d1baae11bd463efb0c6ec70e40e69f634c89e3fd",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q111594172-unknown",
+          "label": "Model reference",
+          "year": "2022",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q111594172",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q112269712",
+      "qid": "Q112269712",
+      "brand": "GAC Group",
+      "model": "GAC Trumpchi GS 4 Coupe",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-a5ec97956b3c1bbf631ac7605c1786c978aa5716",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q112269712-unknown",
+          "label": "Model reference",
+          "year": "2020",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q112269712",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q112631422",
+      "qid": "Q112631422",
+      "brand": "Haval",
+      "model": "Haval H6s",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-302fb1fb9317b950bdd64e00d06dc329bc7e0f36",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q112631422-unknown",
+          "label": "Model reference",
+          "year": "2021",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q112631422",
           "variants": []
         }
       ]
@@ -36772,12 +36852,498 @@
       "commonsSha": "3ad2ed3b41e18669fa2ac13e36d2367a37f01079",
       "sha256": "f1d0c1f2e05c140959093f816b5adef5ee36cf3e5e7379cc77466d35512adcef",
       "sourceThumbnailSha256": "5e499147e3f40305e91253199afad1296c08c651e0523ac35339b04d131f291b"
+    },
+    {
+      "id": "wc-15170ab401b4dfc06cf40c1310a1aa5e5f51ea32",
+      "vehicleId": "wd-q107185864",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Multivan T7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d1ff77f77eec2082d13d53509de65c809c6aa9dca074706ca7980b8c0b9a28a1.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Volkswagen_Multivan_Energetic.jpg",
+      "sourceName": "File:2022 Volkswagen Multivan Energetic.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/ed/2022_Volkswagen_Multivan_Energetic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Volkswagen Multivan Energetic.jpg \u2014 Rutger van der Maar | https://www.flickr.com/photos/rutgervandermaar/52027391986/ | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "15170ab401b4dfc06cf40c1310a1aa5e5f51ea32",
+      "sha256": "d1ff77f77eec2082d13d53509de65c809c6aa9dca074706ca7980b8c0b9a28a1",
+      "sourceThumbnailSha256": "37f3f930d93700fa28fa7c541f94521805f6aee1c95da3ec03e2e663b25e3e89"
+    },
+    {
+      "id": "wc-34bb22e2ed13c3074c2e47764313af3898d13290",
+      "vehicleId": "wd-q107185864",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Multivan T7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/25362d4ff5e4a3da520f60aea424bfdd118b4194b75017e99d34b9c0d7f1f273.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:VW_Multivan_T7_Hybrid,_Ixelles.JPG",
+      "sourceName": "File:VW Multivan T7 Hybrid, Ixelles.JPG",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/5a/VW_Multivan_T7_Hybrid%2C_Ixelles.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:VW Multivan T7 Hybrid, Ixelles.JPG \u2014 Stratoswift | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "34bb22e2ed13c3074c2e47764313af3898d13290",
+      "sha256": "25362d4ff5e4a3da520f60aea424bfdd118b4194b75017e99d34b9c0d7f1f273",
+      "sourceThumbnailSha256": "b30960a1fb7f0419af4f83fd5b7bd678564928e19faed1c47ac1a81f6a66701e"
+    },
+    {
+      "id": "wc-517dd96673cfe18f55639d6a5d2a6d9b2a0f90fa",
+      "vehicleId": "wd-q106859601",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Automobili Estrema",
+      "model": "Estrema Fulminea",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/18ff462a42b76f08534e5c67cb5fe4ecb4e8dc27bf173fb32087272ec73e5580.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_Estrema_Fulminea.jpg",
+      "sourceName": "File:2021 Estrema Fulminea.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/84/2021_Estrema_Fulminea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2021 Estrema Fulminea.jpg \u2014 Calreyn88 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "517dd96673cfe18f55639d6a5d2a6d9b2a0f90fa",
+      "sha256": "18ff462a42b76f08534e5c67cb5fe4ecb4e8dc27bf173fb32087272ec73e5580",
+      "sourceThumbnailSha256": "e261a6b0d4d82deec40e3bd09f2bdcf64cc57f05ba3c66c22123d56a4fa98394"
+    },
+    {
+      "id": "wc-886dfb7d63eb4f24346b59c3b51e9e062cfc4b00",
+      "vehicleId": "wd-q106859601",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Automobili Estrema",
+      "model": "Estrema Fulminea",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/bc2b442de2a73656520407e7fa4985da2c7845e8bc308666e35ff00293d8ad1f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Estrema_Fulminea_SP21.jpg",
+      "sourceName": "File:Estrema Fulminea SP21.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/be/Estrema_Fulminea_SP21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Estrema Fulminea SP21.jpg \u2014 MrWalkr | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "886dfb7d63eb4f24346b59c3b51e9e062cfc4b00",
+      "sha256": "bc2b442de2a73656520407e7fa4985da2c7845e8bc308666e35ff00293d8ad1f",
+      "sourceThumbnailSha256": "664ea7c068dac55bb802529944f4b62d5b5983ede223a55d5e389c09158e2cd5"
+    },
+    {
+      "id": "wc-d1baae11bd463efb0c6ec70e40e69f634c89e3fd",
+      "vehicleId": "wd-q111594172",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lamborghini",
+      "model": "Lamborghini Hurac\u00e1n Tecnica",
+      "year": "2022",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8be2add04382ab4c9051c7574a4dac71af8c024ef7b4e800b502f67310d6fba4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Tecnica_front_view.png",
+      "sourceName": "File:Lamborghini Hurac\u00e1n Tecnica front view.png",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Lamborghini_Hurac%C3%A1n_Tecnica_front_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lamborghini Hurac\u00e1n Tecnica front view.png \u2014 Obed Joshua | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d1baae11bd463efb0c6ec70e40e69f634c89e3fd",
+      "sha256": "8be2add04382ab4c9051c7574a4dac71af8c024ef7b4e800b502f67310d6fba4",
+      "sourceThumbnailSha256": "02ad803995d24a3eddf2410b22e4e8d6b91258840adc0898d2a8bc9e5de74097"
+    },
+    {
+      "id": "wc-67ecf600be557e9f7981bac3c1940d9d0a4a348f",
+      "vehicleId": "wd-q111594172",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lamborghini",
+      "model": "Lamborghini Hurac\u00e1n Tecnica",
+      "year": "2022",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/cdbfb53f7d1c10e2398381acec9cd8ce4dbf7f86a763b95422c4ac9c30881661.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Lamborghini_Huracan_Tecnica_Rear.jpg",
+      "sourceName": "File:2022 Lamborghini Huracan Tecnica Rear.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f4/2022_Lamborghini_Huracan_Tecnica_Rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Lamborghini Huracan Tecnica Rear.jpg \u2014 MrWalkr | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "67ecf600be557e9f7981bac3c1940d9d0a4a348f",
+      "sha256": "cdbfb53f7d1c10e2398381acec9cd8ce4dbf7f86a763b95422c4ac9c30881661",
+      "sourceThumbnailSha256": "0986738feec31516d832185f4bad40e29466dae59bb9325f47370e8ae94eb920"
+    },
+    {
+      "id": "wc-22b394108da874de67e4040850e74498b652215b",
+      "vehicleId": "wd-q111594172",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lamborghini",
+      "model": "Lamborghini Hurac\u00e1n Tecnica",
+      "year": "2022",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c9dc8a99ab9e17adcb280feec1cbdd35575209ba223532450125a3355227675d.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Lamborghini_Huracan_Tecnica_Front.jpg",
+      "sourceName": "File:2022 Lamborghini Huracan Tecnica Front.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/dc/2022_Lamborghini_Huracan_Tecnica_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Lamborghini Huracan Tecnica Front.jpg \u2014 MrWalkr | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "22b394108da874de67e4040850e74498b652215b",
+      "sha256": "c9dc8a99ab9e17adcb280feec1cbdd35575209ba223532450125a3355227675d",
+      "sourceThumbnailSha256": "210558eaf82154ee6a375020abcf2d71f68e9fb3fd093f6796404cd7015a921b"
+    },
+    {
+      "id": "wc-d3b820337f35b39ccced8804ffd6a448ed020090",
+      "vehicleId": "wd-q111594172",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lamborghini",
+      "model": "Lamborghini Hurac\u00e1n Tecnica",
+      "year": "2022",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f123d300ee38f0980363663541b562b8bec7d3eb1ed17594586f063948d4de60.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Tecnica_MIMO_2022.jpg",
+      "sourceName": "File:Lamborghini Hurac\u00e1n Tecnica MIMO 2022.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/77/Lamborghini_Hurac%C3%A1n_Tecnica_MIMO_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lamborghini Hurac\u00e1n Tecnica MIMO 2022.jpg \u2014 Saggittarius A | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d3b820337f35b39ccced8804ffd6a448ed020090",
+      "sha256": "f123d300ee38f0980363663541b562b8bec7d3eb1ed17594586f063948d4de60",
+      "sourceThumbnailSha256": "a0ada34262ec1b43de00c35676b38d61ce1379bedbc7b8a8bef5785c9c67b74f"
+    },
+    {
+      "id": "wc-a0810229db79faeecc65f01f1331bbe7974935e2",
+      "vehicleId": "wd-q111594172",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lamborghini",
+      "model": "Lamborghini Hurac\u00e1n Tecnica",
+      "year": "2022",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2ccda9ccdf572bddb10052064c8d224b34abde5b921d27f9398f92eea46954d5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Tecnica_Milan_2022.jpg",
+      "sourceName": "File:Lamborghini Hurac\u00e1n Tecnica Milan 2022.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Lamborghini_Hurac%C3%A1n_Tecnica_Milan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lamborghini Hurac\u00e1n Tecnica Milan 2022.jpg \u2014 Saggittarius A | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "a0810229db79faeecc65f01f1331bbe7974935e2",
+      "sha256": "2ccda9ccdf572bddb10052064c8d224b34abde5b921d27f9398f92eea46954d5",
+      "sourceThumbnailSha256": "a9d518e94245c89833f36b83f951ae2c7207d09d326839e756ebcf4947847a81"
+    },
+    {
+      "id": "wc-a5ec97956b3c1bbf631ac7605c1786c978aa5716",
+      "vehicleId": "wd-q112269712",
+      "editionId": null,
+      "variantId": null,
+      "brand": "GAC Group",
+      "model": "GAC Trumpchi GS 4 Coupe",
+      "year": "2020",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/987756c89eb38e3c7ce2e4272c6b6b66f712c325ed1ae1c4a7654383ce5dcffc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Trumpchi_GS4_Coupe_rear_quarter_001.jpg",
+      "sourceName": "File:Trumpchi GS4 Coupe rear quarter 001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Trumpchi_GS4_Coupe_rear_quarter_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Trumpchi GS4 Coupe rear quarter 001.jpg \u2014 Jengtingchen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "a5ec97956b3c1bbf631ac7605c1786c978aa5716",
+      "sha256": "987756c89eb38e3c7ce2e4272c6b6b66f712c325ed1ae1c4a7654383ce5dcffc",
+      "sourceThumbnailSha256": "5c3ed1627a2b831f32873a2f919f66553ec66c8c9f8d2e6e251762ba1f71ef5b"
+    },
+    {
+      "id": "wc-acf9590d0cd105310cae886d03c6987ec2abea3e",
+      "vehicleId": "wd-q112269712",
+      "editionId": null,
+      "variantId": null,
+      "brand": "GAC Group",
+      "model": "GAC Trumpchi GS 4 Coupe",
+      "year": "2020",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/b929367c5097d4183637c1a3f924ceb9957172f77e04ef71d2742282a78c37c4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Trumpchi_GS4_Coupe_rear_quarter_002.jpg",
+      "sourceName": "File:Trumpchi GS4 Coupe rear quarter 002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Trumpchi_GS4_Coupe_rear_quarter_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Trumpchi GS4 Coupe rear quarter 002.jpg \u2014 Jengtingchen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "acf9590d0cd105310cae886d03c6987ec2abea3e",
+      "sha256": "b929367c5097d4183637c1a3f924ceb9957172f77e04ef71d2742282a78c37c4",
+      "sourceThumbnailSha256": "d2b4e62d4b0d0b6fffdf73a2f0c1a9c14e54b730eaa6e104b0ec74de717b9450"
+    },
+    {
+      "id": "wc-e921a66ad71e5d435442f6ba457b6fce2caabbec",
+      "vehicleId": "wd-q112269712",
+      "editionId": null,
+      "variantId": null,
+      "brand": "GAC Group",
+      "model": "GAC Trumpchi GS 4 Coupe",
+      "year": "2020",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/43664685f060559315f8c581670178ac4eb34ac415b0ffd8b0f82f09714eaf5b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Trumpchi_GS4_Coupe_02,_Guangzhou,_12-21-2022.jpg",
+      "sourceName": "File:Trumpchi GS4 Coupe 02, Guangzhou, 12-21-2022.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Trumpchi_GS4_Coupe_02%2C_Guangzhou%2C_12-21-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Trumpchi GS4 Coupe 02, Guangzhou, 12-21-2022.jpg \u2014 Lasecjktres | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "e921a66ad71e5d435442f6ba457b6fce2caabbec",
+      "sha256": "43664685f060559315f8c581670178ac4eb34ac415b0ffd8b0f82f09714eaf5b",
+      "sourceThumbnailSha256": "4763afebd87dcbf9c93866e94f7e76379f074b5199ef8ac96fe978d174e73d73"
+    },
+    {
+      "id": "wc-440c9ce879ea58b9dc651a96e2d1103951004bd1",
+      "vehicleId": "wd-q112269712",
+      "editionId": null,
+      "variantId": null,
+      "brand": "GAC Group",
+      "model": "GAC Trumpchi GS 4 Coupe",
+      "year": "2020",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/613be7d1f578054014ac05e92ed8741d28ef52b695266ffdca8f105e8111c94c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Trumpchi_GS4_Coupe_01,_Guangzhou,_12-21-2022.jpg",
+      "sourceName": "File:Trumpchi GS4 Coupe 01, Guangzhou, 12-21-2022.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Trumpchi_GS4_Coupe_01%2C_Guangzhou%2C_12-21-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Trumpchi GS4 Coupe 01, Guangzhou, 12-21-2022.jpg \u2014 Lasecjktres | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "440c9ce879ea58b9dc651a96e2d1103951004bd1",
+      "sha256": "613be7d1f578054014ac05e92ed8741d28ef52b695266ffdca8f105e8111c94c",
+      "sourceThumbnailSha256": "7c06ea48641b0cf8aa2061b764e9f940be04334d7756c332d44f32963009a9d1"
+    },
+    {
+      "id": "wc-302fb1fb9317b950bdd64e00d06dc329bc7e0f36",
+      "vehicleId": "wd-q112631422",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Haval",
+      "model": "Haval H6s",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/b7222ce253aeb82161007a160d8a67c51274b3c46edacade7500f36f85501ffc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Haval_H6S_in_Australia_(rear_quarter).jpg",
+      "sourceName": "File:Haval H6S in Australia (rear quarter).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Haval_H6S_in_Australia_%28rear_quarter%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Haval H6S in Australia (rear quarter).jpg \u2014 Cannonball walk | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "302fb1fb9317b950bdd64e00d06dc329bc7e0f36",
+      "sha256": "b7222ce253aeb82161007a160d8a67c51274b3c46edacade7500f36f85501ffc",
+      "sourceThumbnailSha256": "af29a1470b441f5110ed67551ad61beae6b64c1b4e9e44b7ec82ace2facf91d3"
+    },
+    {
+      "id": "wc-d9be71383c707e1318adab43de3c569db9081e66",
+      "vehicleId": "wd-q112631422",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Haval",
+      "model": "Haval H6s",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/40a66ec616006941f67c712ddd4401bc21ed3e2cbff74d9a72501e24019a689c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Haval_H6S_in_Australia_(front_quarter).jpg",
+      "sourceName": "File:Haval H6S in Australia (front quarter).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Haval_H6S_in_Australia_%28front_quarter%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Haval H6S in Australia (front quarter).jpg \u2014 Cannonball walk | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d9be71383c707e1318adab43de3c569db9081e66",
+      "sha256": "40a66ec616006941f67c712ddd4401bc21ed3e2cbff74d9a72501e24019a689c",
+      "sourceThumbnailSha256": "dbabe614648b6e43c73fc006efa22dd8c6261d1fc4244b58d5e927d8af38433c"
+    },
+    {
+      "id": "wc-37d18aea0ecb467e338afcd376efdda491880264",
+      "vehicleId": "wd-q112631422",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Haval",
+      "model": "Haval H6s",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/99a092a0865f67660f5d4acb2dbdca1c077373ccb36fe57a43fda8b72eb845ee.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Haval_H6_GT_Ultra_front.jpg",
+      "sourceName": "File:2022 Haval H6 GT Ultra front.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/98/2022_Haval_H6_GT_Ultra_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Haval H6 GT Ultra front.jpg \u2014 LuvsMG481 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "37d18aea0ecb467e338afcd376efdda491880264",
+      "sha256": "99a092a0865f67660f5d4acb2dbdca1c077373ccb36fe57a43fda8b72eb845ee",
+      "sourceThumbnailSha256": "b22a9ea6b71d50c6d1130b129cdb11008b094057d129d04493f11b34b2540ec9"
+    },
+    {
+      "id": "wc-bbd56fcab33a834637fbc7ccfef8392e409ac503",
+      "vehicleId": "wd-q112631422",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Haval",
+      "model": "Haval H6s",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/90245cbd6976fe3846cabad18c041c54871b4d33dcd277394ee921b133fdffb6.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_Haval_H6S_003.jpg",
+      "sourceName": "File:Great Wall Haval H6S 003.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Great_Wall_Haval_H6S_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Great Wall Haval H6S 003.jpg \u2014 Bilali6nj | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "bbd56fcab33a834637fbc7ccfef8392e409ac503",
+      "sha256": "90245cbd6976fe3846cabad18c041c54871b4d33dcd277394ee921b133fdffb6",
+      "sourceThumbnailSha256": "b9ea26d01e8ce9fee51ec1080b21cf0b3c596b8f85101619b9166a4335a4d566"
+    },
+    {
+      "id": "wc-5f5130f6071121489e231a3be076bbecd7f15af6",
+      "vehicleId": "wd-q112631422",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Haval",
+      "model": "Haval H6s",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2d31b810486e1f44684aabcc8c8f400cd1ca9c609e7324dc171fb25a9a13ed06.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_Haval_H6S_001.jpg",
+      "sourceName": "File:Great Wall Haval H6S 001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Great_Wall_Haval_H6S_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Great Wall Haval H6S 001.jpg \u2014 Bilali6nj | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "5f5130f6071121489e231a3be076bbecd7f15af6",
+      "sha256": "2d31b810486e1f44684aabcc8c8f400cd1ca9c609e7324dc171fb25a9a13ed06",
+      "sourceThumbnailSha256": "820c9ccd9e4f35e82697257d7318e26dde23c7a0622a95ddbfdfcd5483a214ce"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1011,
+  "balance_scan_offset": 1013,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 237,
+  "balance_priority_cycle": 238,
   "model_retry_after": {
     "Q115676404": 1798199814,
     "Q133828814": 1798199816,
@@ -36788,11 +37354,15 @@
     "Q31836809": 1798199827,
     "Q124790537": 1798203630,
     "Q125251713": 1798203631,
-    "Q114344844": 1798210858
+    "Q114344844": 1798210858,
+    "Q104904487": 1798210879,
+    "Q109535581": 1798210891,
+    "Q111924369": 1798210898,
+    "Q136388844": 1798210909
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 432,
+  "discovery_priority_cycle": 435,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -36853,6 +37423,30 @@
       "category": "",
       "reason": "no accepted photo",
       "checked": 0
+    },
+    "Q109535581": {
+      "brand": "Ferrari",
+      "model": "Ferrari BR20",
+      "year": 2021,
+      "category": "Ferrari BR20",
+      "reason": "no accepted photo",
+      "checked": 0
+    },
+    "Q111924369": {
+      "brand": "Ferrari",
+      "model": "Ferrari SP48 Unica",
+      "year": 2022,
+      "category": "Ferrari SP48",
+      "reason": "no accepted photo",
+      "checked": 0
+    },
+    "Q136388844": {
+      "brand": "Li Auto",
+      "model": "Li i6",
+      "year": 2025,
+      "category": "Li Auto i6",
+      "reason": "no accepted photo",
+      "checked": 0
     }
   },
   "v20_lanes": {
@@ -36875,6 +37469,14 @@
     "brand-2015-19": {
       "cursor": "",
       "until": 1798203595
+    },
+    "nested-2020+": {
+      "cursor": "",
+      "until": 1798210883
+    },
+    "category-2020+": {
+      "cursor": "",
+      "until": 1798210883
     }
   },
   "v20_initial_positions": [
