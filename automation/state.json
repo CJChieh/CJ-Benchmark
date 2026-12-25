@@ -1,5 +1,5 @@
 {
-  "cursor": "Q74955156",
+  "cursor": "Q97370281",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -47989,12 +47989,66 @@
       "commonsSha": "6fd81c6444739a19acdaf335ee4f2a93e00be6a2",
       "sha256": "c38faf42719215fefb69551fb9d3e10a5907cb651101be646971ece401394c3f",
       "sourceThumbnailSha256": "08e9d5519023387571f38ea19d7efeb6991bdf2eb2965ea6a18836879373cf0e"
+    },
+    {
+      "id": "wc-03d9796f5f2a33b91af618868732f624ceccf7b1",
+      "vehicleId": "wd-q107185864",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Multivan T7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5a8abaff7683ec31af38c027236e4babb727ba8d827de4582265b4350481cc12.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2022-07-08_-_TDF_-_Belonchamp_-_535.jpg",
+      "sourceName": "File:2022-07-08 - TDF - Belonchamp - 535.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6a/2022-07-08_-_TDF_-_Belonchamp_-_535.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022-07-08 - TDF - Belonchamp - 535.jpg \u2014 A.BourgeoisP | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "03d9796f5f2a33b91af618868732f624ceccf7b1",
+      "sha256": "5a8abaff7683ec31af38c027236e4babb727ba8d827de4582265b4350481cc12",
+      "sourceThumbnailSha256": "5a8abaff7683ec31af38c027236e4babb727ba8d827de4582265b4350481cc12"
+    },
+    {
+      "id": "wc-b6ac1bc1fb8d711728881892d071ead1315cb0c4",
+      "vehicleId": "wd-q107185864",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Multivan T7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c91bbe6b2cdeb4da1a98e9753dd594eb3751a416290b8a18a9c4c051ba8907cf.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_T7_Multivan_IMG_8317.jpg",
+      "sourceName": "File:Volkswagen T7 Multivan IMG 8317.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Volkswagen_T7_Multivan_IMG_8317.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen T7 Multivan IMG 8317.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "b6ac1bc1fb8d711728881892d071ead1315cb0c4",
+      "sha256": "c91bbe6b2cdeb4da1a98e9753dd594eb3751a416290b8a18a9c4c051ba8907cf",
+      "sourceThumbnailSha256": "ac226a73f390b4662705c15b57360a14400173d573d3e39637fb1d3f23c5d986"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 1270,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 349,
+  "balance_priority_cycle": 350,
   "model_retry_after": {
     "Q25379342": 1798211411,
     "Q55523987": 1798211413,
@@ -48166,7 +48220,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 3076,
+  "discovery_priority_cycle": 3104,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -48346,12 +48400,12 @@
       "until": 1798232719
     },
     "direct-2015-19": {
-      "cursor": "Q74955156",
-      "until": 0
+      "cursor": "",
+      "until": 1798232976
     },
     "subclass-2015-19": {
       "cursor": "",
-      "until": 1798211092
+      "until": 1798232976
     }
   },
   "v20_initial_positions": [
