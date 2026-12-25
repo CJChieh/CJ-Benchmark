@@ -50500,12 +50500,39 @@
       "commonsSha": "d5981ccfc09314e8133def85e7c95942436c3b3a",
       "sha256": "2835077f0e9b4b3322dbcc8087e1144075cfc7471026a5fd40f083e789124978",
       "sourceThumbnailSha256": "236a07cec52f88d3fc38f1c82ca1e9023d912f18d91433439fd40ebc4f3199cb"
+    },
+    {
+      "id": "wc-fe1651ea76f62608fb95bffc9c55eca109f78658",
+      "vehicleId": "wd-q116044540",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/af4719867906fd12cf5bf9a25ade39158d690827153bbc85a48dcbfc6a7985ef.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:IAA_Summit_2023,_Munich_(P1110815).jpg",
+      "sourceName": "File:IAA Summit 2023, Munich (P1110815).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/86/IAA_Summit_2023%2C_Munich_%28P1110815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:IAA Summit 2023, Munich (P1110815).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "fe1651ea76f62608fb95bffc9c55eca109f78658",
+      "sha256": "af4719867906fd12cf5bf9a25ade39158d690827153bbc85a48dcbfc6a7985ef",
+      "sourceThumbnailSha256": "1e1e368eeb8de7978a2c5741bbea5f21ddd3f773f5ccf575078e8e9ffef89505"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1384,
+  "balance_scan_offset": 1386,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 408,
+  "balance_priority_cycle": 409,
   "model_retry_after": {
     "Q21233131": 1798214375,
     "Q64151961": 1798214377,
@@ -50650,7 +50677,8 @@
     "Q63481262": 1798235691,
     "Q107938216": 1798235763,
     "Q96472452": 1798235764,
-    "Q112269712": 1798235766
+    "Q112269712": 1798235766,
+    "Q106069882": 1798235814
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
