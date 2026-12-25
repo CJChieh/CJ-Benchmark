@@ -53676,12 +53676,39 @@
       "commonsSha": "4868ea8452d41719505c7a31bcd11a04eabfecfd",
       "sha256": "21f479fa0b05beb0cc4229e803ce31bc35e2bce915a371a9fbd63d54c0962346",
       "sourceThumbnailSha256": "10a84714928dca803dbe081d5c833e2c0b3d744ac02a9d1a14785ddaf336596a"
+    },
+    {
+      "id": "wc-c46e620bfd055c0d5d8ffa81e262b126060b3b4e",
+      "vehicleId": "wd-q127604610",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO 7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/9bc987cb78c0fc3b3593d7fd28538b538b211cf0d218b36c605f1e8b99bea5ca.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DR_Automobiles_EVO_7.jpg",
+      "sourceName": "File:DR Automobiles EVO 7.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/1e/DR_Automobiles_EVO_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:DR Automobiles EVO 7.jpg \u2014 Calreyn88 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "c46e620bfd055c0d5d8ffa81e262b126060b3b4e",
+      "sha256": "9bc987cb78c0fc3b3593d7fd28538b538b211cf0d218b36c605f1e8b99bea5ca",
+      "sourceThumbnailSha256": "804886f59029934f61e53754550a8a46c207b75eedccbc4d7a358be448f91c6d"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1464,
+  "balance_scan_offset": 1465,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 452,
+  "balance_priority_cycle": 453,
   "model_retry_after": {
     "Q29578348": 1798225759,
     "Q48756503": 1798225766,
