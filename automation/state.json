@@ -53973,12 +53973,39 @@
       "commonsSha": "1724be963b7e5c0a50786e1fa00dfa853079e8d5",
       "sha256": "456d961a6736bf9e4af0f76476232a5eb1dd5aab4485555accf249f96a3714b1",
       "sourceThumbnailSha256": "eb77a3c7cc9fa0660b922fb0ec934f717cd2473f9ce5400ab63492730ff15780"
+    },
+    {
+      "id": "wc-5234586c6ac31ed0a9e2a911486dde190a053366",
+      "vehicleId": "wd-q29578348",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Luxgen",
+      "model": "Luxgen U5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e5e948ee7a9cc1ba8f5f44f4bd5692ecde53d80b42cbf65cff9a397f926509ac.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:P_20170917_173343_vHDR_Auto.jpg",
+      "sourceName": "File:P 20170917 173343 vHDR Auto.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d1/P_20170917_173343_vHDR_Auto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:P 20170917 173343 vHDR Auto.jpg \u2014 C Markus | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "5234586c6ac31ed0a9e2a911486dde190a053366",
+      "sha256": "e5e948ee7a9cc1ba8f5f44f4bd5692ecde53d80b42cbf65cff9a397f926509ac",
+      "sourceThumbnailSha256": "48edd6e5604edeeddd66706630f992ba55a561980bf66fd36528795797a2161e"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1481,
+  "balance_scan_offset": 1484,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 459,
+  "balance_priority_cycle": 460,
   "model_retry_after": {
     "Q114344844": 1798232488,
     "Q104904487": 1798232489,
@@ -54127,11 +54154,13 @@
     "Q135084540": 1798247385,
     "Q127425702": 1798247462,
     "Q127604610": 1798247463,
-    "Q134275568": 1798247464
+    "Q134275568": 1798247464,
+    "Q105340427": 1798247511,
+    "Q44954381": 1798247512
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 6196,
+  "discovery_priority_cycle": 6224,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
