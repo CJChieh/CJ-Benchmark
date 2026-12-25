@@ -53919,12 +53919,39 @@
       "commonsSha": "04e9446fb75eecfc2fc4451649a666492326f56c",
       "sha256": "664eb6ab7e0225dd2d3f91618e5d2337265c921b2692ff9c97849e8a4c8b67c8",
       "sourceThumbnailSha256": "e75396044aa1cd20ad360782340119c1b2f5d45f650f1d53953bacbd8c7bee78"
+    },
+    {
+      "id": "wc-d73b74320b7c78f5e41c1cca9253e8da2b03b5b4",
+      "vehicleId": "wd-q134375827",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Elexio",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/32047db68a381f41b454d23563264315c68d0a369708eb47120e9a58851b844a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Elexio_003.jpg",
+      "sourceName": "File:Hyundai Elexio 003.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Hyundai_Elexio_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai Elexio 003.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "d73b74320b7c78f5e41c1cca9253e8da2b03b5b4",
+      "sha256": "32047db68a381f41b454d23563264315c68d0a369708eb47120e9a58851b844a",
+      "sourceThumbnailSha256": "9bbd281c6fda79a8bbdfc13674e250d363c3b96806b5ae3f2558c7ed1e9bf403"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1476,
+  "balance_scan_offset": 1480,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 457,
+  "balance_priority_cycle": 458,
   "model_retry_after": {
     "Q114344844": 1798232488,
     "Q104904487": 1798232489,
@@ -54027,8 +54054,6 @@
     "Q116044540": 1798240231,
     "Q110114350": 1798240259,
     "Q131293474": 1798240261,
-    "Q1002780": 1798225862,
-    "Q1002399": 1798225862,
     "Q28064385": 1798240265,
     "Q78154512": 1798240269,
     "Q90020491": 1798240321,
@@ -54072,11 +54097,14 @@
     "Q97120015": 1798247382,
     "Q142282231": 1798247383,
     "Q142282511": 1798247383,
-    "Q135084540": 1798247385
+    "Q135084540": 1798247385,
+    "Q127425702": 1798247462,
+    "Q127604610": 1798247463,
+    "Q134275568": 1798247464
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 6168,
+  "discovery_priority_cycle": 6196,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
