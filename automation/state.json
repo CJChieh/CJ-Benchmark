@@ -41000,12 +41000,66 @@
       "commonsSha": "160619a47bc22cdb9f1ca6e15bd993c38b26a783",
       "sha256": "88f3d0b90c14458d327d299cee6befbdf98ce9e6965588f2b7d35aaa5a014833",
       "sourceThumbnailSha256": "0357b1188be25792603a1191728a62943bea06afc58ddfc1d9fa43f31180c1fc"
+    },
+    {
+      "id": "wc-3d9a1c6b33be0437d2868cee40a6ae19c187efca",
+      "vehicleId": "wd-q113288890",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Li Auto",
+      "model": "L9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f97716624dcbf4959a8d046c2c9291aad903782489eaeb9c05a44debd8fe54ca.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Li_L9,_Almaty_(P1180247).jpg",
+      "sourceName": "File:Li L9, Almaty (P1180247).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Li_L9%2C_Almaty_%28P1180247%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Li L9, Almaty (P1180247).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "3d9a1c6b33be0437d2868cee40a6ae19c187efca",
+      "sha256": "f97716624dcbf4959a8d046c2c9291aad903782489eaeb9c05a44debd8fe54ca",
+      "sourceThumbnailSha256": "d65ad43eb74f38dd777a9eb13cef6586902d3b67c321d62e33f8ddf8ac7fba45"
+    },
+    {
+      "id": "wc-20962c23261dfdf4399048e93eb242b1324fef06",
+      "vehicleId": "wd-q113288890",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Li Auto",
+      "model": "L9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f128bc5c63cb788c7c6d62b495c28a44094e3e3a59dc1170c36efac90c7d1501.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Li_L9,_Almaty_(P1180246).jpg",
+      "sourceName": "File:Li L9, Almaty (P1180246).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/57/Li_L9%2C_Almaty_%28P1180246%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Li L9, Almaty (P1180246).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "20962c23261dfdf4399048e93eb242b1324fef06",
+      "sha256": "f128bc5c63cb788c7c6d62b495c28a44094e3e3a59dc1170c36efac90c7d1501",
+      "sourceThumbnailSha256": "aec9e8c3b7971f6c1645d5da7498656ee2fe791c449e61e6a1e86758db8dadc7"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1110,
+  "balance_scan_offset": 1112,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 289,
+  "balance_priority_cycle": 290,
   "model_retry_after": {
     "Q115676404": 1798199814,
     "Q133828814": 1798199816,
@@ -41074,11 +41128,12 @@
     "Q16944129": 1798213429,
     "Q110184725": 1798213455,
     "Q106793330": 1798213457,
-    "Q111666705": 1798213460
+    "Q111666705": 1798213460,
+    "Q113380367": 1798213481
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 1068,
+  "discovery_priority_cycle": 1096,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
