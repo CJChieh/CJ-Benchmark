@@ -52067,12 +52067,39 @@
       "commonsSha": "6594581cb4b98d9a2e82d7aaf85e2f10e1352299",
       "sha256": "8e52680909c6f770b360f5df33219850ea25242223d0f229136221afbd0d1991",
       "sourceThumbnailSha256": "24bf9ddede005f81e7d78e00b4df651b21582dbe90fe44967bc36e33fd944766"
+    },
+    {
+      "id": "wc-e16d72bfed156cea8ae13b4af56b54b7389ffc61",
+      "vehicleId": "wd-q123470261",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Xiaomi",
+      "model": "SU7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/eff8e9a2762d30ade3ced4e26fe14a23d1f4816071ffe960cac56f59dec3d6b0.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_SU7_IMG03.jpg",
+      "sourceName": "File:Xiaomi SU7 IMG03.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/98/Xiaomi_SU7_IMG03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Xiaomi SU7 IMG03.jpg \u2014 John kwame westafrica | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "e16d72bfed156cea8ae13b4af56b54b7389ffc61",
+      "sha256": "eff8e9a2762d30ade3ced4e26fe14a23d1f4816071ffe960cac56f59dec3d6b0",
+      "sourceThumbnailSha256": "39c7a8cb8f19a6bf5d655b59997588e26f4757b305eb86296d88e9821112e426"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1400,
+  "balance_scan_offset": 1401,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 416,
+  "balance_priority_cycle": 417,
   "model_retry_after": {
     "Q120562322": 1798225300,
     "Q107211543": 1798225317,
