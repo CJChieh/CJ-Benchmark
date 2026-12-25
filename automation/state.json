@@ -49285,12 +49285,39 @@
       "commonsSha": "0de0b686998e2be939887898089a55f4c044bba0",
       "sha256": "c531ce86b5d925c70035bb390dad168b186ca411fc4b3d6d127607c66a73281f",
       "sourceThumbnailSha256": "0b7aaf622b5bd2f902e425314951f8fabb9680692f5d382c6a0044678bc85240"
+    },
+    {
+      "id": "wc-ab907efcc8c511f72de913373663b18b4e54e7fe",
+      "vehicleId": "wd-q61986597",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Bugatti",
+      "model": "Bugatti La Voiture Noire",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a5b3e86088c06c33070dc4569866ffd37b6e839e5beb0b7c877afb5b3f4d699e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bugatti_La_Voiture_Noire-CAERM2019.jpg",
+      "sourceName": "File:Bugatti La Voiture Noire-CAERM2019.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/96/Bugatti_La_Voiture_Noire-CAERM2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Bugatti La Voiture Noire-CAERM2019.jpg \u2014 Y.Leclercq\u00a9 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ab907efcc8c511f72de913373663b18b4e54e7fe",
+      "sha256": "a5b3e86088c06c33070dc4569866ffd37b6e839e5beb0b7c877afb5b3f4d699e",
+      "sourceThumbnailSha256": "3c4e781c78466f295b5cf5fdd328bc820c148c0a7c6e6eacf7d56b2a98bb923f"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 1346,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 382,
+  "balance_priority_cycle": 383,
   "model_retry_after": {
     "Q54850424": 1798213525,
     "Q99342695": 1798213550,
@@ -49458,7 +49485,11 @@
     "Q45273105": 1798234372,
     "Q106628175": 1798234398,
     "Q107571089": 1798235034,
-    "Q111666705": 1798235065
+    "Q111666705": 1798235065,
+    "Q106793330": 1798235113,
+    "Q113380367": 1798235114,
+    "Q110184725": 1798235117,
+    "Q30753091": 1798235119
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
