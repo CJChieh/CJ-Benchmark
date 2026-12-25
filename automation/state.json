@@ -1,5 +1,5 @@
 {
-  "cursor": "Q65147399",
+  "cursor": "Q97370281",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -38530,12 +38530,66 @@
       "commonsSha": "3671e2cb755422899572ccdd897e7214f35df3c3",
       "sha256": "6af7bfc622c91fd71d36072068f0dfa7dd17e292eec33658a46ee18bf99c937b",
       "sourceThumbnailSha256": "08063f6efef91e1b98df0df94fe8c4d08dfdd2febfca53b813b23c49e054864a"
+    },
+    {
+      "id": "wc-9aa88611ce724fe762e721cead705f8796f85af5",
+      "vehicleId": "wd-q63636478",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/9949d8c0e40dcf69f3d640e0ca751d0deb7a7e3e86bacd22042d44ecbb0f85fc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_ID.3_1st_Wheel.jpg",
+      "sourceName": "File:2020 Volkswagen ID.3 1st Wheel.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/59/2020_Volkswagen_ID.3_1st_Wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2020 Volkswagen ID.3 1st Wheel.jpg \u2014 Vauxford | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "9aa88611ce724fe762e721cead705f8796f85af5",
+      "sha256": "9949d8c0e40dcf69f3d640e0ca751d0deb7a7e3e86bacd22042d44ecbb0f85fc",
+      "sourceThumbnailSha256": "00b83aeda7ade7c01b4a4274b87035dfdf7fa3f04bf2cd8a3d077d8a64442916"
+    },
+    {
+      "id": "wc-8cee3c8cd42f45f44647a1701cbdbf415c973669",
+      "vehicleId": "wd-q63636478",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/deb59932aab81c1513ba909df94bae0f53cb2c5ba8d952bcc65e20a7d1d2ec5f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_ID.3_1st_Backseats.jpg",
+      "sourceName": "File:2020 Volkswagen ID.3 1st Backseats.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/80/2020_Volkswagen_ID.3_1st_Backseats.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2020 Volkswagen ID.3 1st Backseats.jpg \u2014 Vauxford | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "8cee3c8cd42f45f44647a1701cbdbf415c973669",
+      "sha256": "deb59932aab81c1513ba909df94bae0f53cb2c5ba8d952bcc65e20a7d1d2ec5f",
+      "sourceThumbnailSha256": "d11e01c82d87192b193932ce556b8e9440e4766e03c45e9d7c24990bcded00ac"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1020,
+  "balance_scan_offset": 1021,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 243,
+  "balance_priority_cycle": 244,
   "model_retry_after": {
     "Q115676404": 1798199814,
     "Q133828814": 1798199816,
@@ -38562,7 +38616,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 444,
+  "discovery_priority_cycle": 472,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -38742,8 +38796,12 @@
       "until": 1798211004
     },
     "direct-2015-19": {
-      "cursor": "Q65147399",
-      "until": 0
+      "cursor": "",
+      "until": 1798211092
+    },
+    "subclass-2015-19": {
+      "cursor": "",
+      "until": 1798211092
     }
   },
   "v20_initial_positions": [
