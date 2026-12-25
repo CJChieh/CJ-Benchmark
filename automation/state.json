@@ -53217,15 +53217,40 @@
         "suggestedDomain": "Other",
         "relativeScore": 0.5354
       }
+    },
+    {
+      "id": "wc-81ee5ebd97c5c047ebc1c5124733e54904eee252",
+      "vehicleId": "wd-q107211543",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Aiways",
+      "model": "Aiways U6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f3fa2613eaf05be96f34f60de72e05b742f380fc11e1ba2361a12f6e69231601.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Always_U6_002.jpg",
+      "sourceName": "File:Always U6 002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Always_U6_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Always U6 002.jpg \u2014 China Street Shots | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "81ee5ebd97c5c047ebc1c5124733e54904eee252",
+      "sha256": "f3fa2613eaf05be96f34f60de72e05b742f380fc11e1ba2361a12f6e69231601",
+      "sourceThumbnailSha256": "433f93dc5afdd3b61e2984c4aa75485bc7736c0c84964469af86742786691ca1"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 1448,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 442,
+  "balance_priority_cycle": 443,
   "model_retry_after": {
-    "Q120562322": 1798225300,
-    "Q107211543": 1798225317,
     "Q124790537": 1798225348,
     "Q125251713": 1798225349,
     "Q129177268": 1798225443,
@@ -53591,5 +53616,6 @@
   "v20_initial_positions": [
     "Q24732059",
     "Q99643351"
-  ]
+  ],
+  "search_backoff_until": 1798227129
 }
