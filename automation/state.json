@@ -1,5 +1,5 @@
 {
-  "cursor": "Q31836809",
+  "cursor": "Q125251713",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -36669,12 +36669,66 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9261
       }
+    },
+    {
+      "id": "wc-ecfa223044fc84edf1aa696600665a9e24988fe0",
+      "vehicleId": "wd-q61986597",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Bugatti",
+      "model": "Bugatti La Voiture Noire",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/bfc88cd388a061d3604dfee2571916ac6db6179de61d52c37a7e8f91c3246759.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bugatti_La_Voiture_Noire_Genf_2019_1Y7A5419.jpg",
+      "sourceName": "File:Bugatti La Voiture Noire Genf 2019 1Y7A5419.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/84/Bugatti_La_Voiture_Noire_Genf_2019_1Y7A5419.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Bugatti La Voiture Noire Genf 2019 1Y7A5419.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ecfa223044fc84edf1aa696600665a9e24988fe0",
+      "sha256": "bfc88cd388a061d3604dfee2571916ac6db6179de61d52c37a7e8f91c3246759",
+      "sourceThumbnailSha256": "900d9b4c8a20ab3b3f235b0218cb065335927295427611923c14ec650dcf6a2e"
+    },
+    {
+      "id": "wc-4b98664406d1e320ac34a38af24f285958261cfd",
+      "vehicleId": "wd-q61986597",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Bugatti",
+      "model": "Bugatti La Voiture Noire",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f244f3ca7651c8bac265263f15965b6f730c84a817590c61232103baf3d6fda1.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bugatti_La_Voiture_Noire_Genf_2019_1Y7A5378.jpg",
+      "sourceName": "File:Bugatti La Voiture Noire Genf 2019 1Y7A5378.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Bugatti_La_Voiture_Noire_Genf_2019_1Y7A5378.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Bugatti La Voiture Noire Genf 2019 1Y7A5378.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "4b98664406d1e320ac34a38af24f285958261cfd",
+      "sha256": "f244f3ca7651c8bac265263f15965b6f730c84a817590c61232103baf3d6fda1",
+      "sourceThumbnailSha256": "8db0f43ce2b03e97d581f932d67ec3cb8c7fe66af5c7dfe6e13fdc7a02f35bf8"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1008,
+  "balance_scan_offset": 1009,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 235,
+  "balance_priority_cycle": 236,
   "model_retry_after": {
     "Q21233131": 1798184404,
     "Q64151961": 1798184408,
@@ -36711,11 +36765,13 @@
     "Q135557750": 1798199819,
     "Q137921385": 1798199821,
     "Q125961985": 1798199823,
-    "Q31836809": 1798199827
+    "Q31836809": 1798199827,
+    "Q124790537": 1798203630,
+    "Q125251713": 1798203631
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 428,
+  "discovery_priority_cycle": 432,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -36748,15 +36804,32 @@
     "Q107994801": 2022,
     "Q113960878": 2022,
     "Q105642743": 2021,
-    "Q107571089": 2018
+    "Q107571089": 2018,
+    "Q31836809": 2016
   },
-  "search_backoff_until": 1798179008,
+  "search_backoff_until": 1798183793,
   "v20_pending_models": {
     "Q31836809": {
       "brand": "Mini Hatch",
       "model": "Mini John Cooper Works Rally",
       "year": 2016,
       "category": "Mini John Cooper Works Rally",
+      "reason": "no accepted photo",
+      "checked": 0
+    },
+    "Q124790537": {
+      "brand": "Geely",
+      "model": "Geely Emgrand EV450",
+      "year": 2018,
+      "category": "",
+      "reason": "no accepted photo",
+      "checked": 0
+    },
+    "Q125251713": {
+      "brand": "Volvo",
+      "model": "Volvo S60 Cross Country",
+      "year": 2015,
+      "category": "",
       "reason": "no accepted photo",
       "checked": 0
     }
@@ -36769,6 +36842,18 @@
     "category-2015-19": {
       "cursor": "",
       "until": 1798199823
+    },
+    "subtype-2020+": {
+      "cursor": "",
+      "until": 1798203595
+    },
+    "direct-2020+": {
+      "cursor": "",
+      "until": 1798203595
+    },
+    "brand-2015-19": {
+      "cursor": "",
+      "until": 1798203595
     }
   },
   "v20_initial_positions": [
