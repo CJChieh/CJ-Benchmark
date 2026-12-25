@@ -1,5 +1,5 @@
 {
-  "cursor": "Q142282231",
+  "cursor": "Q97171485",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -2937,6 +2937,146 @@
           "year": "2023",
           "generation": "Unassigned",
           "source": "https://www.wikidata.org/wiki/Q142282231",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q142282511",
+      "qid": "Q142282511",
+      "brand": "Sportequipe",
+      "model": "Sportequipe 6",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-d52c6419b49d35f01233e03a2d63d782faff3d56",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q142282511-unknown",
+          "label": "Model reference",
+          "year": "2023",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q142282511",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q142282633",
+      "qid": "Q142282633",
+      "brand": "Sportequipe",
+      "model": "Sportequipe 7",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-724c7f7d08c9c827ee4213d4e40bff2a49b58bb5",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q142282633-unknown",
+          "label": "Model reference",
+          "year": "2023",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q142282633",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q56367800",
+      "qid": "Q56367800",
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz EQA",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-574e07b198d363c317a9967cb271032cc8a79c3d",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q56367800-unknown",
+          "label": "Model reference",
+          "year": "2021",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q56367800",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q86671945",
+      "qid": "Q86671945",
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz EQB",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-5de3d14d4a5fc7a607f40ea2811595a847dc72cd",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q86671945-unknown",
+          "label": "Model reference",
+          "year": "2021",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q86671945",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q96337308",
+      "qid": "Q96337308",
+      "brand": "DR Automobiles Groupe",
+      "model": "DR F35",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-2fd5805a5e9d7b5be99abfa71547d77bda4822d0",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q96337308-unknown",
+          "label": "Model reference",
+          "year": "2020",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q96337308",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q97120015",
+      "qid": "Q97120015",
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz EQE",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-c5963847d29badf69e5a72113d743e22b6760241",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q97120015-unknown",
+          "label": "Model reference",
+          "year": "2021",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q97120015",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q97171485",
+      "qid": "Q97171485",
+      "brand": "DR Automobiles Groupe",
+      "model": "DR 5.0",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-07614c51eb1226f0698ca4d86c215592ce2aa815",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q97171485-unknown",
+          "label": "Model reference",
+          "year": "2020",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q97171485",
           "variants": []
         }
       ]
@@ -46287,12 +46427,309 @@
       "commonsSha": "4eb0147f96a696784652cd382cebe6da8ba383fd",
       "sha256": "b1111483b73034e759c9e96b950a26bf8bf248f85af71fcbea323fdeb292b835",
       "sourceThumbnailSha256": "11bc0e7f872b6369058aa962f18d4e2b2441b003c5e9b018d351516b00414e11"
+    },
+    {
+      "id": "wc-8bf305d71d1e44a79305a65196fe0daba5e44c6d",
+      "vehicleId": "wd-q44954381",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO 6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/6200b8d64525b3821e01f398727a54ace81cad57529ce4edd2dbba112845b27f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DR6,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0484).jpg",
+      "sourceName": "File:DR6, GIMS 2019, Le Grand-Saconnex (GIMS0484).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/14/DR6%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:DR6, GIMS 2019, Le Grand-Saconnex (GIMS0484).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "8bf305d71d1e44a79305a65196fe0daba5e44c6d",
+      "sha256": "6200b8d64525b3821e01f398727a54ace81cad57529ce4edd2dbba112845b27f",
+      "sourceThumbnailSha256": "abad9396e5e875ffcd432b8fa2155036d6da53dbbde057faf8941b00209485a7"
+    },
+    {
+      "id": "wc-07015ccf27810496abcf8ecb844ad57bcc5a819d",
+      "vehicleId": "wd-q44954381",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO 6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c16691a69385dfcebdc9ff1a7c9673c8749f05add8e5cc7ecade953374bd7d5f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DR_6_Genf_2019_1Y7A5050.jpg",
+      "sourceName": "File:DR 6 Genf 2019 1Y7A5050.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/5a/DR_6_Genf_2019_1Y7A5050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:DR 6 Genf 2019 1Y7A5050.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "07015ccf27810496abcf8ecb844ad57bcc5a819d",
+      "sha256": "c16691a69385dfcebdc9ff1a7c9673c8749f05add8e5cc7ecade953374bd7d5f",
+      "sourceThumbnailSha256": "3d58d3a8fbf142c0392ea63cdf6955a17aa1bf2d3f452ced6ffdd5244b27246b"
+    },
+    {
+      "id": "wc-d52c6419b49d35f01233e03a2d63d782faff3d56",
+      "vehicleId": "wd-q142282511",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Sportequipe",
+      "model": "Sportequipe 6",
+      "year": "2023",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/762d88e9f341ef3ba729ad4da0f12130ec211b0005fa3a0a72c453fa5b15df7e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sportequipe_S6_MIMO_2022.jpg",
+      "sourceName": "File:Sportequipe S6 MIMO 2022.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/87/Sportequipe_S6_MIMO_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Sportequipe S6 MIMO 2022.jpg \u2014 Saggittarius A | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d52c6419b49d35f01233e03a2d63d782faff3d56",
+      "sha256": "762d88e9f341ef3ba729ad4da0f12130ec211b0005fa3a0a72c453fa5b15df7e",
+      "sourceThumbnailSha256": "99c78559e70ce8799023feb5c0a7b0ea49b00bc1bc78f79b98a4ec81310fad41"
+    },
+    {
+      "id": "wc-724c7f7d08c9c827ee4213d4e40bff2a49b58bb5",
+      "vehicleId": "wd-q142282633",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Sportequipe",
+      "model": "Sportequipe 7",
+      "year": "2023",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/9897e1558b1a01e5d3d2db3add27936f4ed89f1256d3e15f20a8bbadca3e2299.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sportequipe_S7_2023_1.jpg",
+      "sourceName": "File:Sportequipe S7 2023 1.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sportequipe_S7_2023_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Sportequipe S7 2023 1.jpg \u2014 Seqistar | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "724c7f7d08c9c827ee4213d4e40bff2a49b58bb5",
+      "sha256": "9897e1558b1a01e5d3d2db3add27936f4ed89f1256d3e15f20a8bbadca3e2299",
+      "sourceThumbnailSha256": "2040058b6d2874673804de40c7e7ac8824154fb4d3c40d04ca95a3bfa3bfdc0b"
+    },
+    {
+      "id": "wc-574e07b198d363c317a9967cb271032cc8a79c3d",
+      "vehicleId": "wd-q56367800",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz EQA",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5241f915aeb07af887739841f4ba5ca468805e45ba750827807c5d2f8cf81510.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_H243_1X7A0089.jpg",
+      "sourceName": "File:Mercedes-Benz H243 1X7A0089.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/42/Mercedes-Benz_H243_1X7A0089.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Mercedes-Benz H243 1X7A0089.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "574e07b198d363c317a9967cb271032cc8a79c3d",
+      "sha256": "5241f915aeb07af887739841f4ba5ca468805e45ba750827807c5d2f8cf81510",
+      "sourceThumbnailSha256": "3df5273e8af99ea65c7aa15e5d100b48d6107b1921d7529d9e6669e09c8d3933"
+    },
+    {
+      "id": "wc-5de3d14d4a5fc7a607f40ea2811595a847dc72cd",
+      "vehicleId": "wd-q86671945",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz EQB",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4261d244a18d7e354f49ecc178f81400b3005da2892b5a759713552879873236.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:MERCEDES-EQ_EQB_China.jpg",
+      "sourceName": "File:MERCEDES-EQ EQB China.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d5/MERCEDES-EQ_EQB_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:MERCEDES-EQ EQB China.jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "5de3d14d4a5fc7a607f40ea2811595a847dc72cd",
+      "sha256": "4261d244a18d7e354f49ecc178f81400b3005da2892b5a759713552879873236",
+      "sourceThumbnailSha256": "b9ea53c0e863278f2531aba86bf80c179e53b30c99407235672ca7a82a2953d5"
+    },
+    {
+      "id": "wc-2fd5805a5e9d7b5be99abfa71547d77bda4822d0",
+      "vehicleId": "wd-q96337308",
+      "editionId": null,
+      "variantId": null,
+      "brand": "DR Automobiles Groupe",
+      "model": "DR F35",
+      "year": "2020",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7516ab1d9ef3ba9d31d0e469278c9430be17fd8085cac000d67c6b0cb0591072.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DR_F35.jpg",
+      "sourceName": "File:DR F35.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8b/DR_F35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:DR F35.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "2fd5805a5e9d7b5be99abfa71547d77bda4822d0",
+      "sha256": "7516ab1d9ef3ba9d31d0e469278c9430be17fd8085cac000d67c6b0cb0591072",
+      "sourceThumbnailSha256": "464c26e33c32b92d751783e1f868289f805ca65e4131f7657cbea7b9f7f9a987"
+    },
+    {
+      "id": "wc-347ea06b42a667aa03e00b5f40c60f6047488905",
+      "vehicleId": "wd-q96337308",
+      "editionId": null,
+      "variantId": null,
+      "brand": "DR Automobiles Groupe",
+      "model": "DR F35",
+      "year": "2020",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a2d1f75d11e3376303de2fa32b7ba0ccf85f40616997644312086df26455d4dc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DR_F35_2022.jpg",
+      "sourceName": "File:DR F35 2022.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e1/DR_F35_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:DR F35 2022.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "347ea06b42a667aa03e00b5f40c60f6047488905",
+      "sha256": "a2d1f75d11e3376303de2fa32b7ba0ccf85f40616997644312086df26455d4dc",
+      "sourceThumbnailSha256": "4aa7968d6066db314b0186f2b83811b6c9152bccba44d86a3222201528c71092"
+    },
+    {
+      "id": "wc-c5963847d29badf69e5a72113d743e22b6760241",
+      "vehicleId": "wd-q97120015",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz EQE",
+      "year": "2021",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8dc094ca5ddd3e233882422fdce5e6ad860439ba13e6d7a1be970f26cfcb7908.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_V295_350%2B_1X7A0313.jpg",
+      "sourceName": "File:Mercedes-Benz V295 350+ 1X7A0313.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Mercedes-Benz_V295_350%2B_1X7A0313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Mercedes-Benz V295 350+ 1X7A0313.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "c5963847d29badf69e5a72113d743e22b6760241",
+      "sha256": "8dc094ca5ddd3e233882422fdce5e6ad860439ba13e6d7a1be970f26cfcb7908",
+      "sourceThumbnailSha256": "b3f508d03bc48adcafb1fdf9ddd8c4e800b3e5b709c5820b8f935a564a2e9f58"
+    },
+    {
+      "id": "wc-07614c51eb1226f0698ca4d86c215592ce2aa815",
+      "vehicleId": "wd-q97171485",
+      "editionId": null,
+      "variantId": null,
+      "brand": "DR Automobiles Groupe",
+      "model": "DR 5.0",
+      "year": "2020",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f0c9c18b615de4740fb23f962f1d3b1b93e300fbcc0b420528de6b0bf6ec8a96.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_DR_4.0.jpg",
+      "sourceName": "File:2023 DR 4.0.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/41/2023_DR_4.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2023 DR 4.0.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "07614c51eb1226f0698ca4d86c215592ce2aa815",
+      "sha256": "f0c9c18b615de4740fb23f962f1d3b1b93e300fbcc0b420528de6b0bf6ec8a96",
+      "sourceThumbnailSha256": "419ee2f491084ee819a8db0b7b4cc596178fbe0641c07e4993e656efd1969123"
+    },
+    {
+      "id": "wc-e5349f38f7db7331f64feb1886aad90c2685e637",
+      "vehicleId": "wd-q97171485",
+      "editionId": null,
+      "variantId": null,
+      "brand": "DR Automobiles Groupe",
+      "model": "DR 5.0",
+      "year": "2020",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/17dab5e21ca61bc0a85dfac771949235e5309b7dabc16efdf0b96268a270bcb3.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_DR_5.0.jpg",
+      "sourceName": "File:2022 DR 5.0.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7d/2022_DR_5.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 DR 5.0.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "e5349f38f7db7331f64feb1886aad90c2685e637",
+      "sha256": "17dab5e21ca61bc0a85dfac771949235e5309b7dabc16efdf0b96268a270bcb3",
+      "sourceThumbnailSha256": "39cb3a9f81bcb5f0f4262f8fd7839af10124194e7d81b9222f86fb56d9b56d9a"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1214,
+  "balance_scan_offset": 1216,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 327,
+  "balance_priority_cycle": 328,
   "model_retry_after": {
     "Q114344844": 1798210858,
     "Q104904487": 1798210879,
@@ -46408,11 +46845,12 @@
     "Q131190341": 1798225447,
     "Q133829013": 1798225448,
     "Q134112843": 1798225450,
-    "Q134275568": 1798225451
+    "Q134275568": 1798225451,
+    "Q31836809": 1798225491
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 1599,
+  "discovery_priority_cycle": 1606,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -46565,7 +47003,7 @@
       "until": 1798225292
     },
     "direct-2020+": {
-      "cursor": "Q142282231",
+      "cursor": "Q97171485",
       "until": 0
     },
     "brand-2015-19": {
