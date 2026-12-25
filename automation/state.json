@@ -52229,12 +52229,39 @@
       "commonsSha": "30426a590ba0fdec0421a39b89857865096a32d6",
       "sha256": "09dec62566dac9a988699daa68ee8bab887e815a604305af56d49f653a475377",
       "sourceThumbnailSha256": "70937ef8b7fbcc667fcd7f0ec35dedcd023dc6135b72d0080aa869ac8116fdad"
+    },
+    {
+      "id": "wc-3d4e941a93cf7fc4d2f20e9e14d8025e7188f8e7",
+      "vehicleId": "wd-q105975708",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7352e2f87875ac3126e36e52434cbc831a256c6774de2155d84cf1f189ac0844.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:0_Kia_EV6.jpg",
+      "sourceName": "File:0 Kia EV6.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/1b/0_Kia_EV6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:0 Kia EV6.jpg \u2014 Benespit | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "3d4e941a93cf7fc4d2f20e9e14d8025e7188f8e7",
+      "sha256": "7352e2f87875ac3126e36e52434cbc831a256c6774de2155d84cf1f189ac0844",
+      "sourceThumbnailSha256": "1b9a7b9a41640d75ad196a13cfcc44819105e7223c7534447d3069478e293fdd"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1406,
+  "balance_scan_offset": 1407,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 422,
+  "balance_priority_cycle": 423,
   "model_retry_after": {
     "Q120562322": 1798225300,
     "Q107211543": 1798225317,
