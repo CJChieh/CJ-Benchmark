@@ -50176,14 +50176,40 @@
       "commonsSha": "397c093fb01cd92b50ed966999064490c2c9ff1d",
       "sha256": "5a4201c349c4943158ffeaeb1d2ca48b7471c9e46a9f1cd5a7050b587a3cedcd",
       "sourceThumbnailSha256": "aac377db7593dbb327060020a93d186135a2cda102bf9e419e117c1258aca503"
+    },
+    {
+      "id": "wc-4bf19ad0279e6c1706f1915e02b73f198dd7d8cd",
+      "vehicleId": "wd-q126689663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volga",
+      "model": "Volga K40",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/bb613f629f7032a478dd401e02085a0b8244e1b3570d1d8b964ec8eab1174e0d.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volga_K40_%D0%B2%D0%B8%D0%B4_%D1%81%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B8.webp",
+      "sourceName": "File:Volga K40 \u0432\u0438\u0434 \u0441\u043f\u0435\u0440\u0435\u0434\u0438.webp",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/27/Volga_K40_%D0%B2%D0%B8%D0%B4_%D1%81%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B8.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volga K40 \u0432\u0438\u0434 \u0441\u043f\u0435\u0440\u0435\u0434\u0438.webp \u2014 VOLGA | https://volga.auto/news/volga-k40 | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "4bf19ad0279e6c1706f1915e02b73f198dd7d8cd",
+      "sha256": "bb613f629f7032a478dd401e02085a0b8244e1b3570d1d8b964ec8eab1174e0d",
+      "sourceThumbnailSha256": "bb613f629f7032a478dd401e02085a0b8244e1b3570d1d8b964ec8eab1174e0d"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1372,
+  "balance_scan_offset": 1373,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 401,
+  "balance_priority_cycle": 402,
   "model_retry_after": {
-    "Q106069882": 1798214031,
     "Q28064385": 1798214055,
     "Q78154512": 1798214059,
     "Q63636478": 1798214064,
@@ -50340,7 +50366,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 4176,
+  "discovery_priority_cycle": 4204,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
