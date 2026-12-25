@@ -267,6 +267,15 @@ def balanced_pages(pages, counts):
         if side is None:break
         yield pools[side].pop(0)
 
+def review_pages(pages,counts,remaining):
+    yield from balanced_pages(pages,counts)
+    if remaining<=0:return
+    for page in pages:
+        if domain(page_tags(page))!='Unknown':continue
+        title=page.get('title','').replace('_',' ')
+        if re.search(r'\b(logo|diagram|drawing|rendering|comparison|brochure|poster|map|badge|emblem|scale model|toy|versus|vs)\b',title,re.I):continue
+        yield page
+
 def info_for(titles):
     if not titles:return []
     result=api(COMMONS,action='query',titles='|'.join('File:'+t.removeprefix('File:') for t in titles),redirects=1,prop='imageinfo',iiprop='url|mime|sha1|size|extmetadata',iiurlwidth=960)
@@ -530,7 +539,7 @@ def seed_candidate_pages(titles,used_names):
 
 def run(limit,dry=False,seed_mode=False):
     global _search_until
-    print('Collector V20.0 | compatibility fix 1 | 2015+ eligible | 2020+ priority | Category fallback | Interior/exterior balance | 3 GB / 19000 photos',flush=True)
+    print('Collector V20.1 | unclassified fallback | 2015+ eligible | 2020+ priority | Category fallback | Interior/exterior balance | 3 GB / 19000 photos',flush=True)
     state=json.loads(STATE.read_text()); original=base(); verify(state,original)
     _search_until=max(_search_until,int(state.get('search_backoff_until',0)))
     curated_qids={seed[0] for seed in SEEDS}
@@ -699,7 +708,14 @@ def run(limit,dry=False,seed_mode=False):
         print(f'{v["brand"]} {v["model"]}: existing Interior={counts["Interior"]}, Exterior={counts["Exterior"]}; {len(titles)} candidates',flush=True)
         photos=[]
         checked=0
-        for page in balanced_pages(pages,counts):
+        previous=sum(p.get('vehicleId')==v['id'] and domain(p.get('categories',[]))=='Unknown' for p in all_photos)
+        remaining=max(0,2-previous)
+        reviewed=accepted_unknown=0
+        for page in review_pages(pages,counts,remaining):
+            if len(photos)>=budget:break
+            if domain(page_tags(page))=='Unknown':
+                if accepted_unknown>=remaining:break
+                reviewed+=1
             checked+=1
             c=photo_candidate(page)
             if len(photos)>=budget:break
@@ -724,12 +740,16 @@ def run(limit,dry=False,seed_mode=False):
             fn=sha+'.'+ext; pending[fn]=data; total+=len(data); hashes.add(sha);seen.add(c['commonsSha'])
             categories=c['categories']
             side=domain(categories)
-            counts[side]+=1
+            if side=='Unknown':
+                accepted_unknown+=1
+                categories=['Unclassified']
+            else:counts[side]+=1
             credit=f"{c['title']} — {c['author']}" + (f" | {c['credit']}" if c['credit'] else '') + ' | Wikimedia Commons; thumbnail resized' + ('; re-encoded to WebP' if data!=raw else '')
             p=dict(id='wc-'+c['commonsSha'],vehicleId=v['id'],editionId=None,variantId=None,brand=v['brand'],model=v['model'],year='Unspecified' if prior else v['editions'][0]['year'],kind='Concept' if q in CONCEPT_QIDS else 'Reference',type=v['body'],categories=categories,detail=categories[-1] if categories else 'Reference photograph',description='Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.',image='assets/auto/'+fn,source=c['source'],sourceName=c['title'],imageSource=c['original'],credit=credit,license=c['license'],licenseKey=c['licenseKey'],licenseUrl=c['licenseUrl'],commonsSha=c['commonsSha'],sha256=sha)
             p['sourceThumbnailSha256']=raw_sha
             photos.append(p); used_names.add(c['title'].removeprefix('File:').casefold())
         print(f'{v["brand"]} {v["model"]}: accepted {len(photos)} photos; now Interior={counts["Interior"]}, Exterior={counts["Exterior"]}',flush=True)
+        print(f'CJ REVIEW checked={reviewed} accepted={accepted_unknown} previous={previous}',flush=True)
         if not photos:print(f"CJ EMPTY checked={checked} counts={counts}",flush=True)
         if not photos:
             retry_after[q]=int(time.time())+21600
