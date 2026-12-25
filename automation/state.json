@@ -54782,10 +54782,8 @@
   "modern_last_action": "enrich",
   "balance_scan_offset": 1524,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 473,
+  "balance_priority_cycle": 474,
   "model_retry_after": {
-    "Q114344844": 1798232488,
-    "Q104904487": 1798232489,
     "Q136388844": 1798232529,
     "Q109535581": 1798232530,
     "Q111924369": 1798232531,
@@ -54956,11 +54954,13 @@
     "Q1025171": 1798233881,
     "Q1025222": 1798233881,
     "Q10378311": 1798233972,
-    "Q103839807": 1798233972
+    "Q103839807": 1798233972,
+    "Q114344844": 1798254118,
+    "Q104904487": 1798254122
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 7372,
+  "discovery_priority_cycle": 7377,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -55121,7 +55121,7 @@
     },
     "nested-2020+": {
       "cursor": "",
-      "until": 1798232490
+      "until": 1798254122
     },
     "category-2020+": {
       "cursor": "Q120309331",
@@ -55151,5 +55151,6 @@
   "v20_initial_positions": [
     "Q24732059",
     "Q99643351"
-  ]
+  ],
+  "search_backoff_until": 1798234322
 }
