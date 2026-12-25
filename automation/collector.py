@@ -27,9 +27,9 @@ PRIORITY_CYCLE = 4
 SEARCH_BACKOFF_SECONDS = 1800
 _search_until = 0
 MAX_CATEGORY_NODES = 8
-PER_MODEL_TARGET = 8
-PER_SIDE_TARGET = 4
-MAX_CATCHUP_SIDE = 8
+PER_MODEL_TARGET = 12
+PER_SIDE_TARGET = 6
+MAX_CATCHUP_SIDE = 30
 MAX_UNPAIRED = 3
 PER_BATCH_PHOTOS = 6
 LICENSES = {'cc0':'https://creativecommons.org/publicdomain/zero/1.0/'}
@@ -530,7 +530,7 @@ def seed_candidate_pages(titles,used_names):
 
 def run(limit,dry=False,seed_mode=False):
     global _search_until
-    print('Collector V20.0 | 2015+ eligible | 2020+ priority | Category fallback | Interior/exterior balance | 3 GB / 19000 photos',flush=True)
+    print('Collector V20.0 | compatibility fix 1 | 2015+ eligible | 2020+ priority | Category fallback | Interior/exterior balance | 3 GB / 19000 photos',flush=True)
     state=json.loads(STATE.read_text()); original=base(); verify(state,original)
     _search_until=max(_search_until,int(state.get('search_backoff_until',0)))
     curated_qids={seed[0] for seed in SEEDS}
@@ -603,6 +603,9 @@ def run(limit,dry=False,seed_mode=False):
         skipped={'known':0,'cooldown':0,'metadata':0,'year':0,'photo_policy':0}
         qids=[]
         now=int(time.time())
+        # Separate the legacy last-scanned ID from pagination for each route.
+        if 'v20_initial_positions' not in state:
+            state['v20_initial_positions']=[state.get('earlier_cursor',''),state.get('cursor','')]
         attempts=0;visited_lanes=set()
         for step in range(len(routes)*4):
             turn=cycle+step
@@ -614,11 +617,17 @@ def run(limit,dry=False,seed_mode=False):
             if name in visited_lanes:continue
             visited_lanes.add(name)
             attempts+=1
-            initial=state.get('cursor' if recent else 'earlier_cursor','') if route=='direct' else ''
+            initial=state['v20_initial_positions'][int(recent)] if route=='direct' else ''
             cursor=lane.get('cursor',initial)
             rows=discover(cursor,recent,route)
             print(f'CJ ROUTE {name} returned={len(rows)} after={cursor}',flush=True)
             state['discovery_priority_cycle']=turn+1
+            # A short page consisting entirely of known or deferred IDs has
+            # no new work. Rotate without persisting redundant route metadata.
+            if rows and len(rows)<36 and all(q in by_qid or q in retry_after for q in rows):
+                skipped['known']+=sum(q in by_qid for q in rows)
+                skipped['cooldown']+=sum(q not in by_qid for q in rows)
+                continue
             lanes[name]=lane
             for q in rows:
                 lane['cursor']=q
@@ -651,6 +660,7 @@ def run(limit,dry=False,seed_mode=False):
         if added+enriched>=limit or (seed_mode and added+enriched>=1) or len(state['photos'])>=MAX_PHOTOS or total>=MAX_BYTES: break
         scanned+=1
         if not seed_mode:
+            state['cursor']=q
             if q!=qids[-1]:lane.update(cursor=q,until=0)
             elif len(rows)<36 and q==rows[-1]:lane.update(cursor='',until=now+21600)
             else:lane.update(cursor=q,until=0)
