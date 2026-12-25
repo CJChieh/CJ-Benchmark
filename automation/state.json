@@ -1,5 +1,5 @@
 {
-  "cursor": "Q136388844",
+  "cursor": "Q142393756",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -54912,15 +54912,67 @@
       "commonsSha": "8a52372c816b53cd3c0c6c11b603777cf56f24a2",
       "sha256": "ef20ab76d6f256f1aa1abc0b12b05688293b42c2505f09a84dc83a55d90fd336",
       "sourceThumbnailSha256": "8d6d582cff82fb26b3e59215e2fe31cbfdd3a97c883f670dd33ca1d2fa2fb786"
+    },
+    {
+      "id": "wc-ef87185677b0da4a71e01ada26a6dbd594b47612",
+      "vehicleId": "wd-q130526133",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Tayron I",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d0bc680956d1292b202b7c1434b12e3a9eba84e8a2a08566050cd7213176f333.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tayron_01_China_2019-03-12.jpg",
+      "sourceName": "File:Volkswagen Tayron 01 China 2019-03-12.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Volkswagen_Tayron_01_China_2019-03-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen Tayron 01 China 2019-03-12.jpg \u2014 Navigator84 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ef87185677b0da4a71e01ada26a6dbd594b47612",
+      "sha256": "d0bc680956d1292b202b7c1434b12e3a9eba84e8a2a08566050cd7213176f333",
+      "sourceThumbnailSha256": "3c958d60b41b1365429cb1b11e732d07ee42e00a35de0d61c902e8fb60af098c"
+    },
+    {
+      "id": "wc-340d61ed7a353105e68b46f70617beb8702a2253",
+      "vehicleId": "wd-q130526133",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Tayron I",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/40f4380bba9e47a646b1face4a1ef842851ec046886a3001520bf1587014229e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tayron_04_China_2019-03-12.jpg",
+      "sourceName": "File:Volkswagen Tayron 04 China 2019-03-12.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/04/Volkswagen_Tayron_04_China_2019-03-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen Tayron 04 China 2019-03-12.jpg \u2014 Navigator84 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "340d61ed7a353105e68b46f70617beb8702a2253",
+      "sha256": "40f4380bba9e47a646b1face4a1ef842851ec046886a3001520bf1587014229e",
+      "sourceThumbnailSha256": "68fc0415cc5b43e0df0490ec935ebd65aa068b22a7433ffd7dd5b421d2a6944a"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1531,
+  "balance_scan_offset": 1532,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 477,
+  "balance_priority_cycle": 478,
   "model_retry_after": {
-    "Q26186522": 1798234078,
-    "Q124796254": 1798234079,
     "Q113960878": 1798234105,
     "Q105642743": 1798234107,
     "Q123485459": 1798234128,
@@ -55050,11 +55102,17 @@
     "Q106859601": 1798255672,
     "Q109967114": 1798255674,
     "Q116821965": 1798255676,
-    "Q65147581": 1798255679
+    "Q65147581": 1798255679,
+    "Q117945143": 1798255712,
+    "Q124369066": 1798255713,
+    "Q125739580": 1798255713,
+    "Q126689651": 1798255714,
+    "Q126689657": 1798255714,
+    "Q135532758": 1798255715
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 7379,
+  "discovery_priority_cycle": 7383,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -55223,11 +55281,11 @@
     },
     "subtype-2015-19": {
       "cursor": "",
-      "until": 1798232654
+      "until": 1798255704
     },
     "brand-2020+": {
       "cursor": "",
-      "until": 1798232579
+      "until": 1798255704
     },
     "nested-2015-19": {
       "cursor": "",
