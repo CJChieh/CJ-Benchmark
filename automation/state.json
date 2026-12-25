@@ -48907,12 +48907,66 @@
       "commonsSha": "f959f0e2f60486a370da5ac9a36fa1c358cb9a24",
       "sha256": "0fc286c2b46bfce6abdd8595d7261b93adb4f01834bed5896ad24f475255b4c8",
       "sourceThumbnailSha256": "ce35bd2faca15752aa6d6e84efc6d7a44c597a1bd7c5283acc82c986d024b900"
+    },
+    {
+      "id": "wc-dee3761f39d33c5e1da99a45c736813780d62b80",
+      "vehicleId": "wd-q64019734",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hispano-Suiza",
+      "model": "Hispano-Suiza Carmen",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/535ab544b2e64dcf6cc8f1bec44cf140af2c9798a9a89f1780dbbcfc514fb2d2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hispano-Suiza_Carmen_Genf_2019_1Y7A5641.jpg",
+      "sourceName": "File:Hispano-Suiza Carmen Genf 2019 1Y7A5641.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Hispano-Suiza_Carmen_Genf_2019_1Y7A5641.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hispano-Suiza Carmen Genf 2019 1Y7A5641.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "dee3761f39d33c5e1da99a45c736813780d62b80",
+      "sha256": "535ab544b2e64dcf6cc8f1bec44cf140af2c9798a9a89f1780dbbcfc514fb2d2",
+      "sourceThumbnailSha256": "c7235dc01fab537401f64aeae0debf7e1548ed99e01ac5c3f5350287b584ef77"
+    },
+    {
+      "id": "wc-29db14e8648843242063052e02bcee9315db325a",
+      "vehicleId": "wd-q64019734",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hispano-Suiza",
+      "model": "Hispano-Suiza Carmen",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/07be6344a4457d77bdeda28dc0feb38ec576b53ad02feb66c376bb65aeb8af2f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hispano_Suiza_Carmen_(33552532248).jpg",
+      "sourceName": "File:Hispano Suiza Carmen (33552532248).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Hispano_Suiza_Carmen_%2833552532248%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hispano Suiza Carmen (33552532248).jpg \u2014 Alexandre Pr\u00e9vot from Nancy, France | Hispano Suiza Carmen | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "29db14e8648843242063052e02bcee9315db325a",
+      "sha256": "07be6344a4457d77bdeda28dc0feb38ec576b53ad02feb66c376bb65aeb8af2f",
+      "sourceThumbnailSha256": "b922e07d96f6781b48877a1c830273926b0d681252301cc282b15ada0027b44e"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1339,
+  "balance_scan_offset": 1342,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 373,
+  "balance_priority_cycle": 374,
   "model_retry_after": {
     "Q106553049": 1798212668,
     "Q122700951": 1798212689,
@@ -49079,11 +49133,13 @@
     "Q126855590": 1798234215,
     "Q25379342": 1798234217,
     "Q56319401": 1798234218,
-    "Q60747116": 1798234220
+    "Q60747116": 1798234220,
+    "Q25158719": 1798234260,
+    "Q63036057": 1798234264
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 3504,
+  "discovery_priority_cycle": 3532,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -49275,5 +49331,5 @@
     "Q24732059",
     "Q99643351"
   ],
-  "search_backoff_until": 1798212634
+  "search_backoff_until": 1798214459
 }
