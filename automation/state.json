@@ -52094,12 +52094,39 @@
       "commonsSha": "e16d72bfed156cea8ae13b4af56b54b7389ffc61",
       "sha256": "eff8e9a2762d30ade3ced4e26fe14a23d1f4816071ffe960cac56f59dec3d6b0",
       "sourceThumbnailSha256": "39c7a8cb8f19a6bf5d655b59997588e26f4757b305eb86296d88e9821112e426"
+    },
+    {
+      "id": "wc-1bf76c961d40a9df5c00eac173ae7f9ee98775a7",
+      "vehicleId": "wd-q125545236",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/de4c24655e96cd7d1f8e6da3763f442acc964ebebdbd280c3d2ef6829d4b4200.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV3_Earth_SV1_Snow_White_Pearl_(7).jpg",
+      "sourceName": "File:Kia EV3 Earth SV1 Snow White Pearl (7).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kia_EV3_Earth_SV1_Snow_White_Pearl_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Kia EV3 Earth SV1 Snow White Pearl (7).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "1bf76c961d40a9df5c00eac173ae7f9ee98775a7",
+      "sha256": "de4c24655e96cd7d1f8e6da3763f442acc964ebebdbd280c3d2ef6829d4b4200",
+      "sourceThumbnailSha256": "3ff6505a56848690cf65f43b91ce99496b6248a9a2fbf98e410a213188fca82b"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1401,
+  "balance_scan_offset": 1402,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 417,
+  "balance_priority_cycle": 418,
   "model_retry_after": {
     "Q120562322": 1798225300,
     "Q107211543": 1798225317,
@@ -52254,7 +52281,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 4400,
+  "discovery_priority_cycle": 4428,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
