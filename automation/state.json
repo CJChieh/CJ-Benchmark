@@ -42188,12 +42188,66 @@
       "commonsSha": "6d6c16fe940e4cf3a9b7c865b97b2ff61803e276",
       "sha256": "38de52a83fb5065ea554e98fd752f8c479d08291322048e88b24d1f2b5b8a718",
       "sourceThumbnailSha256": "00dfe5a62d5a2ff0f776c0b8a3463f5ade05f33a333d7c34d390be2e150cc676"
+    },
+    {
+      "id": "wc-dd178ffb09a22537102e0c8e3b2d2f2ce52713dd",
+      "vehicleId": "wd-q131293474",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Ioniq 9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/6aa0e3c7b560443f4584611b6f7f364c31dd1f24f0c58ad43a3e27e41f214c88.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_9_AWD_Calligraphy_ME1_Celadon_Gray_Metallic_(4).jpg",
+      "sourceName": "File:Hyundai IONIQ 9 AWD Calligraphy ME1 Celadon Gray Metallic (4).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Hyundai_IONIQ_9_AWD_Calligraphy_ME1_Celadon_Gray_Metallic_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai IONIQ 9 AWD Calligraphy ME1 Celadon Gray Metallic (4).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "dd178ffb09a22537102e0c8e3b2d2f2ce52713dd",
+      "sha256": "6aa0e3c7b560443f4584611b6f7f364c31dd1f24f0c58ad43a3e27e41f214c88",
+      "sourceThumbnailSha256": "1c6a78353b15bd36ec2e1762fe7ad6adce78d759b1c9b8b4cc5938c48d5754c9"
+    },
+    {
+      "id": "wc-123cba85d73beb668a9046b6186bc5dfb2b7d000",
+      "vehicleId": "wd-q131293474",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Ioniq 9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3823bf854c55ef88963c4174e780bb91ae31519b9de95defe029f5b4e0d6ce24.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_9_AWD_Calligraphy_ME1_Celadon_Gray_Metallic_(5).jpg",
+      "sourceName": "File:Hyundai IONIQ 9 AWD Calligraphy ME1 Celadon Gray Metallic (5).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Hyundai_IONIQ_9_AWD_Calligraphy_ME1_Celadon_Gray_Metallic_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai IONIQ 9 AWD Calligraphy ME1 Celadon Gray Metallic (5).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "123cba85d73beb668a9046b6186bc5dfb2b7d000",
+      "sha256": "3823bf854c55ef88963c4174e780bb91ae31519b9de95defe029f5b4e0d6ce24",
+      "sourceThumbnailSha256": "eac66aed7527cc3af1ac419b9159aa8aa6843130ad4e7866c1e1dcbd3776e821"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1158,
+  "balance_scan_offset": 1160,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 310,
+  "balance_priority_cycle": 311,
   "model_retry_after": {
     "Q115676404": 1798199814,
     "Q133828814": 1798199816,
@@ -42290,7 +42344,8 @@
     "Q125545236": 1798213986,
     "Q111210349": 1798213989,
     "Q118288024": 1798213992,
-    "Q126689663": 1798213994
+    "Q126689663": 1798213994,
+    "Q106069882": 1798214031
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
