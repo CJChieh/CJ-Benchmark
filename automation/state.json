@@ -36681,9 +36681,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/bfc88cd388a061d3604dfee2571916ac6db6179de61d52c37a7e8f91c3246759.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bugatti_La_Voiture_Noire_Genf_2019_1Y7A5419.jpg",
@@ -36695,7 +36696,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "ecfa223044fc84edf1aa696600665a9e24988fe0",
       "sha256": "bfc88cd388a061d3604dfee2571916ac6db6179de61d52c37a7e8f91c3246759",
-      "sourceThumbnailSha256": "900d9b4c8a20ab3b3f235b0218cb065335927295427611923c14ec650dcf6a2e"
+      "sourceThumbnailSha256": "900d9b4c8a20ab3b3f235b0218cb065335927295427611923c14ec650dcf6a2e",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9044
+      }
     },
     {
       "id": "wc-4b98664406d1e320ac34a38af24f285958261cfd",
@@ -36708,9 +36719,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/f244f3ca7651c8bac265263f15965b6f730c84a817590c61232103baf3d6fda1.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bugatti_La_Voiture_Noire_Genf_2019_1Y7A5378.jpg",
@@ -36722,7 +36734,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "4b98664406d1e320ac34a38af24f285958261cfd",
       "sha256": "f244f3ca7651c8bac265263f15965b6f730c84a817590c61232103baf3d6fda1",
-      "sourceThumbnailSha256": "8db0f43ce2b03e97d581f932d67ec3cb8c7fe66af5c7dfe6e13fdc7a02f35bf8"
+      "sourceThumbnailSha256": "8db0f43ce2b03e97d581f932d67ec3cb8c7fe66af5c7dfe6e13fdc7a02f35bf8",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9756
+      }
     }
   ],
   "modern_last_action": "enrich",
