@@ -2460,6 +2460,26 @@
           "variants": []
         }
       ]
+    },
+    {
+      "id": "wd-q125545236",
+      "qid": "Q125545236",
+      "brand": "Kia",
+      "model": "EV3",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-37a54de6b0932b051b84cfedbb2683146e62c8f9",
+      "description": "Curated model family from Commons category; exact year, generation and trim unconfirmed.",
+      "editions": [
+        {
+          "id": "wd-q125545236-unknown",
+          "label": "Model reference",
+          "year": "Unspecified",
+          "generation": "Unassigned",
+          "source": "https://commons.wikimedia.org/wiki/Category:Kia_EV3",
+          "variants": []
+        }
+      ]
     }
   ],
   "photos": [
@@ -40197,12 +40217,66 @@
       "commonsSha": "399a123fcb41e04da6e89349c2adbc819a4d9beb",
       "sha256": "5d84d244e9c4e268d10045206ff2e5e2d0e8cb3be21c2828698d4fc022239fb0",
       "sourceThumbnailSha256": "d5673b101c75017c11954fb6d41141578832c7e56363ac04c34efe44a9c226ef"
+    },
+    {
+      "id": "wc-37a54de6b0932b051b84cfedbb2683146e62c8f9",
+      "vehicleId": "wd-q125545236",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d9e93edf1b495dc6668ca2a8d935447b206563e342532d15d44762270c33e74f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV3_Earth_SV1_Snow_White_Pearl_(13).jpg",
+      "sourceName": "File:Kia EV3 Earth SV1 Snow White Pearl (13).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kia_EV3_Earth_SV1_Snow_White_Pearl_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Kia EV3 Earth SV1 Snow White Pearl (13).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "37a54de6b0932b051b84cfedbb2683146e62c8f9",
+      "sha256": "d9e93edf1b495dc6668ca2a8d935447b206563e342532d15d44762270c33e74f",
+      "sourceThumbnailSha256": "7ee0c906791a799e7fc05470cff8fa89fe2530c8e0ee8f27c7b2f476f350a272"
+    },
+    {
+      "id": "wc-06c83556935aa2b6b8e96bdba08475668f1d8895",
+      "vehicleId": "wd-q125545236",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/558a07e1199984814224255d5b4061f3f8158e9d3550d958fe027a9cf4f056c9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV3_Earth_SV1_Snow_White_Pearl_(14).jpg",
+      "sourceName": "File:Kia EV3 Earth SV1 Snow White Pearl (14).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/13/Kia_EV3_Earth_SV1_Snow_White_Pearl_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Kia EV3 Earth SV1 Snow White Pearl (14).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "06c83556935aa2b6b8e96bdba08475668f1d8895",
+      "sha256": "558a07e1199984814224255d5b4061f3f8158e9d3550d958fe027a9cf4f056c9",
+      "sourceThumbnailSha256": "a83ed373dcc4ea4c0786f8bf5bae3f07797754ca77ec5d1f5d1fccd7a3e42a29"
     }
   ],
-  "modern_last_action": "enrich",
-  "balance_scan_offset": 1078,
+  "modern_last_action": "new",
+  "balance_scan_offset": 1079,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 274,
+  "balance_priority_cycle": 275,
   "model_retry_after": {
     "Q115676404": 1798199814,
     "Q133828814": 1798199816,
