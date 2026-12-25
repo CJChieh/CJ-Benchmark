@@ -46724,12 +46724,66 @@
       "commonsSha": "e5349f38f7db7331f64feb1886aad90c2685e637",
       "sha256": "17dab5e21ca61bc0a85dfac771949235e5309b7dabc16efdf0b96268a270bcb3",
       "sourceThumbnailSha256": "39cb3a9f81bcb5f0f4262f8fd7839af10124194e7d81b9222f86fb56d9b56d9a"
+    },
+    {
+      "id": "wc-c553ef07d344cd5b842c069991d0a14d338a44c8",
+      "vehicleId": "wd-q116769123",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volvo",
+      "model": "Volvo EX30",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/6f8fd45c5f781f29af57e2c842ba913a0e7a61c87058e5d4e61cacbc9c8a7644.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Osaka_Mobility_Show_2023_(55)_-_Volvo_EX30_Ultra_Single_Motor_Entended_Range_(ZAA-2E400R).jpg",
+      "sourceName": "File:Osaka Mobility Show 2023 (55) - Volvo EX30 Ultra Single Motor Entended Range (ZAA-2E400R).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Osaka_Mobility_Show_2023_%2855%29_-_Volvo_EX30_Ultra_Single_Motor_Entended_Range_%28ZAA-2E400R%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Osaka Mobility Show 2023 (55) - Volvo EX30 Ultra Single Motor Entended Range (ZAA-2E400R).jpg \u2014 Tokumeigakarinoaoshima | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "c553ef07d344cd5b842c069991d0a14d338a44c8",
+      "sha256": "6f8fd45c5f781f29af57e2c842ba913a0e7a61c87058e5d4e61cacbc9c8a7644",
+      "sourceThumbnailSha256": "5382c4324dabf89375d882de73f209c8011a9e3824b9cb122ddc979bfd0560dd"
+    },
+    {
+      "id": "wc-d60790194264e2d3e695c03d399128ddf51076dd",
+      "vehicleId": "wd-q116769123",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volvo",
+      "model": "Volvo EX30",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/220528f0f7ce28f79d4ff1f5e8ec471841da1c94b401d3430402fd4d8ea5da5d.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Osaka_Mobility_Show_2023_(54)_-_Volvo_EX30_Ultra_Single_Motor_Entended_Range_(ZAA-2E400R).jpg",
+      "sourceName": "File:Osaka Mobility Show 2023 (54) - Volvo EX30 Ultra Single Motor Entended Range (ZAA-2E400R).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/36/Osaka_Mobility_Show_2023_%2854%29_-_Volvo_EX30_Ultra_Single_Motor_Entended_Range_%28ZAA-2E400R%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Osaka Mobility Show 2023 (54) - Volvo EX30 Ultra Single Motor Entended Range (ZAA-2E400R).jpg \u2014 Tokumeigakarinoaoshima | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d60790194264e2d3e695c03d399128ddf51076dd",
+      "sha256": "220528f0f7ce28f79d4ff1f5e8ec471841da1c94b401d3430402fd4d8ea5da5d",
+      "sourceThumbnailSha256": "44805e47e10bfa0f4803143ad55fb4fcb8abf0a2b3738efabcbcc557f4c6eac6"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1216,
+  "balance_scan_offset": 1218,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 328,
+  "balance_priority_cycle": 329,
   "model_retry_after": {
     "Q114344844": 1798210858,
     "Q104904487": 1798210879,
@@ -46846,7 +46900,8 @@
     "Q133829013": 1798225448,
     "Q134112843": 1798225450,
     "Q134275568": 1798225451,
-    "Q31836809": 1798225491
+    "Q31836809": 1798225491,
+    "Q97171485": 1798225528
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
