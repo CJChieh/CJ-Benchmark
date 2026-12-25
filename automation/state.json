@@ -49069,12 +49069,39 @@
       "commonsSha": "5edf3ea1f3f04bda805a8644af7f3899f9999f0c",
       "sha256": "2f1cafffd273ee31bff3e0312628d78504b498c669869cea9abe185a4360e797",
       "sourceThumbnailSha256": "a642da646475314424cfcf83accc592d656a25e2d393ca012afbb77218c56033"
+    },
+    {
+      "id": "wc-147d4867c8325c281d91d18903b2d319e9a016b9",
+      "vehicleId": "wd-q122774173",
+      "editionId": null,
+      "variantId": null,
+      "brand": "DR Automobiles Groupe",
+      "model": "DR 6.0",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/79f0e87a5ee44535567840c39e66a9564bc0335a9c1cf3f570d3ff42416fa826.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DR_6.0_1.5_Turbo.jpg",
+      "sourceName": "File:DR 6.0 1.5 Turbo.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/81/DR_6.0_1.5_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:DR 6.0 1.5 Turbo.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "147d4867c8325c281d91d18903b2d319e9a016b9",
+      "sha256": "79f0e87a5ee44535567840c39e66a9564bc0335a9c1cf3f570d3ff42416fa826",
+      "sourceThumbnailSha256": "5eec982ad50c0028fabf55c883db4f7933c553bd26a8054aa7b7fa48a11c5a70"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 1346,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 376,
+  "balance_priority_cycle": 377,
   "model_retry_after": {
     "Q30753091": 1798213419,
     "Q61986597": 1798213423,
@@ -49242,7 +49269,8 @@
     "Q25158719": 1798234260,
     "Q63036057": 1798234264,
     "Q23058524": 1798234311,
-    "Q65147399": 1798234313
+    "Q65147399": 1798234313,
+    "Q122700951": 1798234343
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
