@@ -48151,14 +48151,40 @@
       "commonsSha": "aee525893ab107692d1a82ee016bf4696fe93770",
       "sha256": "afffb00dafe83f0b0191b9bbb9dbed8da8d9eee148605be2bfc2f9ccd5d02813",
       "sourceThumbnailSha256": "dadd5d7775c2055d6576d5392e258fefe8a8357c70552ba9fe76e9610c33eb48"
+    },
+    {
+      "id": "wc-244f63b5781a0d7865709d6f27e924c0bd46e321",
+      "vehicleId": "wd-q118120953",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Toyota",
+      "model": "Crown Sport",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7ee83391140aa46d779fa089ce717ff1868b644fcb8f9b0ebf200047143a23cb.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota_CROWN_SPORT_Z_(6AA-AZSH36W-BNXGB).jpg",
+      "sourceName": "File:Toyota CROWN SPORT Z (6AA-AZSH36W-BNXGB).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Toyota_CROWN_SPORT_Z_%286AA-AZSH36W-BNXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Toyota CROWN SPORT Z (6AA-AZSH36W-BNXGB).jpg \u2014 Tokumeigakarinoaoshima | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "244f63b5781a0d7865709d6f27e924c0bd46e321",
+      "sha256": "7ee83391140aa46d779fa089ce717ff1868b644fcb8f9b0ebf200047143a23cb",
+      "sourceThumbnailSha256": "6d8d001c16b4cb200ae7ca4bd3f62c6040ef31997bfa46ac9cf94b31f00e9eaf"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1279,
+  "balance_scan_offset": 1281,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 352,
+  "balance_priority_cycle": 353,
   "model_retry_after": {
-    "Q106859601": 1798211484,
     "Q106628175": 1798211528,
     "Q23058524": 1798211529,
     "Q26186522": 1798211531,
@@ -48315,7 +48341,8 @@
     "Q1002399": 1798218646,
     "Q1002780": 1798218646,
     "Q21207407": 1798233067,
-    "Q24732059": 1798233068
+    "Q24732059": 1798233068,
+    "Q65147581": 1798233098
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
