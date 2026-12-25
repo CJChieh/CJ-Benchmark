@@ -44895,12 +44895,39 @@
       "commonsSha": "c89ef473d9e8d8678e9145bba09b9e8cc8132752",
       "sha256": "300652a2342dbcccf385315caa90957973ac96b3aa7352daeea6129455a3501b",
       "sourceThumbnailSha256": "cea106602ed9aaafa491cc0870d152d26cf1e099ff512e9eb6df23caa2efcc0d"
+    },
+    {
+      "id": "wc-49e4a8be1cbc1bda607a72537f1c85e5e9f1f8e8",
+      "vehicleId": "volvoex90",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volvo",
+      "model": "EX90",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric SUV",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c92b564df76b55d7750befca623e64eae3458ebabdf911fbeb7fcf8499c9c81e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX90_Ultra_SPA2_Dawn_(3).jpg",
+      "sourceName": "File:Volvo EX90 Ultra SPA2 Dawn (3).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Volvo_EX90_Ultra_SPA2_Dawn_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volvo EX90 Ultra SPA2 Dawn (3).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "49e4a8be1cbc1bda607a72537f1c85e5e9f1f8e8",
+      "sha256": "c92b564df76b55d7750befca623e64eae3458ebabdf911fbeb7fcf8499c9c81e",
+      "sourceThumbnailSha256": "ae846d9b866e34482d7ae4222dd6ee759db4bde89160e2b5de52908ec02a9cd5"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1206,
+  "balance_scan_offset": 1207,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 324,
+  "balance_priority_cycle": 325,
   "model_retry_after": {
     "Q114344844": 1798210858,
     "Q104904487": 1798210879,
