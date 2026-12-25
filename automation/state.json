@@ -53400,7 +53400,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 5912,
+  "discovery_priority_cycle": 5940,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -53541,7 +53541,7 @@
   "v20_lanes": {
     "subclass-2020+": {
       "cursor": "",
-      "until": 1798225244
+      "until": 1798246879
     },
     "category-2015-19": {
       "cursor": "",
