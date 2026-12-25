@@ -50527,12 +50527,66 @@
       "commonsSha": "fe1651ea76f62608fb95bffc9c55eca109f78658",
       "sha256": "af4719867906fd12cf5bf9a25ade39158d690827153bbc85a48dcbfc6a7985ef",
       "sourceThumbnailSha256": "1e1e368eeb8de7978a2c5741bbea5f21ddd3f773f5ccf575078e8e9ffef89505"
+    },
+    {
+      "id": "wc-f714fc03ed0b9ae67f8d9ca6cd833fa5f03c2c19",
+      "vehicleId": "kiaev9",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric SUV",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/66952132131b6349d29b3a56187307949c71b64ead091a0f489fa6d397b2b0c9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:IAA_Summit_2023,_Munich_(P1110738).jpg",
+      "sourceName": "File:IAA Summit 2023, Munich (P1110738).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/dc/IAA_Summit_2023%2C_Munich_%28P1110738%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:IAA Summit 2023, Munich (P1110738).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f714fc03ed0b9ae67f8d9ca6cd833fa5f03c2c19",
+      "sha256": "66952132131b6349d29b3a56187307949c71b64ead091a0f489fa6d397b2b0c9",
+      "sourceThumbnailSha256": "c9c9a546730eaab4908b72db1363507d21aaad04c32dd8db4cfd5afa6d505288"
+    },
+    {
+      "id": "wc-59539274ea6ad1195083a42e959f29aaf955521b",
+      "vehicleId": "kiaev9",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric SUV",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c5ecce778854379db08738b7aaaa9e1247ae7288621e17b517aaf4a70f00b3e8.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:IAA_Summit_2023,_Munich_(P1110904).jpg",
+      "sourceName": "File:IAA Summit 2023, Munich (P1110904).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f8/IAA_Summit_2023%2C_Munich_%28P1110904%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:IAA Summit 2023, Munich (P1110904).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "59539274ea6ad1195083a42e959f29aaf955521b",
+      "sha256": "c5ecce778854379db08738b7aaaa9e1247ae7288621e17b517aaf4a70f00b3e8",
+      "sourceThumbnailSha256": "66d9f9c005b30c36954191f29f3eec54f55a5f00af2c425b627729fc1c7164ea"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1392,
+  "balance_scan_offset": 1394,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 410,
+  "balance_priority_cycle": 411,
   "model_retry_after": {
     "Q21233131": 1798214375,
     "Q64151961": 1798214377,
@@ -50684,7 +50738,8 @@
     "Q120278400": 1798235849,
     "Q126689663": 1798235851,
     "Q99643351": 1798235853,
-    "Q124471809": 1798235855
+    "Q124471809": 1798235855,
+    "Q86663388": 1798235905
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
