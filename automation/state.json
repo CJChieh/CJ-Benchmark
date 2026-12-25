@@ -1,5 +1,5 @@
 {
-  "cursor": "Q142393756",
+  "cursor": "Q74955156",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -3077,6 +3077,66 @@
           "year": "2020",
           "generation": "Unassigned",
           "source": "https://www.wikidata.org/wiki/Q97171485",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q124796254",
+      "qid": "Q124796254",
+      "brand": "GAC Toyota",
+      "model": "GAC-Toyota iA5",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-788b20a5de61abd23e9fef86fa0dc629254e0cca",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q124796254-unknown",
+          "label": "Model reference",
+          "year": "2019",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q124796254",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q21207407",
+      "qid": "Q21207407",
+      "brand": "DR Automobiles Groupe",
+      "model": "DR Zero",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-724cea3a9ec21a87975c3bbb25ac18a88589b875",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q21207407-unknown",
+          "label": "Model reference",
+          "year": "2015",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q21207407",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "id": "wd-q24732059",
+      "qid": "Q24732059",
+      "brand": "Toyota",
+      "model": "Toyota C-HR",
+      "origin": "Unspecified",
+      "body": "Unspecified",
+      "cover": "wc-1f7a0459d3114219be3c4f530fe3b8a291a4fa74",
+      "description": "Wikidata model reference. Generation, market and trim are not confirmed; launch year is shown only if documented.",
+      "editions": [
+        {
+          "id": "wd-q24732059-unknown",
+          "label": "Model reference",
+          "year": "2016",
+          "generation": "Unassigned",
+          "source": "https://www.wikidata.org/wiki/Q24732059",
           "variants": []
         }
       ]
@@ -47686,15 +47746,202 @@
       "commonsSha": "c8b1438b5eef6309bbea138354b3505b380834f5",
       "sha256": "8512c8362621b4ad64b88047dbe1cfed469b581ddbb58e756fc4961086719b96",
       "sourceThumbnailSha256": "232731c83d499f1a66277b07e797e2ac8f0eb463b3ce1a946697802e120008b9"
+    },
+    {
+      "id": "wc-7214b83aee1aa845fa400bf5831d376ad24ce9ca",
+      "vehicleId": "wd-q104872169",
+      "editionId": null,
+      "variantId": null,
+      "brand": "GAC Aion",
+      "model": "Aion Y",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/42a44ce0bc9a798c71aa9edca63718938c6eaf51ffcf68c827c3d5d3d8e35570.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aion_Y_007.jpg",
+      "sourceName": "File:Aion Y 007.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/de/Aion_Y_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Aion Y 007.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "7214b83aee1aa845fa400bf5831d376ad24ce9ca",
+      "sha256": "42a44ce0bc9a798c71aa9edca63718938c6eaf51ffcf68c827c3d5d3d8e35570",
+      "sourceThumbnailSha256": "f8043990a70695067fa13d2a6d6035a2de384500f032518be4fa56b2e7d256fe"
+    },
+    {
+      "id": "wc-cdf5e325b4f58b986f303a25874383908cd77a06",
+      "vehicleId": "wd-q104872169",
+      "editionId": null,
+      "variantId": null,
+      "brand": "GAC Aion",
+      "model": "Aion Y",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/14b59d01a249ac90ff2fcccd0890fd65c40456477a1708a402a42b1b423fdd8d.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aion_Y_008.jpg",
+      "sourceName": "File:Aion Y 008.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/33/Aion_Y_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Aion Y 008.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "cdf5e325b4f58b986f303a25874383908cd77a06",
+      "sha256": "14b59d01a249ac90ff2fcccd0890fd65c40456477a1708a402a42b1b423fdd8d",
+      "sourceThumbnailSha256": "8eaecba370743706faf107a9f49353891e5d128f689138880a74589338d0f55b"
+    },
+    {
+      "id": "wc-788b20a5de61abd23e9fef86fa0dc629254e0cca",
+      "vehicleId": "wd-q124796254",
+      "editionId": null,
+      "variantId": null,
+      "brand": "GAC Toyota",
+      "model": "GAC-Toyota iA5",
+      "year": "2019",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e4309491ea4432edb8564c53a3a039a7311d101e49236832a67738e37f40f2f1.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Leahead_iA5_003.jpg",
+      "sourceName": "File:Leahead iA5 003.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Leahead_iA5_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Leahead iA5 003.jpg \u2014 Jengtingchen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "788b20a5de61abd23e9fef86fa0dc629254e0cca",
+      "sha256": "e4309491ea4432edb8564c53a3a039a7311d101e49236832a67738e37f40f2f1",
+      "sourceThumbnailSha256": "fac06cc773a09a26b21186e38750a92ec3b28f5d42cc94991e3283c3acc567b6"
+    },
+    {
+      "id": "wc-d97ee4ec3591a41d7ed22154ec154194d3c1a0ef",
+      "vehicleId": "wd-q124796254",
+      "editionId": null,
+      "variantId": null,
+      "brand": "GAC Toyota",
+      "model": "GAC-Toyota iA5",
+      "year": "2019",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/749abbe71502b3722a6812c148bc7b4a63922c43872137ed46f490c339574799.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Leahead_iA5_001.jpg",
+      "sourceName": "File:Leahead iA5 001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/Leahead_iA5_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Leahead iA5 001.jpg \u2014 Jengtingchen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d97ee4ec3591a41d7ed22154ec154194d3c1a0ef",
+      "sha256": "749abbe71502b3722a6812c148bc7b4a63922c43872137ed46f490c339574799",
+      "sourceThumbnailSha256": "b227d580bf2f1d16c64b6866a94293fc10c1c612006faa2af727dadbbd348de8"
+    },
+    {
+      "id": "wc-724cea3a9ec21a87975c3bbb25ac18a88589b875",
+      "vehicleId": "wd-q21207407",
+      "editionId": null,
+      "variantId": null,
+      "brand": "DR Automobiles Groupe",
+      "model": "DR Zero",
+      "year": "2015",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d70b716ed16d82b045041ca5cdf3335d0776f8ba74855b0ae50d699b7dd77de4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dr_Zero_2016.jpg",
+      "sourceName": "File:Dr Zero 2016.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/be/Dr_Zero_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Dr Zero 2016.jpg \u2014 Marianoauto | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "724cea3a9ec21a87975c3bbb25ac18a88589b875",
+      "sha256": "d70b716ed16d82b045041ca5cdf3335d0776f8ba74855b0ae50d699b7dd77de4",
+      "sourceThumbnailSha256": "f4ad2e497a95d62bee757cd07014812022bc196d8f04302456c1af4b374148ef"
+    },
+    {
+      "id": "wc-c572c744ed99695b093daac7f78efcff8360bd4a",
+      "vehicleId": "wd-q21207407",
+      "editionId": null,
+      "variantId": null,
+      "brand": "DR Automobiles Groupe",
+      "model": "DR Zero",
+      "year": "2015",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/aefe612f6cf0cadb19ad915af0e24790d839facf66611d01b02624e3c80c222c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dr_Zero_2016_Retro.jpg",
+      "sourceName": "File:Dr Zero 2016 Retro.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Dr_Zero_2016_Retro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Dr Zero 2016 Retro.jpg \u2014 Marianoauto | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "c572c744ed99695b093daac7f78efcff8360bd4a",
+      "sha256": "aefe612f6cf0cadb19ad915af0e24790d839facf66611d01b02624e3c80c222c",
+      "sourceThumbnailSha256": "2d66a7bd138ed9238ecb894dd075f65519389a4785860c1d1c144376a723901f"
+    },
+    {
+      "id": "wc-1f7a0459d3114219be3c4f530fe3b8a291a4fa74",
+      "vehicleId": "wd-q24732059",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Toyota",
+      "model": "Toyota C-HR",
+      "year": "2016",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d8a25216e7ab3847e0cfa102cdbdcfed4a046f9cf7a3f44be0ee62c045703af2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota_C-HR_hybrid_II_GR_Sport_1X7A1663.jpg",
+      "sourceName": "File:Toyota C-HR hybrid II GR Sport 1X7A1663.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Toyota_C-HR_hybrid_II_GR_Sport_1X7A1663.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Toyota C-HR hybrid II GR Sport 1X7A1663.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "1f7a0459d3114219be3c4f530fe3b8a291a4fa74",
+      "sha256": "d8a25216e7ab3847e0cfa102cdbdcfed4a046f9cf7a3f44be0ee62c045703af2",
+      "sourceThumbnailSha256": "ff0b6d5262dbb35d3ad9c13abf5d4ce90933eaf3cc14462b2ae212a183f22f03"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 1268,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 347,
+  "balance_priority_cycle": 348,
   "model_retry_after": {
-    "Q104872169": 1798211229,
-    "Q107185864": 1798211254,
     "Q25379342": 1798211411,
     "Q55523987": 1798211413,
     "Q56319401": 1798211415,
@@ -47864,7 +48111,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 3072,
+  "discovery_priority_cycle": 3076,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -48044,8 +48291,8 @@
       "until": 1798232719
     },
     "direct-2015-19": {
-      "cursor": "",
-      "until": 1798211092
+      "cursor": "Q74955156",
+      "until": 0
     },
     "subclass-2015-19": {
       "cursor": "",
