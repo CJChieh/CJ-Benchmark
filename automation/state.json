@@ -58272,12 +58272,39 @@
       "commonsSha": "ce9dca2a0d6cb5e4b8fc680b5b677eda6516d378",
       "sha256": "3f73db409a5f90747fa8b1403571780b49c1483f3e2061ea31546a65d64beef5",
       "sourceThumbnailSha256": "b890e839e359edcd2e8b4f01eb4b7eb833d647e0374d31e8141459e4e24d497f"
+    },
+    {
+      "id": "wc-70a49d189ed7c0969a07b11f153ed3b55e22307f",
+      "vehicleId": "wd-q121436393",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-AMG",
+      "model": "Mercedes-AMG C192",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/015724285e3ee1e79554b9ea2722b26d9afcf6efe908afcef7bb89769c7c79cc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT,_EMS_2024,_Essen_(P1032113).jpg",
+      "sourceName": "File:Mercedes-AMG GT, EMS 2024, Essen (P1032113).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/06/Mercedes-AMG_GT%2C_EMS_2024%2C_Essen_%28P1032113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Mercedes-AMG GT, EMS 2024, Essen (P1032113).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "70a49d189ed7c0969a07b11f153ed3b55e22307f",
+      "sha256": "015724285e3ee1e79554b9ea2722b26d9afcf6efe908afcef7bb89769c7c79cc",
+      "sourceThumbnailSha256": "1a516450e6d420c2bd5555878e1a3069366709d9ea6f86756a10b2b6bb02b502"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1662,
+  "balance_scan_offset": 1663,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 550,
+  "balance_priority_cycle": 551,
   "model_retry_after": {
     "Q107211543": 1798246949,
     "Q120562322": 1798246950,
