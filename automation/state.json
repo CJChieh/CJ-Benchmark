@@ -67205,12 +67205,39 @@
       "commonsSha": "ff5877a0d31c3b95f5d37639227ffcd9a920534b",
       "sha256": "effc5cdfd3512d0e0b793dc569a231e10f3d90cefa395a93f0276a6f8abe03c9",
       "sourceThumbnailSha256": "effc5cdfd3512d0e0b793dc569a231e10f3d90cefa395a93f0276a6f8abe03c9"
+    },
+    {
+      "id": "wc-d1bc00fbfd1aae8d196dc50fb5f05aa5821a47c1",
+      "vehicleId": "wd-q118288024",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Yangwang",
+      "model": "Yangwang U8",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4b851c7f99f7eb2bfb3544eb128fd0d75f7af2486269cef0064875996eb14611.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Auto_at_Geneva_International_Motor_Show_2024_GIMS_2024_1X7A2201.jpg",
+      "sourceName": "File:BYD Auto at Geneva International Motor Show 2024 GIMS 2024 1X7A2201.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/5c/BYD_Auto_at_Geneva_International_Motor_Show_2024_GIMS_2024_1X7A2201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Auto at Geneva International Motor Show 2024 GIMS 2024 1X7A2201.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d1bc00fbfd1aae8d196dc50fb5f05aa5821a47c1",
+      "sha256": "4b851c7f99f7eb2bfb3544eb128fd0d75f7af2486269cef0064875996eb14611",
+      "sourceThumbnailSha256": "ace624ee23cd114227b6463105b24fba85efff9c1d88c1ded888f0f1879fd41f"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2077,
+  "balance_scan_offset": 2079,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 741,
+  "balance_priority_cycle": 742,
   "model_retry_after": {
     "Q111666705": 1798300712,
     "Q61986597": 1798312033,
@@ -67283,11 +67310,12 @@
     "Q140322232": 1798320966,
     "Q142282633": 1798320967,
     "Q56367800": 1798320968,
-    "Q107994801": 1798320970
+    "Q107994801": 1798320970,
+    "Q114257197": 1798320993
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 14360,
+  "discovery_priority_cycle": 14372,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
