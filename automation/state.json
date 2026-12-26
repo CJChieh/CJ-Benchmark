@@ -59912,12 +59912,39 @@
       "commonsSha": "753d760ebd1d0a038290a09628c85afca8f8d319",
       "sha256": "6cce00b22bfdb3ced17b28c5d8f7e7d2c066cddbe55b3c69bed4fd240f53cd07",
       "sourceThumbnailSha256": "c9a0f0062ae0832737405ef0caeb34e3f8f5f74c82e1d0c44bf76ccf0e87ba28"
+    },
+    {
+      "id": "wc-5277e61610f1e5711dadd25a4eab122c9d321634",
+      "vehicleId": "wd-q133828814",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO 6 (2024)",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/818b377d73ecb937c52e06e1dd4edbd61e36b95fe2652b83b6b3007e071d9228.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Evo_6_2024_1.5_Turbo.jpg",
+      "sourceName": "File:Evo 6 2024 1.5 Turbo.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/06/Evo_6_2024_1.5_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Evo 6 2024 1.5 Turbo.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "5277e61610f1e5711dadd25a4eab122c9d321634",
+      "sha256": "818b377d73ecb937c52e06e1dd4edbd61e36b95fe2652b83b6b3007e071d9228",
+      "sourceThumbnailSha256": "b3f9c5eef5dfe498ee39f9118738ca32c9bb812879044457664f02042e664cbe"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1739,
+  "balance_scan_offset": 1740,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 572,
+  "balance_priority_cycle": 573,
   "model_retry_after": {
     "Q136388844": 1798255654,
     "Q106859601": 1798255672,
