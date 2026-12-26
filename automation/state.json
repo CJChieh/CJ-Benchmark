@@ -65675,12 +65675,39 @@
       "commonsSha": "90e37da74c5ec1d8539853d12e3c9f8151cd28d0",
       "sha256": "ec5dde7254955a15f2f5ff1dceddd1b8f8c71a98417ef16f1de15c3bec700452",
       "sourceThumbnailSha256": "ed24ec80ff40dc3be56003d33878b10c63feea4da54b2d3a3648f6b9f6dc4328"
+    },
+    {
+      "id": "wc-c21456591d30a284ddd4e6766812035859f184f1",
+      "vehicleId": "wd-q54850424",
+      "editionId": null,
+      "variantId": null,
+      "brand": "McLaren",
+      "model": "McLaren 570GT",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8e6901fea911d1b18f8a6fef19bd88a85bb39a97d1e8be0ad1672bfa9885a367.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:McLaren_Sport_Car_2.jpg",
+      "sourceName": "File:McLaren Sport Car 2.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/bd/McLaren_Sport_Car_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:McLaren Sport Car 2.jpg \u2014 MTSRider18 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 3.0",
+      "licenseKey": "cc-by-sa-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "commonsSha": "c21456591d30a284ddd4e6766812035859f184f1",
+      "sha256": "8e6901fea911d1b18f8a6fef19bd88a85bb39a97d1e8be0ad1672bfa9885a367",
+      "sourceThumbnailSha256": "3c7a8caae06376929c3d9e65d08107ecb83c58e973511bbdb04838cae8d03b29"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1996,
+  "balance_scan_offset": 1997,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 711,
+  "balance_priority_cycle": 712,
   "model_retry_after": {
     "Q137579308": 1798297279,
     "Q130223132": 1798297281,
@@ -65760,7 +65787,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 13952,
+  "discovery_priority_cycle": 13980,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
