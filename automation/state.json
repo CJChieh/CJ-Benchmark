@@ -65405,12 +65405,39 @@
       "commonsSha": "631accfe7d3e717f500350e05cf5319b14b2bfad",
       "sha256": "f7d365e8cbddab52381d2eab17a476f0b13750978ecd4e1da59252085499ea58",
       "sourceThumbnailSha256": "3886aaf75fd581f4b7868d72bad6409bbf5011c11e0b341dbeb0949304969b47"
+    },
+    {
+      "id": "wc-737154622500a93a4e90be3d6a1e754b93f1591d",
+      "vehicleId": "wd-q25158719",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Talisman",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7d368179a3ba766a334721a09ef969dd106a71aaecdedb72103c266e343e728b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Talisman_B-Park_02.jpg",
+      "sourceName": "File:Renault Talisman B-Park 02.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Renault_Talisman_B-Park_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Renault Talisman B-Park 02.jpg \u2014 Charles01 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "737154622500a93a4e90be3d6a1e754b93f1591d",
+      "sha256": "7d368179a3ba766a334721a09ef969dd106a71aaecdedb72103c266e343e728b",
+      "sourceThumbnailSha256": "0fb6d64792ee2ba4da01f1e22003d1fe0fa3c192889f480b72d6e7b06c8010cd"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1984,
+  "balance_scan_offset": 1985,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 703,
+  "balance_priority_cycle": 704,
   "model_retry_after": {
     "Q137579308": 1798297279,
     "Q130223132": 1798297281,
@@ -65486,7 +65513,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 13840,
+  "discovery_priority_cycle": 13868,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
