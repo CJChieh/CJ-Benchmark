@@ -70816,14 +70816,40 @@
       "commonsSha": "4528c3e6ea9c44e8cb77e21117f94a90a6c3dd77",
       "sha256": "cdd2b58e848d37ad75061b55c455f9dd9e16e9e4aaccb885dc5af39ac565df93",
       "sourceThumbnailSha256": "16bfaede72262e76bb72c45ae4c0fc8c7d80dbcefbda581272b90b6acdb49d13"
+    },
+    {
+      "id": "wc-cc7698fc8ccc669de02f67b63f86614606f86827",
+      "vehicleId": "wd-q30753091",
+      "editionId": null,
+      "variantId": null,
+      "brand": "\u0160koda Auto",
+      "model": "\u0160koda Enyaq iV",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/dcc60c39c429794412c145bfa475b4e3bcac5dfb288281569eb4979d8c56f183.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Skoda_Enyaq_IMG_4155.jpg",
+      "sourceName": "File:Skoda Enyaq IMG 4155.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Skoda_Enyaq_IMG_4155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Skoda Enyaq IMG 4155.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "cc7698fc8ccc669de02f67b63f86614606f86827",
+      "sha256": "dcc60c39c429794412c145bfa475b4e3bcac5dfb288281569eb4979d8c56f183",
+      "sourceThumbnailSha256": "9530212281aa03aa3eb130e92378f23295465e30b63d2ab8f6ebeef5e2c53b1c"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2329,
+  "balance_scan_offset": 2331,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 835,
+  "balance_priority_cycle": 836,
   "model_retry_after": {
-    "Q123485459": 1798321807,
     "Q99643351": 1798321899,
     "Q126855590": 1798321901,
     "Q111594172": 1798321904,
@@ -70968,11 +70994,12 @@
     "Q127604610": 1798343362,
     "Q134375827": 1798343364,
     "Q137477579": 1798343364,
-    "Q137579308": 1798343365
+    "Q137579308": 1798343365,
+    "Q21233131": 1798343422
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 16500,
+  "discovery_priority_cycle": 16528,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
