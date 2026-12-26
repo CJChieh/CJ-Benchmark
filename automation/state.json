@@ -60668,12 +60668,66 @@
       "commonsSha": "8be2cdbf8dddb6ba3751527616084c45f5023a0b",
       "sha256": "f4b2f68b432084a51c572ee933acaf7cc4fbd10be0a50c14bef3efbf64eb02bb",
       "sourceThumbnailSha256": "0b7d433dd078dd675c26601bea3f60c282c38dc077b060db2f2d58559bd08d40"
+    },
+    {
+      "id": "wc-a1e60dbaaff1eb9ab0deb40d31ba697d5be5bebd",
+      "vehicleId": "wd-q135557750",
+      "editionId": null,
+      "variantId": null,
+      "brand": "IM Motors",
+      "model": "IM LS9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/98c6e4887b7247e090599809735b4315e9be45fec7c88d826422c426e47cd7f0.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:IM_LS9_003.jpg",
+      "sourceName": "File:IM LS9 003.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/IM_LS9_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:IM LS9 003.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "a1e60dbaaff1eb9ab0deb40d31ba697d5be5bebd",
+      "sha256": "98c6e4887b7247e090599809735b4315e9be45fec7c88d826422c426e47cd7f0",
+      "sourceThumbnailSha256": "231e8f3757beb8b7135632acb8897d1939c1e75dbd37ddc5bcc3cd1e7dcca296"
+    },
+    {
+      "id": "wc-b56d228918973193ecac926fc8a5d08650a6de0c",
+      "vehicleId": "wd-q135557750",
+      "editionId": null,
+      "variantId": null,
+      "brand": "IM Motors",
+      "model": "IM LS9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8a19c1dafb3b7d9fa7a1ba50e2f7a1cd00548bfb9a28338dfd13f9920d93e551.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:IM_LS9_004.jpg",
+      "sourceName": "File:IM LS9 004.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e7/IM_LS9_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:IM LS9 004.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "b56d228918973193ecac926fc8a5d08650a6de0c",
+      "sha256": "8a19c1dafb3b7d9fa7a1ba50e2f7a1cd00548bfb9a28338dfd13f9920d93e551",
+      "sourceThumbnailSha256": "9812b7d6cb29f688389e5c38c554223055bf834ddf7111fd647a85f5661f89b0"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1771,
+  "balance_scan_offset": 1773,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 587,
+  "balance_priority_cycle": 588,
   "model_retry_after": {
     "Q136388844": 1798255654,
     "Q106859601": 1798255672,
@@ -60815,11 +60869,12 @@
     "Q131190341": 1798276229,
     "Q134112843": 1798276230,
     "Q136088543": 1798276232,
-    "Q137921385": 1798276259
+    "Q137921385": 1798276259,
+    "Q135412223": 1798276330
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 9444,
+  "discovery_priority_cycle": 9472,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
