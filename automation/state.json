@@ -57489,12 +57489,66 @@
       "commonsSha": "672363e7e0e82400f3382c97d6057eac0f380a6f",
       "sha256": "73e99ef283c65e052b58cc7f06d824d9f601151e0f0e1813055c2dc8a2011884",
       "sourceThumbnailSha256": "562cf183daf9999b8fede106f7c1cb6215b20f006862d29e25c51540cbf32e26"
+    },
+    {
+      "id": "wc-bdc310f30b6e8b2510130db3e45d851307c68320",
+      "vehicleId": "wd-q63481262",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Chevrolet",
+      "model": "Chevrolet Monza China",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4412c64ec684bd060c1e0231484ce8ac7c54282e3690100b2e600d2adce6ed24.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Monza_CN_RS_01_China_2019-03-28.jpg",
+      "sourceName": "File:Chevrolet Monza CN RS 01 China 2019-03-28.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chevrolet_Monza_CN_RS_01_China_2019-03-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Chevrolet Monza CN RS 01 China 2019-03-28.jpg \u2014 Navigator84 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "bdc310f30b6e8b2510130db3e45d851307c68320",
+      "sha256": "4412c64ec684bd060c1e0231484ce8ac7c54282e3690100b2e600d2adce6ed24",
+      "sourceThumbnailSha256": "9019c471c0461f600657eb18afa8404383cf3c1a3413d46c7933ee60b0d380d9"
+    },
+    {
+      "id": "wc-0b6abdb2554d1e4180bb59ba555d8d4e35313192",
+      "vehicleId": "wd-q63481262",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Chevrolet",
+      "model": "Chevrolet Monza China",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7834cd1ca2fcce348105412c895639fd4b6fb0168cbb213de6a63fb6ba954497.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Monza_CN_RS_02_China_2019-03-28.jpg",
+      "sourceName": "File:Chevrolet Monza CN RS 02 China 2019-03-28.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Chevrolet_Monza_CN_RS_02_China_2019-03-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Chevrolet Monza CN RS 02 China 2019-03-28.jpg \u2014 Navigator84 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "0b6abdb2554d1e4180bb59ba555d8d4e35313192",
+      "sha256": "7834cd1ca2fcce348105412c895639fd4b6fb0168cbb213de6a63fb6ba954497",
+      "sourceThumbnailSha256": "1c9d0f9c82d3f8d5de550b6433051d42488ca2329d0e7f1f95e27a2cb027d7a3"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1602,
+  "balance_scan_offset": 1604,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 527,
+  "balance_priority_cycle": 528,
   "model_retry_after": {
     "Q107211543": 1798246949,
     "Q120562322": 1798246950,
@@ -57574,11 +57628,12 @@
     "Q105642743": 1798265375,
     "Q78154512": 1798265428,
     "Q107357059": 1798265481,
-    "Q114608144": 1798265509
+    "Q114608144": 1798265509,
+    "Q23058524": 1798265855
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 8016,
+  "discovery_priority_cycle": 8044,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
