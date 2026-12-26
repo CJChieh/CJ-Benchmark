@@ -64284,19 +64284,40 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.768
       }
+    },
+    {
+      "id": "wc-d2f9b08e72b50d5f8285de9d955950e69d7e9f8e",
+      "vehicleId": "wd-q125491308",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Arcfox",
+      "model": "Arcfox Alpha T5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/24b9c3e6d840771eac1a8706b4671bca775adf21d06afdc30942d5e2e3781c6a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arcfox_%CE%B1-T5_2024042101.jpg",
+      "sourceName": "File:Arcfox \u03b1-T5 2024042101.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Arcfox_%CE%B1-T5_2024042101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Arcfox \u03b1-T5 2024042101.jpg \u2014 Evnerd | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "d2f9b08e72b50d5f8285de9d955950e69d7e9f8e",
+      "sha256": "24b9c3e6d840771eac1a8706b4671bca775adf21d06afdc30942d5e2e3781c6a",
+      "sourceThumbnailSha256": "794c3cb444a3f80d6975d4110f3136a6757aa25b77440375ce74512cb2ce2f26"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1943,
+  "balance_scan_offset": 1945,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 674,
+  "balance_priority_cycle": 675,
   "model_retry_after": {
-    "Q125491308": 1798275932,
-    "Q107211543": 1798275933,
-    "Q122780476": 1798275934,
-    "Q124302862": 1798275934,
-    "Q140322232": 1798275935,
-    "Q142282633": 1798275935,
     "Q29578348": 1798275997,
     "Q133828814": 1798276149,
     "Q56367800": 1798276150,
@@ -64455,7 +64476,8 @@
     "Q134375827": 1798297484,
     "Q127425702": 1798297485,
     "Q97171485": 1798297486,
-    "Q104904487": 1798297487
+    "Q104904487": 1798297487,
+    "Q142282633": 1798297562
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
