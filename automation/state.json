@@ -60479,12 +60479,39 @@
       "commonsSha": "be9622533c56a89037a9b5e11fc32f8dbbbb220c",
       "sha256": "d7d68f1cea3358c3ed7c653a52f4d9d3d868167933493aa3fb1809205476c4c2",
       "sourceThumbnailSha256": "0dfed472fb43101f8d8dcd0f782ee823c337e011dfa7a0fd8ec3b98faed80bac"
+    },
+    {
+      "id": "wc-236a692c70c7939566a605b3dab34384112e63f4",
+      "vehicleId": "wd-q131293474",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Ioniq 9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/aa4e79417696b1f62042597e89ae01f3fe50e42547a68365ee191a6ddb3212fc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_9_AWD_Calligraphy_ME1_Celadon_Gray_Metallic_(7).jpg",
+      "sourceName": "File:Hyundai IONIQ 9 AWD Calligraphy ME1 Celadon Gray Metallic (7).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/23/Hyundai_IONIQ_9_AWD_Calligraphy_ME1_Celadon_Gray_Metallic_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai IONIQ 9 AWD Calligraphy ME1 Celadon Gray Metallic (7).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "236a692c70c7939566a605b3dab34384112e63f4",
+      "sha256": "aa4e79417696b1f62042597e89ae01f3fe50e42547a68365ee191a6ddb3212fc",
+      "sourceThumbnailSha256": "7faf46ac5d50baa8344b7491a5607758c3bcd43c585455c76fe08957ee2d09b7"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1769,
+  "balance_scan_offset": 1770,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 585,
+  "balance_priority_cycle": 586,
   "model_retry_after": {
     "Q136388844": 1798255654,
     "Q106859601": 1798255672,
@@ -60630,7 +60657,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 9416,
+  "discovery_priority_cycle": 9444,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
