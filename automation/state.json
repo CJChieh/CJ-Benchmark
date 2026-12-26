@@ -56409,12 +56409,39 @@
       "commonsSha": "e8016c799e78b4707e347b6320eb7c6a5872de81",
       "sha256": "a1e3f703163fb2d2a9d47640860a20e546085e97d1f24c283aa2117ec35911e3",
       "sourceThumbnailSha256": "2865e915ba681e8d271edb52f50e275e7ac5ff119b26c4e85dd5a68c1e5f49e4"
+    },
+    {
+      "id": "wc-ee08247e676ff4e200eef8f218a2edbcf04cde45",
+      "vehicleId": "wd-q54850424",
+      "editionId": null,
+      "variantId": null,
+      "brand": "McLaren",
+      "model": "McLaren 570GT",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/af7813adf54c9b3d7d59f8a3046eff37b3d92bc94f2a497a557fa90e854fc463.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:FoS20162016_0624_182546AA_(27886124695).jpg",
+      "sourceName": "File:FoS20162016 0624 182546AA (27886124695).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/48/FoS20162016_0624_182546AA_%2827886124695%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:FoS20162016 0624 182546AA (27886124695).jpg \u2014 Matthew Lamb | FoS20162016_0624_182546AA | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "ee08247e676ff4e200eef8f218a2edbcf04cde45",
+      "sha256": "af7813adf54c9b3d7d59f8a3046eff37b3d92bc94f2a497a557fa90e854fc463",
+      "sourceThumbnailSha256": "621b89c27f4a9c0092812722e9cf3d0900925e89836e564127dca28f93a92e5c"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1571,
+  "balance_scan_offset": 1572,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 503,
+  "balance_priority_cycle": 504,
   "model_retry_after": {
     "Q107211543": 1798246949,
     "Q120562322": 1798246950,
@@ -56491,7 +56518,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 7680,
+  "discovery_priority_cycle": 7708,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
