@@ -69241,12 +69241,39 @@
       "commonsSha": "aab9eca84b990f18d28733162b8183ff7878060c",
       "sha256": "d3c46a6e578045c605f8a8f6a011bb10611e874cdb13f702bf93b9d9c5e6532d",
       "sourceThumbnailSha256": "62a3599b534d35067a1452a74fb196b9843354a04924880f7f3cdb5fd1154a32"
+    },
+    {
+      "id": "wc-ae2fbba1a7ef400b0165f29d2d66c304406a9048",
+      "vehicleId": "wd-q25158719",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Talisman",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/990e9c029f541f7c751a73c130c3a1f4174f399718e43b56a39effa57f102b98.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault,_Paris_Motor_Show_2018,_Paris_(1Y7A1678).jpg",
+      "sourceName": "File:Renault, Paris Motor Show 2018, Paris (1Y7A1678).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Renault%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1678%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Renault, Paris Motor Show 2018, Paris (1Y7A1678).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ae2fbba1a7ef400b0165f29d2d66c304406a9048",
+      "sha256": "990e9c029f541f7c751a73c130c3a1f4174f399718e43b56a39effa57f102b98",
+      "sourceThumbnailSha256": "0283c5b9d23b3e6fd1edb8a9f84687bc6ae4bec0f38b14523badbce7337153f2"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2201,
+  "balance_scan_offset": 2203,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 782,
+  "balance_priority_cycle": 783,
   "model_retry_after": {
     "Q61986597": 1798312033,
     "Q85387520": 1798312060,
@@ -69408,7 +69435,8 @@
     "Q120562322": 1798327220,
     "Q1002352": 1798312820,
     "Q1025222": 1798312821,
-    "Q103839807": 1798312821
+    "Q103839807": 1798312821,
+    "Q124796254": 1798327339
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
