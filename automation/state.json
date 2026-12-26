@@ -65972,12 +65972,39 @@
       "commonsSha": "4c19ae2a48ededaaf798f2bc8612e4b7c8bc671c",
       "sha256": "9defce20009f57dfd681625c252a3e7ab17605209448228db92e81cb37bac6cc",
       "sourceThumbnailSha256": "5508810de9ddbe5ae61bd8ffcc07a47d3123169b4e6282111d49fe6321aa2760"
+    },
+    {
+      "id": "wc-3b507ce9a73ee69fb19d9d299953553f4dd7b756",
+      "vehicleId": "wd-q116044540",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1a22d34e45000a092188e13977552c49ad6366d39ee7bd3c0f9ca9c7c910f3dd.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_1X7A1756.jpg",
+      "sourceName": "File:Volkswagen ID.7 1X7A1756.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Volkswagen_ID.7_1X7A1756.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID.7 1X7A1756.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "3b507ce9a73ee69fb19d9d299953553f4dd7b756",
+      "sha256": "1a22d34e45000a092188e13977552c49ad6366d39ee7bd3c0f9ca9c7c910f3dd",
+      "sourceThumbnailSha256": "d942cba5e5026f17a4d62802502fe8b762e85da8ffcb314d00e3e38ea8df86a8"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2011,
+  "balance_scan_offset": 2014,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 717,
+  "balance_priority_cycle": 718,
   "model_retry_after": {
     "Q137579308": 1798297279,
     "Q130223132": 1798297281,
@@ -66062,11 +66089,13 @@
     "Q63481262": 1798313864,
     "Q126689663": 1798313904,
     "Q122700951": 1798313905,
-    "Q114414285": 1798313908
+    "Q114414285": 1798313908,
+    "Q127792241": 1798313930,
+    "Q104872169": 1798313932
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 14036,
+  "discovery_priority_cycle": 14064,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
