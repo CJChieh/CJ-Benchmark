@@ -1,5 +1,5 @@
 {
-  "cursor": "Q125251713",
+  "cursor": "Q136388844",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -67043,18 +67043,40 @@
       "commonsSha": "00f0241e403ba2a4f4851a0ee760c8d687e9a955",
       "sha256": "340106b5332d1ea81a724723fc6ab07159accebfea4113530dd86d36935398ac",
       "sourceThumbnailSha256": "cc7fd6014b2d5609c21ff1c9aa3732938e31e4b03a8f8726f2919d32b9930342"
+    },
+    {
+      "id": "wc-cc727227cc80ee81070c61aed0bccd06ee1fdeeb",
+      "vehicleId": "wd-q45273105",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Aspark",
+      "model": "Aspark Owl",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e6f4dc823ac1b7ce7805e4f84b0213a26d608fbf999f54441ac92e7a0bf08ed8.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aspark_Owl,_IAA_2017,_Frankfurt_(1Y7A3341).jpg",
+      "sourceName": "File:Aspark Owl, IAA 2017, Frankfurt (1Y7A3341).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/70/Aspark_Owl%2C_IAA_2017%2C_Frankfurt_%281Y7A3341%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Aspark Owl, IAA 2017, Frankfurt (1Y7A3341).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "cc727227cc80ee81070c61aed0bccd06ee1fdeeb",
+      "sha256": "e6f4dc823ac1b7ce7805e4f84b0213a26d608fbf999f54441ac92e7a0bf08ed8",
+      "sourceThumbnailSha256": "8f6c9a0e3ba97fbe4505dc2844a4a7b5d89e66e58a91f5b3e9b99e4fc68391ff"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2058,
+  "balance_scan_offset": 2059,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 735,
+  "balance_priority_cycle": 736,
   "model_retry_after": {
-    "Q24732059": 1798299092,
-    "Q26186522": 1798299093,
-    "Q60771088": 1798299093,
-    "Q123485459": 1798299095,
-    "Q107140450": 1798299095,
     "Q114840014": 1798299125,
     "Q108120003": 1798299127,
     "Q110123748": 1798299128,
@@ -67115,11 +67137,12 @@
     "Q86671945": 1798320677,
     "Q97120015": 1798320679,
     "Q142282231": 1798320679,
-    "Q142282511": 1798320680
+    "Q142282511": 1798320680,
+    "Q136388844": 1798320709
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 14316,
+  "discovery_priority_cycle": 14323,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -67283,8 +67306,8 @@
       "until": 1798320306
     },
     "category-2020+": {
-      "cursor": "Q120309331",
-      "until": 0
+      "cursor": "",
+      "until": 1798320705
     },
     "subtype-2015-19": {
       "cursor": "",
