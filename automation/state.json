@@ -65648,12 +65648,39 @@
       "commonsSha": "f9c5b7e9fb3b4675d6b3cc14f0b1a0a875b43668",
       "sha256": "0bac85d6a7f528cb661bdd6e637b559a1868f4ea5907604e746114012b7fb810",
       "sourceThumbnailSha256": "be97458f4cd0abae546a10c073290a2c5637131dc95c3c5497dca0ce398d7a73"
+    },
+    {
+      "id": "wc-90e37da74c5ec1d8539853d12e3c9f8151cd28d0",
+      "vehicleId": "wd-q106793330",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Audi AG",
+      "model": "Audi A6 e-tron",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/ec5dde7254955a15f2f5ff1dceddd1b8f8c71a98417ef16f1de15c3bec700452.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Audi_A6L_e-tron_003.jpg",
+      "sourceName": "File:Audi A6L e-tron 003.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/21/Audi_A6L_e-tron_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Audi A6L e-tron 003.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "90e37da74c5ec1d8539853d12e3c9f8151cd28d0",
+      "sha256": "ec5dde7254955a15f2f5ff1dceddd1b8f8c71a98417ef16f1de15c3bec700452",
+      "sourceThumbnailSha256": "ed24ec80ff40dc3be56003d33878b10c63feea4da54b2d3a3648f6b9f6dc4328"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1995,
+  "balance_scan_offset": 1996,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 710,
+  "balance_priority_cycle": 711,
   "model_retry_after": {
     "Q137579308": 1798297279,
     "Q130223132": 1798297281,
