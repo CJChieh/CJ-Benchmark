@@ -67286,12 +67286,66 @@
       "commonsSha": "e35fae3c1d9fbfef486d9c8199b08b4a81f40be7",
       "sha256": "55ec14e1ce86d00fcb5536ee9264d089a431afe06b7d7a590ed6790aea10af10",
       "sourceThumbnailSha256": "e122c6b0b320737265e28721ed6039717036f6021fd0434c02c227d91b260429"
+    },
+    {
+      "id": "wc-4605f6be17adb7b0c9fe2d3386e6fc49156a47b9",
+      "vehicleId": "wd-q136088543",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID. Polo",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d54eac9c588b88415e671e7b1fd2a5826dad67f872b36a582b32774f1f5c93f9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Polo_2026-08-19_(2).jpg",
+      "sourceName": "File:Volkswagen ID. Polo 2026-08-19 (2).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Volkswagen_ID._Polo_2026-08-19_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID. Polo 2026-08-19 (2).jpg \u2014 Brewster239 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "4605f6be17adb7b0c9fe2d3386e6fc49156a47b9",
+      "sha256": "d54eac9c588b88415e671e7b1fd2a5826dad67f872b36a582b32774f1f5c93f9",
+      "sourceThumbnailSha256": "b8520fac8fee90d28600c9fc9466da42d76e37f8447de7898652c6f8c4c5eed8"
+    },
+    {
+      "id": "wc-73b836781f6e6c1d729078afeab094db8431065a",
+      "vehicleId": "wd-q136088543",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID. Polo",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f44f46fbd0aaeeca69f1a82ca731618be560e6caa418d18bdbd4c920ff1eda7e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.Polo_IMG_8246.jpg",
+      "sourceName": "File:Volkswagen ID.Polo IMG 8246.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/83/Volkswagen_ID.Polo_IMG_8246.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID.Polo IMG 8246.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "73b836781f6e6c1d729078afeab094db8431065a",
+      "sha256": "f44f46fbd0aaeeca69f1a82ca731618be560e6caa418d18bdbd4c920ff1eda7e",
+      "sourceThumbnailSha256": "0f9135a61c4220e1f713c2786f90cd756b39271e35b286d67485a5bd7d4a1a2a"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2093,
+  "balance_scan_offset": 2095,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 745,
+  "balance_priority_cycle": 746,
   "model_retry_after": {
     "Q111666705": 1798300712,
     "Q61986597": 1798312033,
@@ -67377,11 +67431,12 @@
     "Q129177268": 1798321100,
     "Q115668517": 1798321101,
     "Q133828814": 1798321103,
-    "Q135412223": 1798321104
+    "Q135412223": 1798321104,
+    "Q134112843": 1798321125
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 14428,
+  "discovery_priority_cycle": 14456,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
