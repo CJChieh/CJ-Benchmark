@@ -67178,12 +67178,39 @@
       "commonsSha": "65f6dd16d0b96a45494df49dcf1b0d5b6b125301",
       "sha256": "c539460055eea149a6ecd8da146f83d69ea1519b45c28a688fa7058c7d539ec5",
       "sourceThumbnailSha256": "75090270625e7e30f3616d3715263853dd543762f2cc465d2099a6a7edb240a4"
+    },
+    {
+      "id": "wc-ff5877a0d31c3b95f5d37639227ffcd9a920534b",
+      "vehicleId": "wd-q114257197",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lotus Cars",
+      "model": "Lotus Emeya",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/effc5cdfd3512d0e0b793dc569a231e10f3d90cefa395a93f0276a6f8abe03c9.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Lotus_EMEYA.jpg",
+      "sourceName": "File:The frontview of Lotus EMEYA.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f6/The_frontview_of_Lotus_EMEYA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:The frontview of Lotus EMEYA.jpg \u2014 Tokumeigakarinoaoshima | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ff5877a0d31c3b95f5d37639227ffcd9a920534b",
+      "sha256": "effc5cdfd3512d0e0b793dc569a231e10f3d90cefa395a93f0276a6f8abe03c9",
+      "sourceThumbnailSha256": "effc5cdfd3512d0e0b793dc569a231e10f3d90cefa395a93f0276a6f8abe03c9"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2072,
+  "balance_scan_offset": 2077,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 740,
+  "balance_priority_cycle": 741,
   "model_retry_after": {
     "Q111666705": 1798300712,
     "Q61986597": 1798312033,
@@ -67252,7 +67279,11 @@
     "Q109967114": 1798320896,
     "Q116821965": 1798320898,
     "Q31836809": 1798320936,
-    "Q44954381": 1798320937
+    "Q44954381": 1798320937,
+    "Q140322232": 1798320966,
+    "Q142282633": 1798320967,
+    "Q56367800": 1798320968,
+    "Q107994801": 1798320970
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
