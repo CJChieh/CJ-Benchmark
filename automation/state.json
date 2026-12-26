@@ -62647,12 +62647,66 @@
       "commonsSha": "00c68399dfcdcc408bfbd0e6ce22ccb1acd72789",
       "sha256": "1624a0c2fa4e0b5b8ed1385bfc37b1ee2229d6a7b14101c1c8e4ae500f1da722",
       "sourceThumbnailSha256": "aea50f395f95e6f958ccc36dce841a38429bc4b2c06e21af19a950fc0b45a566"
+    },
+    {
+      "id": "wc-2af7ea932bce8b4096028bbe61354e855a319318",
+      "vehicleId": "wd-q107994801",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hozon Auto",
+      "model": "Neta S",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a9457b12a6293b368d7f8164f0dd6b8409d78635a8e628b85156134b51499df2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Neta_S_IMG01.jpg",
+      "sourceName": "File:Neta S IMG01.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Neta_S_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Neta S IMG01.jpg \u2014 Quzhouliulian | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "2af7ea932bce8b4096028bbe61354e855a319318",
+      "sha256": "a9457b12a6293b368d7f8164f0dd6b8409d78635a8e628b85156134b51499df2",
+      "sourceThumbnailSha256": "60d738e42eecc68229a83d913619a712410d499df2223bfeefa6aecaa84c1be9"
+    },
+    {
+      "id": "wc-bd0e520177cee8e31f019e0efd8c34e5bc9aebe9",
+      "vehicleId": "wd-q107994801",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hozon Auto",
+      "model": "Neta S",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5744615e4113d10c3a310db1fc559de4f0cf043d04f288f93fb3f52976c0fdd4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Neta_S_010.jpg",
+      "sourceName": "File:Neta S 010.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Neta_S_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Neta S 010.jpg \u2014 Zoerides | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "bd0e520177cee8e31f019e0efd8c34e5bc9aebe9",
+      "sha256": "5744615e4113d10c3a310db1fc559de4f0cf043d04f288f93fb3f52976c0fdd4",
+      "sourceThumbnailSha256": "57a439205b5b0fd105e36efa679b2c767c2e0c371c0ffa8ef45f25695aacfaca"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1859,
+  "balance_scan_offset": 1861,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 646,
+  "balance_priority_cycle": 647,
   "model_retry_after": {
     "Q109535581": 1798266933,
     "Q111924369": 1798266934,
@@ -62795,7 +62849,8 @@
     "Q109654007": 1798288380,
     "Q64151961": 1798288427,
     "Q112269712": 1798288457,
-    "Q108264992": 1798288477
+    "Q108264992": 1798288477,
+    "Q96472452": 1798288505
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
