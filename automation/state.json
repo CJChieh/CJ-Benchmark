@@ -66800,12 +66800,39 @@
       "commonsSha": "338d8e936160aa3ccfa0d46544f279cebb1c5972",
       "sha256": "d36980345ed302efd102ac2e93ef63314d20f76b6b885548ef9272e3979915cc",
       "sourceThumbnailSha256": "8c28ce41b8f1ac23b71eacd80bcda6a3b005e00ece3859c43563348f060ab485"
+    },
+    {
+      "id": "wc-39e60b7cecc43deed15e34fe93681a5629965e7e",
+      "vehicleId": "wd-q60965166",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Polestar",
+      "model": "Polestar 2",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/798e3d8fe17a251dac54e65132a45013c51f49b47aca21de8294ae1afa11cc5b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Polestar_2,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0552).jpg",
+      "sourceName": "File:Polestar 2, GIMS 2019, Le Grand-Saconnex (GIMS0552).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Polestar_2%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0552%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Polestar 2, GIMS 2019, Le Grand-Saconnex (GIMS0552).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "39e60b7cecc43deed15e34fe93681a5629965e7e",
+      "sha256": "798e3d8fe17a251dac54e65132a45013c51f49b47aca21de8294ae1afa11cc5b",
+      "sourceThumbnailSha256": "cecd27fb4506624e17185c65208697833ab9f4603a1b29689f0af2b452a6be0d"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2042,
+  "balance_scan_offset": 2043,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 729,
+  "balance_priority_cycle": 730,
   "model_retry_after": {
     "Q106859601": 1798298916,
     "Q109967114": 1798298918,
@@ -66870,7 +66897,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 14204,
+  "discovery_priority_cycle": 14232,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
