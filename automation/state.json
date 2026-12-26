@@ -67529,12 +67529,39 @@
       "commonsSha": "9d60595b71c1d39454672a7521ae236397989e42",
       "sha256": "cd67140396f8ecf6f07950c82e8f26f7ee6b155809db19be81a95f57bf051eeb",
       "sourceThumbnailSha256": "ee691156bca8e96cf82c94fe5ee92e1a7b25ab2aab96192b707cc436e8019c54"
+    },
+    {
+      "id": "wc-ce18cf1035d437f477ae7596e12ce027703f811f",
+      "vehicleId": "wd-q99342695",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/b918a0d93af7028f68cb64187e903d278f30b968e8631df4e5d22261a9456911.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:21_Hyundai_Ioniq_5_1.jpg",
+      "sourceName": "File:21 Hyundai Ioniq 5 1.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/21_Hyundai_Ioniq_5_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:21 Hyundai Ioniq 5 1.jpg \u2014 Benespit | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ce18cf1035d437f477ae7596e12ce027703f811f",
+      "sha256": "b918a0d93af7028f68cb64187e903d278f30b968e8631df4e5d22261a9456911",
+      "sourceThumbnailSha256": "8d4fc302477874e9ded60195082e30e6f6ad397073ffcc07f4fb291bb3e536c7"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2100,
+  "balance_scan_offset": 2105,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 750,
+  "balance_priority_cycle": 751,
   "model_retry_after": {
     "Q111666705": 1798300712,
     "Q61986597": 1798312033,
@@ -67622,7 +67649,11 @@
     "Q133828814": 1798321103,
     "Q135412223": 1798321104,
     "Q134112843": 1798321125,
-    "Q106628175": 1798321174
+    "Q106628175": 1798321174,
+    "Q130527663": 1798321252,
+    "Q135084540": 1798321254,
+    "Q65147581": 1798321257,
+    "Q118120953": 1798321259
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
