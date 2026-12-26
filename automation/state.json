@@ -65810,12 +65810,66 @@
       "commonsSha": "dbff9f788f3af4a1de44f7534c98cee6987d0317",
       "sha256": "5ebe6fe05ac5b7932ac0e90c45fa142c9a481b364df3ac83d1b67b1b6fd7c837",
       "sourceThumbnailSha256": "e174d6296cb9bc85445e1bda4bae67600d8f8d95f91ac203f585498771983c66"
+    },
+    {
+      "id": "wc-616ea592f1fe7618bb91e678feff5104a9b5e2d3",
+      "vehicleId": "wd-q130527663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "XPeng P7+",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/509cd469008f64b970a056bf986c8d98158d93e71af1d68c0062dd725385e10e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7%2B_003.jpg",
+      "sourceName": "File:XPeng P7+ 003.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a3/XPeng_P7%2B_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng P7+ 003.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "616ea592f1fe7618bb91e678feff5104a9b5e2d3",
+      "sha256": "509cd469008f64b970a056bf986c8d98158d93e71af1d68c0062dd725385e10e",
+      "sourceThumbnailSha256": "7b81111a7144e8cc1669ab742b49ed0ba1d6e86ee527b782b0f5a1aabf406d5f"
+    },
+    {
+      "id": "wc-d0c66736e1a635ca29f4f28e0b7e262522cd506a",
+      "vehicleId": "wd-q130527663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "XPeng P7+",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e6127fdf7ee2e6dc7f68cc396adbd259ab70bc7bdcddc0f8445eddff18e3cf93.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7%2B_007.jpg",
+      "sourceName": "File:XPeng P7+ 007.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/80/XPeng_P7%2B_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng P7+ 007.jpg \u2014 Quzhouliulian | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "d0c66736e1a635ca29f4f28e0b7e262522cd506a",
+      "sha256": "e6127fdf7ee2e6dc7f68cc396adbd259ab70bc7bdcddc0f8445eddff18e3cf93",
+      "sourceThumbnailSha256": "b25f536f6edb69345bbe9ec7cb31e74ec2525c64532c9eac7411c47e8ae668d7"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2001,
+  "balance_scan_offset": 2003,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 714,
+  "balance_priority_cycle": 715,
   "model_retry_after": {
     "Q137579308": 1798297279,
     "Q130223132": 1798297281,
@@ -65893,7 +65947,8 @@
     "Q23058524": 1798312229,
     "Q114608144": 1798312277,
     "Q127874036": 1798313807,
-    "Q106069882": 1798313809
+    "Q106069882": 1798313809,
+    "Q108377456": 1798313836
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
@@ -66089,5 +66144,5 @@
     "Q24732059",
     "Q99643351"
   ],
-  "search_backoff_until": 1798292232
+  "search_backoff_until": 1798294036
 }
