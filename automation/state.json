@@ -69106,12 +69106,39 @@
       "commonsSha": "464792ab1245294ab80c88ba778fd187d4dcb8ea",
       "sha256": "e4e682b164c691948b72f45a4e1ed856ffddc75b00f292a620ab4a8b9ef27974",
       "sourceThumbnailSha256": "e8a9414e7c5719320b026d69dd5ab89814fc786c3e0608aabdef541e4400b4e4"
+    },
+    {
+      "id": "wc-e9768d759f1cf94cc5e182a76187afbf27aa5263",
+      "vehicleId": "wd-q44954423",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Chery",
+      "model": "Chery Tiggo 7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/780b327da00e1fcc307244802a25d3743a88030d16208fe1f4d036d4addea3d9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chery_Tiggo_7_II_IMG001.jpg",
+      "sourceName": "File:Chery Tiggo 7 II IMG001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/50/Chery_Tiggo_7_II_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Chery Tiggo 7 II IMG001.jpg \u2014 Zotyefan | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "e9768d759f1cf94cc5e182a76187afbf27aa5263",
+      "sha256": "780b327da00e1fcc307244802a25d3743a88030d16208fe1f4d036d4addea3d9",
+      "sourceThumbnailSha256": "3db9afb92e830013ece85049b49996ffd72eeac7278409a916574a2b4e1f95f6"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2197,
+  "balance_scan_offset": 2198,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 778,
+  "balance_priority_cycle": 779,
   "model_retry_after": {
     "Q61986597": 1798312033,
     "Q85387520": 1798312060,
