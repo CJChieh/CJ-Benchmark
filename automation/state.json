@@ -69655,12 +69655,66 @@
       "commonsSha": "08fb0549eacaa85d06579467cd6c017cfcbb55b6",
       "sha256": "d691728c8da53b0368f26dd43eabe490bd5509d94be703329e397c98adb0db76",
       "sourceThumbnailSha256": "70cf49d7b321cccc69c6f807c671a613205661c1cde01eda748ab8bd2a15a123"
+    },
+    {
+      "id": "wc-bbfef1c99f17e9cdbbc7fc363ac6a7b70c2af26b",
+      "vehicleId": "wd-q55523987",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO 4",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8c7dc39421e984f3951941c158215e25c3108eb1d12df5724c4988fba8c0e100.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Evo_4_1.5.jpg",
+      "sourceName": "File:Evo 4 1.5.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Evo_4_1.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Evo 4 1.5.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "bbfef1c99f17e9cdbbc7fc363ac6a7b70c2af26b",
+      "sha256": "8c7dc39421e984f3951941c158215e25c3108eb1d12df5724c4988fba8c0e100",
+      "sourceThumbnailSha256": "1236a9ef0ec6d228b112e541f2291066de0e2d8cda55b738f157c47524da5dba"
+    },
+    {
+      "id": "wc-c07ada339bb3a67888af882335e1186678a9e97f",
+      "vehicleId": "wd-q55523987",
+      "editionId": null,
+      "variantId": null,
+      "brand": "EVO",
+      "model": "EVO 4",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1aa2ff809c99604d8322c60ed4d99092fefd1f7c6e2e1c76192b00db2e86db1e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:EVO_4_2024.jpg",
+      "sourceName": "File:EVO 4 2024.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/96/EVO_4_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:EVO 4 2024.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "c07ada339bb3a67888af882335e1186678a9e97f",
+      "sha256": "1aa2ff809c99604d8322c60ed4d99092fefd1f7c6e2e1c76192b00db2e86db1e",
+      "sourceThumbnailSha256": "67056208dd85bd0e8144ed2eedb0019a68198001c6f9c0472deae5c7105938ec"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2221,
+  "balance_scan_offset": 2223,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 791,
+  "balance_priority_cycle": 792,
   "model_retry_after": {
     "Q113380367": 1798319886,
     "Q114344844": 1798319889,
@@ -69786,11 +69840,12 @@
     "Q25379342": 1798340478,
     "Q56319401": 1798340479,
     "Q23058524": 1798340481,
-    "Q86663388": 1798340587
+    "Q86663388": 1798340587,
+    "Q63481262": 1798340640
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 15492,
+  "discovery_priority_cycle": 15520,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
