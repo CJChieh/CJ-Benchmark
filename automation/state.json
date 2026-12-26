@@ -61972,12 +61972,39 @@
       "commonsSha": "42116b5128b1decb205cf42f95b86da6a792e469",
       "sha256": "95466fc4079df096b8913bdc7ca1aef5329ed555c996fccf57b0f4392ddfccc0",
       "sourceThumbnailSha256": "d99e5264edc71f8c262c4b5bffa15af815f118873fc259c7b3f7ebf15bc1d123"
+    },
+    {
+      "id": "wc-93d6ec99431dc6d09cabed3e606a6e3a3bb67c94",
+      "vehicleId": "wd-q63036057",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz EQV",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/502e8bd3e688e922a1c4bd9fb23fd985c8653940fca2a0a1752619201bc5f570.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_Mercedes-Benz_EQV.jpg",
+      "sourceName": "File:2020 Mercedes-Benz EQV.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ad/2020_Mercedes-Benz_EQV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2020 Mercedes-Benz EQV.jpg \u2014 Vauxford | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "93d6ec99431dc6d09cabed3e606a6e3a3bb67c94",
+      "sha256": "502e8bd3e688e922a1c4bd9fb23fd985c8653940fca2a0a1752619201bc5f570",
+      "sourceThumbnailSha256": "caf1e76c4975b5f9ed8579b2d173219fade7cd1822617bb228b52c9efc3f2809"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1829,
+  "balance_scan_offset": 1830,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 631,
+  "balance_priority_cycle": 632,
   "model_retry_after": {
     "Q109654007": 1798266555,
     "Q130526133": 1798266557,
@@ -62132,7 +62159,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 11460,
+  "discovery_priority_cycle": 11488,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
