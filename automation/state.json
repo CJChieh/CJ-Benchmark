@@ -67394,12 +67394,39 @@
       "commonsSha": "2dd2c431dc92743e358df09a6da01a3d922c4368",
       "sha256": "23218139d45eca4fab16368a321f8a5dd3113a681d481904c747f1369ec07131",
       "sourceThumbnailSha256": "d13cfa1d26f2339b3d60fe43f6f6a8b551b05b99067213412098b042aa27a290"
+    },
+    {
+      "id": "wc-4d3901916ec91781af294dad1f54a696f0c2ee16",
+      "vehicleId": "wd-q124796254",
+      "editionId": null,
+      "variantId": null,
+      "brand": "GAC Toyota",
+      "model": "GAC-Toyota iA5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/998810d3aced6e185ad154364bc4d94e952b752a09a7faf0cfc060f30b666f6b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Leadhead_iA5_002.jpg",
+      "sourceName": "File:Leadhead iA5 002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Leadhead_iA5_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Leadhead iA5 002.jpg \u2014 Jengtingchen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "4d3901916ec91781af294dad1f54a696f0c2ee16",
+      "sha256": "998810d3aced6e185ad154364bc4d94e952b752a09a7faf0cfc060f30b666f6b",
+      "sourceThumbnailSha256": "a8c88275c044e97af7c3a1e61237dd642f1fc08f3e059f9ea48f90e9f91972d1"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2096,
+  "balance_scan_offset": 2098,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 747,
+  "balance_priority_cycle": 748,
   "model_retry_after": {
     "Q111666705": 1798300712,
     "Q61986597": 1798312033,
@@ -67486,11 +67513,12 @@
     "Q115668517": 1798321101,
     "Q133828814": 1798321103,
     "Q135412223": 1798321104,
-    "Q134112843": 1798321125
+    "Q134112843": 1798321125,
+    "Q106628175": 1798321174
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 14456,
+  "discovery_priority_cycle": 14484,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
