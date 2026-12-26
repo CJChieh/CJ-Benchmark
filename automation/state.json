@@ -64716,12 +64716,39 @@
       "commonsSha": "71124fa0d4531f530c0b5e71c669c2a2511dbbf5",
       "sha256": "9e1cc478252c02ad4181c725b1f63c121938b40f4a7ea3700073aed8d26c38cc",
       "sourceThumbnailSha256": "15b646612b3212bcebd324359e29d9c9395174b41091d7118b0ededa8d0f4160"
+    },
+    {
+      "id": "wc-a3e0d571464eafa46893763d37b151a63e5ba9b5",
+      "vehicleId": "wd-q137921385",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "Zeekr 8X",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/edf6ec4628497cb6ecd3b64652eaae543c17c17ff5590f7787b6fccdf53b659b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeekr_8X_008.jpg",
+      "sourceName": "File:Zeekr 8X 008.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/08/Zeekr_8X_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Zeekr 8X 008.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "a3e0d571464eafa46893763d37b151a63e5ba9b5",
+      "sha256": "edf6ec4628497cb6ecd3b64652eaae543c17c17ff5590f7787b6fccdf53b659b",
+      "sourceThumbnailSha256": "580485c9fd0d860d8819e3b8efea08c6f65ef62669c5c5eeb46c15c6ead8e5f6"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1968,
+  "balance_scan_offset": 1970,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 688,
+  "balance_priority_cycle": 689,
   "model_retry_after": {
     "Q106859601": 1798277313,
     "Q109967114": 1798277315,
@@ -64885,7 +64912,8 @@
     "Q129177268": 1798298065,
     "Q131190341": 1798298066,
     "Q134112843": 1798298068,
-    "Q136088543": 1798298069
+    "Q136088543": 1798298069,
+    "Q135557750": 1798298111
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
