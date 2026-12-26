@@ -66719,12 +66719,39 @@
       "commonsSha": "f2c9c10c7071dab7e9a7a96f12ef595c0c6f2aae",
       "sha256": "5936711057d9c1bee97b444c62d74c43163c288bed9e55b6bf18ecb7adcef170",
       "sourceThumbnailSha256": "2a7094a3609b1dacdb1fe205396375fe13eef678c07e840abd08a8da6a37bff4"
+    },
+    {
+      "id": "wc-ed9442d2f80278255da152963bb12f903ced27e9",
+      "vehicleId": "wd-q29578348",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Luxgen",
+      "model": "Luxgen U5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2b309bcd92080110559c3d3fa02e0978184813706990b451b5a70d82deb8e002.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Luxgen_U5_002.jpg",
+      "sourceName": "File:Luxgen U5 002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Luxgen_U5_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Luxgen U5 002.jpg \u2014 Jengtingchen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ed9442d2f80278255da152963bb12f903ced27e9",
+      "sha256": "2b309bcd92080110559c3d3fa02e0978184813706990b451b5a70d82deb8e002",
+      "sourceThumbnailSha256": "50d1e03d286c350082a477a61abd5ca4605ce4d23f72df842f5ff0019e398d54"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2040,
+  "balance_scan_offset": 2041,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 727,
+  "balance_priority_cycle": 728,
   "model_retry_after": {
     "Q106859601": 1798298916,
     "Q109967114": 1798298918,
@@ -66789,7 +66816,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 14180,
+  "discovery_priority_cycle": 14204,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -66930,7 +66957,7 @@
   "v20_lanes": {
     "subclass-2020+": {
       "cursor": "",
-      "until": 1798297488
+      "until": 1798320306
     },
     "category-2015-19": {
       "cursor": "",
@@ -66950,7 +66977,7 @@
     },
     "nested-2020+": {
       "cursor": "",
-      "until": 1798297488
+      "until": 1798320306
     },
     "category-2020+": {
       "cursor": "Q120309331",
