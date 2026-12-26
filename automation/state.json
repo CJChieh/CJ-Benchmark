@@ -70330,16 +70330,40 @@
       "commonsSha": "a85a5185f8460a484e083a56fdd3033be871a0e2",
       "sha256": "4b1347c25bede124bb942d9e8c3fc3e2772a6e4bd50868da33a1cf2a6b2d48e4",
       "sourceThumbnailSha256": "9ff641e563c02965eaafc46da72c773864c7b56057acc951c1554726eb2d940a"
+    },
+    {
+      "id": "wc-c56214c9c69b92a219f3fd6f37e01eb3d746f601",
+      "vehicleId": "wd-q135557750",
+      "editionId": null,
+      "variantId": null,
+      "brand": "IM Motors",
+      "model": "IM LS9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8819754598eb22eb5e6fd262422af22e414d97afb989f9bdf9dbc0844cc41b66.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:IM_LS9_005.jpg",
+      "sourceName": "File:IM LS9 005.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/08/IM_LS9_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:IM LS9 005.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "c56214c9c69b92a219f3fd6f37e01eb3d746f601",
+      "sha256": "8819754598eb22eb5e6fd262422af22e414d97afb989f9bdf9dbc0844cc41b66",
+      "sourceThumbnailSha256": "8819754598eb22eb5e6fd262422af22e414d97afb989f9bdf9dbc0844cc41b66"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 2307,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 823,
+  "balance_priority_cycle": 824,
   "model_retry_after": {
-    "Q136088543": 1798321459,
-    "Q135557750": 1798321461,
-    "Q60771088": 1798321481,
     "Q90020491": 1798321484,
     "Q29578348": 1798321487,
     "Q28064385": 1798321490,
@@ -70509,7 +70533,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 16332,
+  "discovery_priority_cycle": 16360,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
