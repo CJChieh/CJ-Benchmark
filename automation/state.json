@@ -57057,12 +57057,66 @@
       "commonsSha": "5f6e2958334b05459638430ad4752091abe35c9d",
       "sha256": "32edcc3251bddfeb07a7867bbcb1ce2380e5e1ae54c5d617067ede081c26552c",
       "sourceThumbnailSha256": "41ed62f62352cef9cfca0a2ac342cc7ff467024dc3ec8a62e2dd01b16a4c6861"
+    },
+    {
+      "id": "wc-0ef8e18eb318f8fbaaae90e96fdf91c23152fd86",
+      "vehicleId": "wd-q107938216",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2e4e982e595bca14cdc7b558c8769b3f96701e96daf5aa5db4e6c59056ffa31a.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.5_133625.jpg",
+      "sourceName": "File:Volkswagen ID.5 133625.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/19/Volkswagen_ID.5_133625.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID.5 133625.jpg \u2014 Trop86 | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "0ef8e18eb318f8fbaaae90e96fdf91c23152fd86",
+      "sha256": "2e4e982e595bca14cdc7b558c8769b3f96701e96daf5aa5db4e6c59056ffa31a",
+      "sourceThumbnailSha256": "2e4e982e595bca14cdc7b558c8769b3f96701e96daf5aa5db4e6c59056ffa31a"
+    },
+    {
+      "id": "wc-46a6cb49d757cd8127e8125881c1c9b952fda0fc",
+      "vehicleId": "wd-q107938216",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/55b875004943d013c377b0795addd0e879d2b6c6596b10dcec5c14181668dfb9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.5_(2022)_(54524367146).jpg",
+      "sourceName": "File:Volkswagen ID.5 (2022) (54524367146).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/37/Volkswagen_ID.5_%282022%29_%2854524367146%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID.5 (2022) (54524367146).jpg \u2014 Charles from Port Chester, New York | Volkswagen ID.5 (2022) | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "46a6cb49d757cd8127e8125881c1c9b952fda0fc",
+      "sha256": "55b875004943d013c377b0795addd0e879d2b6c6596b10dcec5c14181668dfb9",
+      "sourceThumbnailSha256": "5db745292e935fdf001acfd3daa8395753ba0b7ed6e5ebbe5e7ea878e093b748"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1590,
+  "balance_scan_offset": 1592,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 517,
+  "balance_priority_cycle": 518,
   "model_retry_after": {
     "Q107211543": 1798246949,
     "Q120562322": 1798246950,
@@ -57140,11 +57194,12 @@
     "Q113380367": 1798265372,
     "Q113960878": 1798265374,
     "Q105642743": 1798265375,
-    "Q78154512": 1798265428
+    "Q78154512": 1798265428,
+    "Q107357059": 1798265481
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 7876,
+  "discovery_priority_cycle": 7904,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
