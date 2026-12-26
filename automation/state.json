@@ -1,5 +1,5 @@
 {
-  "cursor": "Q142393756",
+  "cursor": "Q74955156",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -65166,7 +65166,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 13179,
+  "discovery_priority_cycle": 13184,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -65343,11 +65343,11 @@
     },
     "nested-2015-19": {
       "cursor": "",
-      "until": 1798277478
+      "until": 1798299193
     },
     "direct-2015-19": {
-      "cursor": "",
-      "until": 1798277504
+      "cursor": "Q74955156",
+      "until": 0
     },
     "subclass-2015-19": {
       "cursor": "",
