@@ -69790,12 +69790,39 @@
       "commonsSha": "b79fe4cf1052e0b39f9a78ba06722c240a955954",
       "sha256": "58ef4aa1619b2d797ae4313c19815c191284b0c48642919bf2fcef2c1c4abead",
       "sourceThumbnailSha256": "fdecfc503649cb217e86619857086f0922a3d1cdb6c0cf1cc8870e18a89f77aa"
+    },
+    {
+      "id": "wc-7995d1aa187ab4b056e3edd252bfb3900f299bce",
+      "vehicleId": "taycan",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Porsche",
+      "model": "Taycan",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric sports car",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a656ce7803adf6b9f685d272a111614b9dc82b810df670eb9a5453590bdda682.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_(51879191613).jpg",
+      "sourceName": "File:Porsche Taycan (51879191613).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/70/Porsche_Taycan_%2851879191613%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Porsche Taycan (51879191613).jpg \u2014 Alexandre Prevot | https://www.flickr.com/photos/alexprevot/51879191613/ | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "7995d1aa187ab4b056e3edd252bfb3900f299bce",
+      "sha256": "a656ce7803adf6b9f685d272a111614b9dc82b810df670eb9a5453590bdda682",
+      "sourceThumbnailSha256": "d4f684dc8b1b3ed181657ec84027f92e25127bc40041435cf227ea425a68677d"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2231,
+  "balance_scan_offset": 2236,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 795,
+  "balance_priority_cycle": 796,
   "model_retry_after": {
     "Q113380367": 1798319886,
     "Q114344844": 1798319889,
@@ -69928,11 +69955,15 @@
     "Q96472452": 1798340668,
     "Q111210349": 1798340670,
     "Q108377456": 1798340671,
-    "Q126689663": 1798340673
+    "Q126689663": 1798340673,
+    "Q65147399": 1798340778,
+    "Q61986597": 1798340781,
+    "Q55523987": 1798340782,
+    "Q29993764": 1798340784
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 15576,
+  "discovery_priority_cycle": 15604,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
