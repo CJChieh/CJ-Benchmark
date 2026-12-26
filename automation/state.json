@@ -71194,12 +71194,39 @@
       "commonsSha": "88dc58aae575cdd2383fb7569f0ee5e8fa2920dd",
       "sha256": "cb794cd3cc53909153eaf2b2604ef41a2033b9cc5efbdb742c649b819bb62a0e",
       "sourceThumbnailSha256": "37fd860c4207aff03d79e6b9351f91cfd91a981f38ec29ce46dd2613bcf9ba9e"
+    },
+    {
+      "id": "wc-500700f52d897345555c1072ddebb648cdfa0da8",
+      "vehicleId": "wd-q125491308",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Arcfox",
+      "model": "Arcfox Alpha T5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8768a1f3587c77dab1f8a1cce26947c947fe419bca5f1fd9a804e00289373395.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arcfox_%CE%B1T5_004.jpg",
+      "sourceName": "File:Arcfox \u03b1T5 004.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Arcfox_%CE%B1T5_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Arcfox \u03b1T5 004.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "500700f52d897345555c1072ddebb648cdfa0da8",
+      "sha256": "8768a1f3587c77dab1f8a1cce26947c947fe419bca5f1fd9a804e00289373395",
+      "sourceThumbnailSha256": "f93a9194628e0a573232f2afc84915eda5b8c6683e99f87b86bccd697bd411ad"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2351,
+  "balance_scan_offset": 2352,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 844,
+  "balance_priority_cycle": 845,
   "model_retry_after": {
     "Q111666705": 1798327074,
     "Q109535581": 1798327181,
