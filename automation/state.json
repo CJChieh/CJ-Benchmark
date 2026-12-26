@@ -56166,12 +56166,66 @@
       "commonsSha": "570e1a28c6df3076f75eb640d15cfc3687b3e248",
       "sha256": "b8066b5387d753ad1fa2c4498dac81031e6070d3253f2f4fabfcff06e057ca97",
       "sourceThumbnailSha256": "6cf5303fe876e26e6de35145efc19b01cce8d193eeb6e4caa0a3c1d2de3b5745"
+    },
+    {
+      "id": "wc-a89f899956925843449c4cff2a0c5c53c2a81a96",
+      "vehicleId": "kiaev9",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric SUV",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a4ba8c2972ecd74c9afecc1236ad9b438de710b96d13c8aca83c51de0df15560.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV9_MV1_Iceberg_Green_(9).jpg",
+      "sourceName": "File:Kia EV9 MV1 Iceberg Green (9).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/db/Kia_EV9_MV1_Iceberg_Green_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Kia EV9 MV1 Iceberg Green (9).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "a89f899956925843449c4cff2a0c5c53c2a81a96",
+      "sha256": "a4ba8c2972ecd74c9afecc1236ad9b438de710b96d13c8aca83c51de0df15560",
+      "sourceThumbnailSha256": "8b469fe769cd904bb8a270ddc428e4eac0ea9ac1fb07b2da3f11832465df48c5"
+    },
+    {
+      "id": "wc-322edbcbdc749779f9408f9bbe9e56a239ae243b",
+      "vehicleId": "kiaev9",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric SUV",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/0db792a6e877eafed99b35e9bf53fa2743b112ef4d4d8ce7abdcd0f33c0c97f9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV9_MV1_Ivory_Silver_Matte_(2).jpg",
+      "sourceName": "File:Kia EV9 MV1 Ivory Silver Matte (2).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Kia_EV9_MV1_Ivory_Silver_Matte_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Kia EV9 MV1 Ivory Silver Matte (2).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "322edbcbdc749779f9408f9bbe9e56a239ae243b",
+      "sha256": "0db792a6e877eafed99b35e9bf53fa2743b112ef4d4d8ce7abdcd0f33c0c97f9",
+      "sourceThumbnailSha256": "af1ad6327f2dadc2489ef23010dc4dfa62d18df0c39b77ed64b52b50a75e3e62"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1564,
+  "balance_scan_offset": 1566,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 498,
+  "balance_priority_cycle": 499,
   "model_retry_after": {
     "Q107211543": 1798246949,
     "Q120562322": 1798246950,
@@ -56242,7 +56296,8 @@
     "Q118120953": 1798255837,
     "Q111666705": 1798257480,
     "Q86663388": 1798257554,
-    "Q111210349": 1798264944
+    "Q111210349": 1798264944,
+    "Q112577811": 1798264980
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
