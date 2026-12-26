@@ -1,5 +1,5 @@
 {
-  "cursor": "Q74955156",
+  "cursor": "Q97370281",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -67124,12 +67124,66 @@
       "commonsSha": "df5485fe5886532f4a4298c4eb622feb36f9fa77",
       "sha256": "c796e6d41d178872e101a703470b663b057497beafbca123468b654b822ee1aa",
       "sourceThumbnailSha256": "694cc765e07ac1ca217eb5631eb48fdaff7c38c6a9c0dd2152c81fbf08e54490"
+    },
+    {
+      "id": "wc-cbc0254c8133f5c33a9806d2916e32bfd67d907b",
+      "vehicleId": "wd-q78154512",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz H247",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2b55cb4e05dc71d7ccc583cecd770bef499bb68c95ec0bf082e5e9a68aa136ed.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes_Benz_GLA_220d_AMG_Line_2024_(54272476800).jpg",
+      "sourceName": "File:Mercedes Benz GLA 220d AMG Line 2024 (54272476800).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/05/Mercedes_Benz_GLA_220d_AMG_Line_2024_%2854272476800%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Mercedes Benz GLA 220d AMG Line 2024 (54272476800).jpg \u2014 RL GNZLZ from Chile | Mercedes Benz GLA 220d AMG Line 2024 | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "cbc0254c8133f5c33a9806d2916e32bfd67d907b",
+      "sha256": "2b55cb4e05dc71d7ccc583cecd770bef499bb68c95ec0bf082e5e9a68aa136ed",
+      "sourceThumbnailSha256": "7b09506133272b52c1f2c559cf0abcc8a6782a0d913441ad480bdc3fec7763f2"
+    },
+    {
+      "id": "wc-65f6dd16d0b96a45494df49dcf1b0d5b6b125301",
+      "vehicleId": "wd-q78154512",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz H247",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c539460055eea149a6ecd8da146f83d69ea1519b45c28a688fa7058c7d539ec5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes_Benz_GLA_200d_Progressive_Line_2022_(52038902290).jpg",
+      "sourceName": "File:Mercedes Benz GLA 200d Progressive Line 2022 (52038902290).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Mercedes_Benz_GLA_200d_Progressive_Line_2022_%2852038902290%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Mercedes Benz GLA 200d Progressive Line 2022 (52038902290).jpg \u2014 RL GNZLZ from Chile | Mercedes Benz GLA 200d Progressive Line 2022 | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "65f6dd16d0b96a45494df49dcf1b0d5b6b125301",
+      "sha256": "c539460055eea149a6ecd8da146f83d69ea1519b45c28a688fa7058c7d539ec5",
+      "sourceThumbnailSha256": "75090270625e7e30f3616d3715263853dd543762f2cc465d2099a6a7edb240a4"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2069,
+  "balance_scan_offset": 2072,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 739,
+  "balance_priority_cycle": 740,
   "model_retry_after": {
     "Q111666705": 1798300712,
     "Q61986597": 1798312033,
@@ -67196,11 +67250,13 @@
     "Q110123748": 1798320891,
     "Q110184725": 1798320894,
     "Q109967114": 1798320896,
-    "Q116821965": 1798320898
+    "Q116821965": 1798320898,
+    "Q31836809": 1798320936,
+    "Q44954381": 1798320937
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 14332,
+  "discovery_priority_cycle": 14360,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -67380,12 +67436,12 @@
       "until": 1798320899
     },
     "direct-2015-19": {
-      "cursor": "Q74955156",
-      "until": 0
+      "cursor": "",
+      "until": 1798320943
     },
     "subclass-2015-19": {
       "cursor": "",
-      "until": 1798299237
+      "until": 1798320943
     }
   },
   "v20_initial_positions": [
