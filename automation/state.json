@@ -70060,14 +70060,40 @@
       "commonsSha": "b8b99827b9afd54ef40adc406991c523535f4a3e",
       "sha256": "7f5403021eebcdea6eb2797e25df2bf7b98928b3946aa9363662d1aa39ac44e0",
       "sourceThumbnailSha256": "b90006c8c49935b95957be5eb49e0522536c9b24ef6975a0c3f07d317c040e5d"
+    },
+    {
+      "id": "wc-c885bc02c8f6e0c93f4bc43a745fe7bc69df6aa9",
+      "vehicleId": "wd-q114257197",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lotus Cars",
+      "model": "Lotus Emeya",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/25a5cdafd2094246a9f7315b218daeae3a307cd7660e8868ee2cf3350c3cafc9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Emeya_004_(cropped).jpg",
+      "sourceName": "File:Lotus Emeya 004 (cropped).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Lotus_Emeya_004_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lotus Emeya 004 (cropped).jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "c885bc02c8f6e0c93f4bc43a745fe7bc69df6aa9",
+      "sha256": "25a5cdafd2094246a9f7315b218daeae3a307cd7660e8868ee2cf3350c3cafc9",
+      "sourceThumbnailSha256": "ef43d57d52d368585d9b8d122ca51d769f30bf2a3332bb7f759a55c734656674"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2290,
+  "balance_scan_offset": 2295,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 814,
+  "balance_priority_cycle": 815,
   "model_retry_after": {
-    "Q64151961": 1798321066,
     "Q48756503": 1798321074,
     "Q129177268": 1798321100,
     "Q115668517": 1798321101,
@@ -70227,7 +70253,11 @@
     "Q109967114": 1798342630,
     "Q116821965": 1798342632,
     "Q106859601": 1798342633,
-    "Q127425702": 1798342635
+    "Q127425702": 1798342635,
+    "Q134455869": 1798342673,
+    "Q134455872": 1798342673,
+    "Q140322232": 1798342674,
+    "Q107994801": 1798342675
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
