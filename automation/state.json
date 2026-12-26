@@ -64797,12 +64797,66 @@
       "commonsSha": "042c0d2c138714abfd8b03e2f24c93dc4662f76d",
       "sha256": "9ef9107bbecc2b3378a6c7c21b3af1af82cc3220da875082ceba7318116c127e",
       "sourceThumbnailSha256": "6f2604e4bc85159f18bb5bde888ad4b067ad2544a56fb782c28cb83405234cf5"
+    },
+    {
+      "id": "wc-6c395a07ab64464de2749c018968034bbcb34a53",
+      "vehicleId": "wd-q135084540",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volvo",
+      "model": "Volvo EX60",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/78f81d7ea052d23cd0277368283edf80a461f32d08b9966136377a0b98f0056d.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX60_IMG_8339.jpg",
+      "sourceName": "File:Volvo EX60 IMG 8339.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/63/Volvo_EX60_IMG_8339.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volvo EX60 IMG 8339.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6c395a07ab64464de2749c018968034bbcb34a53",
+      "sha256": "78f81d7ea052d23cd0277368283edf80a461f32d08b9966136377a0b98f0056d",
+      "sourceThumbnailSha256": "509369998aa64eab99f07a53adf0fbd5c19063696a1eeade50f75ef8a1167cb5"
+    },
+    {
+      "id": "wc-cee2c2fc62b540e64a152d0c9f98bea2cc8e722f",
+      "vehicleId": "wd-q135084540",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volvo",
+      "model": "Volvo EX60",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/71098d76906862094aecd225880242d466bebb116d62ec205347624f3a68d54b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX60_IMG_8346.jpg",
+      "sourceName": "File:Volvo EX60 IMG 8346.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Volvo_EX60_IMG_8346.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volvo EX60 IMG 8346.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "cee2c2fc62b540e64a152d0c9f98bea2cc8e722f",
+      "sha256": "71098d76906862094aecd225880242d466bebb116d62ec205347624f3a68d54b",
+      "sourceThumbnailSha256": "289f5ec524e3f5f9bfa8ca7e25da333a5f6014102b170ed28aecad74c2d5f1c0"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 1970,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 690,
+  "balance_priority_cycle": 691,
   "model_retry_after": {
     "Q106859601": 1798277313,
     "Q109967114": 1798277315,
@@ -64968,7 +65022,8 @@
     "Q134112843": 1798298068,
     "Q136088543": 1798298069,
     "Q135557750": 1798298111,
-    "Q137921385": 1798298132
+    "Q137921385": 1798298132,
+    "Q134275568": 1798298175
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
