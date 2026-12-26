@@ -56085,12 +56085,39 @@
       "commonsSha": "733a71a762bba479b9376d73f81a7e06519faf59",
       "sha256": "c6b5279af9f74542b59afab29b0d1c7be3437418abc945f8991fa2af525abc39",
       "sourceThumbnailSha256": "e4e88ae5792bdcc601b7e6438818d57b1c6a33905504f9e4255e88747f7dd243"
+    },
+    {
+      "id": "wc-f131da8651a88e9fa7c6fdd6b2e20a73daaac124",
+      "vehicleId": "wd-q122774173",
+      "editionId": null,
+      "variantId": null,
+      "brand": "DR Automobiles Groupe",
+      "model": "DR 6.0",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/11daf4c4193413cb2381d1bc5ab2cafb3de547438f523bb929089c19405830f3.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DR_6.0_in_Palinuro.jpg",
+      "sourceName": "File:DR 6.0 in Palinuro.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/2d/DR_6.0_in_Palinuro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:DR 6.0 in Palinuro.jpg \u2014 Corvettec6r | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f131da8651a88e9fa7c6fdd6b2e20a73daaac124",
+      "sha256": "11daf4c4193413cb2381d1bc5ab2cafb3de547438f523bb929089c19405830f3",
+      "sourceThumbnailSha256": "c6fb92b4fc09c92cde6146dea33e0649b55ad1838e9b6d7091ec4b644cc35f90"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1561,
+  "balance_scan_offset": 1562,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 496,
+  "balance_priority_cycle": 497,
   "model_retry_after": {
     "Q107211543": 1798246949,
     "Q120562322": 1798246950,
