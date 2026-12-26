@@ -64905,16 +64905,67 @@
       "commonsSha": "166ccc632fbfdbc35bce0152d69067903d4871e1",
       "sha256": "09968d86be92362178dcbf2d728fabe480d41748a0d9e18856f032f8baf5fb71",
       "sourceThumbnailSha256": "2b8568825a07dfa3cddb9381d2f2980394dd4b732b4d078dcadc691b08c532d1"
+    },
+    {
+      "id": "wc-efb7eebe78d17b7d3d73528f51321a555155fc7c",
+      "vehicleId": "wd-q114840014",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Toyota",
+      "model": "bZ3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5d76cf53841d671dd4a4d4508fcfba4971321b1b7f722546a3c60ac20007dacc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_FAW-Toyota_bZ3_Vogue.jpg",
+      "sourceName": "File:2023 FAW-Toyota bZ3 Vogue.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b8/2023_FAW-Toyota_bZ3_Vogue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2023 FAW-Toyota bZ3 Vogue.jpg \u2014 User 3204 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "efb7eebe78d17b7d3d73528f51321a555155fc7c",
+      "sha256": "5d76cf53841d671dd4a4d4508fcfba4971321b1b7f722546a3c60ac20007dacc",
+      "sourceThumbnailSha256": "f39f43800adcc2831524cdc78f64d2ab091c4e31ba79d357bd3549df67fda6b7"
+    },
+    {
+      "id": "wc-6b8c6ff2d2519a689ed4ccedb0845f019dd7ba37",
+      "vehicleId": "wd-q114840014",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Toyota",
+      "model": "bZ3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7859d32394ee119eb501432f1c557827330b7c2d9ca542ac9fee06aa18c3afb2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%AF%B6%E5%AE%89%E5%8D%80_Bao%27An_%E6%AD%A1%E6%A8%82%E6%B8%AF%E7%81%A3%E5%95%86%E5%A0%B4_OH_Bay_Baoan_Shopping_Mall_shop_Toyota_car_showroom_July_2023_Px3_03.jpg",
+      "sourceName": "File:SZ \u6df1\u5733 Shenzhen \u5bf6\u5b89\u5340 Bao'An \u6b61\u6a02\u6e2f\u7063\u5546\u5834 OH Bay Baoan Shopping Mall shop Toyota car showroom July 2023 Px3 03.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%AF%B6%E5%AE%89%E5%8D%80_Bao%27An_%E6%AD%A1%E6%A8%82%E6%B8%AF%E7%81%A3%E5%95%86%E5%A0%B4_OH_Bay_Baoan_Shopping_Mall_shop_Toyota_car_showroom_July_2023_Px3_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:SZ \u6df1\u5733 Shenzhen \u5bf6\u5b89\u5340 Bao'An \u6b61\u6a02\u6e2f\u7063\u5546\u5834 OH Bay Baoan Shopping Mall shop Toyota car showroom July 2023 Px3 03.jpg \u2014 QINGFATTIEAM 2002 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6b8c6ff2d2519a689ed4ccedb0845f019dd7ba37",
+      "sha256": "7859d32394ee119eb501432f1c557827330b7c2d9ca542ac9fee06aa18c3afb2",
+      "sourceThumbnailSha256": "dc0409901d7ee482e983b26064295736c5ea69f55345e69bb0ee9b70cbfaa58d"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1970,
+  "balance_scan_offset": 1976,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 695,
+  "balance_priority_cycle": 696,
   "model_retry_after": {
-    "Q114840014": 1798277472,
-    "Q108120003": 1798277474,
-    "Q110123748": 1798277475,
     "Q118120953": 1798277503,
     "Q111666705": 1798279093,
     "Q86663388": 1798279166,
@@ -65070,11 +65121,16 @@
     "Q109967114": 1798298918,
     "Q116821965": 1798298988,
     "Q65147581": 1798298991,
-    "Q136388844": 1798298992
+    "Q136388844": 1798298992,
+    "Q24732059": 1798299092,
+    "Q26186522": 1798299093,
+    "Q60771088": 1798299093,
+    "Q123485459": 1798299095,
+    "Q107140450": 1798299095
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 13168,
+  "discovery_priority_cycle": 13176,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -65243,7 +65299,7 @@
     },
     "subtype-2015-19": {
       "cursor": "",
-      "until": 1798277410
+      "until": 1798299099
     },
     "brand-2020+": {
       "cursor": "",
@@ -65266,5 +65322,5 @@
     "Q24732059",
     "Q99643351"
   ],
-  "search_backoff_until": 1798277479
+  "search_backoff_until": 1798279292
 }
