@@ -56787,12 +56787,39 @@
       "commonsSha": "9ec86bd3f1fa8f1bff112b37bf0c759ef1f23803",
       "sha256": "d9c1f308986ca5f49227473a8f21a8184f190d38f5dfac0b0ac2f4be6515220a",
       "sourceThumbnailSha256": "320cbd182d9cf7634539e06fd4064feaec81594fdd3717766add2780ab1fc5aa"
+    },
+    {
+      "id": "wc-55855a0fca66dd289891ef53a81e19d079b2e0a5",
+      "vehicleId": "wd-q25158719",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Talisman",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/19235d4c89a19d6fa4805fa07e764675d5b03548da2c7554363e8baecec15674.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Talisman_-_ty%C5%82_(MSP16).jpg",
+      "sourceName": "File:Renault Talisman - ty\u0142 (MSP16).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Renault_Talisman_-_ty%C5%82_%28MSP16%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Renault Talisman - ty\u0142 (MSP16).jpg \u2014 Jakub \"Flyz1\" Maciejewski | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "55855a0fca66dd289891ef53a81e19d079b2e0a5",
+      "sha256": "19235d4c89a19d6fa4805fa07e764675d5b03548da2c7554363e8baecec15674",
+      "sourceThumbnailSha256": "88c1734132969ac3f13b6bfccf6d7f1ca8a36fb437ef05ebab5364b3ea474cfd"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1580,
+  "balance_scan_offset": 1581,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 511,
+  "balance_priority_cycle": 512,
   "model_retry_after": {
     "Q107211543": 1798246949,
     "Q120562322": 1798246950,
@@ -56870,7 +56897,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 7792,
+  "discovery_priority_cycle": 7820,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
