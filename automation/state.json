@@ -63403,12 +63403,39 @@
       "commonsSha": "e83c4ec5ddaf928d5c2a84afcb5ce1587e2c5990",
       "sha256": "63aa742c3df9779c8f823a2f3ec49029e6015aacf32b30398f482320dbdb099e",
       "sourceThumbnailSha256": "5d0c2386e8c8cdbabf95863fd8b01692a2784004c1b526d915a3527df6178ab5"
+    },
+    {
+      "id": "wc-f859c69c8bf8dd34ac042c784eb30dde9b51ecf1",
+      "vehicleId": "wd-q45273105",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Aspark",
+      "model": "Aspark Owl",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f8b1fcce7a642d7b5788c57ee1ae0ac74bcedf07c72d9db8f54fac5b29418f14.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aspark_Owl_Back_IMG_0333.jpg",
+      "sourceName": "File:Aspark Owl Back IMG 0333.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Aspark_Owl_Back_IMG_0333.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Aspark Owl Back IMG 0333.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f859c69c8bf8dd34ac042c784eb30dde9b51ecf1",
+      "sha256": "f8b1fcce7a642d7b5788c57ee1ae0ac74bcedf07c72d9db8f54fac5b29418f14",
+      "sourceThumbnailSha256": "b04a36bdca61e4c3f67bb7df7eeaaa52e13162d0a088422cc1bd183212209f5e"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 1913,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 666,
+  "balance_priority_cycle": 667,
   "model_retry_after": {
     "Q130223132": 1798275643,
     "Q133829013": 1798275644,
@@ -63573,7 +63600,10 @@
     "Q109535581": 1798289016,
     "Q111924369": 1798289017,
     "Q65147399": 1798289057,
-    "Q63636478": 1798289061
+    "Q63636478": 1798289061,
+    "Q55523987": 1798289089,
+    "Q24514423": 1798289090,
+    "Q54850424": 1798289092
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
