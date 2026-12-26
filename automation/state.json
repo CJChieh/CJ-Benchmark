@@ -67070,14 +67070,40 @@
       "commonsSha": "cc727227cc80ee81070c61aed0bccd06ee1fdeeb",
       "sha256": "e6f4dc823ac1b7ce7805e4f84b0213a26d608fbf999f54441ac92e7a0bf08ed8",
       "sourceThumbnailSha256": "8f6c9a0e3ba97fbe4505dc2844a4a7b5d89e66e58a91f5b3e9b99e4fc68391ff"
+    },
+    {
+      "id": "wc-0793239b70ed65a665668888f397c3782c750e2d",
+      "vehicleId": "wd-q140044619",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Fiat",
+      "model": "Fiat Grizzly",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/30439c4edad77e70f3f291abdfd3e01a8f6fee067308685055641995a035c434.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fiat_Grizzly_Auto_Zuerich_2026_IMG_8803.jpg",
+      "sourceName": "File:Fiat Grizzly Auto Zuerich 2026 IMG 8803.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Fiat_Grizzly_Auto_Zuerich_2026_IMG_8803.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Fiat Grizzly Auto Zuerich 2026 IMG 8803.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "0793239b70ed65a665668888f397c3782c750e2d",
+      "sha256": "30439c4edad77e70f3f291abdfd3e01a8f6fee067308685055641995a035c434",
+      "sourceThumbnailSha256": "9a1422a97ec603d7e04c244255c8bec0dcb37c24d6ed67242276695783dd460d"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2059,
+  "balance_scan_offset": 2061,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 736,
+  "balance_priority_cycle": 737,
   "model_retry_after": {
-    "Q114840014": 1798299125,
     "Q108120003": 1798299127,
     "Q110123748": 1798299128,
     "Q118120953": 1798299148,
@@ -67138,7 +67164,8 @@
     "Q97120015": 1798320679,
     "Q142282231": 1798320679,
     "Q142282511": 1798320680,
-    "Q136388844": 1798320709
+    "Q136388844": 1798320709,
+    "Q112269712": 1798320834
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
