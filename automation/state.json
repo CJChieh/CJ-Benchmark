@@ -59993,12 +59993,66 @@
       "commonsSha": "056a7e33f8ba5e9aeed3cc216c9d0aafb71d5793",
       "sha256": "b0e1816afcafeff09608526e88313cdb6809fee45e318a3d51b3e21702dd4847",
       "sourceThumbnailSha256": "2c62e6f63f2247c906a890ccb057c74597a45d35e0084d7eb5b37b7e2d132486"
+    },
+    {
+      "id": "wc-1f0b563d6ee12b1421504bb04bb89e4105204f20",
+      "vehicleId": "wd-q48756503",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Clio V",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3c012fd9296c0a9c7bdcf390c7596c23912b5b3a0d94c137276a3ddee3b6c258.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_TCe100_Techno_BF_Black_Diamond_(11).jpg",
+      "sourceName": "File:Renault Clio TCe100 Techno BF Black Diamond (11).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Renault_Clio_TCe100_Techno_BF_Black_Diamond_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Renault Clio TCe100 Techno BF Black Diamond (11).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "1f0b563d6ee12b1421504bb04bb89e4105204f20",
+      "sha256": "3c012fd9296c0a9c7bdcf390c7596c23912b5b3a0d94c137276a3ddee3b6c258",
+      "sourceThumbnailSha256": "416c686e1033660c585f9bd54c009e7102030d313a1a74f8853e0e93db425748"
+    },
+    {
+      "id": "wc-2c491008992335d5ce7159a9b9be01bde8fd49f8",
+      "vehicleId": "wd-q48756503",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Clio V",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/53161a4634cc67535da084d08e37490772256129473707bb159949dd8702bc05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_TCe100_Techno_BF_Black_Diamond_(100).jpg",
+      "sourceName": "File:Renault Clio TCe100 Techno BF Black Diamond (100).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Renault_Clio_TCe100_Techno_BF_Black_Diamond_%28100%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Renault Clio TCe100 Techno BF Black Diamond (100).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "2c491008992335d5ce7159a9b9be01bde8fd49f8",
+      "sha256": "53161a4634cc67535da084d08e37490772256129473707bb159949dd8702bc05",
+      "sourceThumbnailSha256": "6be05cf105ebdf5006a41b50989f0100dd6cd4f0b4755630db1802e010b6396f"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1747,
+  "balance_scan_offset": 1749,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 575,
+  "balance_priority_cycle": 576,
   "model_retry_after": {
     "Q136388844": 1798255654,
     "Q106859601": 1798255672,
@@ -60127,11 +60181,12 @@
     "Q122780476": 1798275934,
     "Q124302862": 1798275934,
     "Q140322232": 1798275935,
-    "Q142282633": 1798275935
+    "Q142282633": 1798275935,
+    "Q29578348": 1798275997
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 9276,
+  "discovery_priority_cycle": 9304,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
