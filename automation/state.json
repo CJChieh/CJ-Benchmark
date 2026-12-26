@@ -71329,12 +71329,66 @@
       "commonsSha": "ca7a682039529c91b7aafcf7db99643d98f188c4",
       "sha256": "6c91826e56a053007d6d72770c9b71d2092740adc13d3969d6fcbe988441aad8",
       "sourceThumbnailSha256": "ae14602f11cb81424630b9974f418e48284068c52504322967d308df6409da4d"
+    },
+    {
+      "id": "wc-5215c0087bcf1b90160f47839618493775f2aa8a",
+      "vehicleId": "wd-q126855590",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Avatr Technology",
+      "model": "Avatr 07",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/13bfb6aed9b128b6b8e5d5dafca89896550d2160672eeb43961055f925c4404b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow,_Avatr_07,_Aug_2025_01.jpg",
+      "sourceName": "File:Moscow, Avatr 07, Aug 2025 01.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/93/Moscow%2C_Avatr_07%2C_Aug_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Moscow, Avatr 07, Aug 2025 01.jpg \u2014 Retired electrician | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "5215c0087bcf1b90160f47839618493775f2aa8a",
+      "sha256": "13bfb6aed9b128b6b8e5d5dafca89896550d2160672eeb43961055f925c4404b",
+      "sourceThumbnailSha256": "e57901078c4e99e8111c9a77e897e0bb6472b4294269eb6267e47243aed5bfb8"
+    },
+    {
+      "id": "wc-408d7e837742107ab8f139da1b9e8388304f5e43",
+      "vehicleId": "wd-q126855590",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Avatr Technology",
+      "model": "Avatr 07",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/27a63d54ccad91106771cca1cca5dec0c0f9289487f8db750f452b8589d575b5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Avatr_07,_Koenigsplatz,_IAA_2025,_Munich_(20250909-P1050659).jpg",
+      "sourceName": "File:Avatr 07, Koenigsplatz, IAA 2025, Munich (20250909-P1050659).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Avatr_07%2C_Koenigsplatz%2C_IAA_2025%2C_Munich_%2820250909-P1050659%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Avatr 07, Koenigsplatz, IAA 2025, Munich (20250909-P1050659).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "408d7e837742107ab8f139da1b9e8388304f5e43",
+      "sha256": "27a63d54ccad91106771cca1cca5dec0c0f9289487f8db750f452b8589d575b5",
+      "sourceThumbnailSha256": "2a3dcda64bbdf02333c2915126ee247cb1a3ad4ad663a569e571ce6912fc94d3"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 2363,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 848,
+  "balance_priority_cycle": 849,
   "model_retry_after": {
     "Q111666705": 1798327074,
     "Q109535581": 1798327181,
@@ -71498,7 +71552,9 @@
     "Q63636478": 1798343802,
     "Q16944129": 1798343804,
     "Q125961985": 1798343806,
-    "Q121436393": 1798343807
+    "Q121436393": 1798343807,
+    "Q125491308": 1798343849,
+    "Q109654007": 1798343853
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
