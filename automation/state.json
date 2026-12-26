@@ -62431,17 +62431,67 @@
       "commonsSha": "a41538ea8eaff49f068c8f27fd1bb11941abc9ee",
       "sha256": "08fa43cec6d92fdd504c04334ad8c07d262932efecba6a682521185cbebfffb1",
       "sourceThumbnailSha256": "faf50bc816097caf089b23fea371a69e5c80e483e51a07d16a2ee9d1db30e9aa"
+    },
+    {
+      "id": "wc-99c81267663e52e5601aa00b3e491a729591e126",
+      "vehicleId": "wd-q130526133",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Tayron I",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d7ba952fb43ea4b3ddb2619a95cee654d834414c2a0b0fa5000c67a827ac3a99.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_TAYRON_(2).jpg",
+      "sourceName": "File:VOLKSWAGEN TAYRON (2).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/66/VOLKSWAGEN_TAYRON_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:VOLKSWAGEN TAYRON (2).jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "99c81267663e52e5601aa00b3e491a729591e126",
+      "sha256": "d7ba952fb43ea4b3ddb2619a95cee654d834414c2a0b0fa5000c67a827ac3a99",
+      "sourceThumbnailSha256": "174852e4f24db97a2c407cdbeaf5c1ca42273d380f40c132fe0eacf5eeaad83d"
+    },
+    {
+      "id": "wc-e7acd4a9936acc491359e2073ba1160fb66b498c",
+      "vehicleId": "wd-q130526133",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Tayron I",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1ad7ffecb50b5922e2ec1584961bd4912eee835a7d1d9f0e72d9d16248371504.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_TAYRON_(3).jpg",
+      "sourceName": "File:VOLKSWAGEN TAYRON (3).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/4b/VOLKSWAGEN_TAYRON_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:VOLKSWAGEN TAYRON (3).jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "e7acd4a9936acc491359e2073ba1160fb66b498c",
+      "sha256": "1ad7ffecb50b5922e2ec1584961bd4912eee835a7d1d9f0e72d9d16248371504",
+      "sourceThumbnailSha256": "da3c2dfb20d00cdb81fb48faba16114f24ad2b0fd5bb53f5965c0fe6359682b7"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1848,
+  "balance_scan_offset": 1852,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 641,
+  "balance_priority_cycle": 642,
   "model_retry_after": {
-    "Q21233131": 1798266768,
-    "Q64151961": 1798266770,
-    "Q30753091": 1798266773,
-    "Q16944129": 1798266775,
     "Q114257197": 1798266806,
     "Q108264992": 1798266827,
     "Q126855590": 1798266829,
@@ -62581,11 +62631,14 @@
     "Q113288890": 1798288272,
     "Q114414285": 1798288304,
     "Q110184725": 1798288306,
-    "Q64019734": 1798288327
+    "Q64019734": 1798288327,
+    "Q116044540": 1798288374,
+    "Q99342695": 1798288376,
+    "Q109654007": 1798288380
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 11600,
+  "discovery_priority_cycle": 11628,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -62777,5 +62830,5 @@
     "Q24732059",
     "Q99643351"
   ],
-  "search_backoff_until": 1798266757
+  "search_backoff_until": 1798268573
 }
