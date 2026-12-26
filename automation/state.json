@@ -58326,12 +58326,39 @@
       "commonsSha": "d503fbe4a11c5606128ceab13c322631905ce840",
       "sha256": "ce72b316a03d9db4dafa86e619b6afe06e952e22b1d262b5edaacf8eb16c6cfc",
       "sourceThumbnailSha256": "fb90eece431e27b4eb4dbeb2c623d72d30af420d89e37bebf53198cd7ac47377"
+    },
+    {
+      "id": "wc-6f2fbf714f1c394a96d894ceb9b60805982b99ca",
+      "vehicleId": "wd-q108264992",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Opel",
+      "model": "Opel Rocks-e",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4c8da442609e24c12b280139168e75b1b0cb1fd5959eeaf9ab9a011280fa441e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Opel_Rocks-e.jpg",
+      "sourceName": "File:Opel Rocks-e.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Opel_Rocks-e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Opel Rocks-e.jpg \u2014 superscheeli | https://www.flickr.com/photos/78749146@N06/52369449850/ | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "6f2fbf714f1c394a96d894ceb9b60805982b99ca",
+      "sha256": "4c8da442609e24c12b280139168e75b1b0cb1fd5959eeaf9ab9a011280fa441e",
+      "sourceThumbnailSha256": "63387900e514c618bd7e589e8bd588a86e1b454455b38fe9a97179e51c4855e7"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1666,
+  "balance_scan_offset": 1668,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 552,
+  "balance_priority_cycle": 553,
   "model_retry_after": {
     "Q107211543": 1798246949,
     "Q120562322": 1798246950,
@@ -58453,7 +58480,8 @@
     "Q122774173": 1798266578,
     "Q107994801": 1798266580,
     "Q64019734": 1798266631,
-    "Q124796254": 1798266633
+    "Q124796254": 1798266633,
+    "Q112631422": 1798266668
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
@@ -58648,5 +58676,6 @@
   "v20_initial_positions": [
     "Q24732059",
     "Q99643351"
-  ]
+  ],
+  "search_backoff_until": 1798246867
 }
