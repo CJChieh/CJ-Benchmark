@@ -68123,12 +68123,66 @@
       "commonsSha": "9262107e8e308003aa8916226ac495098b20c7a0",
       "sha256": "578abc6aa993d3c4b33394ee724c007a2d9666e243d05cfa40d25a22c2a946f9",
       "sourceThumbnailSha256": "fbf2b91e38af24e21f99f7b4a7ac6551da6e5ab725368b93dccbad7c445ab20f"
+    },
+    {
+      "id": "wc-b268daec1b7de30c3ea73ef7b95388cb05cdfde8",
+      "vehicleId": "wd-q24514423",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Luxgen",
+      "model": "Luxgen S3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/804fd9eca59624f19ff7250a9152f78e363b4b3dd3a1cc779b14a84a14eef169.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:LUXGEN_S3_China.jpg",
+      "sourceName": "File:LUXGEN S3 China.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/da/LUXGEN_S3_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:LUXGEN S3 China.jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "b268daec1b7de30c3ea73ef7b95388cb05cdfde8",
+      "sha256": "804fd9eca59624f19ff7250a9152f78e363b4b3dd3a1cc779b14a84a14eef169",
+      "sourceThumbnailSha256": "ad9ff831810935bc10cb16dab18c010955ccfeb3d4d3689d66c6d35cc66f9ac8"
+    },
+    {
+      "id": "wc-3ae9db2b1c41d57e4922d6177e0cc9e92015b663",
+      "vehicleId": "wd-q24514423",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Luxgen",
+      "model": "Luxgen S3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1c293425b8fd86834d878e9076a644c1a317d146eecff4a17761111acc0dae0a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Luxgen_S3_001.jpg",
+      "sourceName": "File:Luxgen S3 001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Luxgen_S3_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Luxgen S3 001.jpg \u2014 Zoerides | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "3ae9db2b1c41d57e4922d6177e0cc9e92015b663",
+      "sha256": "1c293425b8fd86834d878e9076a644c1a317d146eecff4a17761111acc0dae0a",
+      "sourceThumbnailSha256": "77a84cb75c7cff4c1b153a5dd0d6fda4bb210b1144a6c40e22f73f0677182006"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2160,
+  "balance_scan_offset": 2162,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 767,
+  "balance_priority_cycle": 768,
   "model_retry_after": {
     "Q111666705": 1798300712,
     "Q61986597": 1798312033,
@@ -68261,11 +68315,12 @@
     "Q107140450": 1798321712,
     "Q127604610": 1798321714,
     "Q101479666": 1798321717,
-    "Q106553049": 1798321759
+    "Q106553049": 1798321759,
+    "Q16944129": 1798321782
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 14736,
+  "discovery_priority_cycle": 14764,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
