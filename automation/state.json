@@ -69434,9 +69434,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Exterior"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Exterior",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/482b8e9bde9709ba0a8e3ed72f0263a1607029935bf9b3f3fe3e25efaff01462.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE_Serenity_White_Pearl_(26).jpg",
@@ -69448,7 +69449,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "b03a620a5b2118f9f9acbc25987a3fc08eb528d9",
       "sha256": "482b8e9bde9709ba0a8e3ed72f0263a1607029935bf9b3f3fe3e25efaff01462",
-      "sourceThumbnailSha256": "0037a01ae5df7a821319b4dcf6c24d9007498d0cac38995371184c3ffd4580fe"
+      "sourceThumbnailSha256": "0037a01ae5df7a821319b4dcf6c24d9007498d0cac38995371184c3ffd4580fe",
+      "visionOriginalCategories": [
+        "Exterior"
+      ],
+      "visionOriginalDetail": "Exterior",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.7188
+      }
     },
     {
       "id": "wc-d58861f45751ae491c5de83c11e0fbc41bbed7fc",
@@ -69475,7 +69486,13 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "d58861f45751ae491c5de83c11e0fbc41bbed7fc",
       "sha256": "8e0e608d4db76231d95c26d0beffe076374816d856ec79013804ea8e2bc13c18",
-      "sourceThumbnailSha256": "ea488e29be0af3a0f2de03aa4181a0474f874c58191910a39d151fec3ea7cdc6"
+      "sourceThumbnailSha256": "ea488e29be0af3a0f2de03aa4181a0474f874c58191910a39d151fec3ea7cdc6",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.7845
+      }
     }
   ],
   "modern_last_action": "enrich",
