@@ -57219,12 +57219,39 @@
       "commonsSha": "dcc7f1a27b892f5c1ed58b15bcac73f4b191fa2a",
       "sha256": "d1bec64af51afe03c221e89b68aca2b93775f6d22d27dcc872c2ba0dc87e1e87",
       "sourceThumbnailSha256": "f36e2edcd26417f7b084dac4e9c178d106a1f3b46dde6634e3b5d1d5b68786cb"
+    },
+    {
+      "id": "wc-c8ed910d99ae7211ca16f1d88f90777132fc9f53",
+      "vehicleId": "wd-q123470261",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Xiaomi",
+      "model": "SU7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7677a9bf09e2782357108649bf8616978245e37f5d704cb8bd4f416115dc6c68.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_SU7_002.jpg",
+      "sourceName": "File:Xiaomi SU7 002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/82/Xiaomi_SU7_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Xiaomi SU7 002.jpg \u2014 Zoerides | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "c8ed910d99ae7211ca16f1d88f90777132fc9f53",
+      "sha256": "7677a9bf09e2782357108649bf8616978245e37f5d704cb8bd4f416115dc6c68",
+      "sourceThumbnailSha256": "9b3262019f672f3c7c4d82adc148014e2d6b71cc12787f117ce0483dfaaf313e"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1596,
+  "balance_scan_offset": 1597,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 521,
+  "balance_priority_cycle": 522,
   "model_retry_after": {
     "Q107211543": 1798246949,
     "Q120562322": 1798246950,
@@ -57308,7 +57335,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 7932,
+  "discovery_priority_cycle": 7960,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
