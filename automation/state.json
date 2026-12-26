@@ -68069,12 +68069,66 @@
       "commonsSha": "e6cf8709a74bcd2a49e7ea62ced2d43a8a5fb4eb",
       "sha256": "ccdb4bad4bd9efae8e52be797f72eb94023c74708ddadbc4c1c63d6aeccf7e63",
       "sourceThumbnailSha256": "35aceafc4860f70697efdb82d18ba74e92b4305dcd8886c0dd1c3bf82efbebba"
+    },
+    {
+      "id": "wc-d85303d04b6316bfae1b0d8c70541fd4326d647d",
+      "vehicleId": "wd-q99643351",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford",
+      "model": "Ford Maverick pickup",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3f57aa1147dd16772eb6dcd9931ada5d0997c95b08b9592b6d60e98ed5d48ee3.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_SLT.jpg",
+      "sourceName": "File:2022 Ford Maverick SLT.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/74/2022_Ford_Maverick_SLT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Ford Maverick SLT.jpg \u2014 DestinationFearFan | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d85303d04b6316bfae1b0d8c70541fd4326d647d",
+      "sha256": "3f57aa1147dd16772eb6dcd9931ada5d0997c95b08b9592b6d60e98ed5d48ee3",
+      "sourceThumbnailSha256": "136d0c936ea48c23a1cbfff55b5ce186fc830facabd74efb8ff453da4c4042ac"
+    },
+    {
+      "id": "wc-9262107e8e308003aa8916226ac495098b20c7a0",
+      "vehicleId": "wd-q99643351",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford",
+      "model": "Ford Maverick pickup",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/578abc6aa993d3c4b33394ee724c007a2d9666e243d05cfa40d25a22c2a946f9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_Lariat_Pick-Up_(52805918565).jpg",
+      "sourceName": "File:2022 Ford Maverick Lariat Pick-Up (52805918565).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/11/2022_Ford_Maverick_Lariat_Pick-Up_%2852805918565%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Ford Maverick Lariat Pick-Up (52805918565).jpg \u2014 Greg Gjerdingen from Willmar, USA | 2022 Ford Maverick Lariat Pick-Up | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "9262107e8e308003aa8916226ac495098b20c7a0",
+      "sha256": "578abc6aa993d3c4b33394ee724c007a2d9666e243d05cfa40d25a22c2a946f9",
+      "sourceThumbnailSha256": "fbf2b91e38af24e21f99f7b4a7ac6551da6e5ab725368b93dccbad7c445ab20f"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2158,
+  "balance_scan_offset": 2160,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 766,
+  "balance_priority_cycle": 767,
   "model_retry_after": {
     "Q111666705": 1798300712,
     "Q61986597": 1798312033,
@@ -68206,7 +68260,8 @@
     "Q96337308": 1798321711,
     "Q107140450": 1798321712,
     "Q127604610": 1798321714,
-    "Q101479666": 1798321717
+    "Q101479666": 1798321717,
+    "Q106553049": 1798321759
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
