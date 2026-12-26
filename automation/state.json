@@ -62323,12 +62323,66 @@
       "commonsSha": "d1addfa313f508dbe57b3d868d92c9c9c21e5024",
       "sha256": "15e7156878f66b4b97ca8712cd8d1c39e12263e633059f4d8ce87b97487615da",
       "sourceThumbnailSha256": "8bb64dcd1509ebe7592b29ba9e2669ffc4bf64cfeb5dc4b85c90c67f4be07abb"
+    },
+    {
+      "id": "wc-dbc2b014a9e620d5faab893a9063e9661e6f6f9c",
+      "vehicleId": "wd-q124796254",
+      "editionId": null,
+      "variantId": null,
+      "brand": "GAC Toyota",
+      "model": "GAC-Toyota iA5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a8b091712008e76c72d9d83bdd6dc98397f71e6b9da5656d9bb9bbd51a684d94.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Leahead_iA5_2021032101.jpg",
+      "sourceName": "File:Leahead iA5 2021032101.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/89/Leahead_iA5_2021032101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Leahead iA5 2021032101.jpg \u2014 Evnerd | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "dbc2b014a9e620d5faab893a9063e9661e6f6f9c",
+      "sha256": "a8b091712008e76c72d9d83bdd6dc98397f71e6b9da5656d9bb9bbd51a684d94",
+      "sourceThumbnailSha256": "407c2372b65d4579e9763643bc2596f1d9ab63f3c4fa7944d5b53dc15f26c601"
+    },
+    {
+      "id": "wc-c07e12259b52aa1323cb292793001e4518ab64d8",
+      "vehicleId": "wd-q124796254",
+      "editionId": null,
+      "variantId": null,
+      "brand": "GAC Toyota",
+      "model": "GAC-Toyota iA5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c52462c0b51e99f93f063af6a7de79e27cb55caeaa96d16959daa186177727f4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Leadhead_iA5_001.jpg",
+      "sourceName": "File:Leadhead iA5 001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Leadhead_iA5_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Leadhead iA5 001.jpg \u2014 Jengtingchen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "c07e12259b52aa1323cb292793001e4518ab64d8",
+      "sha256": "c52462c0b51e99f93f063af6a7de79e27cb55caeaa96d16959daa186177727f4",
+      "sourceThumbnailSha256": "636528da4c5c6ce187fbb8eeeeed3e793675ffb82baa45b23d66c177034a053a"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1845,
+  "balance_scan_offset": 1847,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 639,
+  "balance_priority_cycle": 640,
   "model_retry_after": {
     "Q107185864": 1798266740,
     "Q107938216": 1798266741,
@@ -62474,11 +62528,12 @@
     "Q106481505": 1798288252,
     "Q113288890": 1798288272,
     "Q114414285": 1798288304,
-    "Q110184725": 1798288306
+    "Q110184725": 1798288306,
+    "Q64019734": 1798288327
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 11572,
+  "discovery_priority_cycle": 11600,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
