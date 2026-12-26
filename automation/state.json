@@ -64311,14 +64311,40 @@
       "commonsSha": "d2f9b08e72b50d5f8285de9d955950e69d7e9f8e",
       "sha256": "24b9c3e6d840771eac1a8706b4671bca775adf21d06afdc30942d5e2e3781c6a",
       "sourceThumbnailSha256": "794c3cb444a3f80d6975d4110f3136a6757aa25b77440375ce74512cb2ce2f26"
+    },
+    {
+      "id": "wc-66f423f446eb7f147959c44406a892c0921139c6",
+      "vehicleId": "wd-q29578348",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Luxgen",
+      "model": "Luxgen U5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c46839b15cac8a3a77de5737962457ee9be00371313eaa10fb18dfe963bad6fb.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Luxgen_U5_01.jpg",
+      "sourceName": "File:Luxgen U5 01.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/13/Luxgen_U5_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Luxgen U5 01.jpg \u2014 Jengtingchen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "66f423f446eb7f147959c44406a892c0921139c6",
+      "sha256": "c46839b15cac8a3a77de5737962457ee9be00371313eaa10fb18dfe963bad6fb",
+      "sourceThumbnailSha256": "f0b0d4a80ae89cb4a9d9cd4646e098670db4eeb23ca1eeb2ac55ccb0c8660153"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 1951,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 676,
+  "balance_priority_cycle": 677,
   "model_retry_after": {
-    "Q29578348": 1798275997,
     "Q133828814": 1798276149,
     "Q56367800": 1798276150,
     "Q86671945": 1798276151,
@@ -64483,7 +64509,11 @@
     "Q105340427": 1798297585,
     "Q125491308": 1798297587,
     "Q107211543": 1798297589,
-    "Q122780476": 1798297589
+    "Q122780476": 1798297589,
+    "Q140322232": 1798297633,
+    "Q124302862": 1798297633,
+    "Q10378311": 1798283233,
+    "Q1029670": 1798283234
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
