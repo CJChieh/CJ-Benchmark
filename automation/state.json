@@ -67880,12 +67880,39 @@
       "commonsSha": "c52d116427bf7c53873c4edfc65f5b12190a52ce",
       "sha256": "7955cc572394f4d1947ecd1aa9e8a2e9b5eeb6411b7be39b2e21f8cffa332c69",
       "sourceThumbnailSha256": "5ca5c87215567c1789580b0be2e482946b6ddde5a4567bac339d1df58fa72c78"
+    },
+    {
+      "id": "wc-7bff72459713ad176914b27d47f39c0fd9471c69",
+      "vehicleId": "wd-q63636478",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/0d87b1456b0426a7d1be6a7809160edc1e66ecc4b5f2d79d01f437318de66fa5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID3_p%C3%A5_Kuben_i_H%C3%B8nefoss_(2).jpg",
+      "sourceName": "File:Volkswagen ID3 p\u00e5 Kuben i H\u00f8nefoss (2).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Volkswagen_ID3_p%C3%A5_Kuben_i_H%C3%B8nefoss_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID3 p\u00e5 Kuben i H\u00f8nefoss (2).jpg \u2014 Ssu | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "7bff72459713ad176914b27d47f39c0fd9471c69",
+      "sha256": "0d87b1456b0426a7d1be6a7809160edc1e66ecc4b5f2d79d01f437318de66fa5",
+      "sourceThumbnailSha256": "0d449c6ac83cffbc41392c6efbc3b7d385b3f5f2098a3dd3689464fdb2de3eaf"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2121,
+  "balance_scan_offset": 2126,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 759,
+  "balance_priority_cycle": 760,
   "model_retry_after": {
     "Q111666705": 1798300712,
     "Q61986597": 1798312033,
@@ -67985,11 +68012,15 @@
     "Q24732059": 1798321383,
     "Q78154512": 1798321387,
     "Q136088543": 1798321459,
-    "Q135557750": 1798321461
+    "Q135557750": 1798321461,
+    "Q60771088": 1798321481,
+    "Q90020491": 1798321484,
+    "Q29578348": 1798321487,
+    "Q28064385": 1798321490
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 14624,
+  "discovery_priority_cycle": 14652,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
