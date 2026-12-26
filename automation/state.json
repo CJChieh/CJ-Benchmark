@@ -64689,14 +64689,40 @@
       "commonsSha": "29db60d3bbffb71b8798764c796731fcb6228b87",
       "sha256": "58515c04efda4b350d13f95549e0622eeb39107842d76e764d4430fd1f16f63f",
       "sourceThumbnailSha256": "f2d860fffc34d7fd90a15857f455e97945b974c92ee4e96fd383463cfc701942"
+    },
+    {
+      "id": "wc-71124fa0d4531f530c0b5e71c669c2a2511dbbf5",
+      "vehicleId": "wd-q135557750",
+      "editionId": null,
+      "variantId": null,
+      "brand": "IM Motors",
+      "model": "IM LS9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/9e1cc478252c02ad4181c725b1f63c121938b40f4a7ea3700073aed8d26c38cc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:IM_LS9_at_Auto_Guangzhou_2025_20251123.jpg",
+      "sourceName": "File:IM LS9 at Auto Guangzhou 2025 20251123.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d6/IM_LS9_at_Auto_Guangzhou_2025_20251123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:IM LS9 at Auto Guangzhou 2025 20251123.jpg \u2014 Tim Wu | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "71124fa0d4531f530c0b5e71c669c2a2511dbbf5",
+      "sha256": "9e1cc478252c02ad4181c725b1f63c121938b40f4a7ea3700073aed8d26c38cc",
+      "sourceThumbnailSha256": "15b646612b3212bcebd324359e29d9c9395174b41091d7118b0ededa8d0f4160"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1960,
+  "balance_scan_offset": 1962,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 686,
+  "balance_priority_cycle": 687,
   "model_retry_after": {
-    "Q134275568": 1798276402,
     "Q135084540": 1798276450,
     "Q120562322": 1798276453,
     "Q106859601": 1798277313,
@@ -64854,7 +64880,8 @@
     "Q142282511": 1798297816,
     "Q133828814": 1798297974,
     "Q114344844": 1798297975,
-    "Q135412223": 1798297996
+    "Q135412223": 1798297996,
+    "Q125961985": 1798298033
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
