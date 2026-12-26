@@ -70978,12 +70978,39 @@
       "commonsSha": "720b6c6957172f0d75e8577ec9223096d39f286e",
       "sha256": "514ee76423f36f0f01c6478686342c8cbf9525acf92e7cb4b71c14739d4e05bc",
       "sourceThumbnailSha256": "803043ddf2f3ac087905c128c577e37af7cba992c2490f1277b01cb5abed7535"
+    },
+    {
+      "id": "wc-4408d7a5854ed1cac81855330685c642d9b56115",
+      "vehicleId": "wd-q63636478",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4b5d99cf2886fa4bd30da5299cf6642634014e2bc7f9b27395c491052be85c88.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.3_(2023)_IMG_7745.jpg",
+      "sourceName": "File:Volkswagen ID.3 (2023) IMG 7745.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Volkswagen_ID.3_%282023%29_IMG_7745.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID.3 (2023) IMG 7745.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "4408d7a5854ed1cac81855330685c642d9b56115",
+      "sha256": "4b5d99cf2886fa4bd30da5299cf6642634014e2bc7f9b27395c491052be85c88",
+      "sourceThumbnailSha256": "c65e38c5aeba3b40d75e9acba76aad07118198c7b6490a7305f89fe953b86a14"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2337,
+  "balance_scan_offset": 2339,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 839,
+  "balance_priority_cycle": 840,
   "model_retry_after": {
     "Q111666705": 1798327074,
     "Q109535581": 1798327181,
@@ -71129,11 +71156,12 @@
     "Q21233131": 1798343422,
     "Q131190341": 1798343477,
     "Q136088543": 1798343479,
-    "Q107938216": 1798343481
+    "Q107938216": 1798343481,
+    "Q28064385": 1798343558
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 16556,
+  "discovery_priority_cycle": 16584,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
