@@ -65378,12 +65378,39 @@
       "commonsSha": "0bd7e96be915b7edbfa388e0c22097db9e9623ca",
       "sha256": "861c6a8cb9c506750f5bc48caeb4364729a29b585bd809f77ebf66b5bba71d39",
       "sourceThumbnailSha256": "dc4cc9e02d4b9e058fcd4c274c71433d8773127a4542195fecf48d599419efaa"
+    },
+    {
+      "id": "wc-631accfe7d3e717f500350e05cf5319b14b2bfad",
+      "vehicleId": "wd-q105975708",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f7d365e8cbddab52381d2eab17a476f0b13750978ecd4e1da59252085499ea58.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV6_Auto_Zuerich_2021_IMG_0615.jpg",
+      "sourceName": "File:Kia EV6 Auto Zuerich 2021 IMG 0615.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Kia_EV6_Auto_Zuerich_2021_IMG_0615.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Kia EV6 Auto Zuerich 2021 IMG 0615.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "631accfe7d3e717f500350e05cf5319b14b2bfad",
+      "sha256": "f7d365e8cbddab52381d2eab17a476f0b13750978ecd4e1da59252085499ea58",
+      "sourceThumbnailSha256": "3886aaf75fd581f4b7868d72bad6409bbf5011c11e0b341dbeb0949304969b47"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1983,
+  "balance_scan_offset": 1984,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 702,
+  "balance_priority_cycle": 703,
   "model_retry_after": {
     "Q137579308": 1798297279,
     "Q130223132": 1798297281,
