@@ -71383,12 +71383,66 @@
       "commonsSha": "408d7e837742107ab8f139da1b9e8388304f5e43",
       "sha256": "27a63d54ccad91106771cca1cca5dec0c0f9289487f8db750f452b8589d575b5",
       "sourceThumbnailSha256": "2a3dcda64bbdf02333c2915126ee247cb1a3ad4ad663a569e571ce6912fc94d3"
+    },
+    {
+      "id": "wc-681efa5e6a7bbf8eadadc28e8dc67fe7e16f35f2",
+      "vehicleId": "wd-q111594172",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lamborghini",
+      "model": "Lamborghini Hurac\u00e1n Tecnica",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/161a2b4aaec26d75361cbbf42a0e90642e018bbf4e7e75961edf156bdc54bddc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_LP_640-2_Tecnica_Viola_Pacifae_(2).jpg",
+      "sourceName": "File:Lamborghini Hurac\u00e1n LP 640-2 Tecnica Viola Pacifae (2).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/78/Lamborghini_Hurac%C3%A1n_LP_640-2_Tecnica_Viola_Pacifae_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lamborghini Hurac\u00e1n LP 640-2 Tecnica Viola Pacifae (2).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "681efa5e6a7bbf8eadadc28e8dc67fe7e16f35f2",
+      "sha256": "161a2b4aaec26d75361cbbf42a0e90642e018bbf4e7e75961edf156bdc54bddc",
+      "sourceThumbnailSha256": "ab31e09d1896decdded6ef943846cd75535e691b9d12c70071cfaa1bbede77a8"
+    },
+    {
+      "id": "wc-d255831907005c44c9c5da974f96ebb25fdcb50e",
+      "vehicleId": "wd-q111594172",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lamborghini",
+      "model": "Lamborghini Hurac\u00e1n Tecnica",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/644ac6482b722ad386a623e84095cba6b1c94a820aa4e86da3b8d9d83db2d11c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_LP_640-2_Tecnica_Viola_Pacifae_(4).jpg",
+      "sourceName": "File:Lamborghini Hurac\u00e1n LP 640-2 Tecnica Viola Pacifae (4).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/65/Lamborghini_Hurac%C3%A1n_LP_640-2_Tecnica_Viola_Pacifae_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lamborghini Hurac\u00e1n LP 640-2 Tecnica Viola Pacifae (4).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d255831907005c44c9c5da974f96ebb25fdcb50e",
+      "sha256": "644ac6482b722ad386a623e84095cba6b1c94a820aa4e86da3b8d9d83db2d11c",
+      "sourceThumbnailSha256": "d8d40b8000ac64f07489d74d990fbf873d001fd94dd464f13bf2d792f16dd81d"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 2363,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 849,
+  "balance_priority_cycle": 850,
   "model_retry_after": {
     "Q111666705": 1798327074,
     "Q109535581": 1798327181,
@@ -71554,11 +71608,13 @@
     "Q125961985": 1798343806,
     "Q121436393": 1798343807,
     "Q125491308": 1798343849,
-    "Q109654007": 1798343853
+    "Q109654007": 1798343853,
+    "Q107185864": 1798343874,
+    "Q126855590": 1798343875
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 16696,
+  "discovery_priority_cycle": 16724,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
