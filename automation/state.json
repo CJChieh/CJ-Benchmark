@@ -55977,37 +55977,40 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.8616
       }
+    },
+    {
+      "id": "wc-bd36d0db9d1772ae2c08c96bebe1a8f1c86d99bf",
+      "vehicleId": "wd-q85793017",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Peugeot",
+      "model": "Peugeot Landtrek",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/65e43d4db058aa3c1c9ca22fdadb5174060a5a09af23057fa5d026e43e5707b5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Peugeot_Landtrek_in_Uruguay_in_2024.jpg",
+      "sourceName": "File:Peugeot Landtrek in Uruguay in 2024.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Peugeot_Landtrek_in_Uruguay_in_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Peugeot Landtrek in Uruguay in 2024.jpg \u2014 NaBUru38 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "bd36d0db9d1772ae2c08c96bebe1a8f1c86d99bf",
+      "sha256": "65e43d4db058aa3c1c9ca22fdadb5174060a5a09af23057fa5d026e43e5707b5",
+      "sourceThumbnailSha256": "f2f65e2e028c2b3943dc907d94e90738773a6aa456f1c49777cc53ed7f32cea3"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1558,
+  "balance_scan_offset": 1559,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 493,
+  "balance_priority_cycle": 494,
   "model_retry_after": {
-    "Q21233131": 1798239701,
-    "Q130527663": 1798240047,
-    "Q60965166": 1798240069,
-    "Q85387520": 1798240072,
-    "Q109654007": 1798240114,
-    "Q108264992": 1798240117,
-    "Q107357059": 1798240118,
-    "Q115668517": 1798240119,
-    "Q114414285": 1798240122,
-    "Q123470261": 1798240123,
-    "Q56307011": 1798240198,
-    "Q123498159": 1798240203,
-    "Q105975708": 1798240206,
-    "Q125545236": 1798240229,
-    "Q116044540": 1798240231,
-    "Q110114350": 1798240259,
-    "Q131293474": 1798240261,
-    "Q28064385": 1798240265,
-    "Q78154512": 1798240269,
-    "Q90020491": 1798240321,
-    "Q24514423": 1798240418,
-    "Q29993764": 1798240420,
-    "Q63636478": 1798240424,
-    "Q64151961": 1798240427,
     "Q107211543": 1798246949,
     "Q120562322": 1798246950,
     "Q124790537": 1798246960,
@@ -56080,7 +56083,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 7540,
+  "discovery_priority_cycle": 7568,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -56272,5 +56275,5 @@
     "Q24732059",
     "Q99643351"
   ],
-  "search_backoff_until": 1798237591
+  "search_backoff_until": 1798245036
 }
