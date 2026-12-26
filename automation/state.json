@@ -64959,14 +64959,40 @@
       "commonsSha": "6b8c6ff2d2519a689ed4ccedb0845f019dd7ba37",
       "sha256": "7859d32394ee119eb501432f1c557827330b7c2d9ca542ac9fee06aa18c3afb2",
       "sourceThumbnailSha256": "dc0409901d7ee482e983b26064295736c5ea69f55345e69bb0ee9b70cbfaa58d"
+    },
+    {
+      "id": "wc-7acb389817dec9254321de5cfd98c7acef95f079",
+      "vehicleId": "wd-q118120953",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Toyota",
+      "model": "Crown Sport",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/bc6e01e1a653201f622004b905002d2cc5a2e1d7677d3f124b62fe814a04898c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Hakone_Ekiden_Announce_car_Crown_Sport.jpg",
+      "sourceName": "File:2025 Hakone Ekiden Announce car Crown Sport.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e4/2025_Hakone_Ekiden_Announce_car_Crown_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2025 Hakone Ekiden Announce car Crown Sport.jpg \u2014 Comyu | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "7acb389817dec9254321de5cfd98c7acef95f079",
+      "sha256": "bc6e01e1a653201f622004b905002d2cc5a2e1d7677d3f124b62fe814a04898c",
+      "sourceThumbnailSha256": "816d5ff239aa3c447f84e767de334ca25d204a38e91c6e9a913d38316c7afcee"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 1976,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 696,
+  "balance_priority_cycle": 697,
   "model_retry_after": {
-    "Q118120953": 1798277503,
     "Q111666705": 1798279093,
     "Q86663388": 1798279166,
     "Q111210349": 1798286558,
@@ -65126,7 +65152,10 @@
     "Q26186522": 1798299093,
     "Q60771088": 1798299093,
     "Q123485459": 1798299095,
-    "Q107140450": 1798299095
+    "Q107140450": 1798299095,
+    "Q114840014": 1798299125,
+    "Q108120003": 1798299127,
+    "Q110123748": 1798299128
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
