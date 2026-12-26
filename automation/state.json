@@ -63214,12 +63214,66 @@
       "commonsSha": "d531dad6291c65abfee6527936f9370249d20c49",
       "sha256": "5200e4422fbfb3dbab2dcd8c3b949f24c0d2a96a185e611090bbaec9a9f4adcc",
       "sourceThumbnailSha256": "0b05e318d64bf96ef458aba374af576af42d9ad5a304f9a060e0f8778f6d742b"
+    },
+    {
+      "id": "wc-af87690d71101dcaffcf6e2c64d04d1ff5665cad",
+      "vehicleId": "wd-q101479666",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Wuling Motors",
+      "model": "Wuling Hongguang Mini EV",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1b91a63dfc0032d474c8036d306bd17d31021ffefad76558fdeab1f93ab02e42.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Wuling_Hongguang_Mini_EV_II_009.jpg",
+      "sourceName": "File:Wuling Hongguang Mini EV II 009.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Wuling_Hongguang_Mini_EV_II_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Wuling Hongguang Mini EV II 009.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "af87690d71101dcaffcf6e2c64d04d1ff5665cad",
+      "sha256": "1b91a63dfc0032d474c8036d306bd17d31021ffefad76558fdeab1f93ab02e42",
+      "sourceThumbnailSha256": "058b6cc945584d933f36570d66e89ea3f2f6f83e396fd7567870726796550cc4"
+    },
+    {
+      "id": "wc-38b68843b054a54de87e9cdc5ec34f805fcc1564",
+      "vehicleId": "wd-q101479666",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Wuling Motors",
+      "model": "Wuling Hongguang Mini EV",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/ae1361582045b77085bdb6cc5db48d71d536d8e217dff6134c761377123fa6e4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Wuling_Hongguang_Mini_EV_II_011.jpg",
+      "sourceName": "File:Wuling Hongguang Mini EV II 011.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/00/Wuling_Hongguang_Mini_EV_II_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Wuling Hongguang Mini EV II 011.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "38b68843b054a54de87e9cdc5ec34f805fcc1564",
+      "sha256": "ae1361582045b77085bdb6cc5db48d71d536d8e217dff6134c761377123fa6e4",
+      "sourceThumbnailSha256": "949305d1d1118591276ce32cc0fd5b13a5c809981ca5423287010a66340a9060"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1890,
+  "balance_scan_offset": 1892,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 660,
+  "balance_priority_cycle": 661,
   "model_retry_after": {
     "Q130223132": 1798275643,
     "Q133829013": 1798275644,
@@ -63366,7 +63420,8 @@
     "Q99643351": 1798288843,
     "Q124471809": 1798288844,
     "Q127792241": 1798288846,
-    "Q29993764": 1798288866
+    "Q29993764": 1798288866,
+    "Q118288024": 1798288898
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
