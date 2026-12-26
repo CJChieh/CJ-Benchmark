@@ -56382,12 +56382,39 @@
       "commonsSha": "cfe282a98422f64bede5bf5a68f8e9c48e3a40f1",
       "sha256": "99e2b8d5fd638f9ccac2ec100a3384ac4aecc73e4b19a8e574b3c89a7570bccb",
       "sourceThumbnailSha256": "bed286a14758f6f5ede8c795f685985383e2fe7a46a5ec7836d111a3332a3432"
+    },
+    {
+      "id": "wc-e8016c799e78b4707e347b6320eb7c6a5872de81",
+      "vehicleId": "wd-q60965166",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Polestar",
+      "model": "Polestar 2",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a1e3f703163fb2d2a9d47640860a20e546085e97d1f24c283aa2117ec35911e3.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:IAA_M%C3%BCnchen_2021_Polestar_2.jpg",
+      "sourceName": "File:IAA M\u00fcnchen 2021 Polestar 2.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/1f/IAA_M%C3%BCnchen_2021_Polestar_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:IAA M\u00fcnchen 2021 Polestar 2.jpg \u2014 Ricardalovesmonuments | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "e8016c799e78b4707e347b6320eb7c6a5872de81",
+      "sha256": "a1e3f703163fb2d2a9d47640860a20e546085e97d1f24c283aa2117ec35911e3",
+      "sourceThumbnailSha256": "2865e915ba681e8d271edb52f50e275e7ac5ff119b26c4e85dd5a68c1e5f49e4"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1569,
+  "balance_scan_offset": 1571,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 502,
+  "balance_priority_cycle": 503,
   "model_retry_after": {
     "Q107211543": 1798246949,
     "Q120562322": 1798246950,
@@ -56459,7 +56486,8 @@
     "Q111666705": 1798257480,
     "Q86663388": 1798257554,
     "Q111210349": 1798264944,
-    "Q112577811": 1798264980
+    "Q112577811": 1798264980,
+    "Q126689663": 1798265099
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
