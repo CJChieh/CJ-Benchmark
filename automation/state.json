@@ -71140,12 +71140,66 @@
       "commonsSha": "2aad1ae3aa735d3089e2d883aa0933939e9be4a9",
       "sha256": "5b69a90ddd7fa8c3aa9bbb54a2be14e7b7ff30c448c0ab78be9111bd8cc00966",
       "sourceThumbnailSha256": "5b69a90ddd7fa8c3aa9bbb54a2be14e7b7ff30c448c0ab78be9111bd8cc00966"
+    },
+    {
+      "id": "wc-d453d21de924cb93ba00c1c890b2262aac18c9eb",
+      "vehicleId": "wd-q16944129",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford",
+      "model": "Ford Escort",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4ffed65f15494f4d5272cc671c1f8b2d1b4c8daa57ace10157d767941180e1ee.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Escort_CN_01_--_Auto_China_--_2014-04-23.jpg",
+      "sourceName": "File:Ford Escort CN 01 -- Auto China -- 2014-04-23.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Ford_Escort_CN_01_--_Auto_China_--_2014-04-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Ford Escort CN 01 -- Auto China -- 2014-04-23.jpg \u2014 Navigator84 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d453d21de924cb93ba00c1c890b2262aac18c9eb",
+      "sha256": "4ffed65f15494f4d5272cc671c1f8b2d1b4c8daa57ace10157d767941180e1ee",
+      "sourceThumbnailSha256": "112ec695390306a96a23679bc71f5979224371882b5a74187ce0ecec658d2a37"
+    },
+    {
+      "id": "wc-88dc58aae575cdd2383fb7569f0ee5e8fa2920dd",
+      "vehicleId": "wd-q16944129",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford",
+      "model": "Ford Escort",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/cb794cd3cc53909153eaf2b2604ef41a2033b9cc5efbdb742c649b819bb62a0e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Escort_CN_02_--_Auto_China_--_2014-04-23.jpg",
+      "sourceName": "File:Ford Escort CN 02 -- Auto China -- 2014-04-23.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ford_Escort_CN_02_--_Auto_China_--_2014-04-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Ford Escort CN 02 -- Auto China -- 2014-04-23.jpg \u2014 Navigator84 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "88dc58aae575cdd2383fb7569f0ee5e8fa2920dd",
+      "sha256": "cb794cd3cc53909153eaf2b2604ef41a2033b9cc5efbdb742c649b819bb62a0e",
+      "sourceThumbnailSha256": "37fd860c4207aff03d79e6b9351f91cfd91a981f38ec29ce46dd2613bcf9ba9e"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2349,
+  "balance_scan_offset": 2351,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 843,
+  "balance_priority_cycle": 844,
   "model_retry_after": {
     "Q111666705": 1798327074,
     "Q109535581": 1798327181,
@@ -71299,11 +71353,12 @@
     "Q106553049": 1798343617,
     "Q108264992": 1798343649,
     "Q137921385": 1798343651,
-    "Q85793017": 1798343653
+    "Q85793017": 1798343653,
+    "Q30753091": 1798343674
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 16612,
+  "discovery_priority_cycle": 16640,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
