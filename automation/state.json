@@ -58110,12 +58110,39 @@
       "commonsSha": "260daf027d30bdde810c7c0e8439182388ee6cd5",
       "sha256": "2fb78414122cbceb5fb6469d28494eabb02be2042775b6da64bf2a9cc14933b8",
       "sourceThumbnailSha256": "4bd1fef612b08771aa0f41faabb24091e2ff24f56d39a7c3d64c3b29f9ca3d04"
+    },
+    {
+      "id": "wc-736e4a8c1e01aa72941233705af9ef505c7773b6",
+      "vehicleId": "wd-q64019734",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hispano-Suiza",
+      "model": "Hispano-Suiza Carmen",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1ddff49439536801ef5ffca4f9a1de87e57c72fd310b86ea4fcfb1dd5fd35fa2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Hispano-Suiza_Carmen_(62316).jpg",
+      "sourceName": "File:2022 Hispano-Suiza Carmen (62316).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8c/2022_Hispano-Suiza_Carmen_%2862316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Hispano-Suiza Carmen (62316).jpg \u2014 Calreyn88 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "736e4a8c1e01aa72941233705af9ef505c7773b6",
+      "sha256": "1ddff49439536801ef5ffca4f9a1de87e57c72fd310b86ea4fcfb1dd5fd35fa2",
+      "sourceThumbnailSha256": "b22de695cba334e06e70a7140c4f15b75d4c70c3d64355b8c0eb85f015cb00d8"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1635,
+  "balance_scan_offset": 1640,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 543,
+  "balance_priority_cycle": 544,
   "model_retry_after": {
     "Q107211543": 1798246949,
     "Q120562322": 1798246950,
@@ -58213,11 +58240,15 @@
     "Q106481505": 1798266284,
     "Q99342695": 1798266287,
     "Q110114350": 1798266289,
-    "Q113288890": 1798266290
+    "Q113288890": 1798266290,
+    "Q107571089": 1798266340,
+    "Q25379342": 1798266341,
+    "Q60747116": 1798266343,
+    "Q63036057": 1798266348
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 8268,
+  "discovery_priority_cycle": 8296,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
