@@ -63295,12 +63295,39 @@
       "commonsSha": "ef3ce52303785bc3ad5d1a8bbb9cb41b10b0533b",
       "sha256": "5be6a3ff25c6593a1a0eea3c544f81b7d24100ba34b9db4c1eded64e151622b7",
       "sourceThumbnailSha256": "a4b3df1a4564eca175c4c1b0eb1b9bf322bade500e19c7e0520cbd890bf1eb87"
+    },
+    {
+      "id": "wc-39292f7bafb528c2b6936feddd5c40ec170098e3",
+      "vehicleId": "wd-q122774173",
+      "editionId": null,
+      "variantId": null,
+      "brand": "DR Automobiles Groupe",
+      "model": "DR 6.0",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/b9c95961121c717e828fc13fcbc90cc41393e34563c7606fc366bac64e27e5f0.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:DR_6.0_IAA_2023_1X7A0416.jpg",
+      "sourceName": "File:DR 6.0 IAA 2023 1X7A0416.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/fc/DR_6.0_IAA_2023_1X7A0416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:DR 6.0 IAA 2023 1X7A0416.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "39292f7bafb528c2b6936feddd5c40ec170098e3",
+      "sha256": "b9c95961121c717e828fc13fcbc90cc41393e34563c7606fc366bac64e27e5f0",
+      "sourceThumbnailSha256": "3333bcbb98e5b68352674cdcdc8373a8db4a41f24d02bd9d31748a77693d183a"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1895,
+  "balance_scan_offset": 1901,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 662,
+  "balance_priority_cycle": 663,
   "model_retry_after": {
     "Q130223132": 1798275643,
     "Q133829013": 1798275644,
@@ -63450,7 +63477,12 @@
     "Q29993764": 1798288866,
     "Q118288024": 1798288898,
     "Q130526133": 1798288920,
-    "Q85793017": 1798288922
+    "Q85793017": 1798288922,
+    "Q107108337": 1798288952,
+    "Q127874036": 1798288954,
+    "Q106069882": 1798288956,
+    "Q104872169": 1798288958,
+    "Q121436393": 1798288960
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
