@@ -69422,21 +69422,67 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9074
       }
+    },
+    {
+      "id": "wc-b03a620a5b2118f9f9acbc25987a3fc08eb528d9",
+      "vehicleId": "wd-q112577811",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/482b8e9bde9709ba0a8e3ed72f0263a1607029935bf9b3f3fe3e25efaff01462.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE_Serenity_White_Pearl_(26).jpg",
+      "sourceName": "File:Hyundai IONIQ 6 CE Serenity White Pearl (26).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/96/Hyundai_IONIQ_6_CE_Serenity_White_Pearl_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai IONIQ 6 CE Serenity White Pearl (26).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "b03a620a5b2118f9f9acbc25987a3fc08eb528d9",
+      "sha256": "482b8e9bde9709ba0a8e3ed72f0263a1607029935bf9b3f3fe3e25efaff01462",
+      "sourceThumbnailSha256": "0037a01ae5df7a821319b4dcf6c24d9007498d0cac38995371184c3ffd4580fe"
+    },
+    {
+      "id": "wc-d58861f45751ae491c5de83c11e0fbc41bbed7fc",
+      "vehicleId": "wd-q112577811",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Exterior"
+      ],
+      "detail": "Exterior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8e0e608d4db76231d95c26d0beffe076374816d856ec79013804ea8e2bc13c18.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE_Gravity_Gold_Matte_(29).jpg",
+      "sourceName": "File:Hyundai IONIQ 6 CE Gravity Gold Matte (29).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Hyundai_IONIQ_6_CE_Gravity_Gold_Matte_%2829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai IONIQ 6 CE Gravity Gold Matte (29).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d58861f45751ae491c5de83c11e0fbc41bbed7fc",
+      "sha256": "8e0e608d4db76231d95c26d0beffe076374816d856ec79013804ea8e2bc13c18",
+      "sourceThumbnailSha256": "ea488e29be0af3a0f2de03aa4181a0474f874c58191910a39d151fec3ea7cdc6"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2209,
+  "balance_scan_offset": 2210,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 785,
+  "balance_priority_cycle": 786,
   "model_retry_after": {
-    "Q61986597": 1798312033,
-    "Q85387520": 1798312060,
-    "Q96472452": 1798312082,
-    "Q111210349": 1798312085,
-    "Q112577811": 1798312182,
-    "Q56319401": 1798312227,
-    "Q23058524": 1798312229,
-    "Q114608144": 1798312277,
     "Q127874036": 1798313807,
     "Q106069882": 1798313809,
     "Q108377456": 1798313836,
@@ -69566,14 +69612,7 @@
     "Q126855590": 1798321901,
     "Q111594172": 1798321904,
     "Q107185864": 1798321906,
-    "Q10378311": 1798307507,
-    "Q10043877": 1798307507,
     "Q111666705": 1798327074,
-    "Q1002373": 1798312675,
-    "Q1002399": 1798312675,
-    "Q1002780": 1798312675,
-    "Q100501786": 1798312676,
-    "Q1025171": 1798312676,
     "Q10263733": 1798312713,
     "Q1029670": 1798312714,
     "Q102420042": 1798312714,
@@ -69602,7 +69641,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 15408,
+  "discovery_priority_cycle": 15436,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -69793,5 +69832,6 @@
   "v20_initial_positions": [
     "Q24732059",
     "Q99643351"
-  ]
+  ],
+  "search_backoff_until": 1798314481
 }
