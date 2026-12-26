@@ -64581,14 +64581,40 @@
       "commonsSha": "ee02b0e62318e437c52700ea7d23b7caae779360",
       "sha256": "01571aa08c61042582f94798255e539208b19511ee7f92dfb615975e3c219828",
       "sourceThumbnailSha256": "98728061561921c270af02e612223413699e9ba17a3dfe641ecb01164b4cda3e"
+    },
+    {
+      "id": "wc-49d96ff8d2b5661316da8b39f3da0081a9380e69",
+      "vehicleId": "wd-q44954423",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Chery",
+      "model": "Chery Tiggo 7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3e5c2ea75417c8ccfaecbcc0257651d1380ad0e3c81f1c8cf4e1ad3d3abd0353.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chery_Tiggo_7_001_China_2017-03-30.jpg",
+      "sourceName": "File:Chery Tiggo 7 001 China 2017-03-30.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/47/Chery_Tiggo_7_001_China_2017-03-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Chery Tiggo 7 001 China 2017-03-30.jpg \u2014 Navigator84 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "49d96ff8d2b5661316da8b39f3da0081a9380e69",
+      "sha256": "3e5c2ea75417c8ccfaecbcc0257651d1380ad0e3c81f1c8cf4e1ad3d3abd0353",
+      "sourceThumbnailSha256": "9d39de5afe591831a953134525544fc6049d5b229a8e9f33c9cfe3aa592c0ee2"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1954,
+  "balance_scan_offset": 1955,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 683,
+  "balance_priority_cycle": 684,
   "model_retry_after": {
-    "Q135412223": 1798276330,
     "Q114344844": 1798276357,
     "Q135557750": 1798276359,
     "Q125961985": 1798276361,
@@ -64754,7 +64780,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 12692,
+  "discovery_priority_cycle": 12720,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
