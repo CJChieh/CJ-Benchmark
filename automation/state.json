@@ -70249,12 +70249,39 @@
       "commonsSha": "e0d9c30f47b2048371da9c726278acf736c0ce43",
       "sha256": "17fb4e0131b8eb74e7a278cc88258fb66ac37a957e83ff67702e9a5b1e547375",
       "sourceThumbnailSha256": "a248c81cde71312606527e074fdeff8862534d528bce4ef48aa017ae8fcc8048"
+    },
+    {
+      "id": "wc-1a4a30c5631424f977068bca89b36b11eafbd069",
+      "vehicleId": "wd-q99342695",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/96496e143e27fb338a30ae31eac54bfdcd7464bbb4babbc430b7c8d7793255e5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Car_parking_surrounding_Taman_Wijaya_IX_-_Kebayoran_Baru,_S._Jakarta,_JK_(26_Feb_%2724).jpg",
+      "sourceName": "File:Car parking surrounding Taman Wijaya IX - Kebayoran Baru, S. Jakarta, JK (26 Feb '24).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/28/Car_parking_surrounding_Taman_Wijaya_IX_-_Kebayoran_Baru%2C_S._Jakarta%2C_JK_%2826_Feb_%2724%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Car parking surrounding Taman Wijaya IX - Kebayoran Baru, S. Jakarta, JK (26 Feb '24).jpg \u2014 Firzafp | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "1a4a30c5631424f977068bca89b36b11eafbd069",
+      "sha256": "96496e143e27fb338a30ae31eac54bfdcd7464bbb4babbc430b7c8d7793255e5",
+      "sourceThumbnailSha256": "0d703caf06ac03b02e7e7ab5c4921bdf6fbe6d384b5efcf8f884218f2a9bfa2c"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 2307,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 820,
+  "balance_priority_cycle": 821,
   "model_retry_after": {
     "Q24732059": 1798321383,
     "Q78154512": 1798321387,
