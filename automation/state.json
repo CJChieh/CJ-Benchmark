@@ -67610,12 +67610,39 @@
       "commonsSha": "81260091f7ffdd81e5fb7f9df97126ea6b1e2cec",
       "sha256": "06866644a0751da00b2877d1370766aa0739ee305fe057e37371fec6343adbae",
       "sourceThumbnailSha256": "5f063d58338ea8f1257b6df0ac527ba23c5775fb90db6ce2a03e3ae4991a612f"
+    },
+    {
+      "id": "wc-6bd9574732c8173167259e382c8dfe304cd4977c",
+      "vehicleId": "wd-q107938216",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a2433d34c31ad069b59bf643be48c69c8109b9af0c0a85e549df31584142b60b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Technagon_P45,_Mainz_(LRM_20260313_131500).jpg",
+      "sourceName": "File:Technagon P45, Mainz (LRM 20260313 131500).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Technagon_P45%2C_Mainz_%28LRM_20260313_131500%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Technagon P45, Mainz (LRM 20260313 131500).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6bd9574732c8173167259e382c8dfe304cd4977c",
+      "sha256": "a2433d34c31ad069b59bf643be48c69c8109b9af0c0a85e549df31584142b60b",
+      "sourceThumbnailSha256": "d206c2dbc72888b94f665e4f654801e0fd6129e5da4258e110e5bc9468150b7a"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2106,
+  "balance_scan_offset": 2110,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 752,
+  "balance_priority_cycle": 753,
   "model_retry_after": {
     "Q111666705": 1798300712,
     "Q61986597": 1798312033,
@@ -67707,7 +67734,10 @@
     "Q130527663": 1798321252,
     "Q135084540": 1798321254,
     "Q65147581": 1798321257,
-    "Q118120953": 1798321259
+    "Q118120953": 1798321259,
+    "Q113960878": 1798321307,
+    "Q130526133": 1798321310,
+    "Q97159640": 1798321315
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
