@@ -66827,12 +66827,66 @@
       "commonsSha": "39e60b7cecc43deed15e34fe93681a5629965e7e",
       "sha256": "798e3d8fe17a251dac54e65132a45013c51f49b47aca21de8294ae1afa11cc5b",
       "sourceThumbnailSha256": "cecd27fb4506624e17185c65208697833ab9f4603a1b29689f0af2b452a6be0d"
+    },
+    {
+      "id": "wc-71b99c6282b44cf1ead4abe9f7c45c9ab4a78eab",
+      "vehicleId": "wd-q110184725",
+      "editionId": null,
+      "variantId": null,
+      "brand": "NIO",
+      "model": "ET5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/70b19e1abe33590ecfe7db671c58085d8777e68251726540cb54e4f9be51461b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:NIO_ET5_Touring_006.jpg",
+      "sourceName": "File:NIO ET5 Touring 006.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/80/NIO_ET5_Touring_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:NIO ET5 Touring 006.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "71b99c6282b44cf1ead4abe9f7c45c9ab4a78eab",
+      "sha256": "70b19e1abe33590ecfe7db671c58085d8777e68251726540cb54e4f9be51461b",
+      "sourceThumbnailSha256": "35a5158e812d7d80cf5487f8f1a5b388e8deacbcb5d7fac5a352ba819171a0f5"
+    },
+    {
+      "id": "wc-9c5e3349b7b43a8ccd5ee4eb143df187d8b88f5d",
+      "vehicleId": "wd-q110184725",
+      "editionId": null,
+      "variantId": null,
+      "brand": "NIO",
+      "model": "ET5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d42d748ea2bcaa3c8e9de2b75ce53d5b29b2841ce13cd16bb6423303722a6478.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:NIO_ET5_Touring_007.jpg",
+      "sourceName": "File:NIO ET5 Touring 007.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/5b/NIO_ET5_Touring_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:NIO ET5 Touring 007.jpg \u2014 Zoerides | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "9c5e3349b7b43a8ccd5ee4eb143df187d8b88f5d",
+      "sha256": "d42d748ea2bcaa3c8e9de2b75ce53d5b29b2841ce13cd16bb6423303722a6478",
+      "sourceThumbnailSha256": "d42d748ea2bcaa3c8e9de2b75ce53d5b29b2841ce13cd16bb6423303722a6478"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2043,
+  "balance_scan_offset": 2045,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 730,
+  "balance_priority_cycle": 731,
   "model_retry_after": {
     "Q106859601": 1798298916,
     "Q109967114": 1798298918,
@@ -66893,7 +66947,8 @@
     "Q120278400": 1798320087,
     "Q124790537": 1798320096,
     "Q125251713": 1798320097,
-    "Q122774173": 1798320115
+    "Q122774173": 1798320115,
+    "Q134275568": 1798320383
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
