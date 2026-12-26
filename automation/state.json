@@ -71005,12 +71005,66 @@
       "commonsSha": "4408d7a5854ed1cac81855330685c642d9b56115",
       "sha256": "4b5d99cf2886fa4bd30da5299cf6642634014e2bc7f9b27395c491052be85c88",
       "sourceThumbnailSha256": "c65e38c5aeba3b40d75e9acba76aad07118198c7b6490a7305f89fe953b86a14"
+    },
+    {
+      "id": "wc-00ce1cf2ff3a23aeb5f67c0a7a65d4560069bfa7",
+      "vehicleId": "wd-q113288890",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Li Auto",
+      "model": "L9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/bb0d8c8071e7efbc196e6e31981bacd6ce0ee1c0d4d9d1923e296aeab2246834.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow,_Li_Auto_L9_grey,_Apr_2026_04.jpg",
+      "sourceName": "File:Moscow, Li Auto L9 grey, Apr 2026 04.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Moscow%2C_Li_Auto_L9_grey%2C_Apr_2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Moscow, Li Auto L9 grey, Apr 2026 04.jpg \u2014 Retired electrician | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "00ce1cf2ff3a23aeb5f67c0a7a65d4560069bfa7",
+      "sha256": "bb0d8c8071e7efbc196e6e31981bacd6ce0ee1c0d4d9d1923e296aeab2246834",
+      "sourceThumbnailSha256": "550304643d7839b806bdad01acd0bd6655f069cf2ce36dfa84b3f24acc0544c6"
+    },
+    {
+      "id": "wc-b6069f7e6af72bd76e865223abcf04ff702273a8",
+      "vehicleId": "wd-q113288890",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Li Auto",
+      "model": "L9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d9c5f882ce6a2b83a80c002dd172850b203a32e0ff81a9eaeb86ceb85ee6e74c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Li_Auto_L9_and_Leapmotor_D19_001.jpg",
+      "sourceName": "File:Li Auto L9 and Leapmotor D19 001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/93/Li_Auto_L9_and_Leapmotor_D19_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Li Auto L9 and Leapmotor D19 001.jpg \u2014 KitsuneDP | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "b6069f7e6af72bd76e865223abcf04ff702273a8",
+      "sha256": "d9c5f882ce6a2b83a80c002dd172850b203a32e0ff81a9eaeb86ceb85ee6e74c",
+      "sourceThumbnailSha256": "a6f478cc71ff9daf3f5914f83fcfd21e487307a0ba124fa217631e1f6e890f16"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2339,
+  "balance_scan_offset": 2341,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 840,
+  "balance_priority_cycle": 841,
   "model_retry_after": {
     "Q111666705": 1798327074,
     "Q109535581": 1798327181,
@@ -71157,7 +71211,8 @@
     "Q131190341": 1798343477,
     "Q136088543": 1798343479,
     "Q107938216": 1798343481,
-    "Q28064385": 1798343558
+    "Q28064385": 1798343558,
+    "Q110114350": 1798343591
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
