@@ -1,5 +1,5 @@
 {
-  "cursor": "Q142393756",
+  "cursor": "Q74955156",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -60911,12 +60911,39 @@
       "commonsSha": "3c3f73a4c2f7eda025bdf379f3aff03f0becc9d8",
       "sha256": "f403cb5ce44f1c8142e55866225b12668dc375ae58794a9f8f34a942b304aaa1",
       "sourceThumbnailSha256": "d5c6ca07f55c1cd12862441a5434b608308e5932138e349b3ecba7709da43816"
+    },
+    {
+      "id": "wc-2b13e48d0fa840ff06a4a76bb686b5e4b6766a54",
+      "vehicleId": "wd-q118120953",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Toyota",
+      "model": "Crown Sport",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/ed99d9ce12cfb65f115b316e8ae14fa6e400dda17bc85f6a877af0b17a7bb2c0.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota_Crown_Sport_Z_%2724_(1).jpg",
+      "sourceName": "File:Toyota Crown Sport Z '24 (1).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Toyota_Crown_Sport_Z_%2724_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Toyota Crown Sport Z '24 (1).jpg \u2014 Oq10pass | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "2b13e48d0fa840ff06a4a76bb686b5e4b6766a54",
+      "sha256": "ed99d9ce12cfb65f115b316e8ae14fa6e400dda17bc85f6a877af0b17a7bb2c0",
+      "sourceThumbnailSha256": "458cd74dcd4a34269ebadad2f8c91fa35780ae7244d771126a1a49b4376be5e2"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 1800,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 599,
+  "balance_priority_cycle": 600,
   "model_retry_after": {
     "Q111666705": 1798257480,
     "Q86663388": 1798257554,
@@ -61084,11 +61111,14 @@
     "Q125739580": 1798277417,
     "Q126689651": 1798277418,
     "Q126689657": 1798277418,
-    "Q135532758": 1798277419
+    "Q135532758": 1798277419,
+    "Q114840014": 1798277472,
+    "Q108120003": 1798277474,
+    "Q110123748": 1798277475
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 9903,
+  "discovery_priority_cycle": 9908,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -61265,11 +61295,11 @@
     },
     "nested-2015-19": {
       "cursor": "",
-      "until": 1798255759
+      "until": 1798277478
     },
     "direct-2015-19": {
-      "cursor": "",
-      "until": 1798255808
+      "cursor": "Q74955156",
+      "until": 0
     },
     "subclass-2015-19": {
       "cursor": "",
