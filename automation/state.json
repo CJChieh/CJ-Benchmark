@@ -60776,12 +60776,39 @@
       "commonsSha": "8f9ead00846f785c4897eba6efb1d94e8494ba96",
       "sha256": "e51b7af818a6ff73df7aefc808ad845f05e96d94f5e39c217f00b0177c87612d",
       "sourceThumbnailSha256": "e51b7af818a6ff73df7aefc808ad845f05e96d94f5e39c217f00b0177c87612d"
+    },
+    {
+      "id": "wc-13cfa09138b4867b5a16e7cdafdc17225faf8e17",
+      "vehicleId": "wd-q131293474",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai Motor Company",
+      "model": "Hyundai Ioniq 9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Interior"
+      ],
+      "detail": "Interior",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f22dc99da7d2534cf90b5059d70245643c4adf8e7fdc1a4fa8c0917c8cc4eda1.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_9_Calligraphy_ME1_Black_One-tone_(1).jpg",
+      "sourceName": "File:Hyundai IONIQ 9 Calligraphy ME1 Black One-tone (1).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Hyundai_IONIQ_9_Calligraphy_ME1_Black_One-tone_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai IONIQ 9 Calligraphy ME1 Black One-tone (1).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "13cfa09138b4867b5a16e7cdafdc17225faf8e17",
+      "sha256": "f22dc99da7d2534cf90b5059d70245643c4adf8e7fdc1a4fa8c0917c8cc4eda1",
+      "sourceThumbnailSha256": "39baa6324e61ae486eccda9269c2c3f4788df27a80a42accd298a9635e9f4f72"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1781,
+  "balance_scan_offset": 1782,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 590,
+  "balance_priority_cycle": 591,
   "model_retry_after": {
     "Q136388844": 1798255654,
     "Q106859601": 1798255672,
