@@ -65270,12 +65270,66 @@
       "commonsSha": "29225dbcae43c13d984db70d37d8c5518d2c63ae",
       "sha256": "c7942f80812218e683c2f6e4cea004c675ccae976fccc8dd29d6cdd0762da05e",
       "sourceThumbnailSha256": "a07ea49dc177407e51eef13d8eb9d7a44b4d499acf8b4dda35f642f89349d07a"
+    },
+    {
+      "id": "wc-73596400d3d9571a2bac0a3c7ae19c63a1534d1c",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/0a950c540d8bf6c847edaaecd83ed080eb125db825786c41eda16632a561859e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_2022MY_Songjiang,_Shanghai_IMG001.jpg",
+      "sourceName": "File:BYD Seal 2022MY Songjiang, Shanghai IMG001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8b/BYD_Seal_2022MY_Songjiang%2C_Shanghai_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Seal 2022MY Songjiang, Shanghai IMG001.jpg \u2014 Viaitaliawoodfire | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "73596400d3d9571a2bac0a3c7ae19c63a1534d1c",
+      "sha256": "0a950c540d8bf6c847edaaecd83ed080eb125db825786c41eda16632a561859e",
+      "sourceThumbnailSha256": "dc745f133f62af82e32ed0c555c48e1addc74b7e6b18466e49364eb539ef15ca"
+    },
+    {
+      "id": "wc-ab758f1f5390b4e4b5f4e6f6d9db7bf95581d7cd",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1e56a8c4452bb256f0a4db82af4fa3ad3fbdf34f23cc6c33ad1582784e0a4795.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_2023010703.jpg",
+      "sourceName": "File:BYD Seal 2023010703.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6c/BYD_Seal_2023010703.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Seal 2023010703.jpg \u2014 Evnerd | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ab758f1f5390b4e4b5f4e6f6d9db7bf95581d7cd",
+      "sha256": "1e56a8c4452bb256f0a4db82af4fa3ad3fbdf34f23cc6c33ad1582784e0a4795",
+      "sourceThumbnailSha256": "a4c08d4b9625499560ebf630f4c94d9220670f26a5e04500e18e862b4db4070b"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1978,
+  "balance_scan_offset": 1980,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 700,
+  "balance_priority_cycle": 701,
   "model_retry_after": {
     "Q137579308": 1798297279,
     "Q130223132": 1798297281,
@@ -65344,7 +65398,8 @@
     "Q126689657": 1798299160,
     "Q135532758": 1798299161,
     "Q111666705": 1798300712,
-    "Q61986597": 1798312033
+    "Q61986597": 1798312033,
+    "Q85387520": 1798312060
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
