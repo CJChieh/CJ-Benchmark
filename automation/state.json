@@ -60425,12 +60425,66 @@
       "commonsSha": "cb24a99d88ab4732187468cee0ddcaf43e425fa9",
       "sha256": "a6e3f54c45c6183d857356500b7a6e5c14fb87efa70d10011856b46adab620c7",
       "sourceThumbnailSha256": "b6f3bd2e264aca8c8502bb00d1392bb3bd8d3b10ef5c6d3dd693c22f63e57cab"
+    },
+    {
+      "id": "wc-6f2ec7af792852b199aced430b1022323997841f",
+      "vehicleId": "wd-q125961985",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Arcfox",
+      "model": "Arcfox \u03b1S5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/168e8b6242243e0316e516ff748db7629d93f07bf206531c32901a43303f8d71.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:(CHN-Shanghai)_Showcar_Arcfox_%CE%B1S5_No-plate_2024-12-17.jpg",
+      "sourceName": "File:(CHN-Shanghai) Showcar Arcfox \u03b1S5 No-plate 2024-12-17.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/81/%28CHN-Shanghai%29_Showcar_Arcfox_%CE%B1S5_No-plate_2024-12-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:(CHN-Shanghai) Showcar Arcfox \u03b1S5 No-plate 2024-12-17.jpg \u2014 S5A-0043 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "6f2ec7af792852b199aced430b1022323997841f",
+      "sha256": "168e8b6242243e0316e516ff748db7629d93f07bf206531c32901a43303f8d71",
+      "sourceThumbnailSha256": "bc2c6a146b2f114acda7c2b5e992295e83bf00ad0d2fdae6df8f68fce0858911"
+    },
+    {
+      "id": "wc-be9622533c56a89037a9b5e11fc32f8dbbbb220c",
+      "vehicleId": "wd-q125961985",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Arcfox",
+      "model": "Arcfox \u03b1S5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d7d68f1cea3358c3ed7c653a52f4d9d3d868167933493aa3fb1809205476c4c2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arcfox_%CE%B1S5_008.jpg",
+      "sourceName": "File:Arcfox \u03b1S5 008.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/43/Arcfox_%CE%B1S5_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Arcfox \u03b1S5 008.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "be9622533c56a89037a9b5e11fc32f8dbbbb220c",
+      "sha256": "d7d68f1cea3358c3ed7c653a52f4d9d3d868167933493aa3fb1809205476c4c2",
+      "sourceThumbnailSha256": "0dfed472fb43101f8d8dcd0f782ee823c337e011dfa7a0fd8ec3b98faed80bac"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1767,
+  "balance_scan_offset": 1769,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 584,
+  "balance_priority_cycle": 585,
   "model_retry_after": {
     "Q136388844": 1798255654,
     "Q106859601": 1798255672,
@@ -60571,7 +60625,8 @@
     "Q44954423": 1798276227,
     "Q131190341": 1798276229,
     "Q134112843": 1798276230,
-    "Q136088543": 1798276232
+    "Q136088543": 1798276232,
+    "Q137921385": 1798276259
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
