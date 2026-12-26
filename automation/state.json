@@ -70654,12 +70654,39 @@
       "commonsSha": "64a1415e7784d28c3d8d5390b0bef4bedf0edcd2",
       "sha256": "25213a6cae5cf6a98a4acef4165e98fe16fc58b769bd4aec77a962cfac61de2c",
       "sourceThumbnailSha256": "d63bf07c64854feb31d0b668a95c83705b9b2e36855e19c4697df4e35478225e"
+    },
+    {
+      "id": "wc-bab8264f2e709cfbf7d829c04ef0fd13e75de85a",
+      "vehicleId": "kiaev9",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric SUV",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/02ef0917a52b81653bb3984b06f72f11041b2b46538f78945244fc45e6fb07b0.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV9_MV_Ocean_Blue_(2).jpg",
+      "sourceName": "File:Kia EV9 MV Ocean Blue (2).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kia_EV9_MV_Ocean_Blue_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Kia EV9 MV Ocean Blue (2).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "bab8264f2e709cfbf7d829c04ef0fd13e75de85a",
+      "sha256": "02ef0917a52b81653bb3984b06f72f11041b2b46538f78945244fc45e6fb07b0",
+      "sourceThumbnailSha256": "600f302778ff6bff46a5df4e6c22e093521af70d6201c75ee6ea95f13f49b8ec"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2312,
+  "balance_scan_offset": 2314,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 830,
+  "balance_priority_cycle": 831,
   "model_retry_after": {
     "Q107938216": 1798321677,
     "Q108264992": 1798321680,
@@ -70807,7 +70834,8 @@
     "Q135084540": 1798343003,
     "Q78154512": 1798343033,
     "Q24732059": 1798343034,
-    "Q135557750": 1798343110
+    "Q135557750": 1798343110,
+    "Q107108337": 1798343275
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
