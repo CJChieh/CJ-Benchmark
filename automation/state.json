@@ -58677,12 +58677,66 @@
       "commonsSha": "4ecafaa5583a14298c8e3d92629834765b93618c",
       "sha256": "410416bece8dfa1c3391aa540b17f765d46c24ba3381c2416703644c3d4f0980",
       "sourceThumbnailSha256": "06ae3d5a1235fc081cdad7d3363856698948b27e8554dddfc5d0e3669c094f33"
+    },
+    {
+      "id": "wc-6394b033ffa96df0f1b2ca412ac35143a51fd67a",
+      "vehicleId": "wd-q65147399",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Captur II",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3bf0d8cb4ec147d002c0d8dfd15766d90c4550cdd456d483a1531b44f122b391.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Petit_moulin_de_Cherisy,_depuis_le_pont_de_la_route_de_Paris.jpg",
+      "sourceName": "File:Petit moulin de Cherisy, depuis le pont de la route de Paris.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/84/Petit_moulin_de_Cherisy%2C_depuis_le_pont_de_la_route_de_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Petit moulin de Cherisy, depuis le pont de la route de Paris.jpg \u2014 Kilyann Le Hen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6394b033ffa96df0f1b2ca412ac35143a51fd67a",
+      "sha256": "3bf0d8cb4ec147d002c0d8dfd15766d90c4550cdd456d483a1531b44f122b391",
+      "sourceThumbnailSha256": "1e589ecd22fc50f66ded094967e7d14d7fe091c91cd7d3257bd1adf57d0c0033"
+    },
+    {
+      "id": "wc-091bf66970b9c9f6f9c6add94cbc734dd9036c97",
+      "vehicleId": "wd-q65147399",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Captur II",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/cbca08a6b370e44573af5de7c3ee8542d6ee1bff46ab8380378a6030a915b0d1.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:H4Dt_1.0_Tce_101cv.jpg",
+      "sourceName": "File:H4Dt 1.0 Tce 101cv.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/3a/H4Dt_1.0_Tce_101cv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:H4Dt 1.0 Tce 101cv.jpg \u2014 Andrea Cellucci | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "091bf66970b9c9f6f9c6add94cbc734dd9036c97",
+      "sha256": "cbca08a6b370e44573af5de7c3ee8542d6ee1bff46ab8380378a6030a915b0d1",
+      "sourceThumbnailSha256": "1091d307fe2729d4f8eafc828627ca81161680a6af024a4c92211876e7d2db6c"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1712,
+  "balance_scan_offset": 1714,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 563,
+  "balance_priority_cycle": 564,
   "model_retry_after": {
     "Q107211543": 1798246949,
     "Q120562322": 1798246950,
@@ -58843,11 +58897,12 @@
     "Q100501786": 1798252619,
     "Q10043877": 1798252620,
     "Q1002399": 1798252620,
-    "Q1002780": 1798252620
+    "Q1002780": 1798252620,
+    "Q29993764": 1798267042
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 8632,
+  "discovery_priority_cycle": 8660,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
