@@ -63079,12 +63079,66 @@
       "commonsSha": "e3c1c8c7f485097ca6b1e8fcb1a471c3e2c80117",
       "sha256": "91adba8716978ecf4d3a4198a976e8129273da9faded829ba5a767f2b11b385d",
       "sourceThumbnailSha256": "c01edc6b9f5e733308864d1c89994b32722a32caadc80cd65b54715988e811e0"
+    },
+    {
+      "id": "wc-0cdfd444cab5dceaacea47887f4392801ec36464",
+      "vehicleId": "wd-q124471809",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.4 Crozz",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e8ca7dc9231401f0303b502e154a268cf4c3ae99c1275c1d8371534c6d192a9e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.4_Crozz_IMG002.jpg",
+      "sourceName": "File:Volkswagen ID.4 Crozz IMG002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/00/Volkswagen_ID.4_Crozz_IMG002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID.4 Crozz IMG002.jpg \u2014 Anonymousfox36 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "0cdfd444cab5dceaacea47887f4392801ec36464",
+      "sha256": "e8ca7dc9231401f0303b502e154a268cf4c3ae99c1275c1d8371534c6d192a9e",
+      "sourceThumbnailSha256": "5acdef9b84eca7200db3cd06bc4fec4ceeae9e24e93e6b7ac54a4b371c958ecc"
+    },
+    {
+      "id": "wc-8eb97a39f82e472cba5b64393bbf946825ccc18d",
+      "vehicleId": "wd-q124471809",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.4 Crozz",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3624b7b9de7434a9cebafbd8b3919f5651c0398aa35fa31964480cccf1710c38.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ID.4_CROZZ_China.jpg",
+      "sourceName": "File:VOLKSWAGEN ID.4 CROZZ China.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/5b/VOLKSWAGEN_ID.4_CROZZ_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:VOLKSWAGEN ID.4 CROZZ China.jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "8eb97a39f82e472cba5b64393bbf946825ccc18d",
+      "sha256": "3624b7b9de7434a9cebafbd8b3919f5651c0398aa35fa31964480cccf1710c38",
+      "sourceThumbnailSha256": "945aa75bff882ad6c72e943a3dd4c7a6f7fbf70708901f79407e38dd2ea4d53d"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 1882,
+  "balance_scan_offset": 1884,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 657,
+  "balance_priority_cycle": 658,
   "model_retry_after": {
     "Q130223132": 1798275643,
     "Q133829013": 1798275644,
@@ -63226,11 +63280,12 @@
     "Q97159640": 1798288667,
     "Q107938216": 1798288669,
     "Q130527663": 1798288672,
-    "Q28064385": 1798288760
+    "Q28064385": 1798288760,
+    "Q120278400": 1798288808
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 11852,
+  "discovery_priority_cycle": 11880,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
