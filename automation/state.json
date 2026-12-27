@@ -74432,12 +74432,39 @@
       "commonsSha": "2f98129ab1798cd3e372b3e90066f138ff3f66ba",
       "sha256": "59a859209094d04370e17acad0136949952ea2fe0e9c14960ef33ee7ae41a8ae",
       "sourceThumbnailSha256": "08fa11d0cc646025ff82d1fef0f06148c941281a6b8c061f28580bed2e619865"
+    },
+    {
+      "id": "wc-a3056efee119ae6d4a7870792a3ea82e36937372",
+      "vehicleId": "wd-q135084540",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volvo",
+      "model": "Volvo EX60",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5805f6b2c6f51f7a263559d2df927623b40e1b62929bd4c4809fa2be875d5bc2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX60_IMG_9409.jpg",
+      "sourceName": "File:Volvo EX60 IMG 9409.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Volvo_EX60_IMG_9409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volvo EX60 IMG 9409.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "a3056efee119ae6d4a7870792a3ea82e36937372",
+      "sha256": "5805f6b2c6f51f7a263559d2df927623b40e1b62929bd4c4809fa2be875d5bc2",
+      "sourceThumbnailSha256": "0f8c5d228ffbcfcca9634e20bfddc62510c1af2ee37f2c68a79771f237de88b5"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2534,
+  "balance_scan_offset": 2535,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 912,
+  "balance_priority_cycle": 913,
   "model_retry_after": {
     "Q124796254": 1798351593,
     "Q25158719": 1798351595,
