@@ -72466,12 +72466,39 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9143
       }
+    },
+    {
+      "id": "wc-cc63149aa2ee2ffcb895ebee9c17f36ef5cedd56",
+      "vehicleId": "wd-q116044540",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/74a7ae9a0bcf42262c78ca4dac5fd8b8655d218ef4abc099c48fbbccb84feef0.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_VW_ID.7_(2).jpg",
+      "sourceName": "File:2024 VW ID.7 (2).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/74/2024_VW_ID.7_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2024 VW ID.7 (2).jpg \u2014 Ssu | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "cc63149aa2ee2ffcb895ebee9c17f36ef5cedd56",
+      "sha256": "74a7ae9a0bcf42262c78ca4dac5fd8b8655d218ef4abc099c48fbbccb84feef0",
+      "sourceThumbnailSha256": "fa67a4548820bfd50e1fa6e9472dd92090083753380ba8b13be69f1fe69e6247"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2425,
+  "balance_scan_offset": 2426,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 868,
+  "balance_priority_cycle": 869,
   "model_retry_after": {
     "Q113380367": 1798341558,
     "Q114344844": 1798341559,
