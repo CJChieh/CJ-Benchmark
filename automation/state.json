@@ -77899,12 +77899,39 @@
       "commonsSha": "d1ae3de636bf50a2e2edc0cb9db2bd9bd7c71b45",
       "sha256": "fafec284c4f873e7d1202d6e4af63a9b7411b4c9510e29313ba34f2e81c6dd2e",
       "sourceThumbnailSha256": "ec9485938473a847ecff613cab960dc1d1a83bd3323bfa3857dbcc4e23cb5428"
+    },
+    {
+      "id": "wc-2097f5f7210fd8b693b00888d3d7f31a4e501a78",
+      "vehicleId": "taycan",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Porsche",
+      "model": "Taycan",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric sports car",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e2fb0e0dc85560f482e07d508cbf19206dde7cc3f2af3d61e0b4738eabcbbe98.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_IMG_3358.jpg",
+      "sourceName": "File:Porsche Taycan IMG 3358.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Porsche_Taycan_IMG_3358.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Porsche Taycan IMG 3358.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "2097f5f7210fd8b693b00888d3d7f31a4e501a78",
+      "sha256": "e2fb0e0dc85560f482e07d508cbf19206dde7cc3f2af3d61e0b4738eabcbbe98",
+      "sourceThumbnailSha256": "402b5a26b948bc4580d8a5324b0d96391e260ad291f1fb365247786e59e67044"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2833,
+  "balance_scan_offset": 2834,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1018,
+  "balance_priority_cycle": 1019,
   "model_retry_after": {
     "Q44954381": 1798386378,
     "Q31836809": 1798386379,
