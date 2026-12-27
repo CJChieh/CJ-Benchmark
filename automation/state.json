@@ -72252,12 +72252,39 @@
       "commonsSha": "e1767b49023a1bfbab74fbb756f1d973462001d1",
       "sha256": "a2b9616edbe70d0f642d529b51632e322f75b2532b67f64de034a877f0b8ff9f",
       "sourceThumbnailSha256": "ec3ce8bcc6c3c3ed37432c00c5dc0e93d2e1a4160d6813b9fd4086975067ee7c"
+    },
+    {
+      "id": "wc-3d94a385c20ce9103f47a145a58d3177dc0bed08",
+      "vehicleId": "wd-q63036057",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz EQV",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2107d203a22438e740ce9a0a8b507f47e7c726e80b4fc27c6c8cc80f644d9755.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Wikipedia-Bus_in_Leipzig_(82138).jpg",
+      "sourceName": "File:Wikipedia-Bus in Leipzig (82138).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/61/Wikipedia-Bus_in_Leipzig_%2882138%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Wikipedia-Bus in Leipzig (82138).jpg \u2014 Daniel Mietchen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "3d94a385c20ce9103f47a145a58d3177dc0bed08",
+      "sha256": "2107d203a22438e740ce9a0a8b507f47e7c726e80b4fc27c6c8cc80f644d9755",
+      "sourceThumbnailSha256": "0621061db9eaa298763ed6366777539275c21e6811a5e3a3ec335060baa47cb8"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2390,
+  "balance_scan_offset": 2393,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 858,
+  "balance_priority_cycle": 859,
   "model_retry_after": {
     "Q21207407": 1798340474,
     "Q107571089": 1798340477,
@@ -72418,7 +72445,9 @@
     "Q1002869": 1798337117,
     "Q1025211": 1798337118,
     "Q1002352": 1798337118,
-    "Q10043877": 1798337119
+    "Q10043877": 1798337119,
+    "Q124796254": 1798351593,
+    "Q25158719": 1798351595
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
