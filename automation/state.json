@@ -79351,12 +79351,39 @@
       "commonsSha": "be152fadf5140852545134b645bb266e7e319d77",
       "sha256": "07de2f20d6d6779c20a4ae2278f8f7c199302bce1897b98905a036f3bcaaf31b",
       "sourceThumbnailSha256": "f9a04cd51cfce705d9ac8f5a50c7c25f92c4dd56fbdcf1e8797cb07db813ee2b"
+    },
+    {
+      "id": "wc-90a77451eae29415d8266672caeee6c235d85dba",
+      "vehicleId": "wd-q116044540",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8f9da8f1725c286fbf9381e603302530843fc2d90be52bdb45fded904289ada4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_1X7A1758.jpg",
+      "sourceName": "File:Volkswagen ID.7 1X7A1758.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Volkswagen_ID.7_1X7A1758.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID.7 1X7A1758.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "90a77451eae29415d8266672caeee6c235d85dba",
+      "sha256": "8f9da8f1725c286fbf9381e603302530843fc2d90be52bdb45fded904289ada4",
+      "sourceThumbnailSha256": "a7d45345850be4181d64671701c63cf823868c8d8cdd39812ce7163b6802a276"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2966,
+  "balance_scan_offset": 2967,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1064,
+  "balance_priority_cycle": 1065,
   "model_retry_after": {
     "Q107994801": 1798408010,
     "Q136388844": 1798408011,
