@@ -78838,12 +78838,39 @@
       "commonsSha": "8806309925fb8bb5c625569043d6b7ac59e2a756",
       "sha256": "ccd8ae7e4ed9b694613d7ca566c7491d45f249116936f3f46eafb8f3260259ef",
       "sourceThumbnailSha256": "788ce389c9e4d178cfb93c09101239dd50cc2ac7b58dbe3c0e308451b331b86f"
+    },
+    {
+      "id": "wc-e324c2692e553c0477b6924f02ab523512c42b11",
+      "vehicleId": "wd-q60965166",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Polestar",
+      "model": "Polestar 2",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/846f66f823b59876a187017679ff364cd71c7a1f6772dbe35cb65dbf53928b1a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Polestar_2_Toronto_2.jpg",
+      "sourceName": "File:Polestar 2 Toronto 2.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/01/Polestar_2_Toronto_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Polestar 2 Toronto 2.jpg \u2014 PvOberstein | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "e324c2692e553c0477b6924f02ab523512c42b11",
+      "sha256": "846f66f823b59876a187017679ff364cd71c7a1f6772dbe35cb65dbf53928b1a",
+      "sourceThumbnailSha256": "303959b63dadd48f303b13c1e719f7f0cac674b6240c87c445dd59593561107d"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2925,
+  "balance_scan_offset": 2926,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1049,
+  "balance_priority_cycle": 1050,
   "model_retry_after": {
     "Q126855590": 1798406317,
     "Q111594172": 1798406319,
@@ -78997,7 +79024,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 23808,
+  "discovery_priority_cycle": 23836,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
