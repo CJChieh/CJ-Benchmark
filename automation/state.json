@@ -72225,12 +72225,39 @@
       "commonsSha": "1105e9f15d4bd3b75cb3b34ff4aa37f0cae0d1bc",
       "sha256": "3c0a6f16a7c517dfa9475e9075f2242c47530c5d40f47fd04942793bc39cbdb5",
       "sourceThumbnailSha256": "3c0a6f16a7c517dfa9475e9075f2242c47530c5d40f47fd04942793bc39cbdb5"
+    },
+    {
+      "id": "wc-e1767b49023a1bfbab74fbb756f1d973462001d1",
+      "vehicleId": "wd-q54850424",
+      "editionId": null,
+      "variantId": null,
+      "brand": "McLaren",
+      "model": "McLaren 570GT",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a2b9616edbe70d0f642d529b51632e322f75b2532b67f64de034a877f0b8ff9f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:McLaren_570_GT_2017_(33641152243).jpg",
+      "sourceName": "File:McLaren 570 GT 2017 (33641152243).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/cc/McLaren_570_GT_2017_%2833641152243%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:McLaren 570 GT 2017 (33641152243).jpg \u2014 RL GNZLZ from Chile | McLaren 570 GT 2017 | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "e1767b49023a1bfbab74fbb756f1d973462001d1",
+      "sha256": "a2b9616edbe70d0f642d529b51632e322f75b2532b67f64de034a877f0b8ff9f",
+      "sourceThumbnailSha256": "ec3ce8bcc6c3c3ed37432c00c5dc0e93d2e1a4160d6813b9fd4086975067ee7c"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2389,
+  "balance_scan_offset": 2390,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 857,
+  "balance_priority_cycle": 858,
   "model_retry_after": {
     "Q21207407": 1798340474,
     "Q107571089": 1798340477,
@@ -72395,7 +72422,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 16948,
+  "discovery_priority_cycle": 16976,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
