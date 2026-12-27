@@ -76873,12 +76873,39 @@
       "commonsSha": "4790b15ddafe39766cbbccac603406f90efcb10c",
       "sha256": "3913b06a254bfbf04378a8381b848c2865c48bcc85615e380fbab98756cb0532",
       "sourceThumbnailSha256": "cd9dc882165955b27176a17aed291e0eeddd4a2d7b951b8ce7898e6b559eec19"
+    },
+    {
+      "id": "wc-8325e05789f5e948eb90d7102108d835bdfcaef5",
+      "vehicleId": "wd-q85793017",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Peugeot",
+      "model": "Peugeot Landtrek",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/0bda7d9252fcca62c23e1ccd132bc05c5f0cd1fb75be6fb1a634b114302ef70e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Peugeot_Landtrek_Allure_2022.jpg",
+      "sourceName": "File:Peugeot Landtrek Allure 2022.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/41/Peugeot_Landtrek_Allure_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Peugeot Landtrek Allure 2022.jpg \u2014 RL GNZLZ | https://www.flickr.com/photos/juanelo242a/55470206952/ | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "8325e05789f5e948eb90d7102108d835bdfcaef5",
+      "sha256": "0bda7d9252fcca62c23e1ccd132bc05c5f0cd1fb75be6fb1a634b114302ef70e",
+      "sourceThumbnailSha256": "21dea6f0cbcef7c74d96cac3639871a2dedcc77bdae74073ad33672e78b036db"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2708,
+  "balance_scan_offset": 2709,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 981,
+  "balance_priority_cycle": 982,
   "model_retry_after": {
     "Q108377456": 1798383892,
     "Q86663388": 1798383896,
@@ -76976,7 +77003,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 21792,
+  "discovery_priority_cycle": 21820,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
