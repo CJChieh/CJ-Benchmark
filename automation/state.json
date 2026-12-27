@@ -74270,14 +74270,40 @@
       "commonsSha": "fc71b0f7959489ebf0fa0872cdec7ac6ac98fd4e",
       "sha256": "47bf3773f72684da08e7f4883edf3ede44f8d0bba21d12a63dae551ad43d880b",
       "sourceThumbnailSha256": "3c4954cdc781ac40a814f6ba83182ee9e83f54f2bd9415f656e24d8468b85cc4"
+    },
+    {
+      "id": "wc-f0191058b5088871bb0a7025d9ba07c08535bf12",
+      "vehicleId": "wd-q29578348",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Luxgen",
+      "model": "Luxgen U5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/121f2e0205a6984ad2f928faf3bef0bb9bf7c49678b9574732fa1d6965138b62.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2017_Luxgen_U5.jpg",
+      "sourceName": "File:2017 Luxgen U5.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8b/2017_Luxgen_U5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2017 Luxgen U5.jpg \u2014 User 3204 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f0191058b5088871bb0a7025d9ba07c08535bf12",
+      "sha256": "121f2e0205a6984ad2f928faf3bef0bb9bf7c49678b9574732fa1d6965138b62",
+      "sourceThumbnailSha256": "3f856703cddf46fba3b7d6ad95c623ba1e68e03327a58ff0756f022fdc977932"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2524,
+  "balance_scan_offset": 2525,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 907,
+  "balance_priority_cycle": 908,
   "model_retry_after": {
-    "Q111666705": 1798351275,
     "Q109535581": 1798351405,
     "Q111924369": 1798351406,
     "Q120562322": 1798351408,
@@ -74393,7 +74419,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 19020,
+  "discovery_priority_cycle": 19048,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
