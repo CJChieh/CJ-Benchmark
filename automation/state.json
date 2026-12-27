@@ -77143,19 +77143,40 @@
       "commonsSha": "45854d4069ea69a161a7d9c1c9a6c5ba71b065ad",
       "sha256": "5c66011956899d9c5b6d38a7b0fdf43db0c53af56db1a2e0040b396020ac9f68",
       "sourceThumbnailSha256": "72a9d87d2624a9826b2cd6983d0ce146fd66d6a77b9df2e0c5db4032aa1b7b1f"
+    },
+    {
+      "id": "wc-384a74d534cb8e968ba24ffe77b4347bea4abf05",
+      "vehicleId": "wd-q136088543",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID. Polo",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3e9167ebf4246f93c459d135d6bb5214d2dc02ff92fb119915624ecb9772a55c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Automechanika_2026,_Frankfurt_(20260908-P1050044).jpg",
+      "sourceName": "File:Automechanika 2026, Frankfurt (20260908-P1050044).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Automechanika_2026%2C_Frankfurt_%2820260908-P1050044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Automechanika 2026, Frankfurt (20260908-P1050044).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "384a74d534cb8e968ba24ffe77b4347bea4abf05",
+      "sha256": "3e9167ebf4246f93c459d135d6bb5214d2dc02ff92fb119915624ecb9772a55c",
+      "sourceThumbnailSha256": "c44554349b8a509b6fa48d0648d2811c66e8d51cb8e449aa645b2249308fe44e"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2735,
+  "balance_scan_offset": 2737,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 990,
+  "balance_priority_cycle": 991,
   "model_retry_after": {
-    "Q56319401": 1798384190,
-    "Q65147399": 1798384191,
-    "Q61986597": 1798384195,
-    "Q21207407": 1798384197,
-    "Q107571089": 1798384200,
-    "Q25379342": 1798384203,
     "Q114608144": 1798384338,
     "Q123498159": 1798384462,
     "Q85387520": 1798384598,
@@ -77254,7 +77275,8 @@
     "Q105642743": 1798405639,
     "Q85793017": 1798405641,
     "Q125491308": 1798405642,
-    "Q96472452": 1798405644
+    "Q96472452": 1798405644,
+    "Q123485459": 1798405809
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
