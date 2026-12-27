@@ -77359,12 +77359,39 @@
       "commonsSha": "cb9b54e2e43e4994ef5ea1029ecba30fec6ee738",
       "sha256": "f53a4ab7147860704548959edabd29b0bcb209d3841dc2b9b97685b722db4d88",
       "sourceThumbnailSha256": "06ddf984a12ffc8ce6f2e220e56d26b9f9580c8ea1c079e43c365e1cc23bbaf4"
+    },
+    {
+      "id": "wc-9d1049e4a6c2031e3e581a8cfbdfb14fc891b383",
+      "vehicleId": "kiaev9",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric SUV",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8c7aefc9381c6e20271530c3fff3d669b4d66ba131a3f30381a7640985e57ae0.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV9_4WD_Earth_MV1_Iceberg_Green_(2).jpg",
+      "sourceName": "File:Kia EV9 4WD Earth MV1 Iceberg Green (2).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/38/Kia_EV9_4WD_Earth_MV1_Iceberg_Green_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Kia EV9 4WD Earth MV1 Iceberg Green (2).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "9d1049e4a6c2031e3e581a8cfbdfb14fc891b383",
+      "sha256": "8c7aefc9381c6e20271530c3fff3d669b4d66ba131a3f30381a7640985e57ae0",
+      "sourceThumbnailSha256": "35545a9479b4b8f25f7d6fe54f75d2a73e02c47996665b2bd68492d2dcfa8bd0"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2751,
+  "balance_scan_offset": 2755,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 996,
+  "balance_priority_cycle": 997,
   "model_retry_after": {
     "Q123498159": 1798384462,
     "Q85387520": 1798384598,
@@ -77473,7 +77500,10 @@
     "Q136088543": 1798405923,
     "Q135557750": 1798405925,
     "Q21233131": 1798405952,
-    "Q30753091": 1798405955
+    "Q30753091": 1798405955,
+    "Q109967114": 1798406009,
+    "Q114608144": 1798406011,
+    "Q99342695": 1798406013
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
