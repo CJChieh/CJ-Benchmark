@@ -1,5 +1,5 @@
 {
-  "cursor": "Q125251713",
+  "cursor": "Q136388844",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -72898,12 +72898,66 @@
       "commonsSha": "c72fcc006fc903420ffebe23f1e6caab21323959",
       "sha256": "06abfacc509e1509ebdf0d5a8a416865a2a64623ea0c7270e3d770cfc00cf341",
       "sourceThumbnailSha256": "04481743b59b86a50b7d7dade97580cf71799d025e2507aaa2a7664014d393ab"
+    },
+    {
+      "id": "wc-f1e9f0772bbeab99545d1c533a34621d1515908b",
+      "vehicleId": "wd-q78154512",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz H247",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/438999f59d1c4f32e8ef83ec22ee86b26b070184f84b80e9301996b84f815733.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_GLA_(H247)_China_(2).jpg",
+      "sourceName": "File:MERCEDES-BENZ GLA (H247) China (2).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f3/MERCEDES-BENZ_GLA_%28H247%29_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:MERCEDES-BENZ GLA (H247) China (2).jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f1e9f0772bbeab99545d1c533a34621d1515908b",
+      "sha256": "438999f59d1c4f32e8ef83ec22ee86b26b070184f84b80e9301996b84f815733",
+      "sourceThumbnailSha256": "7397f6d1676c4ec8b9c40576c98ddab6bab5ae127325bd96f1f9c46fd43e7313"
+    },
+    {
+      "id": "wc-6189aee61e01f8895a6bed6b35da62b29177f438",
+      "vehicleId": "wd-q78154512",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz H247",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/fcd8009e811fdf0311423a54f14eedab04cdc9e94081246a5fa99699a7de2ade.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_GLA_(H247)_China_(3).jpg",
+      "sourceName": "File:MERCEDES-BENZ GLA (H247) China (3).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/26/MERCEDES-BENZ_GLA_%28H247%29_China_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:MERCEDES-BENZ GLA (H247) China (3).jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6189aee61e01f8895a6bed6b35da62b29177f438",
+      "sha256": "fcd8009e811fdf0311423a54f14eedab04cdc9e94081246a5fa99699a7de2ade",
+      "sourceThumbnailSha256": "541936442e1220fbe432b02e354f886a75811bc069c4b9bab3e9830cde700fe1"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2452,
+  "balance_scan_offset": 2455,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 883,
+  "balance_priority_cycle": 884,
   "model_retry_after": {
     "Q107108337": 1798343275,
     "Q26186522": 1798343295,
@@ -73016,11 +73070,14 @@
     "Q123470261": 1798363426,
     "Q124790537": 1798363433,
     "Q125251713": 1798363433,
-    "Q107994801": 1798364733
+    "Q107994801": 1798364733,
+    "Q31836809": 1798364758,
+    "Q44954381": 1798364759,
+    "Q136388844": 1798364770
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 18656,
+  "discovery_priority_cycle": 18663,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -73184,8 +73241,8 @@
       "until": 1798363563
     },
     "category-2020+": {
-      "cursor": "Q120309331",
-      "until": 0
+      "cursor": "",
+      "until": 1798364765
     },
     "subtype-2015-19": {
       "cursor": "",
@@ -73211,5 +73268,6 @@
   "v20_initial_positions": [
     "Q24732059",
     "Q99643351"
-  ]
+  ],
+  "search_backoff_until": 1798344958
 }
