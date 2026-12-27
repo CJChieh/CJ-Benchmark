@@ -1,5 +1,5 @@
 {
-  "cursor": "Q74955156",
+  "cursor": "Q97370281",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -78088,16 +78088,67 @@
       "commonsSha": "8f5485676f727c1a5da0407b93f012e14c7a9d28",
       "sha256": "87b8bd9939a334c0904ecb1ce87bd5050472cf7b03f62f326df695f8a9e53894",
       "sourceThumbnailSha256": "bb222c7ff634583524df8b7fafc4c1fca940cfbd3d43d1760358c0dc0c3037df"
+    },
+    {
+      "id": "wc-6ff27674f8ccf7b2befa2942f519e971f146fc25",
+      "vehicleId": "wd-q124471809",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.4 Crozz",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/606fec739844c359bcc5b2fa19e0272fc3d56da93a6b10573f45399427a62b84.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.4_CROZZ_142611202020.jpg",
+      "sourceName": "File:Volkswagen ID.4 CROZZ 142611202020.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/be/Volkswagen_ID.4_CROZZ_142611202020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID.4 CROZZ 142611202020.jpg \u2014 Martininhe | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6ff27674f8ccf7b2befa2942f519e971f146fc25",
+      "sha256": "606fec739844c359bcc5b2fa19e0272fc3d56da93a6b10573f45399427a62b84",
+      "sourceThumbnailSha256": "f623e51749c61dd7f90f2b35c69170fee683d7cba60283915714360d85f1aaa1"
+    },
+    {
+      "id": "wc-177d8f9088747c98b0c07559646c8347e59f88a3",
+      "vehicleId": "wd-q124471809",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.4 Crozz",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/928f0e534f99d3e7b4c85e852915181a9266e14c2ca657f6f25de05204832a7c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.4_CROZZ_1432511202020.jpg",
+      "sourceName": "File:Volkswagen ID.4 CROZZ 1432511202020.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/32/Volkswagen_ID.4_CROZZ_1432511202020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID.4 CROZZ 1432511202020.jpg \u2014 Martininhe | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "177d8f9088747c98b0c07559646c8347e59f88a3",
+      "sha256": "928f0e534f99d3e7b4c85e852915181a9266e14c2ca657f6f25de05204832a7c",
+      "sourceThumbnailSha256": "87885f30c9e85c1612d115d43cc37fb084df67e75860607a6abcd39a3633893c"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 2846,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1029,
+  "balance_priority_cycle": 1030,
   "model_retry_after": {
-    "Q124471809": 1798386711,
-    "Q118288024": 1798386714,
-    "Q114840014": 1798386715,
     "Q107938216": 1798386756,
     "Q135412223": 1798386757,
     "Q113960878": 1798386760,
@@ -78261,11 +78312,12 @@
     "Q140322232": 1798408308,
     "Q142282633": 1798408309,
     "Q131190341": 1798408310,
-    "Q137579308": 1798408311
+    "Q137579308": 1798408311,
+    "Q114840014": 1798408333
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 22760,
+  "discovery_priority_cycle": 22788,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -78445,12 +78497,12 @@
       "until": 1798408269
     },
     "direct-2015-19": {
-      "cursor": "Q74955156",
-      "until": 0
+      "cursor": "",
+      "until": 1798408336
     },
     "subclass-2015-19": {
       "cursor": "",
-      "until": 1798386576
+      "until": 1798408336
     }
   },
   "v20_initial_positions": [
