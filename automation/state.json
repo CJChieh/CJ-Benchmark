@@ -74810,17 +74810,40 @@
       "commonsSha": "772ca17acddc95032a87e572d382ca88602cfd6c",
       "sha256": "ba749baf26171290467ca9b5fdffa6447b7cb294069548da84b0ee1de14783c3",
       "sourceThumbnailSha256": "857d068152368591aa1a8b84405eeb1001dd8887be169f9324833a0d55035270"
+    },
+    {
+      "id": "wc-882b5c00818c0bf59a186ed72be878b618ae6369",
+      "vehicleId": "wd-q125491308",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Arcfox",
+      "model": "Arcfox Alpha T5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/522c74af19e1da82287a20a0798a436dc9b5b94881daf44dfc330297e97763d4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arcfox_%CE%B1T5_003.jpg",
+      "sourceName": "File:Arcfox \u03b1T5 003.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Arcfox_%CE%B1T5_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Arcfox \u03b1T5 003.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "882b5c00818c0bf59a186ed72be878b618ae6369",
+      "sha256": "522c74af19e1da82287a20a0798a436dc9b5b94881daf44dfc330297e97763d4",
+      "sourceThumbnailSha256": "2da2150d3e1cbcd41e24ef03e4050dbfb1d011bf78072ac4f6af033b42d35026"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2557,
+  "balance_scan_offset": 2559,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 921,
+  "balance_priority_cycle": 922,
   "model_retry_after": {
-    "Q63036057": 1798351712,
-    "Q24514423": 1798351713,
-    "Q45273105": 1798351717,
-    "Q54850424": 1798351718,
     "Q105642743": 1798362274,
     "Q96472452": 1798362277,
     "Q111210349": 1798362279,
@@ -74940,11 +74963,12 @@
     "Q115676404": 1798373274,
     "Q60965166": 1798373276,
     "Q140044619": 1798373277,
-    "Q108120003": 1798373279
+    "Q108120003": 1798373279,
+    "Q121436393": 1798373320
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 19244,
+  "discovery_priority_cycle": 19272,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
