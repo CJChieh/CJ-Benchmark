@@ -1,5 +1,5 @@
 {
-  "cursor": "Q74955156",
+  "cursor": "Q97370281",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -72979,16 +72979,67 @@
       "commonsSha": "72113d1c873369fad41749a1317107e53e5f960f",
       "sha256": "deba9c1757786558f7de5a8ca3dc00006412ee512104f55ed0e1f4ef7af44d05",
       "sourceThumbnailSha256": "2d93f1ce9cbcb17c13f3ae8868fdcd2f8e93434e09eb490629ed36462a5e694f"
+    },
+    {
+      "id": "wc-9396337af1f4db643296a2ec1d67232c4622c271",
+      "vehicleId": "wd-q90020491",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford of Europe",
+      "model": "Ford Focus 4th generation",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/39e3ba2cbbc80518bddfe5e4fe767a3d99a5d775914e0e396a32cf5036eedd93.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Focus_Diesel_registered_July_2019_1499cc.jpg",
+      "sourceName": "File:Ford Focus Diesel registered July 2019 1499cc.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/13/Ford_Focus_Diesel_registered_July_2019_1499cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Ford Focus Diesel registered July 2019 1499cc.jpg \u2014 Charles01 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "9396337af1f4db643296a2ec1d67232c4622c271",
+      "sha256": "39e3ba2cbbc80518bddfe5e4fe767a3d99a5d775914e0e396a32cf5036eedd93",
+      "sourceThumbnailSha256": "3f065d1b4e6a72415a4f983b71de0b20a2b30982af237d06f9e47f5536843bee"
+    },
+    {
+      "id": "wc-9dc808f68c840171133155cb617e1bc25e76f6f8",
+      "vehicleId": "wd-q90020491",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford of Europe",
+      "model": "Ford Focus 4th generation",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/07548691bc32fa958da2146201e6af93ea720dd918dd60d126be8c5ec1826bde.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Focus_EcoBoost_Hybrid_IAA_2019_JM_1050.jpg",
+      "sourceName": "File:Ford Focus EcoBoost Hybrid IAA 2019 JM 1050.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Ford_Focus_EcoBoost_Hybrid_IAA_2019_JM_1050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Ford Focus EcoBoost Hybrid IAA 2019 JM 1050.jpg \u2014 Johannes Maximilian | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "9dc808f68c840171133155cb617e1bc25e76f6f8",
+      "sha256": "07548691bc32fa958da2146201e6af93ea720dd918dd60d126be8c5ec1826bde",
+      "sourceThumbnailSha256": "6615943c74e0f56d8c5ea1d5f824e9be4c958c067c4a9f4f97d02e2661771a9e"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2468,
+  "balance_scan_offset": 2470,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 887,
+  "balance_priority_cycle": 888,
   "model_retry_after": {
-    "Q26186522": 1798343295,
-    "Q60771088": 1798343296,
-    "Q90020491": 1798343298,
     "Q118288024": 1798343329,
     "Q124471809": 1798343330,
     "Q114840014": 1798343332,
@@ -73117,11 +73168,12 @@
     "Q97120015": 1798364847,
     "Q142282231": 1798364847,
     "Q142282511": 1798364848,
-    "Q114257197": 1798364850
+    "Q114257197": 1798364850,
+    "Q78154512": 1798364911
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 18672,
+  "discovery_priority_cycle": 18700,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -73301,12 +73353,12 @@
       "until": 1798364851
     },
     "direct-2015-19": {
-      "cursor": "Q74955156",
-      "until": 0
+      "cursor": "",
+      "until": 1798364917
     },
     "subclass-2015-19": {
       "cursor": "",
-      "until": 1798342703
+      "until": 1798364917
     }
   },
   "v20_initial_positions": [
