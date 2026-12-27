@@ -72493,12 +72493,39 @@
       "commonsSha": "cc63149aa2ee2ffcb895ebee9c17f36ef5cedd56",
       "sha256": "74a7ae9a0bcf42262c78ca4dac5fd8b8655d218ef4abc099c48fbbccb84feef0",
       "sourceThumbnailSha256": "fa67a4548820bfd50e1fa6e9472dd92090083753380ba8b13be69f1fe69e6247"
+    },
+    {
+      "id": "wc-9ee0dc2cb8e5971e85f802efa1e65874ca441b6d",
+      "vehicleId": "taycan",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Porsche",
+      "model": "Taycan",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric sports car",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d56c5567f7a7bf522321cd6ca8be67c1d37b140812effb33594ed2e62c07cd81.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_(51889611579).jpg",
+      "sourceName": "File:Porsche Taycan (51889611579).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Porsche_Taycan_%2851889611579%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Porsche Taycan (51889611579).jpg \u2014 crash71100 | https://www.flickr.com/photos/152930510@N02/51889611579/ | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "9ee0dc2cb8e5971e85f802efa1e65874ca441b6d",
+      "sha256": "d56c5567f7a7bf522321cd6ca8be67c1d37b140812effb33594ed2e62c07cd81",
+      "sourceThumbnailSha256": "78f708f75e088c2636a03d6dde4ee99e34466278aca5b0c05149d76540eb4f4e"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2426,
+  "balance_scan_offset": 2427,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 869,
+  "balance_priority_cycle": 870,
   "model_retry_after": {
     "Q113380367": 1798341558,
     "Q114344844": 1798341559,
@@ -72652,7 +72679,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 18320,
+  "discovery_priority_cycle": 18348,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
