@@ -75080,12 +75080,39 @@
       "commonsSha": "696d6c0e8ce8a314df69835944b2a400ef7b6870",
       "sha256": "c0ee126bcdeeb176aaaa84c7e97545fb9af58f7bf6dcc4fc2da03b1aee058c4c",
       "sourceThumbnailSha256": "c8f5ed35cf4a7819bb5c7f56f6b486a1c267a2a03eef6f49432652902a0e5f9c"
+    },
+    {
+      "id": "wc-b1824bde3af08dbab4cb7ba70abeb916e9e28fef",
+      "vehicleId": "wd-q136088543",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID. Polo",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/972bba26841f8b5863f6bc0a64f6672c4fdc66bdee745455558a88850b816f05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.Polo_IMG_8409.jpg",
+      "sourceName": "File:Volkswagen ID.Polo IMG 8409.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Volkswagen_ID.Polo_IMG_8409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID.Polo IMG 8409.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "b1824bde3af08dbab4cb7ba70abeb916e9e28fef",
+      "sha256": "972bba26841f8b5863f6bc0a64f6672c4fdc66bdee745455558a88850b816f05",
+      "sourceThumbnailSha256": "9414fb23057a319ff6a97eb2bd43488e0ca1c2fb44a53cc210aca9168b6cc4a1"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2577,
+  "balance_scan_offset": 2579,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 929,
+  "balance_priority_cycle": 930,
   "model_retry_after": {
     "Q105642743": 1798362274,
     "Q96472452": 1798362277,
@@ -75218,11 +75245,12 @@
     "Q44954423": 1798373481,
     "Q137921385": 1798373512,
     "Q109654007": 1798373517,
-    "Q123485459": 1798373518
+    "Q123485459": 1798373518,
+    "Q107185864": 1798373540
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 19356,
+  "discovery_priority_cycle": 19384,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
