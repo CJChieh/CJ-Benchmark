@@ -75678,16 +75678,40 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.8569
       }
+    },
+    {
+      "id": "wc-f803edd52afe1f86386b1913158703a21366b443",
+      "vehicleId": "taycan",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Porsche",
+      "model": "Taycan",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric sports car",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2328f40f551376e109911f8dcc71d18390651199ae10480d2e9f61c2a1e17d89.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_(51888317112).jpg",
+      "sourceName": "File:Porsche Taycan (51888317112).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/47/Porsche_Taycan_%2851888317112%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Porsche Taycan (51888317112).jpg \u2014 crash71100 | https://www.flickr.com/photos/152930510@N02/51888317112/ | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "f803edd52afe1f86386b1913158703a21366b443",
+      "sha256": "2328f40f551376e109911f8dcc71d18390651199ae10480d2e9f61c2a1e17d89",
+      "sourceThumbnailSha256": "c94edd8f933f5d3f49bae85de91e62afdb4ea7b74fffd51b28d8449cf0bb31a1"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 2638,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 947,
+  "balance_priority_cycle": 948,
   "model_retry_after": {
-    "Q116044540": 1798362776,
-    "Q56307011": 1798362779,
-    "Q123498159": 1798362784,
     "Q106069882": 1798362815,
     "Q104872169": 1798362817,
     "Q105975708": 1798362821,
@@ -75857,7 +75881,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 20840,
+  "discovery_priority_cycle": 20868,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
