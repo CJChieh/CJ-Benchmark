@@ -1,5 +1,5 @@
 {
-  "cursor": "Q97370281",
+  "cursor": "Q125251713",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -77791,18 +77791,40 @@
       "commonsSha": "02040af726394c3dda4933a8d3449cbf5af898f3",
       "sha256": "e7de747c50a1abe174030de8416ecea6f25dfc52ced71180baf3b31df8f9bd8a",
       "sourceThumbnailSha256": "4c4c78317a40a1f1c6a525f3625f4be11b31fe03ecf50d8843490d62ad063798"
+    },
+    {
+      "id": "wc-405bea731764f6748e8403627668cb69befdf9f0",
+      "vehicleId": "wd-q63481262",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Chevrolet",
+      "model": "Chevrolet Monza China",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/afa437f195203f7e666f8b82c25b97e8cca80d7018a078f1dd394edba4d87f05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_SAIC-GM_Chevrolet_Monza.jpg",
+      "sourceName": "File:2019 SAIC-GM Chevrolet Monza.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/06/2019_SAIC-GM_Chevrolet_Monza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2019 SAIC-GM Chevrolet Monza.jpg \u2014 User 3204 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "405bea731764f6748e8403627668cb69befdf9f0",
+      "sha256": "afa437f195203f7e666f8b82c25b97e8cca80d7018a078f1dd394edba4d87f05",
+      "sourceThumbnailSha256": "7d1b65166a9c885d3e4665fae31aa384afaa55995a28b0ccfcabdd041f307f84"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2823,
+  "balance_scan_offset": 2829,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1015,
+  "balance_priority_cycle": 1016,
   "model_retry_after": {
-    "Q106793330": 1798385130,
-    "Q127792241": 1798385133,
-    "Q114344844": 1798385134,
-    "Q114414285": 1798385137,
-    "Q123470261": 1798385139,
     "Q44954381": 1798386378,
     "Q31836809": 1798386379,
     "Q107994801": 1798386382,
@@ -77946,11 +77968,18 @@
     "Q10378311": 1798392272,
     "Q10043877": 1798392272,
     "Q113380367": 1798406717,
-    "Q120278400": 1798406718
+    "Q120278400": 1798406718,
+    "Q25158719": 1798406740,
+    "Q106628175": 1798406741,
+    "Q61986597": 1798406744,
+    "Q21207407": 1798406746,
+    "Q23058524": 1798406747,
+    "Q124790537": 1798406756,
+    "Q125251713": 1798406757
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 22324,
+  "discovery_priority_cycle": 22328,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -78099,7 +78128,7 @@
     },
     "subtype-2020+": {
       "cursor": "",
-      "until": 1798385090
+      "until": 1798406751
     },
     "direct-2020+": {
       "cursor": "Q97171485",
@@ -78107,7 +78136,7 @@
     },
     "brand-2015-19": {
       "cursor": "",
-      "until": 1798385090
+      "until": 1798406751
     },
     "nested-2020+": {
       "cursor": "",
