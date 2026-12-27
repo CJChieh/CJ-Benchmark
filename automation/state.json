@@ -76792,12 +76792,39 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9554
       }
+    },
+    {
+      "id": "wc-e41474828fdef6034328b1c07c3908c78ec34887",
+      "vehicleId": "wd-q135557750",
+      "editionId": null,
+      "variantId": null,
+      "brand": "IM Motors",
+      "model": "IM LS9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e4d4ae6c5206ca930a5e626b42b9124ace4d0726adc3c923e7115a8075103105.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:IM_LS9_009.jpg",
+      "sourceName": "File:IM LS9 009.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/73/IM_LS9_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:IM LS9 009.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "e41474828fdef6034328b1c07c3908c78ec34887",
+      "sha256": "e4d4ae6c5206ca930a5e626b42b9124ace4d0726adc3c923e7115a8075103105",
+      "sourceThumbnailSha256": "c89126c32fb3f11a6d163b2cd98603a8dbd0fa4f913b705ea86d858ce87349da"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2705,
+  "balance_scan_offset": 2706,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 978,
+  "balance_priority_cycle": 979,
   "model_retry_after": {
     "Q108377456": 1798383892,
     "Q86663388": 1798383896,
@@ -77087,5 +77114,5 @@
     "Q24732059",
     "Q99643351"
   ],
-  "search_backoff_until": 1798381318
+  "search_backoff_until": 1798385444
 }
