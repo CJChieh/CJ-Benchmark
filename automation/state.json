@@ -72360,12 +72360,39 @@
       "commonsSha": "0f94963ea333406db5fd5c860a8151bf35be3ead",
       "sha256": "9cccc66243821dd030ccc8afc37cf89a930feb6459554f48146c3d454844e1b2",
       "sourceThumbnailSha256": "a6c2cef3dad9eadf58523b6759e7f1484b949c3657adf71740da450ca1b4b1f2"
+    },
+    {
+      "id": "wc-f9e8d0d9cbaa0d547cae7c6ee981cd2bf163e7d1",
+      "vehicleId": "wd-q45273105",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Aspark",
+      "model": "Aspark Owl",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4fee10f80ccbc93e51d5f7166568aaef01faaa3fb8a29764aa42e5b746e4e142.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aspark_Owl_(37568104842).jpg",
+      "sourceName": "File:Aspark Owl (37568104842).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/50/Aspark_Owl_%2837568104842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Aspark Owl (37568104842).jpg \u2014 More Cars from Berlin, Germany | Aspark Owl | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "f9e8d0d9cbaa0d547cae7c6ee981cd2bf163e7d1",
+      "sha256": "4fee10f80ccbc93e51d5f7166568aaef01faaa3fb8a29764aa42e5b746e4e142",
+      "sourceThumbnailSha256": "9ade25ea9aa98a7d518bfa08a5c6f9c572266cccb63830d11b23028d68db2f5b"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 2395,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 861,
+  "balance_priority_cycle": 862,
   "model_retry_after": {
     "Q21207407": 1798340474,
     "Q107571089": 1798340477,
@@ -72529,11 +72556,13 @@
     "Q10043877": 1798337119,
     "Q124796254": 1798351593,
     "Q25158719": 1798351595,
-    "Q64019734": 1798351618
+    "Q64019734": 1798351618,
+    "Q60747116": 1798351673,
+    "Q44954423": 1798351678
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 17004,
+  "discovery_priority_cycle": 17032,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
