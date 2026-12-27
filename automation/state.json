@@ -79108,12 +79108,39 @@
       "commonsSha": "c3324c41c7340440f465d7b366801e4d154b6527",
       "sha256": "633288c70425f909cca701f6d8cbee082d4a989a5606c8fd7189d336b39da772",
       "sourceThumbnailSha256": "a026e6b707cd84ebab78575cd4ae2114f5b808f2263eb7c372acbb5728887e28"
+    },
+    {
+      "id": "wc-5d2157489c08d591eabbb96df438e9417785f818",
+      "vehicleId": "wd-q109654007",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "G9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a1b630de485a34c5e84da0aaf84bbb8ce4299db5b49eebf4a0b57e352f8b0a58.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_G9_004.jpg",
+      "sourceName": "File:XPeng G9 004.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/53/XPeng_G9_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng G9 004.jpg \u2014 Zoerides | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "5d2157489c08d591eabbb96df438e9417785f818",
+      "sha256": "a1b630de485a34c5e84da0aaf84bbb8ce4299db5b49eebf4a0b57e352f8b0a58",
+      "sourceThumbnailSha256": "53f7c064853fb8fc918c4dd4cd8febab44311e21609a5210dd13da7966b5c238"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2944,
+  "balance_scan_offset": 2946,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1056,
+  "balance_priority_cycle": 1057,
   "model_retry_after": {
     "Q29993764": 1798406595,
     "Q54850424": 1798406597,
@@ -79261,7 +79288,8 @@
     "Q107571089": 1798428115,
     "Q25379342": 1798428117,
     "Q56319401": 1798428118,
-    "Q65147399": 1798428120
+    "Q65147399": 1798428120,
+    "Q113288890": 1798428176
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
