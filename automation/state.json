@@ -76584,12 +76584,39 @@
       "commonsSha": "90e2888dbedae134d5d3d88bd151683180d93ad7",
       "sha256": "877702f5b2b4712802e115bb5cb90602b9545aca2c291754d1331d374534ee69",
       "sourceThumbnailSha256": "55260e4adeceff9b0e9eab4d8c3717f6fa15c93ab2043e7843252f768560f2fd"
+    },
+    {
+      "id": "wc-23c812a58d7fdc0bf41e0bebb6b39fce015d0300",
+      "vehicleId": "wd-q125961985",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Arcfox",
+      "model": "Arcfox \u03b1S5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f86bb7f6b985836a124eb934ae22859a65dad05cae01c7993d97b2f6329441a0.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Arcfox_%CE%B1S5_facelift_005.jpg",
+      "sourceName": "File:Arcfox \u03b1S5 facelift 005.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/36/Arcfox_%CE%B1S5_facelift_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Arcfox \u03b1S5 facelift 005.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "23c812a58d7fdc0bf41e0bebb6b39fce015d0300",
+      "sha256": "f86bb7f6b985836a124eb934ae22859a65dad05cae01c7993d97b2f6329441a0",
+      "sourceThumbnailSha256": "cd27ad06940d1ea411aac5f9b5843c0534c9335e28e185afae16b337fc3a208b"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2687,
+  "balance_scan_offset": 2688,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 973,
+  "balance_priority_cycle": 974,
   "model_retry_after": {
     "Q108377456": 1798383892,
     "Q86663388": 1798383896,
@@ -76673,7 +76700,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 21652,
+  "discovery_priority_cycle": 21680,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
