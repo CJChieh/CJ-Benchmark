@@ -78973,17 +78973,40 @@
       "commonsSha": "978d52c167c3c24dc254a2524373ce5828a01e73",
       "sha256": "279cc780eecf7327998c56d6ef8eac418f4b0c3fe96056fc8d7590ccaa8ddb7e",
       "sourceThumbnailSha256": "b72605d723cfe568bfcb2ca5b3b26572fa9a361a4f3f82ab60867e878832985f"
+    },
+    {
+      "id": "wc-9535c56f17c3f3900d725f49d26f74115e525c94",
+      "vehicleId": "wd-q107185864",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Multivan T7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e2de038daf7098a1f49f7a76fb889d51bde11a2efcf94de95c3d116c2eed7dec.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_T7_Multivan_2.0_TSI_(2024)_(54534165301).jpg",
+      "sourceName": "File:Volkswagen T7 Multivan 2.0 TSI (2024) (54534165301).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/54/Volkswagen_T7_Multivan_2.0_TSI_%282024%29_%2854534165301%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen T7 Multivan 2.0 TSI (2024) (54534165301).jpg \u2014 Charles from Port Chester, New York | Volkswagen T7 Multivan 2.0 TSI (2024) | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "9535c56f17c3f3900d725f49d26f74115e525c94",
+      "sha256": "e2de038daf7098a1f49f7a76fb889d51bde11a2efcf94de95c3d116c2eed7dec",
+      "sourceThumbnailSha256": "0ef1a90a6ca6cb45b2b7c3ed0c699e7f7f35ed032db668488732f8b5e3d26895"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2928,
+  "balance_scan_offset": 2930,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1052,
+  "balance_priority_cycle": 1053,
   "model_retry_after": {
-    "Q113288890": 1798406373,
-    "Q109654007": 1798406377,
-    "Q111924369": 1798406379,
-    "Q120562322": 1798406380,
     "Q107571089": 1798406425,
     "Q25379342": 1798406427,
     "Q56319401": 1798406428,
@@ -79122,7 +79145,8 @@
     "Q107211543": 1798427804,
     "Q122780476": 1798427804,
     "Q130223132": 1798427806,
-    "Q111210349": 1798427809
+    "Q111210349": 1798427809,
+    "Q111594172": 1798427998
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
