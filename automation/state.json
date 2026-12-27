@@ -79459,12 +79459,39 @@
       "commonsSha": "28b11b57e473eb81680b1e9c96dd0a199aae7dd0",
       "sha256": "0e3eec16be4ca6fb9610156a2d8a080b140adc8ea2dc5db468a58da978546f74",
       "sourceThumbnailSha256": "3172d456dba1a879ac535025cf4df9b5111d3638133a4b0dea08da7dff65f2ec"
+    },
+    {
+      "id": "wc-d5bb23ba706a03c63d923a7a461f804b75ca482d",
+      "vehicleId": "wd-q63481262",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Chevrolet",
+      "model": "Chevrolet Monza China",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/41a18c6744980bf02aaa0fcbe8b1e24b045d0988706071a9eac6437e26597979.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Monza_CN_Red_Line_02_China_2019-03-28.jpg",
+      "sourceName": "File:Chevrolet Monza CN Red Line 02 China 2019-03-28.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Chevrolet_Monza_CN_Red_Line_02_China_2019-03-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Chevrolet Monza CN Red Line 02 China 2019-03-28.jpg \u2014 Navigator84 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d5bb23ba706a03c63d923a7a461f804b75ca482d",
+      "sha256": "41a18c6744980bf02aaa0fcbe8b1e24b045d0988706071a9eac6437e26597979",
+      "sourceThumbnailSha256": "25627718ac646a84c6f132e70b3557dc0d8261852908a791cc33f6efcfe508fb"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2974,
+  "balance_scan_offset": 2980,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1067,
+  "balance_priority_cycle": 1068,
   "model_retry_after": {
     "Q107994801": 1798408010,
     "Q136388844": 1798408011,
@@ -79604,11 +79631,16 @@
     "Q106481505": 1798428688,
     "Q113380367": 1798428690,
     "Q114344844": 1798428692,
-    "Q126855590": 1798428694
+    "Q126855590": 1798428694,
+    "Q25158719": 1798428717,
+    "Q106628175": 1798428718,
+    "Q61986597": 1798428721,
+    "Q21207407": 1798428723,
+    "Q23058524": 1798428725
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 24060,
+  "discovery_priority_cycle": 24088,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
