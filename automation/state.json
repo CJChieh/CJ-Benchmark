@@ -1,5 +1,5 @@
 {
-  "cursor": "Q142393756",
+  "cursor": "Q74955156",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -72955,9 +72955,9 @@
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2461,
+  "balance_scan_offset": 2467,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 885,
+  "balance_priority_cycle": 886,
   "model_retry_after": {
     "Q107108337": 1798343275,
     "Q26186522": 1798343295,
@@ -73085,11 +73085,17 @@
     "Q125739580": 1798364809,
     "Q126689651": 1798364810,
     "Q126689657": 1798364810,
-    "Q135532758": 1798364811
+    "Q135532758": 1798364811,
+    "Q56367800": 1798364844,
+    "Q86671945": 1798364845,
+    "Q97120015": 1798364847,
+    "Q142282231": 1798364847,
+    "Q142282511": 1798364848,
+    "Q114257197": 1798364850
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 18667,
+  "discovery_priority_cycle": 18672,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -73266,11 +73272,11 @@
     },
     "nested-2015-19": {
       "cursor": "",
-      "until": 1798342635
+      "until": 1798364851
     },
     "direct-2015-19": {
-      "cursor": "",
-      "until": 1798342703
+      "cursor": "Q74955156",
+      "until": 0
     },
     "subclass-2015-19": {
       "cursor": "",
