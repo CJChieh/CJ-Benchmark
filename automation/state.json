@@ -73519,15 +73519,40 @@
       "commonsSha": "5a4e77967e0bdae626d9e9ed331f497d328b22ba",
       "sha256": "6b3315d33f15715c6fbf9277dd055dbf95bbc062b4da864a47c8b95081f588fa",
       "sourceThumbnailSha256": "4544e34039150e5a9c9ebcc6734581f422ecac10bee2a2f5e6c4958b35146a2b"
+    },
+    {
+      "id": "wc-97f0c3539ad203d645df537531fc88f9494a4de8",
+      "vehicleId": "wd-q135084540",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volvo",
+      "model": "Volvo EX60",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/86ec9c5652f5700b58066b9a7f3c66368c376935fad7ea589b17a3e4ed701d50.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX60_IMG_9407.jpg",
+      "sourceName": "File:Volvo EX60 IMG 9407.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Volvo_EX60_IMG_9407.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volvo EX60 IMG 9407.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "97f0c3539ad203d645df537531fc88f9494a4de8",
+      "sha256": "86ec9c5652f5700b58066b9a7f3c66368c376935fad7ea589b17a3e4ed701d50",
+      "sourceThumbnailSha256": "c02d27957dd9ab14950ba1a226a06a39327b41118a6409a76fafb50447e0642b"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2511,
+  "balance_scan_offset": 2516,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 900,
+  "balance_priority_cycle": 901,
   "model_retry_after": {
-    "Q125491308": 1798343849,
-    "Q109654007": 1798343853,
     "Q107185864": 1798343874,
     "Q126855590": 1798343875,
     "Q123485459": 1798343904,
@@ -73658,7 +73683,11 @@
     "Q124302862": 1798365398,
     "Q130223132": 1798365401,
     "Q133829013": 1798365402,
-    "Q134455869": 1798365403
+    "Q134455869": 1798365403,
+    "Q134275568": 1798365465,
+    "Q110184725": 1798365467,
+    "Q109967114": 1798365469,
+    "Q116821965": 1798365472
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
