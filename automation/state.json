@@ -79405,12 +79405,66 @@
       "commonsSha": "f2660a0bb995ee543b3bb24cca316a3c92183e71",
       "sha256": "5b00f964d013e96a69fcde97d354cc0daec1fb0f1fe149a14f4bf5f84ad184d6",
       "sourceThumbnailSha256": "2313a9e0dfde7d349c30ff1b6903d3b5d41bf136cf0bbc38889e14b45647bae7"
+    },
+    {
+      "id": "wc-92ff0d15f7b25c9bef7f4dc5d1906f7d4d81c945",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/71dfced4c25b823e0781c4c27d2f960fff45d8b4b938bc5f3ad1aeb4bd5075d5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_EV_03_2023_5805.jpg",
+      "sourceName": "File:BYD Seal EV 03 2023 5805.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/5c/BYD_Seal_EV_03_2023_5805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Seal EV 03 2023 5805.jpg \u2014 Mariordo (Mario Roberto Dur\u00e1n Ortiz) | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "92ff0d15f7b25c9bef7f4dc5d1906f7d4d81c945",
+      "sha256": "71dfced4c25b823e0781c4c27d2f960fff45d8b4b938bc5f3ad1aeb4bd5075d5",
+      "sourceThumbnailSha256": "d72b821bef5537717fd9d5f12013c751cebe294315e7d5f597fd3d348688bbe8"
+    },
+    {
+      "id": "wc-28b11b57e473eb81680b1e9c96dd0a199aae7dd0",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/0e3eec16be4ca6fb9610156a2d8a080b140adc8ea2dc5db468a58da978546f74.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_IAA_2023_1X7A0121.jpg",
+      "sourceName": "File:BYD Seal IAA 2023 1X7A0121.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ad/BYD_Seal_IAA_2023_1X7A0121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Seal IAA 2023 1X7A0121.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "28b11b57e473eb81680b1e9c96dd0a199aae7dd0",
+      "sha256": "0e3eec16be4ca6fb9610156a2d8a080b140adc8ea2dc5db468a58da978546f74",
+      "sourceThumbnailSha256": "3172d456dba1a879ac535025cf4df9b5111d3638133a4b0dea08da7dff65f2ec"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2968,
+  "balance_scan_offset": 2974,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1066,
+  "balance_priority_cycle": 1067,
   "model_retry_after": {
     "Q107994801": 1798408010,
     "Q136388844": 1798408011,
@@ -79545,7 +79599,12 @@
     "Q120278400": 1798428452,
     "Q107185864": 1798428473,
     "Q127874036": 1798428474,
-    "Q44954423": 1798428543
+    "Q44954423": 1798428543,
+    "Q105975708": 1798428683,
+    "Q106481505": 1798428688,
+    "Q113380367": 1798428690,
+    "Q114344844": 1798428692,
+    "Q126855590": 1798428694
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
@@ -79740,5 +79799,6 @@
   "v20_initial_positions": [
     "Q24732059",
     "Q99643351"
-  ]
+  ],
+  "search_backoff_until": 1798408882
 }
