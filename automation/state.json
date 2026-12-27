@@ -73546,15 +73546,40 @@
       "commonsSha": "97f0c3539ad203d645df537531fc88f9494a4de8",
       "sha256": "86ec9c5652f5700b58066b9a7f3c66368c376935fad7ea589b17a3e4ed701d50",
       "sourceThumbnailSha256": "c02d27957dd9ab14950ba1a226a06a39327b41118a6409a76fafb50447e0642b"
+    },
+    {
+      "id": "wc-ed9724adcddd7b1886da1155b90d4b15e98b9ba9",
+      "vehicleId": "wd-q99342695",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/abc122e52bda20453aa3ec724ed2d65498dd32cabf7aa08e7f86aa351dd06bd8.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Ioniq_5_Premium_EV_(1).jpg",
+      "sourceName": "File:2021 Hyundai Ioniq 5 Premium EV (1).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/90/2021_Hyundai_Ioniq_5_Premium_EV_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2021 Hyundai Ioniq 5 Premium EV (1).jpg \u2014 Vauxford | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ed9724adcddd7b1886da1155b90d4b15e98b9ba9",
+      "sha256": "abc122e52bda20453aa3ec724ed2d65498dd32cabf7aa08e7f86aa351dd06bd8",
+      "sourceThumbnailSha256": "166cab048be1156b941385afa14a32b30837719b4ff628c3c19c8a999b816431"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2516,
+  "balance_scan_offset": 2519,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 901,
+  "balance_priority_cycle": 902,
   "model_retry_after": {
-    "Q107185864": 1798343874,
-    "Q126855590": 1798343875,
     "Q123485459": 1798343904,
     "Q111594172": 1798343906,
     "Q111666705": 1798351275,
@@ -73687,11 +73712,13 @@
     "Q134275568": 1798365465,
     "Q110184725": 1798365467,
     "Q109967114": 1798365469,
-    "Q116821965": 1798365472
+    "Q116821965": 1798365472,
+    "Q65147581": 1798365494,
+    "Q118120953": 1798365496
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 18936,
+  "discovery_priority_cycle": 18964,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
