@@ -78661,9 +78661,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/e6ff5b0b5b46f946037a245c1e36b35df456497d1109f8d299cc2c23d3d7e289.webp",
       "source": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Showcar_Zeekr_8X_No-plate_2026-12-09.jpg",
@@ -78675,7 +78675,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "455f320e18cf301969302413455cd30ca1f6c839",
       "sha256": "e6ff5b0b5b46f946037a245c1e36b35df456497d1109f8d299cc2c23d3d7e289",
-      "sourceThumbnailSha256": "a6b01b3e5ae7d8ba79e63583ea01a96ed1ed175e95d6f8dc9e39086f5166c377"
+      "sourceThumbnailSha256": "a6b01b3e5ae7d8ba79e63583ea01a96ed1ed175e95d6f8dc9e39086f5166c377",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8565
+      }
     },
     {
       "id": "wc-35508b38906f1e1c90ecac95b796070f766eb5bc",
@@ -78688,9 +78698,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/9986163eb81cf5bc5464ce867b07ea62d51c382482346c88db7649773121314c.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Arcfox_%CE%B1T5_007.jpg",
@@ -78702,7 +78713,17 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "commonsSha": "35508b38906f1e1c90ecac95b796070f766eb5bc",
       "sha256": "9986163eb81cf5bc5464ce867b07ea62d51c382482346c88db7649773121314c",
-      "sourceThumbnailSha256": "5f2719ea149ea7f2fc5120912ae4bced3e5f42dbefee90b332e26ed5555a070c"
+      "sourceThumbnailSha256": "5f2719ea149ea7f2fc5120912ae4bced3e5f42dbefee90b332e26ed5555a070c",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9496
+      }
     },
     {
       "id": "wc-ba7cc69ee641ea7da5b3e083892fd7fc0e5a74a5",
@@ -78715,9 +78736,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/85fd770af797b921da0c8dab0f48268d60240fb7ed3c5659cf1e68b9b54aeb73.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.Polo_Leonberg_2026_IMG_8617.jpg",
@@ -78729,7 +78750,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "ba7cc69ee641ea7da5b3e083892fd7fc0e5a74a5",
       "sha256": "85fd770af797b921da0c8dab0f48268d60240fb7ed3c5659cf1e68b9b54aeb73",
-      "sourceThumbnailSha256": "41fdf4dc496b2ddffaaaa3472a33a7a95ae43a29c66337c6a32c823ce389f44d"
+      "sourceThumbnailSha256": "41fdf4dc496b2ddffaaaa3472a33a7a95ae43a29c66337c6a32c823ce389f44d",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.887
+      }
     },
     {
       "id": "wc-ca95a56e5325b42f9c012dbad952df4ceea88b1b",
@@ -78742,9 +78773,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/8149f047ed39a274676db19cd59370f28e098b6f46e71144a61baf60bdaea8b7.webp",
       "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7%2B,_IAA_Summit_2025,_Munich_(20250908-P1050105).jpg",
@@ -78756,7 +78787,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "ca95a56e5325b42f9c012dbad952df4ceea88b1b",
       "sha256": "8149f047ed39a274676db19cd59370f28e098b6f46e71144a61baf60bdaea8b7",
-      "sourceThumbnailSha256": "859348a6fec63a47c7a1ea2f3c699d6ddd224d05ca7a3b96dc75452b22658393"
+      "sourceThumbnailSha256": "859348a6fec63a47c7a1ea2f3c699d6ddd224d05ca7a3b96dc75452b22658393",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8321
+      }
     },
     {
       "id": "wc-d3b67b97185628eba353183970a73749ee2da1a8",
@@ -78769,9 +78810,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/b7d8cd240e6957fc30e429baa433448fb8b7b610335f2e94e0f741715f2087d7.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_Long_Range_Modern_NE1_PE_Atlas_White_(4).jpg",
@@ -78783,7 +78824,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "d3b67b97185628eba353183970a73749ee2da1a8",
       "sha256": "b7d8cd240e6957fc30e429baa433448fb8b7b610335f2e94e0f741715f2087d7",
-      "sourceThumbnailSha256": "45ff0d7c844d21edbd11ba06ec64de3968f82d98d0d8793ac3d4573058ed905f"
+      "sourceThumbnailSha256": "45ff0d7c844d21edbd11ba06ec64de3968f82d98d0d8793ac3d4573058ed905f",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9422
+      }
     },
     {
       "id": "wc-4812ee33f0115abe64dcac88504a7b966bfd116f",
@@ -78796,9 +78847,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/827fe305a0a9b92dce3e0ccfbdc9efc9c1ff53a9818efc8f625332da724550c8.webp",
       "source": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Showcar_IM_LS9_No-plate_2026-12-13.jpg",
@@ -78810,7 +78862,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "4812ee33f0115abe64dcac88504a7b966bfd116f",
       "sha256": "827fe305a0a9b92dce3e0ccfbdc9efc9c1ff53a9818efc8f625332da724550c8",
-      "sourceThumbnailSha256": "6e43c62ead1bf324fe0a1e9a0dd9accb6dddd864b090b3a88c7d865bb1aae7f5"
+      "sourceThumbnailSha256": "6e43c62ead1bf324fe0a1e9a0dd9accb6dddd864b090b3a88c7d865bb1aae7f5",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9769
+      }
     },
     {
       "id": "wc-8806309925fb8bb5c625569043d6b7ac59e2a756",
@@ -78823,9 +78885,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/ccd8ae7e4ed9b694613d7ca566c7491d45f249116936f3f46eafb8f3260259ef.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ford_Maverick_Hybrid_Lariat_2023.jpg",
@@ -78837,7 +78899,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "8806309925fb8bb5c625569043d6b7ac59e2a756",
       "sha256": "ccd8ae7e4ed9b694613d7ca566c7491d45f249116936f3f46eafb8f3260259ef",
-      "sourceThumbnailSha256": "788ce389c9e4d178cfb93c09101239dd50cc2ac7b58dbe3c0e308451b331b86f"
+      "sourceThumbnailSha256": "788ce389c9e4d178cfb93c09101239dd50cc2ac7b58dbe3c0e308451b331b86f",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.7719
+      }
     },
     {
       "id": "wc-e324c2692e553c0477b6924f02ab523512c42b11",
@@ -78850,9 +78922,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/846f66f823b59876a187017679ff364cd71c7a1f6772dbe35cb65dbf53928b1a.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Polestar_2_Toronto_2.jpg",
@@ -78864,7 +78936,17 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "commonsSha": "e324c2692e553c0477b6924f02ab523512c42b11",
       "sha256": "846f66f823b59876a187017679ff364cd71c7a1f6772dbe35cb65dbf53928b1a",
-      "sourceThumbnailSha256": "303959b63dadd48f303b13c1e719f7f0cac674b6240c87c445dd59593561107d"
+      "sourceThumbnailSha256": "303959b63dadd48f303b13c1e719f7f0cac674b6240c87c445dd59593561107d",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8942
+      }
     },
     {
       "id": "wc-d6f87b93f8a73dbe8ad4c46c9114890d75840d89",
@@ -78877,9 +78959,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/dc85af53c89b3d98c5e79c3f50daf4e1c77b78aa916cec5431b0c85b457c9f5f.webp",
       "source": "https://commons.wikimedia.org/wiki/File:2024_Lamborghini_Huracan_Tecnica_BS_O24.jpg",
@@ -78891,7 +78973,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "d6f87b93f8a73dbe8ad4c46c9114890d75840d89",
       "sha256": "dc85af53c89b3d98c5e79c3f50daf4e1c77b78aa916cec5431b0c85b457c9f5f",
-      "sourceThumbnailSha256": "e81b0f60b7583de51757e74fe3ec7f607ff10a9c310551b5fbbbdbeeab977dea"
+      "sourceThumbnailSha256": "e81b0f60b7583de51757e74fe3ec7f607ff10a9c310551b5fbbbdbeeab977dea",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9444
+      }
     },
     {
       "id": "wc-050db24970155995a8e58414dbde461111d108a8",
@@ -78904,9 +78996,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/12967e033b0096ad6b29e9a43d1c7ca8181e421b904d7d8c2de759e0dbd05beb.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Tecnica_2.jpg",
@@ -78918,7 +79010,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "050db24970155995a8e58414dbde461111d108a8",
       "sha256": "12967e033b0096ad6b29e9a43d1c7ca8181e421b904d7d8c2de759e0dbd05beb",
-      "sourceThumbnailSha256": "7f607eec7a0edad3911b6d8c27dc39d1d0a74a41dd5771cde50e77195c1b7c14"
+      "sourceThumbnailSha256": "7f607eec7a0edad3911b6d8c27dc39d1d0a74a41dd5771cde50e77195c1b7c14",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9514
+      }
     },
     {
       "id": "wc-8eb65a3dd88723cc130fbb59ae9e33694121fad6",
@@ -78931,9 +79033,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/22a09eb26565e46e83a8e1c25d451e51e9f34733fe8b666220f59302287c0f19.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_V_(2023)_Esprit_Alpine_Auto_Zuerich_2023_1X7A0948.jpg",
@@ -78945,7 +79047,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "8eb65a3dd88723cc130fbb59ae9e33694121fad6",
       "sha256": "22a09eb26565e46e83a8e1c25d451e51e9f34733fe8b666220f59302287c0f19",
-      "sourceThumbnailSha256": "c91e0de92d20c18561102c4a4346e43439a91f1aae586f17c92ade77472016b4"
+      "sourceThumbnailSha256": "c91e0de92d20c18561102c4a4346e43439a91f1aae586f17c92ade77472016b4",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8601
+      }
     },
     {
       "id": "wc-978d52c167c3c24dc254a2524373ce5828a01e73",
@@ -78958,9 +79070,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Unclassified",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/279cc780eecf7327998c56d6ef8eac418f4b0c3fe96056fc8d7590ccaa8ddb7e.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_V_(2023)_Esprit_Alpine_1X7A1517.jpg",
@@ -78972,7 +79085,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "978d52c167c3c24dc254a2524373ce5828a01e73",
       "sha256": "279cc780eecf7327998c56d6ef8eac418f4b0c3fe96056fc8d7590ccaa8ddb7e",
-      "sourceThumbnailSha256": "b72605d723cfe568bfcb2ca5b3b26572fa9a361a4f3f82ab60867e878832985f"
+      "sourceThumbnailSha256": "b72605d723cfe568bfcb2ca5b3b26572fa9a361a4f3f82ab60867e878832985f",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9521
+      }
     },
     {
       "id": "wc-9535c56f17c3f3900d725f49d26f74115e525c94",
@@ -78985,9 +79108,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/e2de038daf7098a1f49f7a76fb889d51bde11a2efcf94de95c3d116c2eed7dec.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_T7_Multivan_2.0_TSI_(2024)_(54534165301).jpg",
@@ -78999,7 +79122,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "commonsSha": "9535c56f17c3f3900d725f49d26f74115e525c94",
       "sha256": "e2de038daf7098a1f49f7a76fb889d51bde11a2efcf94de95c3d116c2eed7dec",
-      "sourceThumbnailSha256": "0ef1a90a6ca6cb45b2b7c3ed0c699e7f7f35ed032db668488732f8b5e3d26895"
+      "sourceThumbnailSha256": "0ef1a90a6ca6cb45b2b7c3ed0c699e7f7f35ed032db668488732f8b5e3d26895",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8438
+      }
     },
     {
       "id": "wc-691d7442050c2802e756228f3ed33ad03cdaa8dc",
@@ -79012,9 +79145,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Unclassified",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/d6c4d86a4459fd0dc6ee8e74d18ceeb063233962bed864534671353f433b1f75.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Zeekr_001_20210925.jpg",
@@ -79026,7 +79160,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "691d7442050c2802e756228f3ed33ad03cdaa8dc",
       "sha256": "d6c4d86a4459fd0dc6ee8e74d18ceeb063233962bed864534671353f433b1f75",
-      "sourceThumbnailSha256": "eaeb3442177613a743cd12f2a33fb32f12ba3b273e47438a0eb6809895e3d4b6"
+      "sourceThumbnailSha256": "eaeb3442177613a743cd12f2a33fb32f12ba3b273e47438a0eb6809895e3d4b6",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.975
+      }
     },
     {
       "id": "wc-dfc76ed030b47b0b71b7f51aaee740b274ff598d",
@@ -79039,9 +79183,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/0b1ea2b931346e45f34ca5d4b68ab5a70aacb4cbdc8752f76d2cef6566817eb4.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Zeekr_001_20211219.jpg",
@@ -79053,7 +79197,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "dfc76ed030b47b0b71b7f51aaee740b274ff598d",
       "sha256": "0b1ea2b931346e45f34ca5d4b68ab5a70aacb4cbdc8752f76d2cef6566817eb4",
-      "sourceThumbnailSha256": "316982ddd7bd189f530193fa4e34f5a59c90713e8a1f3b60a2904e172b1cad25"
+      "sourceThumbnailSha256": "316982ddd7bd189f530193fa4e34f5a59c90713e8a1f3b60a2904e172b1cad25",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8916
+      }
     },
     {
       "id": "wc-dd4ada5ad850face581045bea7704e074566ffb0",
@@ -79066,9 +79220,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/90927f42c517fee6dfb0d90aa0e67fca1f472eae595a22e037293116200d8824.webp",
       "source": "https://commons.wikimedia.org/wiki/File:NIO_ET5_Touring_012.jpg",
@@ -79080,7 +79234,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "dd4ada5ad850face581045bea7704e074566ffb0",
       "sha256": "90927f42c517fee6dfb0d90aa0e67fca1f472eae595a22e037293116200d8824",
-      "sourceThumbnailSha256": "ddc6d36415492a07bdb2765c36a84ad71e765bcbd90313f0366e3f1c6fea1264"
+      "sourceThumbnailSha256": "ddc6d36415492a07bdb2765c36a84ad71e765bcbd90313f0366e3f1c6fea1264",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9928
+      }
     },
     {
       "id": "wc-c3324c41c7340440f465d7b366801e4d154b6527",
@@ -79093,9 +79257,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/633288c70425f909cca701f6d8cbee082d4a989a5606c8fd7189d336b39da772.webp",
       "source": "https://commons.wikimedia.org/wiki/File:NIO_ET5_Touring_013.jpg",
@@ -79107,7 +79272,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "c3324c41c7340440f465d7b366801e4d154b6527",
       "sha256": "633288c70425f909cca701f6d8cbee082d4a989a5606c8fd7189d336b39da772",
-      "sourceThumbnailSha256": "a026e6b707cd84ebab78575cd4ae2114f5b808f2263eb7c372acbb5728887e28"
+      "sourceThumbnailSha256": "a026e6b707cd84ebab78575cd4ae2114f5b808f2263eb7c372acbb5728887e28",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9249
+      }
     },
     {
       "id": "wc-5d2157489c08d591eabbb96df438e9417785f818",
@@ -79120,9 +79295,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Unclassified",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/a1b630de485a34c5e84da0aaf84bbb8ce4299db5b49eebf4a0b57e352f8b0a58.webp",
       "source": "https://commons.wikimedia.org/wiki/File:XPeng_G9_004.jpg",
@@ -79134,7 +79310,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "5d2157489c08d591eabbb96df438e9417785f818",
       "sha256": "a1b630de485a34c5e84da0aaf84bbb8ce4299db5b49eebf4a0b57e352f8b0a58",
-      "sourceThumbnailSha256": "53f7c064853fb8fc918c4dd4cd8febab44311e21609a5210dd13da7966b5c238"
+      "sourceThumbnailSha256": "53f7c064853fb8fc918c4dd4cd8febab44311e21609a5210dd13da7966b5c238",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.786
+      }
     },
     {
       "id": "wc-6931146786cc3c9744e1e347e563d70d2a3442c5",
@@ -79147,9 +79333,10 @@
       "kind": "Reference",
       "type": "Electric MPV",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Unclassified",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/d303d374662c9ad87ae186798bf236cb397af915e469431c36b8900ecae7b374.webp",
       "source": "https://commons.wikimedia.org/wiki/File:XPeng_X9_004.jpg",
@@ -79161,7 +79348,17 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "commonsSha": "6931146786cc3c9744e1e347e563d70d2a3442c5",
       "sha256": "d303d374662c9ad87ae186798bf236cb397af915e469431c36b8900ecae7b374",
-      "sourceThumbnailSha256": "eefcfcb71ffd6e2b82f0f26d4035ddb7182a81986d930224eeb953f7ca44311f"
+      "sourceThumbnailSha256": "eefcfcb71ffd6e2b82f0f26d4035ddb7182a81986d930224eeb953f7ca44311f",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9904
+      }
     },
     {
       "id": "wc-4706ef0df845898e923d3b5481f7194b2954f9de",
@@ -79174,9 +79371,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/651173b392793ff5fda62060991a098fc0cd441dbf0fbcacc404707d4053bcc5.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ford_Taurus_VII_facelift_IMG002.jpg",
@@ -79188,7 +79385,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "4706ef0df845898e923d3b5481f7194b2954f9de",
       "sha256": "651173b392793ff5fda62060991a098fc0cd441dbf0fbcacc404707d4053bcc5",
-      "sourceThumbnailSha256": "a6f1d3e366cff213debf9b1ab10920bb401f47f67adba953ffa30d0302613df0"
+      "sourceThumbnailSha256": "a6f1d3e366cff213debf9b1ab10920bb401f47f67adba953ffa30d0302613df0",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9296
+      }
     },
     {
       "id": "wc-c5610d4e1030a4ff6a581ef7bea560cdb5439b57",
@@ -79201,9 +79408,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Unclassified",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/435167e885e135f4aa911936760ae684b68ec6e52dc4f8f6e3f715b4cac7da76.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ford_Taurus_VII_facelift_IMG001.jpg",
@@ -79215,7 +79423,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "c5610d4e1030a4ff6a581ef7bea560cdb5439b57",
       "sha256": "435167e885e135f4aa911936760ae684b68ec6e52dc4f8f6e3f715b4cac7da76",
-      "sourceThumbnailSha256": "411053b36518357066240308d18ca224c4f404aa3341b621289c2a15c0d8503a"
+      "sourceThumbnailSha256": "411053b36518357066240308d18ca224c4f404aa3341b621289c2a15c0d8503a",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9556
+      }
     },
     {
       "id": "wc-9acb7a762d7876a340649a326af533d4283b1396",
@@ -79228,9 +79446,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Unclassified",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/b71c8afcc6ebf890f2dff64468b0abf788f14fe36583deb3c226e829a11ff2ad.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Zeekr_7X_012.jpg",
@@ -79242,7 +79461,17 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "commonsSha": "9acb7a762d7876a340649a326af533d4283b1396",
       "sha256": "b71c8afcc6ebf890f2dff64468b0abf788f14fe36583deb3c226e829a11ff2ad",
-      "sourceThumbnailSha256": "1332caf961ae8ee921537a872e2a7a9de7a89c53457e2631603c9a78b1f0af3c"
+      "sourceThumbnailSha256": "1332caf961ae8ee921537a872e2a7a9de7a89c53457e2631603c9a78b1f0af3c",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9485
+      }
     },
     {
       "id": "wc-a7464827e118edf5a6aa9e3f6f56750891e0faac",
@@ -79255,9 +79484,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/8ee39f8ed0555cc5ed05e2971c35fe47d30550c91ed3508fb302196c15c0c908.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Kia_EV6_In_Dealer_At_Night.jpg",
@@ -79269,7 +79498,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "a7464827e118edf5a6aa9e3f6f56750891e0faac",
       "sha256": "8ee39f8ed0555cc5ed05e2971c35fe47d30550c91ed3508fb302196c15c0c908",
-      "sourceThumbnailSha256": "a7c878c672c3793c323f36b833515b57418cfd99a5feb61a18898d517a4276b0"
+      "sourceThumbnailSha256": "a7c878c672c3793c323f36b833515b57418cfd99a5feb61a18898d517a4276b0",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.996
+      }
     },
     {
       "id": "wc-484d8f2e58176a52406058e7f1eb8c545ce6f768",
@@ -79282,9 +79521,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/5ea4619c23808a1865d7fb94287f3c71cf3e5040b019136342d506057f2726e9.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Avatr_07L_010.jpg",
@@ -79296,7 +79535,17 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "commonsSha": "484d8f2e58176a52406058e7f1eb8c545ce6f768",
       "sha256": "5ea4619c23808a1865d7fb94287f3c71cf3e5040b019136342d506057f2726e9",
-      "sourceThumbnailSha256": "7f2436d866bd9cc32e2f5803c7c125215feb17c30064418f7cbbc8dca563f465"
+      "sourceThumbnailSha256": "7f2436d866bd9cc32e2f5803c7c125215feb17c30064418f7cbbc8dca563f465",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9724
+      }
     },
     {
       "id": "wc-205958d6cea93bb3e7f729825908a3920e3b63fd",
@@ -79309,9 +79558,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/86852f44011b1bf66504190a60fc6dcc1e4869fdb36a89ce41f47965130c786e.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Avatr_07L_009.jpg",
@@ -79323,7 +79572,17 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "commonsSha": "205958d6cea93bb3e7f729825908a3920e3b63fd",
       "sha256": "86852f44011b1bf66504190a60fc6dcc1e4869fdb36a89ce41f47965130c786e",
-      "sourceThumbnailSha256": "c5f555f8f9774cb492424a00af9f84df06f4ced83425ced54181d61b46ea6889"
+      "sourceThumbnailSha256": "c5f555f8f9774cb492424a00af9f84df06f4ced83425ced54181d61b46ea6889",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9664
+      }
     },
     {
       "id": "wc-be152fadf5140852545134b645bb266e7e319d77",
@@ -79350,7 +79609,13 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "commonsSha": "be152fadf5140852545134b645bb266e7e319d77",
       "sha256": "07de2f20d6d6779c20a4ae2278f8f7c199302bce1897b98905a036f3bcaaf31b",
-      "sourceThumbnailSha256": "f9a04cd51cfce705d9ac8f5a50c7c25f92c4dd56fbdcf1e8797cb07db813ee2b"
+      "sourceThumbnailSha256": "f9a04cd51cfce705d9ac8f5a50c7c25f92c4dd56fbdcf1e8797cb07db813ee2b",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Other",
+        "relativeScore": 0.5389
+      }
     },
     {
       "id": "wc-90a77451eae29415d8266672caeee6c235d85dba",
@@ -79363,9 +79628,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/8f9da8f1725c286fbf9381e603302530843fc2d90be52bdb45fded904289ada4.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_1X7A1758.jpg",
@@ -79377,7 +79642,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "90a77451eae29415d8266672caeee6c235d85dba",
       "sha256": "8f9da8f1725c286fbf9381e603302530843fc2d90be52bdb45fded904289ada4",
-      "sourceThumbnailSha256": "a7d45345850be4181d64671701c63cf823868c8d8cdd39812ce7163b6802a276"
+      "sourceThumbnailSha256": "a7d45345850be4181d64671701c63cf823868c8d8cdd39812ce7163b6802a276",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9684
+      }
     },
     {
       "id": "wc-f2660a0bb995ee543b3bb24cca316a3c92183e71",
@@ -79390,9 +79665,10 @@
       "kind": "Reference",
       "type": "Electric sports car",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/5b00f964d013e96a69fcde97d354cc0daec1fb0f1fe149a14f4bf5f84ad184d6.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_IMG_3359.jpg",
@@ -79404,7 +79680,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "f2660a0bb995ee543b3bb24cca316a3c92183e71",
       "sha256": "5b00f964d013e96a69fcde97d354cc0daec1fb0f1fe149a14f4bf5f84ad184d6",
-      "sourceThumbnailSha256": "2313a9e0dfde7d349c30ff1b6903d3b5d41bf136cf0bbc38889e14b45647bae7"
+      "sourceThumbnailSha256": "2313a9e0dfde7d349c30ff1b6903d3b5d41bf136cf0bbc38889e14b45647bae7",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9941
+      }
     },
     {
       "id": "wc-92ff0d15f7b25c9bef7f4dc5d1906f7d4d81c945",
@@ -79417,9 +79703,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/71dfced4c25b823e0781c4c27d2f960fff45d8b4b938bc5f3ad1aeb4bd5075d5.webp",
       "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_EV_03_2023_5805.jpg",
@@ -79431,7 +79718,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "92ff0d15f7b25c9bef7f4dc5d1906f7d4d81c945",
       "sha256": "71dfced4c25b823e0781c4c27d2f960fff45d8b4b938bc5f3ad1aeb4bd5075d5",
-      "sourceThumbnailSha256": "d72b821bef5537717fd9d5f12013c751cebe294315e7d5f597fd3d348688bbe8"
+      "sourceThumbnailSha256": "d72b821bef5537717fd9d5f12013c751cebe294315e7d5f597fd3d348688bbe8",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9662
+      }
     },
     {
       "id": "wc-28b11b57e473eb81680b1e9c96dd0a199aae7dd0",
@@ -79444,9 +79741,12 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Interior",
+        "Ambient lighting",
+        "HMI",
+        "Center display & UI"
       ],
-      "detail": "Unclassified",
+      "detail": "Center display & UI",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/0e3eec16be4ca6fb9610156a2d8a080b140adc8ea2dc5db468a58da978546f74.webp",
       "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_IAA_2023_1X7A0121.jpg",
@@ -79458,7 +79758,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "28b11b57e473eb81680b1e9c96dd0a199aae7dd0",
       "sha256": "0e3eec16be4ca6fb9610156a2d8a080b140adc8ea2dc5db468a58da978546f74",
-      "sourceThumbnailSha256": "3172d456dba1a879ac535025cf4df9b5111d3638133a4b0dea08da7dff65f2ec"
+      "sourceThumbnailSha256": "3172d456dba1a879ac535025cf4df9b5111d3638133a4b0dea08da7dff65f2ec",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Interior",
+        "relativeScore": 0.9525
+      }
     },
     {
       "id": "wc-d5bb23ba706a03c63d923a7a461f804b75ca482d",
@@ -79471,9 +79781,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/41a18c6744980bf02aaa0fcbe8b1e24b045d0988706071a9eac6437e26597979.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Monza_CN_Red_Line_02_China_2019-03-28.jpg",
@@ -79485,7 +79795,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "d5bb23ba706a03c63d923a7a461f804b75ca482d",
       "sha256": "41a18c6744980bf02aaa0fcbe8b1e24b045d0988706071a9eac6437e26597979",
-      "sourceThumbnailSha256": "25627718ac646a84c6f132e70b3557dc0d8261852908a791cc33f6efcfe508fb"
+      "sourceThumbnailSha256": "25627718ac646a84c6f132e70b3557dc0d8261852908a791cc33f6efcfe508fb",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9869
+      }
     },
     {
       "id": "wc-6e580a0b24b1293648ad154992be88a2ad793cd2",
@@ -79498,9 +79818,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/aa00e74aaab0f483e06fa793251d3bf5dba8eb92809512c6b396795cfc080dce.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_YU7_For_Guangzhou_Auto_Show_2025_Part_1.jpg",
@@ -79512,7 +79833,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "6e580a0b24b1293648ad154992be88a2ad793cd2",
       "sha256": "aa00e74aaab0f483e06fa793251d3bf5dba8eb92809512c6b396795cfc080dce",
-      "sourceThumbnailSha256": "a9b08a52903fd197893d0354425258f03620f695af153fe4e4094f01caf0c69e"
+      "sourceThumbnailSha256": "a9b08a52903fd197893d0354425258f03620f695af153fe4e4094f01caf0c69e",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8328
+      }
     },
     {
       "id": "wc-2e49932bdd1b524770cccab9a23764f221725584",
@@ -79525,9 +79856,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/3f6ea0458b1ded8afbc51c55d19ca848c2cae09bfc949c8d984fa23a3f356d29.webp",
       "source": "https://commons.wikimedia.org/wiki/File:(CHN-Shanghai)_Showcar_Xiaomi_YU7_No-plate_2025-12-21.jpg",
@@ -79539,7 +79870,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "2e49932bdd1b524770cccab9a23764f221725584",
       "sha256": "3f6ea0458b1ded8afbc51c55d19ca848c2cae09bfc949c8d984fa23a3f356d29",
-      "sourceThumbnailSha256": "39a10b445389349bde6985ca73c014ef3270d2a35f36e75c55bd39a8c51b4932"
+      "sourceThumbnailSha256": "39a10b445389349bde6985ca73c014ef3270d2a35f36e75c55bd39a8c51b4932",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.7923
+      }
     },
     {
       "id": "wc-b010e16ec78301d27d3a95b9d75e964764976cdb",
@@ -79552,9 +79893,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/620bd26e794e8a53189e8782f318670cc47d1d5fe6836e4b42db3e5215fe8a9c.webp",
       "source": "https://commons.wikimedia.org/wiki/File:LUXGEN_U5_China(3).jpg",
@@ -79566,7 +79907,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "b010e16ec78301d27d3a95b9d75e964764976cdb",
       "sha256": "620bd26e794e8a53189e8782f318670cc47d1d5fe6836e4b42db3e5215fe8a9c",
-      "sourceThumbnailSha256": "7755086a3061da3a2d2b7631bf57871666a538a6a68f83efcf88faefbeeb41d9"
+      "sourceThumbnailSha256": "7755086a3061da3a2d2b7631bf57871666a538a6a68f83efcf88faefbeeb41d9",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9915
+      }
     },
     {
       "id": "wc-af05607bc619671a5754445e724d68b4ab228d11",
@@ -79579,9 +79930,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/c90c3c3160b13c12d34a3a929979d3973ef0243adcb441a18df2894afb8bd043.webp",
       "source": "https://commons.wikimedia.org/wiki/File:2016-03-01_Geneva_Motor_Show_0957.JPG",
@@ -79593,7 +79945,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "commonsSha": "af05607bc619671a5754445e724d68b4ab228d11",
       "sha256": "c90c3c3160b13c12d34a3a929979d3973ef0243adcb441a18df2894afb8bd043",
-      "sourceThumbnailSha256": "ef435f2bfe5c810115fb69ee069c5f565d2cb7630a66297bec63f4838792834a"
+      "sourceThumbnailSha256": "ef435f2bfe5c810115fb69ee069c5f565d2cb7630a66297bec63f4838792834a",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.7114
+      }
     },
     {
       "id": "wc-f588889239664786cc3343764006061a0d07814e",
@@ -79606,9 +79968,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Unclassified",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/e30f43f5d05fd3ae513cb326e0357c03339a2d6ec5442059ad57341173d5faf7.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Leahead_iA5_20210129.jpg",
@@ -79620,7 +79983,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "f588889239664786cc3343764006061a0d07814e",
       "sha256": "e30f43f5d05fd3ae513cb326e0357c03339a2d6ec5442059ad57341173d5faf7",
-      "sourceThumbnailSha256": "18c1a3abc248e3c41c7be3bf9dad9d694699795f3f2cf970819309a46538a454"
+      "sourceThumbnailSha256": "18c1a3abc248e3c41c7be3bf9dad9d694699795f3f2cf970819309a46538a454",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.919
+      }
     },
     {
       "id": "wc-2b5f6c539ae10ce45e6d0dd540d83c56b13f8961",
@@ -79633,9 +80006,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/6907a1f464d4691d256d9eec292b3929fbab376f1a8a3f6b09c8d81781759d35.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Paris_Motor_Show_2018,_Paris_(1Y7A1654).jpg",
@@ -79647,7 +80021,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "2b5f6c539ae10ce45e6d0dd540d83c56b13f8961",
       "sha256": "6907a1f464d4691d256d9eec292b3929fbab376f1a8a3f6b09c8d81781759d35",
-      "sourceThumbnailSha256": "a1a1b3c160ef4998c1311e5be016d274cd77b96505197b1c7f12da9891a5cd65"
+      "sourceThumbnailSha256": "a1a1b3c160ef4998c1311e5be016d274cd77b96505197b1c7f12da9891a5cd65",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9542
+      }
     },
     {
       "id": "wc-fbabc7130308fe6d2d5f13eb6c42614e8b20ffaa",
@@ -79660,9 +80044,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Unclassified",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/df2c728b1b5f01b72d4d0223e663eceade95072885cbb837938eb6a34f39996b.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Lotus_Emeya,_Auto_2024,_Zurich_(PANA1050).jpg",
@@ -79674,7 +80059,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "fbabc7130308fe6d2d5f13eb6c42614e8b20ffaa",
       "sha256": "df2c728b1b5f01b72d4d0223e663eceade95072885cbb837938eb6a34f39996b",
-      "sourceThumbnailSha256": "c09c4b771ee47e5d7f6eaeaa4893d889d2c10f5aba35376570f40eb5df7ffcc1"
+      "sourceThumbnailSha256": "c09c4b771ee47e5d7f6eaeaa4893d889d2c10f5aba35376570f40eb5df7ffcc1",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8106
+      }
     },
     {
       "id": "wc-60d60f0c3cabdbeb1c522fbc34b256c9015876f2",
@@ -79687,9 +80082,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Front three-quarter view"
       ],
-      "detail": "Unclassified",
+      "detail": "Front three-quarter view",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/2fddfd2b78cbfbd7ccaeee30bdf99e1c6052ccfb0b20b4ce912e972c945b0670.webp",
       "source": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_GLA_(H247)_China_(4).jpg",
@@ -79701,7 +80097,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "60d60f0c3cabdbeb1c522fbc34b256c9015876f2",
       "sha256": "2fddfd2b78cbfbd7ccaeee30bdf99e1c6052ccfb0b20b4ce912e972c945b0670",
-      "sourceThumbnailSha256": "f4ebb150f843a723ad6acc49b86eb86b1c332b525c3b735ab754ec8012226e5c"
+      "sourceThumbnailSha256": "f4ebb150f843a723ad6acc49b86eb86b1c332b525c3b735ab754ec8012226e5c",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.7923
+      }
     },
     {
       "id": "wc-4a9ece3a805701671168e59d2e39d85acb6971db",
@@ -79714,9 +80120,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Unclassified",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/37553f70d72e937032c196bca61f620359366e96a904c0e2a7065bf2a7c4d18f.webp",
       "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ID.4_CROZZ_China_(10).jpg",
@@ -79728,7 +80135,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "4a9ece3a805701671168e59d2e39d85acb6971db",
       "sha256": "37553f70d72e937032c196bca61f620359366e96a904c0e2a7065bf2a7c4d18f",
-      "sourceThumbnailSha256": "786b8eabdd5ff7f20847f10ce0c985ad06a45cd9f58b06b937327741493a1847"
+      "sourceThumbnailSha256": "786b8eabdd5ff7f20847f10ce0c985ad06a45cd9f58b06b937327741493a1847",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9516
+      }
     }
   ],
   "modern_last_action": "enrich",
