@@ -79594,12 +79594,39 @@
       "commonsSha": "af05607bc619671a5754445e724d68b4ab228d11",
       "sha256": "c90c3c3160b13c12d34a3a929979d3973ef0243adcb441a18df2894afb8bd043",
       "sourceThumbnailSha256": "ef435f2bfe5c810115fb69ee069c5f565d2cb7630a66297bec63f4838792834a"
+    },
+    {
+      "id": "wc-f588889239664786cc3343764006061a0d07814e",
+      "vehicleId": "wd-q124796254",
+      "editionId": null,
+      "variantId": null,
+      "brand": "GAC Toyota",
+      "model": "GAC-Toyota iA5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e30f43f5d05fd3ae513cb326e0357c03339a2d6ec5442059ad57341173d5faf7.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Leahead_iA5_20210129.jpg",
+      "sourceName": "File:Leahead iA5 20210129.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/03/Leahead_iA5_20210129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Leahead iA5 20210129.jpg \u2014 Evnerd | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f588889239664786cc3343764006061a0d07814e",
+      "sha256": "e30f43f5d05fd3ae513cb326e0357c03339a2d6ec5442059ad57341173d5faf7",
+      "sourceThumbnailSha256": "18c1a3abc248e3c41c7be3bf9dad9d694699795f3f2cf970819309a46538a454"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 3002,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1073,
+  "balance_priority_cycle": 1074,
   "model_retry_after": {
     "Q107994801": 1798408010,
     "Q136388844": 1798408011,
@@ -79767,7 +79794,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 24172,
+  "discovery_priority_cycle": 24200,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
