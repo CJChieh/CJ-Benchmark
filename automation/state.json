@@ -72198,12 +72198,39 @@
       "commonsSha": "d33d337171d7c256ec3e4be954d8b024bd540882",
       "sha256": "97f0f44e2dfab83388770e5ac21aff19d5081570f153d6b7b895a04f702de6e1",
       "sourceThumbnailSha256": "746997707400083fcbd5b3f10783f2caa6e74e999e481894ac153e38cb92ffcc"
+    },
+    {
+      "id": "wc-1105e9f15d4bd3b75cb3b34ff4aa37f0cae0d1bc",
+      "vehicleId": "wd-q25158719",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Talisman",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3c0a6f16a7c517dfa9475e9075f2242c47530c5d40f47fd04942793bc39cbdb5.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Talisman_(2015)_en_Valencia.jpg",
+      "sourceName": "File:Renault Talisman (2015) en Valencia.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/94/Renault_Talisman_%282015%29_en_Valencia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Renault Talisman (2015) en Valencia.jpg \u2014 Dorieo | Own work | Jer\u00f3nimo Roure P\u00e9rez | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "1105e9f15d4bd3b75cb3b34ff4aa37f0cae0d1bc",
+      "sha256": "3c0a6f16a7c517dfa9475e9075f2242c47530c5d40f47fd04942793bc39cbdb5",
+      "sourceThumbnailSha256": "3c0a6f16a7c517dfa9475e9075f2242c47530c5d40f47fd04942793bc39cbdb5"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2382,
+  "balance_scan_offset": 2383,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 855,
+  "balance_priority_cycle": 856,
   "model_retry_after": {
     "Q21207407": 1798340474,
     "Q107571089": 1798340477,
@@ -72362,7 +72389,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 16892,
+  "discovery_priority_cycle": 16920,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
