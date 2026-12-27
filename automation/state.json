@@ -74459,12 +74459,39 @@
       "commonsSha": "a3056efee119ae6d4a7870792a3ea82e36937372",
       "sha256": "5805f6b2c6f51f7a263559d2df927623b40e1b62929bd4c4809fa2be875d5bc2",
       "sourceThumbnailSha256": "0f8c5d228ffbcfcca9634e20bfddc62510c1af2ee37f2c68a79771f237de88b5"
+    },
+    {
+      "id": "wc-7c69002fc0d87de006e8aae24595866911bae490",
+      "vehicleId": "wd-q99342695",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/78b2eb11b14ea8938ff0777f70c13110d106a34c489c81719436687ca70b06ff.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_(51289208777).jpg",
+      "sourceName": "File:Hyundai Ioniq (51289208777).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Hyundai_Ioniq_%2851289208777%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai Ioniq (51289208777).jpg \u2014 crash71100 | https://www.flickr.com/photos/152930510@N02/51289208777/ | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "7c69002fc0d87de006e8aae24595866911bae490",
+      "sha256": "78b2eb11b14ea8938ff0777f70c13110d106a34c489c81719436687ca70b06ff",
+      "sourceThumbnailSha256": "bb8825e346541d2d0b8a9d2c47655a2be013d51e648b7db20f198e8c7a68ad50"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2535,
+  "balance_scan_offset": 2537,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 913,
+  "balance_priority_cycle": 914,
   "model_retry_after": {
     "Q124796254": 1798351593,
     "Q25158719": 1798351595,
@@ -74579,11 +74606,12 @@
     "Q111594172": 1798372931,
     "Q105340427": 1798373004,
     "Q26186522": 1798373005,
-    "Q29578348": 1798373007
+    "Q29578348": 1798373007,
+    "Q111666705": 1798373058
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 19104,
+  "discovery_priority_cycle": 19132,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
