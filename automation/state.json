@@ -73087,15 +73087,40 @@
       "commonsSha": "cdcf47db49e67e774cd162bca8cf3266a86a8ca5",
       "sha256": "ab39e49c173fe18da611fc5e1323990cc8c218a6a1e1b14d45aff319ea3af129",
       "sourceThumbnailSha256": "a205a7a381e3b08a6f00d9e8aac12952d3111df84c1f3a8901b0b264c63d8863"
+    },
+    {
+      "id": "wc-5e50e9f5b686e482232c61ff30dd0678ccb79dec",
+      "vehicleId": "wd-q114840014",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Toyota",
+      "model": "bZ3",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2253765b8accfaba2a0879f19586f3e27c1c4f7c2e5103293a1f144098fefe12.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:(CHN-Zhejiang)_Private_FAW-Toyota_bZ3_%E6%B5%99ABT59A6_2024-12-15.jpg",
+      "sourceName": "File:(CHN-Zhejiang) Private FAW-Toyota bZ3 \u6d59ABT59A6 2024-12-15.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%28CHN-Zhejiang%29_Private_FAW-Toyota_bZ3_%E6%B5%99ABT59A6_2024-12-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:(CHN-Zhejiang) Private FAW-Toyota bZ3 \u6d59ABT59A6 2024-12-15.jpg \u2014 S5A-0043 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "5e50e9f5b686e482232c61ff30dd0678ccb79dec",
+      "sha256": "2253765b8accfaba2a0879f19586f3e27c1c4f7c2e5103293a1f144098fefe12",
+      "sourceThumbnailSha256": "dcadd6cb775e2944bdba689205800e566342cc68af3ffc9e8ec54dc9acdd252c"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2471,
+  "balance_scan_offset": 2472,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 889,
+  "balance_priority_cycle": 890,
   "model_retry_after": {
-    "Q107140450": 1798343361,
-    "Q127604610": 1798343362,
     "Q134375827": 1798343364,
     "Q137477579": 1798343364,
     "Q137579308": 1798343365,
@@ -73224,7 +73249,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 18700,
+  "discovery_priority_cycle": 18712,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
