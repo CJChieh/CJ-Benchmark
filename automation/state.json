@@ -79243,19 +79243,40 @@
       "commonsSha": "9acb7a762d7876a340649a326af533d4283b1396",
       "sha256": "b71c8afcc6ebf890f2dff64468b0abf788f14fe36583deb3c226e829a11ff2ad",
       "sourceThumbnailSha256": "1332caf961ae8ee921537a872e2a7a9de7a89c53457e2631603c9a78b1f0af3c"
+    },
+    {
+      "id": "wc-a7464827e118edf5a6aa9e3f6f56750891e0faac",
+      "vehicleId": "wd-q105975708",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8ee39f8ed0555cc5ed05e2971c35fe47d30550c91ed3508fb302196c15c0c908.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV6_In_Dealer_At_Night.jpg",
+      "sourceName": "File:Kia EV6 In Dealer At Night.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Kia_EV6_In_Dealer_At_Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Kia EV6 In Dealer At Night.jpg \u2014 MrWalkr | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "a7464827e118edf5a6aa9e3f6f56750891e0faac",
+      "sha256": "8ee39f8ed0555cc5ed05e2971c35fe47d30550c91ed3508fb302196c15c0c908",
+      "sourceThumbnailSha256": "a7c878c672c3793c323f36b833515b57418cfd99a5feb61a18898d517a4276b0"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2960,
+  "balance_scan_offset": 2963,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1061,
+  "balance_priority_cycle": 1062,
   "model_retry_after": {
-    "Q55523987": 1798406847,
-    "Q45273105": 1798406850,
-    "Q44954423": 1798406855,
-    "Q124796254": 1798406857,
-    "Q63481262": 1798406858,
-    "Q106481505": 1798406863,
     "Q123470261": 1798406903,
     "Q127792241": 1798406904,
     "Q116044540": 1798406907,
@@ -79392,11 +79413,13 @@
     "Q122774173": 1798428447,
     "Q122700951": 1798428448,
     "Q106793330": 1798428450,
-    "Q120278400": 1798428452
+    "Q120278400": 1798428452,
+    "Q107185864": 1798428473,
+    "Q127874036": 1798428474
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 23980,
+  "discovery_priority_cycle": 24004,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -79537,7 +79560,7 @@
   "v20_lanes": {
     "subclass-2020+": {
       "cursor": "",
-      "until": 1798406864
+      "until": 1798428481
     },
     "category-2015-19": {
       "cursor": "",
@@ -79557,7 +79580,7 @@
     },
     "nested-2020+": {
       "cursor": "",
-      "until": 1798406800
+      "until": 1798428481
     },
     "category-2020+": {
       "cursor": "Q120309331",
