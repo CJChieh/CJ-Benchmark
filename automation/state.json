@@ -76638,12 +76638,39 @@
       "commonsSha": "8a8f5e1e528484c85dc58d3813cc8a102ea907c4",
       "sha256": "ce3417ea0a487e436c43c0444dedc0dfb564e2b0e8578d07db18c283625f272d",
       "sourceThumbnailSha256": "93be65ab26e82fd05c376d3b57a1ca61fd8b4af54b42f26a7ae09d666e4ef1c5"
+    },
+    {
+      "id": "wc-0776bf100919ef86dd46e4542eef9c17efec6889",
+      "vehicleId": "wd-q29578348",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Luxgen",
+      "model": "Luxgen U5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/eae3224dbab98d529f9cec063e33001be1adf527bded35ecb871755455e62908.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Luxgen_U5_003.jpg",
+      "sourceName": "File:Luxgen U5 003.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Luxgen_U5_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Luxgen U5 003.jpg \u2014 Jengtingchen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "0776bf100919ef86dd46e4542eef9c17efec6889",
+      "sha256": "eae3224dbab98d529f9cec063e33001be1adf527bded35ecb871755455e62908",
+      "sourceThumbnailSha256": "523898977e71d76d4591728e2f88eea0f9167f027099297a29580f8cac82195a"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2689,
+  "balance_scan_offset": 2695,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 975,
+  "balance_priority_cycle": 976,
   "model_retry_after": {
     "Q108377456": 1798383892,
     "Q86663388": 1798383896,
@@ -76723,11 +76750,16 @@
     "Q130526133": 1798386762,
     "Q134455872": 1798401118,
     "Q137477579": 1798401119,
-    "Q101479666": 1798401121
+    "Q101479666": 1798401121,
+    "Q63036057": 1798401272,
+    "Q64019734": 1798401273,
+    "Q105340427": 1798401275,
+    "Q26186522": 1798401276,
+    "Q60771088": 1798401277
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 21680,
+  "discovery_priority_cycle": 21708,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
