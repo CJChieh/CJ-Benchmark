@@ -74486,12 +74486,39 @@
       "commonsSha": "7c69002fc0d87de006e8aae24595866911bae490",
       "sha256": "78b2eb11b14ea8938ff0777f70c13110d106a34c489c81719436687ca70b06ff",
       "sourceThumbnailSha256": "bb8825e346541d2d0b8a9d2c47655a2be013d51e648b7db20f198e8c7a68ad50"
+    },
+    {
+      "id": "wc-3c6894ca4638cd3da3ab67b9bbe126350b14bf7f",
+      "vehicleId": "wd-q101479666",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Wuling Motors",
+      "model": "Wuling Hongguang Mini EV",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/599137de350616c203ddb9d18f127fbbc5d761e6477a033678ebead2cebf086d.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Wuling_Hongguang_Mini_EV_II_facelift_003.jpg",
+      "sourceName": "File:Wuling Hongguang Mini EV II facelift 003.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Wuling_Hongguang_Mini_EV_II_facelift_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Wuling Hongguang Mini EV II facelift 003.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "3c6894ca4638cd3da3ab67b9bbe126350b14bf7f",
+      "sha256": "599137de350616c203ddb9d18f127fbbc5d761e6477a033678ebead2cebf086d",
+      "sourceThumbnailSha256": "fb5985dd580a327525a4e2fe1233faba990b18bcb0cbda0ccee967796bb6d014"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2537,
+  "balance_scan_offset": 2539,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 914,
+  "balance_priority_cycle": 915,
   "model_retry_after": {
     "Q124796254": 1798351593,
     "Q25158719": 1798351595,
@@ -74607,7 +74634,8 @@
     "Q105340427": 1798373004,
     "Q26186522": 1798373005,
     "Q29578348": 1798373007,
-    "Q111666705": 1798373058
+    "Q111666705": 1798373058,
+    "Q137477579": 1798373087
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
