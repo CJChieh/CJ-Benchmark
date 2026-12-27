@@ -74918,12 +74918,39 @@
       "commonsSha": "470209e3f91e30eab886d66bf7c3e09691385b65",
       "sha256": "8d67d56484b2191947e026fba73d25b9eab2c33a83fae2b1ca94da5802485005",
       "sourceThumbnailSha256": "07b951ce16d72842a366d81178d7dab2a64c98ed269c122689cbd42125d61071"
+    },
+    {
+      "id": "wc-e66008e0da537fa63164cd20de788d638c6ae683",
+      "vehicleId": "wd-q113288890",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Li Auto",
+      "model": "L9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3ef01f2a5119dad7a16a075778e00f7ad747210f0ecae796577b925dde690e37.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow,_6th_Monetchikovsky,_Lixiang_Li7_May_2025_01_-_cropped.jpg",
+      "sourceName": "File:Moscow, 6th Monetchikovsky, Lixiang Li7 May 2025 01 - cropped.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Moscow%2C_6th_Monetchikovsky%2C_Lixiang_Li7_May_2025_01_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Moscow, 6th Monetchikovsky, Lixiang Li7 May 2025 01 - cropped.jpg \u2014 Retired electrician | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "e66008e0da537fa63164cd20de788d638c6ae683",
+      "sha256": "3ef01f2a5119dad7a16a075778e00f7ad747210f0ecae796577b925dde690e37",
+      "sourceThumbnailSha256": "5724f92134e113b9b1cb49a87f2e09f4257680aa5e257bda763e7b45642e849e"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2563,
+  "balance_scan_offset": 2569,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 925,
+  "balance_priority_cycle": 926,
   "model_retry_after": {
     "Q105642743": 1798362274,
     "Q96472452": 1798362277,
@@ -75046,11 +75073,16 @@
     "Q140044619": 1798373277,
     "Q108120003": 1798373279,
     "Q121436393": 1798373320,
-    "Q99342695": 1798373350
+    "Q99342695": 1798373350,
+    "Q85793017": 1798373416,
+    "Q108264992": 1798373419,
+    "Q125491308": 1798373421,
+    "Q135084540": 1798373422,
+    "Q110114350": 1798373425
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 19300,
+  "discovery_priority_cycle": 19328,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
