@@ -76665,12 +76665,39 @@
       "commonsSha": "0776bf100919ef86dd46e4542eef9c17efec6889",
       "sha256": "eae3224dbab98d529f9cec063e33001be1adf527bded35ecb871755455e62908",
       "sourceThumbnailSha256": "523898977e71d76d4591728e2f88eea0f9167f027099297a29580f8cac82195a"
+    },
+    {
+      "id": "wc-b45115cc89385a980f37a961c3c2d260ff4cc2ed",
+      "vehicleId": "wd-q99342695",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e3e6b33e03fdda45ac9ce74ebd1eeb000037013ac4dc01112e0a29e0fb77d814.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Ioniq_5.jpg",
+      "sourceName": "File:2022 Hyundai Ioniq 5.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/5d/2022_Hyundai_Ioniq_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Hyundai Ioniq 5.jpg \u2014 DestinationFearFan | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "b45115cc89385a980f37a961c3c2d260ff4cc2ed",
+      "sha256": "e3e6b33e03fdda45ac9ce74ebd1eeb000037013ac4dc01112e0a29e0fb77d814",
+      "sourceThumbnailSha256": "11b9a2263d223c1b09465829919722640ec4cfb0723993aa06d383c2c0ecad49"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2701,
+  "balance_scan_offset": 2705,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 977,
+  "balance_priority_cycle": 978,
   "model_retry_after": {
     "Q108377456": 1798383892,
     "Q86663388": 1798383896,
@@ -76761,11 +76788,14 @@
     "Q134375827": 1798401307,
     "Q106859601": 1798401309,
     "Q127425702": 1798401310,
-    "Q97171485": 1798401311
+    "Q97171485": 1798401311,
+    "Q111666705": 1798401353,
+    "Q65147581": 1798401356,
+    "Q118120953": 1798401358
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 21736,
+  "discovery_priority_cycle": 21764,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
