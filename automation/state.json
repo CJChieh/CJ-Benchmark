@@ -77548,12 +77548,39 @@
       "commonsSha": "dd882a585a44c87ccf52e38f0a23d1cd533146d3",
       "sha256": "97a8e0cac565b81512dd044d0713546e2858db7c14b1fe622d548780f77ae8ae",
       "sourceThumbnailSha256": "0383ab59ca2ebd1088cc6a86cb955c792965db32c511a09208927fedfd2d38cc"
+    },
+    {
+      "id": "wc-e0bd0537d522973eecf28fb7b88b951c4032d25b",
+      "vehicleId": "wd-q107185864",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Multivan T7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a5ad1633cf7b24f5c17b6dad3f4ebde7ebf4e709de907ff01f4c642b90148707.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_T7_Multivan_2.0_TSI_(2022)_(53460508657).jpg",
+      "sourceName": "File:Volkswagen T7 Multivan 2.0 TSI (2022) (53460508657).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/71/Volkswagen_T7_Multivan_2.0_TSI_%282022%29_%2853460508657%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen T7 Multivan 2.0 TSI (2022) (53460508657).jpg \u2014 Charles from Port Chester, New York | Volkswagen T7 Multivan 2.0 TSI (2022) | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "e0bd0537d522973eecf28fb7b88b951c4032d25b",
+      "sha256": "a5ad1633cf7b24f5c17b6dad3f4ebde7ebf4e709de907ff01f4c642b90148707",
+      "sourceThumbnailSha256": "96491f7b8a109ade7b632f9c9ef1f81d58cdc6d440610ecbcf143448d2714387"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2758,
+  "balance_scan_offset": 2759,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1000,
+  "balance_priority_cycle": 1001,
   "model_retry_after": {
     "Q85387520": 1798384598,
     "Q106069882": 1798384602,
