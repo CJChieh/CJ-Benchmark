@@ -72547,12 +72547,39 @@
       "commonsSha": "4c8e9acd07c4e0027536e0329c87181d44091e09",
       "sha256": "df181161b42dd836d565a4792c9966792b1afdaf0f4987d165c62810bd6554ca",
       "sourceThumbnailSha256": "98a265e30b5ebd3e938e6a560ca2a36c6ca73ba3ae07d4e8eb16e3fa021e178c"
+    },
+    {
+      "id": "wc-f39b02124d0bf40c4c3dda3d6e9836e1d896230c",
+      "vehicleId": "wd-q63481262",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Chevrolet",
+      "model": "Chevrolet Monza China",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/23acf01eb4f4dc587b00884d9fed0a78de0b71f19d905bab388e6f7c95c45c71.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Monza_007.jpg",
+      "sourceName": "File:Chevrolet Monza 007.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Chevrolet_Monza_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Chevrolet Monza 007.jpg \u2014 Jengtingchen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f39b02124d0bf40c4c3dda3d6e9836e1d896230c",
+      "sha256": "23acf01eb4f4dc587b00884d9fed0a78de0b71f19d905bab388e6f7c95c45c71",
+      "sourceThumbnailSha256": "b1ba49c2573b2c59ab0d5cae00b15b7bdca82dd001be5322bb87dd4d5e95b760"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2429,
+  "balance_scan_offset": 2430,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 871,
+  "balance_priority_cycle": 872,
   "model_retry_after": {
     "Q113380367": 1798341558,
     "Q114344844": 1798341559,
@@ -72707,7 +72734,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 18348,
+  "discovery_priority_cycle": 18376,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
