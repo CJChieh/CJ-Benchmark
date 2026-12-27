@@ -72952,14 +72952,40 @@
       "commonsSha": "6189aee61e01f8895a6bed6b35da62b29177f438",
       "sha256": "fcd8009e811fdf0311423a54f14eedab04cdc9e94081246a5fa99699a7de2ade",
       "sourceThumbnailSha256": "541936442e1220fbe432b02e354f886a75811bc069c4b9bab3e9830cde700fe1"
+    },
+    {
+      "id": "wc-72113d1c873369fad41749a1317107e53e5f960f",
+      "vehicleId": "wd-q135557750",
+      "editionId": null,
+      "variantId": null,
+      "brand": "IM Motors",
+      "model": "IM LS9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/deba9c1757786558f7de5a8ca3dc00006412ee512104f55ed0e1f4ef7af44d05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:IM_LS9_007.jpg",
+      "sourceName": "File:IM LS9 007.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/88/IM_LS9_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:IM LS9 007.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "72113d1c873369fad41749a1317107e53e5f960f",
+      "sha256": "deba9c1757786558f7de5a8ca3dc00006412ee512104f55ed0e1f4ef7af44d05",
+      "sourceThumbnailSha256": "2d93f1ce9cbcb17c13f3ae8868fdcd2f8e93434e09eb490629ed36462a5e694f"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2467,
+  "balance_scan_offset": 2468,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 886,
+  "balance_priority_cycle": 887,
   "model_retry_after": {
-    "Q107108337": 1798343275,
     "Q26186522": 1798343295,
     "Q60771088": 1798343296,
     "Q90020491": 1798343298,
