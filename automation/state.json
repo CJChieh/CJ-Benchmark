@@ -76900,12 +76900,39 @@
       "commonsSha": "8325e05789f5e948eb90d7102108d835bdfcaef5",
       "sha256": "0bda7d9252fcca62c23e1ccd132bc05c5f0cd1fb75be6fb1a634b114302ef70e",
       "sourceThumbnailSha256": "21dea6f0cbcef7c74d96cac3639871a2dedcc77bdae74073ad33672e78b036db"
+    },
+    {
+      "id": "wc-20c6b7efff26e5a3d21ca1b75e7ecce3d3108276",
+      "vehicleId": "wd-q125491308",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Arcfox",
+      "model": "Arcfox Alpha T5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a21a089421bfacabb952d73bd2a7002ddeafa3a45a82d99a89ddfb9c825ba2e5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Showcar_Arcfox_Alpha_T5_No-plate_2024-05-24.jpg",
+      "sourceName": "File:(CHN-Guangdong) Showcar Arcfox Alpha T5 No-plate 2024-05-24.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%28CHN-Guangdong%29_Showcar_Arcfox_Alpha_T5_No-plate_2024-05-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:(CHN-Guangdong) Showcar Arcfox Alpha T5 No-plate 2024-05-24.jpg \u2014 S5A-0043 | (CHN-Guangdong) Showcar Arcfox Alpha T5 No-plate 2024-05-24 | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "20c6b7efff26e5a3d21ca1b75e7ecce3d3108276",
+      "sha256": "a21a089421bfacabb952d73bd2a7002ddeafa3a45a82d99a89ddfb9c825ba2e5",
+      "sourceThumbnailSha256": "f813695ad2de5c99aab6239e8d7dbbc6f06005a3c158372fff629ee422d2bae4"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2709,
+  "balance_scan_offset": 2713,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 982,
+  "balance_priority_cycle": 983,
   "model_retry_after": {
     "Q108377456": 1798383892,
     "Q86663388": 1798383896,
@@ -76999,7 +77026,10 @@
     "Q97171485": 1798401311,
     "Q111666705": 1798401353,
     "Q65147581": 1798401356,
-    "Q118120953": 1798401358
+    "Q118120953": 1798401358,
+    "Q97159640": 1798405412,
+    "Q108264992": 1798405415,
+    "Q121436393": 1798405416
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
