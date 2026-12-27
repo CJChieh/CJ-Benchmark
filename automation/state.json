@@ -74378,12 +74378,39 @@
       "commonsSha": "4363ac7a11df273ec4e053efdecd1b2133e25e7d",
       "sha256": "4c0fcd67b554ad6b614b242b8504cf98c8d4a34548f495c5ff76c9ac2ae3e9be",
       "sourceThumbnailSha256": "1fbbb78e53d0beb34b83c6db2647caedfb397bd73bf087278944e8b01325b081"
+    },
+    {
+      "id": "wc-1c9c1a25e6c7434cf89da1dc4aec701488fa89dd",
+      "vehicleId": "wd-q99643351",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford",
+      "model": "Ford Maverick pickup",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7537eefb99ffdecc2141696c30d47cc85363a1138e5006c3ca6a019c63fc347e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_Lariat_Pick-Up_(52805113038).jpg",
+      "sourceName": "File:2022 Ford Maverick Lariat Pick-Up (52805113038).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/eb/2022_Ford_Maverick_Lariat_Pick-Up_%2852805113038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Ford Maverick Lariat Pick-Up (52805113038).jpg \u2014 Greg Gjerdingen from Willmar, USA | 2022 Ford Maverick Lariat Pick-Up | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "1c9c1a25e6c7434cf89da1dc4aec701488fa89dd",
+      "sha256": "7537eefb99ffdecc2141696c30d47cc85363a1138e5006c3ca6a019c63fc347e",
+      "sourceThumbnailSha256": "34739f5c30b00263116c8a00dd4ce3069631450c614a9f57b4f6dec5f63c705d"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2529,
+  "balance_scan_offset": 2530,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 910,
+  "balance_priority_cycle": 911,
   "model_retry_after": {
     "Q109535581": 1798351405,
     "Q111924369": 1798351406,
