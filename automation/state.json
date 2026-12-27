@@ -72736,12 +72736,66 @@
       "commonsSha": "82cfdc31e2bf870b7a753b0d78abfa8ca79c4514",
       "sha256": "c92ca3de44a58d71dd965b8efcf924cd598d5fae50fb57155b6b0efa6a3399ca",
       "sourceThumbnailSha256": "5e5dd5f1995b490131124a91c1e96055756ab3db5e5e31e029543ac43ba3743c"
+    },
+    {
+      "id": "wc-c16c599f3b54de3bd213c88dc4cf7c413bd49a6c",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/756adcb5a4083e3e9a6e0289637f8e39bb66eaa10675c8662597e54fe1b22f5c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_2023010701.jpg",
+      "sourceName": "File:BYD Seal 2023010701.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/04/BYD_Seal_2023010701.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Seal 2023010701.jpg \u2014 Evnerd | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "c16c599f3b54de3bd213c88dc4cf7c413bd49a6c",
+      "sha256": "756adcb5a4083e3e9a6e0289637f8e39bb66eaa10675c8662597e54fe1b22f5c",
+      "sourceThumbnailSha256": "4c165feaf4f219997db1b0531cf90ca1fcc9e4a50581b625f991cc2348b9d26a"
+    },
+    {
+      "id": "wc-e9023647f160dab0a75c99c34ffb1d5bfe26ce96",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5cb3673d8a625f332ae313b341743ea2b5ea2ebdd140f0811f336e714340db25.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_006.jpg",
+      "sourceName": "File:BYD Seal 006.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8a/BYD_Seal_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Seal 006.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "e9023647f160dab0a75c99c34ffb1d5bfe26ce96",
+      "sha256": "5cb3673d8a625f332ae313b341743ea2b5ea2ebdd140f0811f336e714340db25",
+      "sourceThumbnailSha256": "23165b75ad3ca73fc4b178486aacb6dca43df475f2372319f437a175f90ae9f4"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2443,
+  "balance_scan_offset": 2445,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 876,
+  "balance_priority_cycle": 877,
   "model_retry_after": {
     "Q113380367": 1798341558,
     "Q114344844": 1798341559,
@@ -72901,7 +72955,8 @@
     "Q105975708": 1798362821,
     "Q29993764": 1798362846,
     "Q23058524": 1798362848,
-    "Q63481262": 1798362850
+    "Q63481262": 1798362850,
+    "Q85387520": 1798362880
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
