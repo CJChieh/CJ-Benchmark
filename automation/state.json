@@ -79567,12 +79567,39 @@
       "commonsSha": "b010e16ec78301d27d3a95b9d75e964764976cdb",
       "sha256": "620bd26e794e8a53189e8782f318670cc47d1d5fe6836e4b42db3e5215fe8a9c",
       "sourceThumbnailSha256": "7755086a3061da3a2d2b7631bf57871666a538a6a68f83efcf88faefbeeb41d9"
+    },
+    {
+      "id": "wc-af05607bc619671a5754445e724d68b4ab228d11",
+      "vehicleId": "wd-q54850424",
+      "editionId": null,
+      "variantId": null,
+      "brand": "McLaren",
+      "model": "McLaren 570GT",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c90c3c3160b13c12d34a3a929979d3973ef0243adcb441a18df2894afb8bd043.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2016-03-01_Geneva_Motor_Show_0957.JPG",
+      "sourceName": "File:2016-03-01 Geneva Motor Show 0957.JPG",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b5/2016-03-01_Geneva_Motor_Show_0957.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2016-03-01 Geneva Motor Show 0957.JPG \u2014 Norbert Aepli, Switzerland ( User:Noebu ) | Own work | Norbert Aepli, Switzerland | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "af05607bc619671a5754445e724d68b4ab228d11",
+      "sha256": "c90c3c3160b13c12d34a3a929979d3973ef0243adcb441a18df2894afb8bd043",
+      "sourceThumbnailSha256": "ef435f2bfe5c810115fb69ee069c5f565d2cb7630a66297bec63f4838792834a"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 2998,
+  "balance_scan_offset": 3002,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1072,
+  "balance_priority_cycle": 1073,
   "model_retry_after": {
     "Q107994801": 1798408010,
     "Q136388844": 1798408011,
@@ -79733,7 +79760,10 @@
     "Q1025222": 1798414479,
     "Q109535581": 1798428880,
     "Q55523987": 1798428933,
-    "Q29993764": 1798428935
+    "Q29993764": 1798428935,
+    "Q28064385": 1798428999,
+    "Q63636478": 1798429004,
+    "Q60747116": 1798429006
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
