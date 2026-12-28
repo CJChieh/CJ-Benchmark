@@ -80257,18 +80257,40 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.8368
       }
+    },
+    {
+      "id": "wc-67e9e96b52472bf44d3fd0e5982e184e88caa1fc",
+      "vehicleId": "wd-q137921385",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "Zeekr 8X",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/6f28d8a39c9b8010e7efd80b3eb1514237fc8251bb4fb18fd779ed3d39f93c94.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Showcar_Zeekr_8X_No-plate_2026-12-13.jpg",
+      "sourceName": "File:(CHN-Guangdong) Showcar Zeekr 8X No-plate 2026-12-13.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%28CHN-Guangdong%29_Showcar_Zeekr_8X_No-plate_2026-12-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:(CHN-Guangdong) Showcar Zeekr 8X No-plate 2026-12-13.jpg \u2014 S5A-0043 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "67e9e96b52472bf44d3fd0e5982e184e88caa1fc",
+      "sha256": "6f28d8a39c9b8010e7efd80b3eb1514237fc8251bb4fb18fd779ed3d39f93c94",
+      "sourceThumbnailSha256": "da56ab7ad4a01b13ef8d7b479ea6e892eb3bd6242715cc5a16cbdec9bbbb24dc"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3060,
+  "balance_scan_offset": 3061,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1095,
+  "balance_priority_cycle": 1096,
   "model_retry_after": {
-    "Q107108337": 1798427364,
-    "Q108377456": 1798427366,
-    "Q137921385": 1798427368,
-    "Q125491308": 1798427370,
-    "Q96472452": 1798427371,
     "Q123485459": 1798427424,
     "Q21233131": 1798427633,
     "Q30753091": 1798427636,
@@ -80420,7 +80442,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 25656,
+  "discovery_priority_cycle": 25684,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
