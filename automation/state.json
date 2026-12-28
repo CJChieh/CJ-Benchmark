@@ -80743,12 +80743,39 @@
       "commonsSha": "e4242d9aea1fbc1b0350265b04570d993e3facdb",
       "sha256": "0fb20fa9c22258428355a53a4d7fc5ac4c24d3c0452767eefe624df7ca6662d1",
       "sourceThumbnailSha256": "06de54a0ce6638605b5ce7363a39bb1a02de18e1ceccaead2563a5bc7295f812"
+    },
+    {
+      "id": "wc-cdd1f46d42aab113d6eadeeb91e2f1ac63ea84d4",
+      "vehicleId": "wd-q107185864",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen Multivan T7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/9ec82a470aff15867556f8c3711ef62a733f055d0a99570172884bb74770bbd5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Copenhagen_Sprint_for_men_on_N%C3%B8rre_All%C3%A9_2025_02.jpg",
+      "sourceName": "File:Copenhagen Sprint for men on N\u00f8rre All\u00e9 2025 02.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/90/Copenhagen_Sprint_for_men_on_N%C3%B8rre_All%C3%A9_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Copenhagen Sprint for men on N\u00f8rre All\u00e9 2025 02.jpg \u2014 Leif J\u00f8rgensen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "cdd1f46d42aab113d6eadeeb91e2f1ac63ea84d4",
+      "sha256": "9ec82a470aff15867556f8c3711ef62a733f055d0a99570172884bb74770bbd5",
+      "sourceThumbnailSha256": "1c20194e18a424b0d7ea6bad95faf55855e287b2575d99a874e2d169c5b780b8"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 3115,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1117,
+  "balance_priority_cycle": 1118,
   "model_retry_after": {
     "Q44954423": 1798428543,
     "Q105975708": 1798428683,
@@ -80913,11 +80940,13 @@
     "Q106553049": 1798450095,
     "Q122700951": 1798450097,
     "Q106793330": 1798450098,
-    "Q120278400": 1798450100
+    "Q120278400": 1798450100,
+    "Q122774173": 1798450121,
+    "Q127874036": 1798450122
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 26052,
+  "discovery_priority_cycle": 26076,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -81058,7 +81087,7 @@
   "v20_lanes": {
     "subclass-2020+": {
       "cursor": "",
-      "until": 1798428481
+      "until": 1798450125
     },
     "category-2015-19": {
       "cursor": "",
@@ -81078,7 +81107,7 @@
     },
     "nested-2020+": {
       "cursor": "",
-      "until": 1798428481
+      "until": 1798450125
     },
     "category-2020+": {
       "cursor": "Q120309331",
