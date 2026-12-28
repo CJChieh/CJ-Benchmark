@@ -80932,12 +80932,39 @@
       "commonsSha": "4559fca0a0b33af15a5851ceb7fdb982ca417635",
       "sha256": "d47cbf7bbdbfd5dc379d263c8b6f329731a886cf7ba3a3ede17e5058c5048ac7",
       "sourceThumbnailSha256": "403b387af75b402f5541ab0b3beab5389592ba8b0d708e3818c2fc6d63219b16"
+    },
+    {
+      "id": "wc-7dee39928c47f3575b6db56b514a4a0f17c67e83",
+      "vehicleId": "wd-q116044540",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f4b1bb4edf69d72bbce97eff274aff1b3bf02e14de19eaf53fb014ca73a7a4e5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_Auto_Zuerich_2023_1X7A1032.jpg",
+      "sourceName": "File:Volkswagen ID.7 Auto Zuerich 2023 1X7A1032.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Volkswagen_ID.7_Auto_Zuerich_2023_1X7A1032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID.7 Auto Zuerich 2023 1X7A1032.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "7dee39928c47f3575b6db56b514a4a0f17c67e83",
+      "sha256": "f4b1bb4edf69d72bbce97eff274aff1b3bf02e14de19eaf53fb014ca73a7a4e5",
+      "sourceThumbnailSha256": "784dab34a3cc490f4d2a19a8fbeac4d6ecd9b62a6c7217ae20bb1e9ea85a8a2f"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3126,
+  "balance_scan_offset": 3127,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1123,
+  "balance_priority_cycle": 1124,
   "model_retry_after": {
     "Q55523987": 1798428933,
     "Q29993764": 1798428935,
@@ -81100,7 +81127,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 26216,
+  "discovery_priority_cycle": 26244,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
