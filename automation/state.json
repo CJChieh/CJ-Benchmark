@@ -1,5 +1,5 @@
 {
-  "cursor": "Q74955156",
+  "cursor": "Q97370281",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -82255,12 +82255,39 @@
       "commonsSha": "8bffc7f7d4be8e08f6b62ca29c08127f5a0c49a9",
       "sha256": "f2566ff47b6c6fbbbbe6645fe50e2816e3a88b0d80c4be29e45a48883529a55e",
       "sourceThumbnailSha256": "e65636cceaf925a63bd4cb7c280dd288b5647ed7647e82f98e8c30bbb89a9ad0"
+    },
+    {
+      "id": "wc-bd725dae6cd0ad3d1766eb221f2a6e12d0716d9b",
+      "vehicleId": "wd-q54850424",
+      "editionId": null,
+      "variantId": null,
+      "brand": "McLaren",
+      "model": "McLaren 570GT",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/6ffff6f4cde6be4277b1bb2951a41d9f1576568fd7024015ecc48cf8966315d1.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2016-03-01_Geneva_Motor_Show_G129.JPG",
+      "sourceName": "File:2016-03-01 Geneva Motor Show G129.JPG",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6c/2016-03-01_Geneva_Motor_Show_G129.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2016-03-01 Geneva Motor Show G129.JPG \u2014 Ghoster | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "bd725dae6cd0ad3d1766eb221f2a6e12d0716d9b",
+      "sha256": "6ffff6f4cde6be4277b1bb2951a41d9f1576568fd7024015ecc48cf8966315d1",
+      "sourceThumbnailSha256": "89f720231adc7ff104c76df1aaeab940095c7b1f6d2aaea8430061eac51bf094"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3262,
+  "balance_scan_offset": 3264,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1171,
+  "balance_priority_cycle": 1172,
   "model_retry_after": {
     "Q63036057": 1798470816,
     "Q64019734": 1798470817,
@@ -82341,11 +82368,12 @@
     "Q133829013": 1798484997,
     "Q134455869": 1798484998,
     "Q137579308": 1798484999,
-    "Q140322232": 1798485000
+    "Q140322232": 1798485000,
+    "Q24514423": 1798485023
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 28696,
+  "discovery_priority_cycle": 28724,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -82525,12 +82553,12 @@
       "until": 1798473510
     },
     "direct-2015-19": {
-      "cursor": "Q74955156",
-      "until": 0
+      "cursor": "",
+      "until": 1798485027
     },
     "subclass-2015-19": {
       "cursor": "",
-      "until": 1798459867
+      "until": 1798485027
     }
   },
   "v20_initial_positions": [
