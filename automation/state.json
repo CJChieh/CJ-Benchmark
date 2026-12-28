@@ -81687,9 +81687,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/6b2d3c01be20a9b38a83f7b8dba59a88913c74c484f1619cf17cab16ba308469.webp",
       "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ID.4_CROZZ_China_(6).jpg",
@@ -81701,7 +81701,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "522397cb77ee9e565e625b36f7e2dbbd151ebec5",
       "sha256": "6b2d3c01be20a9b38a83f7b8dba59a88913c74c484f1619cf17cab16ba308469",
-      "sourceThumbnailSha256": "1052fe5ed2f72e1021bbccbbbe4c48e4b115a19a873355da02c44413908942be"
+      "sourceThumbnailSha256": "1052fe5ed2f72e1021bbccbbbe4c48e4b115a19a873355da02c44413908942be",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.6952
+      }
     },
     {
       "id": "wc-bdc81911bbed3de01a13b6b7fb677b8c87a9caa7",
@@ -81714,9 +81724,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Front view"
       ],
-      "detail": "Unclassified",
+      "detail": "Front view",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/447d852e233a38f00191f5a9f418e64e069ffacd0a1cf740570bcca7a0afb5d5.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ford_Focus_demonstrater.jpg",
@@ -81728,7 +81739,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "bdc81911bbed3de01a13b6b7fb677b8c87a9caa7",
       "sha256": "447d852e233a38f00191f5a9f418e64e069ffacd0a1cf740570bcca7a0afb5d5",
-      "sourceThumbnailSha256": "4c90c8be8882f216a7fb63257a5a724a40d2f8d019c6dd728e1c2634b3fd12ad"
+      "sourceThumbnailSha256": "4c90c8be8882f216a7fb63257a5a724a40d2f8d019c6dd728e1c2634b3fd12ad",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9016
+      }
     },
     {
       "id": "wc-066838556ac86fa0c4f84068a0e57c49d95948b5",
@@ -81741,9 +81762,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Front view"
       ],
-      "detail": "Unclassified",
+      "detail": "Front view",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/a4d86af63763eba190de182e8ececbb2929757a8a2d9ee302c792aa92cb1ff6d.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ford_Focus_Ambiente_.jpg",
@@ -81755,7 +81777,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "066838556ac86fa0c4f84068a0e57c49d95948b5",
       "sha256": "a4d86af63763eba190de182e8ececbb2929757a8a2d9ee302c792aa92cb1ff6d",
-      "sourceThumbnailSha256": "a1f7fbf9609df04de2bc6a1ba806afa546262a750eabcdb096a655206808da45"
+      "sourceThumbnailSha256": "a1f7fbf9609df04de2bc6a1ba806afa546262a750eabcdb096a655206808da45",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9378
+      }
     }
   ],
   "modern_last_action": "enrich",
