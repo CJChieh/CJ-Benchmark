@@ -80158,9 +80158,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/1874317daf0165eb3f3519862a735dd40e741db07825a4985854ae79daf6a983.webp",
       "source": "https://commons.wikimedia.org/wiki/File:2018_Ford_Focus_Titanium_X_1.0.jpg",
@@ -80172,7 +80172,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "e0c6b41ec1a639e898ec306dc246c2a071449c85",
       "sha256": "1874317daf0165eb3f3519862a735dd40e741db07825a4985854ae79daf6a983",
-      "sourceThumbnailSha256": "1b391071237654f1ef005d94fa4dd6e5554f24da9fc4f4aebefc8818751d2377"
+      "sourceThumbnailSha256": "1b391071237654f1ef005d94fa4dd6e5554f24da9fc4f4aebefc8818751d2377",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8819
+      }
     },
     {
       "id": "wc-238f56746dbed140ab56d406104373bc8fd607e1",
@@ -80185,9 +80195,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/87a78727b7e73be1dbaef350058dd47436590ac7efe884915ea0e29df7b19ff6.webp",
       "source": "https://commons.wikimedia.org/wiki/File:2019_Ford_Focus_Zetec_1.0_(1).jpg",
@@ -80199,7 +80209,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "238f56746dbed140ab56d406104373bc8fd607e1",
       "sha256": "87a78727b7e73be1dbaef350058dd47436590ac7efe884915ea0e29df7b19ff6",
-      "sourceThumbnailSha256": "3897b81bb4011fc3cae8ee5e80ec73816b7f0ce1f65eede6426e89e9c76ef11d"
+      "sourceThumbnailSha256": "3897b81bb4011fc3cae8ee5e80ec73816b7f0ce1f65eede6426e89e9c76ef11d",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9655
+      }
     },
     {
       "id": "wc-cacfa1a59a18ecc3d263f622bff796f62dfc8b5f",
@@ -80212,9 +80232,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/ff4958efc78f5f0388b54129d6078d5447acce87a17cd81a6eb85fd4ee5c15af.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.4_Crozz_001.jpg",
@@ -80226,7 +80246,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "cacfa1a59a18ecc3d263f622bff796f62dfc8b5f",
       "sha256": "ff4958efc78f5f0388b54129d6078d5447acce87a17cd81a6eb85fd4ee5c15af",
-      "sourceThumbnailSha256": "eeec40a3e876186e6e7d88173db7794bae6a9ea5bc282ddfe3928e7d7c975ec2"
+      "sourceThumbnailSha256": "eeec40a3e876186e6e7d88173db7794bae6a9ea5bc282ddfe3928e7d7c975ec2",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8368
+      }
     }
   ],
   "modern_last_action": "enrich",
