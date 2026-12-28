@@ -82336,12 +82336,39 @@
       "commonsSha": "2732cb32db7f8698ef4d5691b59e71ddfced2d95",
       "sha256": "418a06df4a8a1c0a32dcdf459691a255d358d3e9ca6705b333f297965c1fb66a",
       "sourceThumbnailSha256": "196064bdb44611f0a35e86a939c32faab4293f7f847539f26e2ecb8a7fa7d34a"
+    },
+    {
+      "id": "wc-f016e8626105ad1c7fbe4786657cdffe808ab3a9",
+      "vehicleId": "wd-q63481262",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Chevrolet",
+      "model": "Chevrolet Monza China",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e7aac3d589c643a1d1753354d41c8eca80ac220e72ca6475031a6c3a6335e4a0.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:CHEVROLET_MONZA_(CHINA)_(2).jpg",
+      "sourceName": "File:CHEVROLET MONZA (CHINA) (2).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/1b/CHEVROLET_MONZA_%28CHINA%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:CHEVROLET MONZA (CHINA) (2).jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f016e8626105ad1c7fbe4786657cdffe808ab3a9",
+      "sha256": "e7aac3d589c643a1d1753354d41c8eca80ac220e72ca6475031a6c3a6335e4a0",
+      "sourceThumbnailSha256": "13e5306572a7073ec540ed8acc4388b43a3acbc44abeb6e7fe35db227a5e282f"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3275,
+  "balance_scan_offset": 3278,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1175,
+  "balance_priority_cycle": 1176,
   "model_retry_after": {
     "Q63036057": 1798470816,
     "Q64019734": 1798470817,
@@ -82432,11 +82459,13 @@
     "Q122774173": 1798485079,
     "Q135412223": 1798485080,
     "Q135557750": 1798485117,
-    "Q137921385": 1798485118
+    "Q137921385": 1798485118,
+    "Q106628175": 1798485138,
+    "Q61986597": 1798485142
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 28736,
+  "discovery_priority_cycle": 28764,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
