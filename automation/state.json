@@ -81148,12 +81148,39 @@
       "commonsSha": "e9e1671c29fc77f033769aa26aaddc08c53b80a5",
       "sha256": "780d9084eeaf6854c5ec64ce2f7fd29aab8872b492345baeef85dd64e45ffeb2",
       "sourceThumbnailSha256": "31923d6f84d13281c343c6d1db1600ec4247cfab646adb4d600b63106a354935"
+    },
+    {
+      "id": "wc-4a882cd92b78cceda6208bcec9c94f3947e16c72",
+      "vehicleId": "wd-q124796254",
+      "editionId": null,
+      "variantId": null,
+      "brand": "GAC Toyota",
+      "model": "GAC-Toyota iA5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f223d8acbfaf9d5d313f81072d3b0d3658f3e475d125f12a657b81d2eb457103.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:GAC-Toyota_iA5_facelift_001.jpg",
+      "sourceName": "File:GAC-Toyota iA5 facelift 001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/85/GAC-Toyota_iA5_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:GAC-Toyota iA5 facelift 001.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "4a882cd92b78cceda6208bcec9c94f3947e16c72",
+      "sha256": "f223d8acbfaf9d5d313f81072d3b0d3658f3e475d125f12a657b81d2eb457103",
+      "sourceThumbnailSha256": "1a74559af24f4a5c8635990e49e437c4eb08669adc9c9fbbb7ded5c5bfb59258"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 3138,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1131,
+  "balance_priority_cycle": 1132,
   "model_retry_after": {
     "Q107994801": 1798429674,
     "Q136388844": 1798429675,
@@ -81322,7 +81349,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 26412,
+  "discovery_priority_cycle": 26440,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
