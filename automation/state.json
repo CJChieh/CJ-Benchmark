@@ -82741,12 +82741,39 @@
       "commonsSha": "c9ed6571e1932fc82deed30126ef3bf0fd25cb61",
       "sha256": "7e03481aaa48db2f8e8bdc46e28d5b15ff17ce61a32967feec8a3bd8c27bbf0e",
       "sourceThumbnailSha256": "d36cfa0ac6e590b64186d08d934f9fc845994f8873729bee1c9f9c2c50c81ad9"
+    },
+    {
+      "id": "wc-9b566ce694962218a25bc7a4832d24bcb7672df4",
+      "vehicleId": "taycan",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Porsche",
+      "model": "Taycan",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric sports car",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/90524b8c1a90e37c2b8f81e4d9ad99fe1f7accda4b63676205c52dc54c0b87c4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_IMG_3887.jpg",
+      "sourceName": "File:Porsche Taycan IMG 3887.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Porsche_Taycan_IMG_3887.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Porsche Taycan IMG 3887.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "9b566ce694962218a25bc7a4832d24bcb7672df4",
+      "sha256": "90524b8c1a90e37c2b8f81e4d9ad99fe1f7accda4b63676205c52dc54c0b87c4",
+      "sourceThumbnailSha256": "b20b1345f4bdbc82a378486341ed03ad28043ee1f5d37e8a207a14fe2c4d09b8"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3298,
+  "balance_scan_offset": 3302,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1186,
+  "balance_priority_cycle": 1187,
   "model_retry_after": {
     "Q63036057": 1798470816,
     "Q64019734": 1798470817,
@@ -82849,7 +82876,10 @@
     "Q124471809": 1798485310,
     "Q106793330": 1798485312,
     "Q114414285": 1798485358,
-    "Q114840014": 1798485378
+    "Q114840014": 1798485378,
+    "Q110184725": 1798485405,
+    "Q127874036": 1798485406,
+    "Q116044540": 1798485409
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
