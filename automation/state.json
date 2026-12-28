@@ -82471,12 +82471,39 @@
       "commonsSha": "b52d719232440e47d98d3c7c2e36822d3df57b07",
       "sha256": "197f0436ef5941af537da5e3d6336a2ce2ee78b0d37e2553c9152c26289a8465",
       "sourceThumbnailSha256": "511a240bbe72eb8a1f9cefa14f2ab78ff83f15e0ef72c0787128bb8e6d349b7d"
+    },
+    {
+      "id": "wc-e35a034599c596788c77d0b808a17a143703f041",
+      "vehicleId": "wd-q45273105",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Aspark",
+      "model": "Aspark Owl",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/83783871b8c8d701ec113df397eaad43c85edbff00051c6dcc653797f52d1a99.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aspark_Owl_-_Mondial_de_l%27Automobile_de_Paris_2018_-_002.jpg",
+      "sourceName": "File:Aspark Owl - Mondial de l'Automobile de Paris 2018 - 002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/57/Aspark_Owl_-_Mondial_de_l%27Automobile_de_Paris_2018_-_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Aspark Owl - Mondial de l'Automobile de Paris 2018 - 002.jpg \u2014 Thesupermat | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "e35a034599c596788c77d0b808a17a143703f041",
+      "sha256": "83783871b8c8d701ec113df397eaad43c85edbff00051c6dcc653797f52d1a99",
+      "sourceThumbnailSha256": "52fd3bfed624e4a53a7b5e67cf73a8e2e856cfde632d836b53a4902f439eb0a9"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3282,
+  "balance_scan_offset": 3285,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1179,
+  "balance_priority_cycle": 1180,
   "model_retry_after": {
     "Q63036057": 1798470816,
     "Q64019734": 1798470817,
@@ -82570,11 +82597,13 @@
     "Q137921385": 1798485118,
     "Q106628175": 1798485138,
     "Q61986597": 1798485142,
-    "Q126855590": 1798485167
+    "Q126855590": 1798485167,
+    "Q16944129": 1798485232,
+    "Q54850424": 1798485234
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 28792,
+  "discovery_priority_cycle": 28820,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
