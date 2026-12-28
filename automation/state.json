@@ -83023,12 +83023,66 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9114
       }
+    },
+    {
+      "id": "wc-9d5894dc5338d774db663aac8fb6f97635b6ec16",
+      "vehicleId": "wd-q110184725",
+      "editionId": null,
+      "variantId": null,
+      "brand": "NIO",
+      "model": "ET5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e3f86cc42913df28443f33df960d11dc452ec5db920766a191c9de3b5a096c9e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:NIO_Power_Swap_Station_3.0_Demo_at_Auto_Guangzhou_2023_20231126.jpg",
+      "sourceName": "File:NIO Power Swap Station 3.0 Demo at Auto Guangzhou 2023 20231126.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/17/NIO_Power_Swap_Station_3.0_Demo_at_Auto_Guangzhou_2023_20231126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:NIO Power Swap Station 3.0 Demo at Auto Guangzhou 2023 20231126.jpg \u2014 Tim Wu | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "9d5894dc5338d774db663aac8fb6f97635b6ec16",
+      "sha256": "e3f86cc42913df28443f33df960d11dc452ec5db920766a191c9de3b5a096c9e",
+      "sourceThumbnailSha256": "80f086e3173d0e7d86fab2c1d0520e73957a9b500986abf4c2c7f3b1f86f643d"
+    },
+    {
+      "id": "wc-cde1a2b99b6001a6f055b15c4cfabca14b7f9ba5",
+      "vehicleId": "wd-q110184725",
+      "editionId": null,
+      "variantId": null,
+      "brand": "NIO",
+      "model": "ET5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/6899d14b8f889621c5a7e9e82ddc1eebca544645208076bf0f063ad237f54c06.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nio_ET5,_EMS_2023,_Essen_(P1160778).jpg",
+      "sourceName": "File:Nio ET5, EMS 2023, Essen (P1160778).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Nio_ET5%2C_EMS_2023%2C_Essen_%28P1160778%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Nio ET5, EMS 2023, Essen (P1160778).jpg \u2014 MB-one | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "cde1a2b99b6001a6f055b15c4cfabca14b7f9ba5",
+      "sha256": "6899d14b8f889621c5a7e9e82ddc1eebca544645208076bf0f063ad237f54c06",
+      "sourceThumbnailSha256": "48de9b28d16da7f151b8769ebf0f24117a46da2822642be88e30388cc0d1d719"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3329,
+  "balance_scan_offset": 3331,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1192,
+  "balance_priority_cycle": 1193,
   "model_retry_after": {
     "Q127604610": 1798487739,
     "Q106859601": 1798487741,
@@ -83051,7 +83105,8 @@
     "Q105340427": 1798507110,
     "Q56319401": 1798507111,
     "Q124790537": 1798507117,
-    "Q125251713": 1798507118
+    "Q125251713": 1798507118,
+    "Q110123748": 1798507151
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
