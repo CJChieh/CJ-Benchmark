@@ -82768,12 +82768,39 @@
       "commonsSha": "9b566ce694962218a25bc7a4832d24bcb7672df4",
       "sha256": "90524b8c1a90e37c2b8f81e4d9ad99fe1f7accda4b63676205c52dc54c0b87c4",
       "sourceThumbnailSha256": "b20b1345f4bdbc82a378486341ed03ad28043ee1f5d37e8a207a14fe2c4d09b8"
+    },
+    {
+      "id": "wc-026435e91868561c961c09371da6c3226c7d4a0a",
+      "vehicleId": "wd-q130527663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "XPeng P7+",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/ef992958eb500cafb074aeca2daa05288b9080a091ed5d3b5fc14a0e90c09e74.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7%2B_IAA_2025_DSC_2059_(cropped).jpg",
+      "sourceName": "File:XPeng P7+ IAA 2025 DSC 2059 (cropped).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a0/XPeng_P7%2B_IAA_2025_DSC_2059_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng P7+ IAA 2025 DSC 2059 (cropped).jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "026435e91868561c961c09371da6c3226c7d4a0a",
+      "sha256": "ef992958eb500cafb074aeca2daa05288b9080a091ed5d3b5fc14a0e90c09e74",
+      "sourceThumbnailSha256": "464865785f295a0bd836f338e7e88f1741d2b0550fa3e0f477facfa4bba9ae8a"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3314,
+  "balance_scan_offset": 3317,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1189,
+  "balance_priority_cycle": 1190,
   "model_retry_after": {
     "Q63036057": 1798470816,
     "Q64019734": 1798470817,
@@ -82891,11 +82918,13 @@
     "Q127425702": 1798487742,
     "Q122780476": 1798487742,
     "Q124302862": 1798487743,
-    "Q130223132": 1798487745
+    "Q130223132": 1798487745,
+    "Q106553049": 1798487786,
+    "Q114257197": 1798487788
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 28960,
+  "discovery_priority_cycle": 28988,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
