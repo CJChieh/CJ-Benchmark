@@ -82201,12 +82201,66 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9655
       }
+    },
+    {
+      "id": "wc-6a8cc63aa59e9b180981255c1045e8b44f17d142",
+      "vehicleId": "wd-q106553049",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "001",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/df5e6017e29ef955aa13c985a475440161e9bb4ac6f7231c536ac0a539adc722.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeekr_001_IMG005.jpg",
+      "sourceName": "File:Zeekr 001 IMG005.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Zeekr_001_IMG005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Zeekr 001 IMG005.jpg \u2014 Zotyefan | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6a8cc63aa59e9b180981255c1045e8b44f17d142",
+      "sha256": "df5e6017e29ef955aa13c985a475440161e9bb4ac6f7231c536ac0a539adc722",
+      "sourceThumbnailSha256": "71032d001d59629ced2dae3472cfb60be3a74b3ef54be2d22d2e894b74fbb925"
+    },
+    {
+      "id": "wc-8bffc7f7d4be8e08f6b62ca29c08127f5a0c49a9",
+      "vehicleId": "wd-q106553049",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "001",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f2566ff47b6c6fbbbbe6645fe50e2816e3a88b0d80c4be29e45a48883529a55e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeekr_001_IMG006.jpg",
+      "sourceName": "File:Zeekr 001 IMG006.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Zeekr_001_IMG006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Zeekr 001 IMG006.jpg \u2014 Zotyefan | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "8bffc7f7d4be8e08f6b62ca29c08127f5a0c49a9",
+      "sha256": "f2566ff47b6c6fbbbbe6645fe50e2816e3a88b0d80c4be29e45a48883529a55e",
+      "sourceThumbnailSha256": "e65636cceaf925a63bd4cb7c280dd288b5647ed7647e82f98e8c30bbb89a9ad0"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3257,
+  "balance_scan_offset": 3262,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1170,
+  "balance_priority_cycle": 1171,
   "model_retry_after": {
     "Q63036057": 1798470816,
     "Q64019734": 1798470817,
@@ -82283,7 +82337,11 @@
     "Q113960878": 1798484953,
     "Q130526133": 1798484955,
     "Q85793017": 1798484957,
-    "Q112631422": 1798484958
+    "Q112631422": 1798484958,
+    "Q133829013": 1798484997,
+    "Q134455869": 1798484998,
+    "Q137579308": 1798484999,
+    "Q140322232": 1798485000
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
