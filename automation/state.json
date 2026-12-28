@@ -1,5 +1,5 @@
 {
-  "cursor": "Q97370281",
+  "cursor": "Q125251713",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -80662,17 +80662,67 @@
       "commonsSha": "08ec9fa8324d5d393670d00ede7dad03c5a49e89",
       "sha256": "e00d99ac75cf416f11cde0935840a96f1d899aa569f61cfac2b9863ae0e75922",
       "sourceThumbnailSha256": "e2422f0ff957663ee6c6a2dfc050549e342038095094a424e3814b066f9094a7"
+    },
+    {
+      "id": "wc-d938ed0f11c0b097c47f2edf43ec3d8174765ea9",
+      "vehicleId": "wd-q48756503",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Clio V",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4b6cf81973e496067bd2ea1d5f8dc2f28fa45f3ebcea8d6b02daf6cc0b975231.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2014_DAF_CF_440_Euro_6_Car_Transporter.jpg",
+      "sourceName": "File:2014 DAF CF 440 Euro 6 Car Transporter.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/dc/2014_DAF_CF_440_Euro_6_Car_Transporter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2014 DAF CF 440 Euro 6 Car Transporter.jpg \u2014 Vauxford | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d938ed0f11c0b097c47f2edf43ec3d8174765ea9",
+      "sha256": "4b6cf81973e496067bd2ea1d5f8dc2f28fa45f3ebcea8d6b02daf6cc0b975231",
+      "sourceThumbnailSha256": "21e2ffa3d8c55384e352338f728804100c37ddb6e53ed13b103323cc3c65a88d"
+    },
+    {
+      "id": "wc-7bb6537df1e647d6333bbd4fa5bf89394728f8e6",
+      "vehicleId": "wd-q48756503",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Clio V",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e38251975597454e0c2e40bc9d15907f0ebacb1098b4aa004dfeed5422fa4551.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_Renault_Clio_Iconic_TCE_1.0.jpg",
+      "sourceName": "File:2019 Renault Clio Iconic TCE 1.0.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/13/2019_Renault_Clio_Iconic_TCE_1.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2019 Renault Clio Iconic TCE 1.0.jpg \u2014 Vauxford | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "7bb6537df1e647d6333bbd4fa5bf89394728f8e6",
+      "sha256": "e38251975597454e0c2e40bc9d15907f0ebacb1098b4aa004dfeed5422fa4551",
+      "sourceThumbnailSha256": "c380417d7f34a54d42b6bd7b8348dad48e2f735258c874c979adf517162c7f4f"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 3110,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1115,
+  "balance_priority_cycle": 1116,
   "model_retry_after": {
-    "Q122774173": 1798428447,
-    "Q122700951": 1798428448,
-    "Q106793330": 1798428450,
-    "Q120278400": 1798428452,
     "Q107185864": 1798428473,
     "Q127874036": 1798428474,
     "Q44954423": 1798428543,
@@ -80832,11 +80882,13 @@
     "Q113288890": 1798449976,
     "Q60965166": 1798450001,
     "Q110184725": 1798450034,
-    "Q109654007": 1798450038
+    "Q109654007": 1798450038,
+    "Q124790537": 1798450074,
+    "Q125251713": 1798450075
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 26048,
+  "discovery_priority_cycle": 26052,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -80993,7 +81045,7 @@
     },
     "brand-2015-19": {
       "cursor": "",
-      "until": 1798428361
+      "until": 1798450069
     },
     "nested-2020+": {
       "cursor": "",
