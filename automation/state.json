@@ -80851,12 +80851,39 @@
       "commonsSha": "62b0ec4fb6cd5f717dee83d928032e6d80aa7b53",
       "sha256": "e185cdbbb009848393338eb684c217ca922325f54e319a560e06d83838607f07",
       "sourceThumbnailSha256": "4445c00f0cbc833c99441b555f3686727bebbdc974c7fe0b6459415d2a4df552"
+    },
+    {
+      "id": "wc-415a17fc731704a85f1ee0981ea3a2777270af7e",
+      "vehicleId": "wd-q126855590",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Avatr Technology",
+      "model": "Avatr 07",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/afef498374b53c7d6ecf1bb3787ca35e464a994e97a8a833a21d501942ddd7d7.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:(CHN-Guangxi)_Showcar_Avatr_07L_No-plate_2026-12-26.jpg",
+      "sourceName": "File:(CHN-Guangxi) Showcar Avatr 07L No-plate 2026-12-26.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/65/%28CHN-Guangxi%29_Showcar_Avatr_07L_No-plate_2026-12-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:(CHN-Guangxi) Showcar Avatr 07L No-plate 2026-12-26.jpg \u2014 S5A-0043 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "415a17fc731704a85f1ee0981ea3a2777270af7e",
+      "sha256": "afef498374b53c7d6ecf1bb3787ca35e464a994e97a8a833a21d501942ddd7d7",
+      "sourceThumbnailSha256": "ea8e6ba594c825fd978fb7dedf648491a9bb25359acfc0aeceaf3e53bb6225ab"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3122,
+  "balance_scan_offset": 3125,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1121,
+  "balance_priority_cycle": 1122,
   "model_retry_after": {
     "Q111924369": 1798428876,
     "Q120562322": 1798428878,
@@ -81016,11 +81043,13 @@
     "Q61986597": 1798450351,
     "Q21207407": 1798450352,
     "Q23058524": 1798450354,
-    "Q113380367": 1798450355
+    "Q113380367": 1798450355,
+    "Q105975708": 1798450451,
+    "Q114344844": 1798450452
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 26188,
+  "discovery_priority_cycle": 26216,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
