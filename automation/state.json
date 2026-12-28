@@ -81121,14 +81121,40 @@
       "commonsSha": "dc3a19d2784b890c8b1349d3cb5e78ce74a404c5",
       "sha256": "ca40adb9bd89a219f0b532bcafada2bf01843e0382d6056e3c411178ea6b0d87",
       "sourceThumbnailSha256": "0750a10be3de4fb10118d43d6cf7b40634b16720f0886091a6d1f50fe476f0a1"
+    },
+    {
+      "id": "wc-e9e1671c29fc77f033769aa26aaddc08c53b80a5",
+      "vehicleId": "wd-q29578348",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Luxgen",
+      "model": "Luxgen U5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/780d9084eeaf6854c5ec64ce2f7fd29aab8872b492345baeef85dd64e45ffeb2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:LUXGEN_U5_China(2).jpg",
+      "sourceName": "File:LUXGEN U5 China(2).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/83/LUXGEN_U5_China%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:LUXGEN U5 China(2).jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "e9e1671c29fc77f033769aa26aaddc08c53b80a5",
+      "sha256": "780d9084eeaf6854c5ec64ce2f7fd29aab8872b492345baeef85dd64e45ffeb2",
+      "sourceThumbnailSha256": "31923d6f84d13281c343c6d1db1600ec4247cfab646adb4d600b63106a354935"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 3138,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1130,
+  "balance_priority_cycle": 1131,
   "model_retry_after": {
-    "Q45273105": 1798429209,
     "Q107994801": 1798429674,
     "Q136388844": 1798429675,
     "Q31836809": 1798429676,
@@ -81291,7 +81317,8 @@
     "Q120562322": 1798450703,
     "Q60747116": 1798450704,
     "Q55523987": 1798450706,
-    "Q29993764": 1798450707
+    "Q29993764": 1798450707,
+    "Q63481262": 1798450838
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
