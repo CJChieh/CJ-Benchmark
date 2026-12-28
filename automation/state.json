@@ -81815,12 +81815,39 @@
       "commonsSha": "81cec90789f0cb6d027d67e907cdf2c83577a8bf",
       "sha256": "67c08a13178e6ae2865f8c74b62d8443205c0c6cf55745a6756cb9caa9a3aa50",
       "sourceThumbnailSha256": "ced86646ff5fe41e0c44a8d5cf39bbdd84c3d5180436e2ca6c76251358e9a3e7"
+    },
+    {
+      "id": "wc-e07620397ecee0eac1154c9d703ddd1790989c57",
+      "vehicleId": "wd-q99342695",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f368fea1e7410e6558cbe49cc634f8c0c6e605b15f7317ecfb08eef3b634193e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_NY_Auto_Show_April_51.jpg",
+      "sourceName": "File:2023 NY Auto Show April 51.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/fd/2023_NY_Auto_Show_April_51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2023 NY Auto Show April 51.jpg \u2014 SeichanGant | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "e07620397ecee0eac1154c9d703ddd1790989c57",
+      "sha256": "f368fea1e7410e6558cbe49cc634f8c0c6e605b15f7317ecfb08eef3b634193e",
+      "sourceThumbnailSha256": "e6e1f1fc86d483d3332e1b51c1bc1a3aeea92c62ca97a77cd93c02a9fcd1b5f0"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3212,
+  "balance_scan_offset": 3213,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1157,
+  "balance_priority_cycle": 1158,
   "model_retry_after": {
     "Q106069882": 1798449875,
     "Q104872169": 1798449877,
@@ -81946,7 +81973,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 28512,
+  "discovery_priority_cycle": 28540,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
