@@ -1,5 +1,5 @@
 {
-  "cursor": "Q142393756",
+  "cursor": "Q74955156",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -83094,27 +83094,40 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.8731
       }
+    },
+    {
+      "id": "wc-b9dbbab0c7944007b1b40c65c997c2a54a641723",
+      "vehicleId": "wd-q63481262",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Chevrolet",
+      "model": "Chevrolet Monza China",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/ef7f0ab40d1e9167f1f83f95f12fa50dd23d40a66db5d3102d7f1b989f2f1e04.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Monza_facelift_001.jpg",
+      "sourceName": "File:Chevrolet Monza facelift 001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Chevrolet_Monza_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Chevrolet Monza facelift 001.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "b9dbbab0c7944007b1b40c65c997c2a54a641723",
+      "sha256": "ef7f0ab40d1e9167f1f83f95f12fa50dd23d40a66db5d3102d7f1b989f2f1e04",
+      "sourceThumbnailSha256": "c70c94b94f03fd827b132f382f2e35d34c30a4abb447a381607bf6865f732520"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3343,
+  "balance_scan_offset": 3347,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1195,
+  "balance_priority_cycle": 1196,
   "model_retry_after": {
-    "Q127604610": 1798487739,
-    "Q106859601": 1798487741,
-    "Q127425702": 1798487742,
-    "Q122780476": 1798487742,
-    "Q124302862": 1798487743,
-    "Q130223132": 1798487745,
-    "Q106553049": 1798487786,
-    "Q114257197": 1798487788,
-    "Q107185864": 1798487815,
-    "Q125491308": 1798487817,
-    "Q107938216": 1798487819,
-    "Q134112843": 1798487820,
-    "Q107357059": 1798487821,
-    "Q96337308": 1798487823,
     "Q64019734": 1798507100,
     "Q21207407": 1798507102,
     "Q107571089": 1798507106,
@@ -83144,11 +83157,14 @@
     "Q125739580": 1798509198,
     "Q126689651": 1798509198,
     "Q126689657": 1798509199,
-    "Q135532758": 1798509199
+    "Q135532758": 1798509199,
+    "Q60771088": 1798514793,
+    "Q24732059": 1798514795,
+    "Q31836809": 1798514796
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 29027,
+  "discovery_priority_cycle": 29032,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -83325,11 +83341,11 @@
     },
     "nested-2015-19": {
       "cursor": "",
-      "until": 1798473510
+      "until": 1798514800
     },
     "direct-2015-19": {
-      "cursor": "",
-      "until": 1798485027
+      "cursor": "Q74955156",
+      "until": 0
     },
     "subclass-2015-19": {
       "cursor": "",
@@ -83340,5 +83356,5 @@
     "Q24732059",
     "Q99643351"
   ],
-  "search_backoff_until": 1798489336
+  "search_backoff_until": 1798494993
 }
