@@ -82498,12 +82498,39 @@
       "commonsSha": "e35a034599c596788c77d0b808a17a143703f041",
       "sha256": "83783871b8c8d701ec113df397eaad43c85edbff00051c6dcc653797f52d1a99",
       "sourceThumbnailSha256": "52fd3bfed624e4a53a7b5e67cf73a8e2e856cfde632d836b53a4902f439eb0a9"
+    },
+    {
+      "id": "wc-2c67b9318b19e60f4e2e3b08b5cc712afc9dbf0c",
+      "vehicleId": "wd-q116044540",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.7",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/35ca6863cd1e41a2cb59e389459e9e30b0e6b099569337510627673047f2129c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_IAA_2023_1X7A0307.jpg",
+      "sourceName": "File:Volkswagen ID.7 IAA 2023 1X7A0307.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Volkswagen_ID.7_IAA_2023_1X7A0307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID.7 IAA 2023 1X7A0307.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "2c67b9318b19e60f4e2e3b08b5cc712afc9dbf0c",
+      "sha256": "35ca6863cd1e41a2cb59e389459e9e30b0e6b099569337510627673047f2129c",
+      "sourceThumbnailSha256": "edd767c4cc29f1e76d5e5b9fce8cf322f0138507ac17b8e9f9e0dbcc7b0364b9"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3285,
+  "balance_scan_offset": 3287,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1180,
+  "balance_priority_cycle": 1181,
   "model_retry_after": {
     "Q63036057": 1798470816,
     "Q64019734": 1798470817,
@@ -82599,7 +82626,8 @@
     "Q61986597": 1798485142,
     "Q126855590": 1798485167,
     "Q16944129": 1798485232,
-    "Q54850424": 1798485234
+    "Q54850424": 1798485234,
+    "Q104872169": 1798485260
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
