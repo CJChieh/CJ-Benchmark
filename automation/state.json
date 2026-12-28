@@ -81040,12 +81040,66 @@
       "commonsSha": "410cc382e0594cbbd6ad9b99557d60d3ace6275f",
       "sha256": "292439411122e4a39d4c9a984912fa2a10743c47b7da74c6882f574be210c209",
       "sourceThumbnailSha256": "d6bd6b6e05fb791fba7747b970b6768168a86d60222cb784867e190a7a94ad87"
+    },
+    {
+      "id": "wc-2cb9d0b3c8ff2604d1426376e85c91034fc47fa5",
+      "vehicleId": "wd-q60747116",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Changan Ford Automobile",
+      "model": "Ford Taurus China",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/15ff288718e176edd2ab1cf82ba1ded8cd3fba6235e425f99a50a57616dee711.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:FORD_TAURUS_(China).jpg",
+      "sourceName": "File:FORD TAURUS (China).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/51/FORD_TAURUS_%28China%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:FORD TAURUS (China).jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "2cb9d0b3c8ff2604d1426376e85c91034fc47fa5",
+      "sha256": "15ff288718e176edd2ab1cf82ba1ded8cd3fba6235e425f99a50a57616dee711",
+      "sourceThumbnailSha256": "156cce4f459fc1603d5cecae77fab156494b01d3a031347d77fbba060f9ac3ef"
+    },
+    {
+      "id": "wc-308295e15c6a415112e628dbcbfe59fe20395fdc",
+      "vehicleId": "wd-q60747116",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Changan Ford Automobile",
+      "model": "Ford Taurus China",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5d4ac193e95a1a99ef5dbd56cbb76f6b6eab281d9147691814dec2f4883de7b4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:FORD_TAURUS_(China)_(4).jpg",
+      "sourceName": "File:FORD TAURUS (China) (4).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/1d/FORD_TAURUS_%28China%29_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:FORD TAURUS (China) (4).jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "308295e15c6a415112e628dbcbfe59fe20395fdc",
+      "sha256": "5d4ac193e95a1a99ef5dbd56cbb76f6b6eab281d9147691814dec2f4883de7b4",
+      "sourceThumbnailSha256": "87d77cd1f16dbdf5f8039718755bcebe12bb139be294da99d8769d3bed6f821d"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 3138,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1127,
+  "balance_priority_cycle": 1128,
   "model_retry_after": {
     "Q124796254": 1798429178,
     "Q63481262": 1798429180,
@@ -81208,11 +81262,13 @@
     "Q116044540": 1798450602,
     "Q56307011": 1798450605,
     "Q109535581": 1798450606,
-    "Q111924369": 1798450607
+    "Q111924369": 1798450607,
+    "Q28064385": 1798450658,
+    "Q63636478": 1798450663
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 26300,
+  "discovery_priority_cycle": 26328,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
