@@ -83049,7 +83049,13 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "9d5894dc5338d774db663aac8fb6f97635b6ec16",
       "sha256": "e3f86cc42913df28443f33df960d11dc452ec5db920766a191c9de3b5a096c9e",
-      "sourceThumbnailSha256": "80f086e3173d0e7d86fab2c1d0520e73957a9b500986abf4c2c7f3b1f86f643d"
+      "sourceThumbnailSha256": "80f086e3173d0e7d86fab2c1d0520e73957a9b500986abf4c2c7f3b1f86f643d",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.6448
+      }
     },
     {
       "id": "wc-cde1a2b99b6001a6f055b15c4cfabca14b7f9ba5",
@@ -83062,9 +83068,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/6899d14b8f889621c5a7e9e82ddc1eebca544645208076bf0f063ad237f54c06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nio_ET5,_EMS_2023,_Essen_(P1160778).jpg",
@@ -83076,7 +83083,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "cde1a2b99b6001a6f055b15c4cfabca14b7f9ba5",
       "sha256": "6899d14b8f889621c5a7e9e82ddc1eebca544645208076bf0f063ad237f54c06",
-      "sourceThumbnailSha256": "48de9b28d16da7f151b8769ebf0f24117a46da2822642be88e30388cc0d1d719"
+      "sourceThumbnailSha256": "48de9b28d16da7f151b8769ebf0f24117a46da2822642be88e30388cc0d1d719",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8731
+      }
     }
   ],
   "modern_last_action": "enrich",
