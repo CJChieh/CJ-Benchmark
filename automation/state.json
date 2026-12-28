@@ -1,5 +1,5 @@
 {
-  "cursor": "Q125251713",
+  "cursor": "Q142393756",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -81229,27 +81229,40 @@
       "commonsSha": "70e1b82994a49c83756a93c6ebfa7b70df2f808d",
       "sha256": "39c7623c214352c08864effada458a2436567061591a0f2bfe0e10c935d86be1",
       "sourceThumbnailSha256": "f6dab423fde5054fc2464e28e0c67a4efcf346b7da5e96d1c5de16ce207ab566"
+    },
+    {
+      "id": "wc-66e8afe9cb29f5004914e5d23864bf056b9e4fd8",
+      "vehicleId": "wd-q114257197",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lotus Cars",
+      "model": "Lotus Emeya",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1ce290f4acfd9beaabe014c3ffe6856387c09a35c77f61b4815390e83bde2e3b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Emeya,_Auto_2024,_Zurich_(PANA1051).jpg",
+      "sourceName": "File:Lotus Emeya, Auto 2024, Zurich (PANA1051).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Lotus_Emeya%2C_Auto_2024%2C_Zurich_%28PANA1051%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lotus Emeya, Auto 2024, Zurich (PANA1051).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "66e8afe9cb29f5004914e5d23864bf056b9e4fd8",
+      "sha256": "1ce290f4acfd9beaabe014c3ffe6856387c09a35c77f61b4815390e83bde2e3b",
+      "sourceThumbnailSha256": "d81b84605150ffb401e692eae825a6e581a4391b30b936116f768ac7b035a0cb"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3144,
+  "balance_scan_offset": 3149,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1137,
+  "balance_priority_cycle": 1138,
   "model_retry_after": {
-    "Q114257197": 1798429859,
-    "Q110123748": 1798429860,
-    "Q56367800": 1798429862,
-    "Q86671945": 1798429863,
-    "Q117945143": 1798429876,
-    "Q124369066": 1798429877,
-    "Q125739580": 1798429877,
-    "Q126689651": 1798429877,
-    "Q126689657": 1798429878,
-    "Q135532758": 1798429878,
-    "Q142282633": 1798429911,
-    "Q131190341": 1798429912,
-    "Q140322232": 1798429913,
-    "Q24732059": 1798429914,
     "Q137579308": 1798429937,
     "Q114840014": 1798429938,
     "Q78154512": 1798429941,
@@ -81400,11 +81413,21 @@
     "Q142282511": 1798451439,
     "Q134112843": 1798451440,
     "Q107357059": 1798451441,
-    "Q112269712": 1798451442
+    "Q112269712": 1798451442,
+    "Q129177268": 1798451512,
+    "Q115668517": 1798451513,
+    "Q56367800": 1798451514,
+    "Q86671945": 1798451516,
+    "Q117945143": 1798451527,
+    "Q124369066": 1798451528,
+    "Q125739580": 1798451528,
+    "Q126689651": 1798451528,
+    "Q126689657": 1798451529,
+    "Q135532758": 1798451529
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 26672,
+  "discovery_priority_cycle": 26675,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -81577,7 +81600,7 @@
     },
     "brand-2020+": {
       "cursor": "",
-      "until": 1798429864
+      "until": 1798451519
     },
     "nested-2015-19": {
       "cursor": "",
