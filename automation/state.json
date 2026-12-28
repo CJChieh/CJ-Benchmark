@@ -1,5 +1,5 @@
 {
-  "cursor": "Q74955156",
+  "cursor": "Q97370281",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -81675,14 +81675,40 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9636
       }
+    },
+    {
+      "id": "wc-522397cb77ee9e565e625b36f7e2dbbd151ebec5",
+      "vehicleId": "wd-q124471809",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.4 Crozz",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/6b2d3c01be20a9b38a83f7b8dba59a88913c74c484f1619cf17cab16ba308469.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ID.4_CROZZ_China_(6).jpg",
+      "sourceName": "File:VOLKSWAGEN ID.4 CROZZ China (6).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/1e/VOLKSWAGEN_ID.4_CROZZ_China_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:VOLKSWAGEN ID.4 CROZZ China (6).jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "522397cb77ee9e565e625b36f7e2dbbd151ebec5",
+      "sha256": "6b2d3c01be20a9b38a83f7b8dba59a88913c74c484f1619cf17cab16ba308469",
+      "sourceThumbnailSha256": "1052fe5ed2f72e1021bbccbbbe4c48e4b115a19a873355da02c44413908942be"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 3180,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1147,
+  "balance_priority_cycle": 1148,
   "model_retry_after": {
-    "Q124471809": 1798438260,
     "Q90020491": 1798438513,
     "Q64151961": 1798438515,
     "Q107140450": 1798448507,
@@ -81853,7 +81879,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 27100,
+  "discovery_priority_cycle": 27128,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -82033,12 +82059,12 @@
       "until": 1798451556
     },
     "direct-2015-19": {
-      "cursor": "Q74955156",
-      "until": 0
+      "cursor": "",
+      "until": 1798459867
     },
     "subclass-2015-19": {
       "cursor": "",
-      "until": 1798438043
+      "until": 1798459867
     }
   },
   "v20_initial_positions": [
