@@ -1,5 +1,5 @@
 {
-  "cursor": "Q74955156",
+  "cursor": "Q97370281",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -80146,15 +80146,67 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9516
       }
+    },
+    {
+      "id": "wc-e0c6b41ec1a639e898ec306dc246c2a071449c85",
+      "vehicleId": "wd-q90020491",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford of Europe",
+      "model": "Ford Focus 4th generation",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1874317daf0165eb3f3519862a735dd40e741db07825a4985854ae79daf6a983.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Ford_Focus_Titanium_X_1.0.jpg",
+      "sourceName": "File:2018 Ford Focus Titanium X 1.0.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6d/2018_Ford_Focus_Titanium_X_1.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2018 Ford Focus Titanium X 1.0.jpg \u2014 Vauxford | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "e0c6b41ec1a639e898ec306dc246c2a071449c85",
+      "sha256": "1874317daf0165eb3f3519862a735dd40e741db07825a4985854ae79daf6a983",
+      "sourceThumbnailSha256": "1b391071237654f1ef005d94fa4dd6e5554f24da9fc4f4aebefc8818751d2377"
+    },
+    {
+      "id": "wc-238f56746dbed140ab56d406104373bc8fd607e1",
+      "vehicleId": "wd-q90020491",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford of Europe",
+      "model": "Ford Focus 4th generation",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/87a78727b7e73be1dbaef350058dd47436590ac7efe884915ea0e29df7b19ff6.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_Ford_Focus_Zetec_1.0_(1).jpg",
+      "sourceName": "File:2019 Ford Focus Zetec 1.0 (1).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c6/2019_Ford_Focus_Zetec_1.0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2019 Ford Focus Zetec 1.0 (1).jpg \u2014 Vauxford | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "238f56746dbed140ab56d406104373bc8fd607e1",
+      "sha256": "87a78727b7e73be1dbaef350058dd47436590ac7efe884915ea0e29df7b19ff6",
+      "sourceThumbnailSha256": "3897b81bb4011fc3cae8ee5e80ec73816b7f0ce1f65eede6426e89e9c76ef11d"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3002,
+  "balance_scan_offset": 3003,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1083,
+  "balance_priority_cycle": 1084,
   "model_retry_after": {
-    "Q90020491": 1798408424,
-    "Q64151961": 1798408426,
     "Q101479666": 1798426844,
     "Q111666705": 1798426847,
     "Q65147581": 1798426850,
@@ -80167,12 +80219,6 @@
     "Q137477579": 1798426924,
     "Q134375827": 1798426926,
     "Q106859601": 1798426927,
-    "Q102420042": 1798412572,
-    "Q1025201": 1798412573,
-    "Q1002869": 1798412573,
-    "Q1025211": 1798412574,
-    "Q1002352": 1798412574,
-    "Q1002373": 1798412575,
     "Q63036057": 1798427056,
     "Q64019734": 1798427058,
     "Q105340427": 1798427059,
@@ -80183,8 +80229,6 @@
     "Q108264992": 1798427146,
     "Q133829013": 1798427148,
     "Q134455869": 1798427148,
-    "Q100501786": 1798412749,
-    "Q1025171": 1798412749,
     "Q140044619": 1798427223,
     "Q108120003": 1798427225,
     "Q134275568": 1798427227,
@@ -80199,13 +80243,7 @@
     "Q137921385": 1798427368,
     "Q125491308": 1798427370,
     "Q96472452": 1798427371,
-    "Q1029670": 1798412972,
     "Q123485459": 1798427424,
-    "Q103839807": 1798413025,
-    "Q1002874": 1798413025,
-    "Q1025167": 1798413026,
-    "Q1025245": 1798413026,
-    "Q10283405": 1798413027,
     "Q21233131": 1798427633,
     "Q30753091": 1798427636,
     "Q136088543": 1798427703,
@@ -80266,14 +80304,8 @@
     "Q116044540": 1798428816,
     "Q56307011": 1798428819,
     "Q127792241": 1798428821,
-    "Q10378311": 1798414422,
-    "Q10043877": 1798414422,
-    "Q1002399": 1798414423,
     "Q111924369": 1798428876,
     "Q120562322": 1798428878,
-    "Q10263733": 1798414478,
-    "Q1002780": 1798414478,
-    "Q1025222": 1798414479,
     "Q109535581": 1798428880,
     "Q55523987": 1798428933,
     "Q29993764": 1798428935,
@@ -80321,7 +80353,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 24356,
+  "discovery_priority_cycle": 24384,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -80501,17 +80533,17 @@
       "until": 1798429942
     },
     "direct-2015-19": {
-      "cursor": "Q74955156",
-      "until": 0
+      "cursor": "",
+      "until": 1798438043
     },
     "subclass-2015-19": {
       "cursor": "",
-      "until": 1798408336
+      "until": 1798438043
     }
   },
   "v20_initial_positions": [
     "Q24732059",
     "Q99643351"
   ],
-  "search_backoff_until": 1798408882
+  "search_backoff_until": 1798418239
 }
