@@ -83637,12 +83637,39 @@
       "commonsSha": "8c2c2bd26fd13bb8e6ef89cb99fb0bea21153abc",
       "sha256": "559c68bfb0065c8d843576f47dc058bd3eb2318e63c766840f4273d6b683f5a8",
       "sourceThumbnailSha256": "805d66fd134fe7123f001ffae86490b668cf5c3df259b3e6865ead6b3840ad65"
+    },
+    {
+      "id": "wc-7b8d76b4e27e6484430f492ae75a920f8a462dee",
+      "vehicleId": "wd-q54850424",
+      "editionId": null,
+      "variantId": null,
+      "brand": "McLaren",
+      "model": "McLaren 570GT",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f878d20c85f0431b8d662aa590b5f0c27e7c8294c8618fbb38fa2a9e5a61cac5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2017_McLaren_570GT_Coupe_S-A_(MS57_OGT).jpg",
+      "sourceName": "File:2017 McLaren 570GT Coupe S-A (MS57 OGT).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7a/2017_McLaren_570GT_Coupe_S-A_%28MS57_OGT%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2017 McLaren 570GT Coupe S-A (MS57 OGT).jpg \u2014 Carfanatic2019 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "7b8d76b4e27e6484430f492ae75a920f8a462dee",
+      "sha256": "f878d20c85f0431b8d662aa590b5f0c27e7c8294c8618fbb38fa2a9e5a61cac5",
+      "sourceThumbnailSha256": "c7bbaf66d97eac3738aa2e22eca3b44c046836553d67212210b25445d2fc4df4"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3422,
+  "balance_scan_offset": 3424,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1215,
+  "balance_priority_cycle": 1216,
   "model_retry_after": {
     "Q64019734": 1798507100,
     "Q21207407": 1798507102,
@@ -83739,11 +83766,12 @@
     "Q106859601": 1798525122,
     "Q127425702": 1798525123,
     "Q107211543": 1798525126,
-    "Q122780476": 1798525126
+    "Q122780476": 1798525126,
+    "Q24514423": 1798525164
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 29380,
+  "discovery_priority_cycle": 29408,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
