@@ -85942,9 +85942,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Unclassified",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/89758c18efb1d471ff4031fa2a7b972bfbe5c826bd07424c4609e52ec3d18c37.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_IMG_4924.jpg",
@@ -85956,7 +85957,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "bdc97d0e23549d82fab7c1697d8957d561118c9d",
       "sha256": "89758c18efb1d471ff4031fa2a7b972bfbe5c826bd07424c4609e52ec3d18c37",
-      "sourceThumbnailSha256": "4a9302254e93675625d2c6137501f7725e47acc2cdcc27d94a6fe8f1065c64aa"
+      "sourceThumbnailSha256": "4a9302254e93675625d2c6137501f7725e47acc2cdcc27d94a6fe8f1065c64aa",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9807
+      }
     },
     {
       "id": "wc-3ecb599ecd2c890f05787132d941107b9a77de96",
@@ -85969,9 +85980,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Front three-quarter view"
       ],
-      "detail": "Unclassified",
+      "detail": "Front three-quarter view",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/be87ef9ac8eb57091094d79ec400624039634fbaa2735d13e153581bf72ce24e.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_TCe100_Techno_BF_Black_Diamond_(31).jpg",
@@ -85983,7 +85995,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "3ecb599ecd2c890f05787132d941107b9a77de96",
       "sha256": "be87ef9ac8eb57091094d79ec400624039634fbaa2735d13e153581bf72ce24e",
-      "sourceThumbnailSha256": "3a927cb2710820a7abf8280109ab6234b1812bede81aa42695546cfae3230b96"
+      "sourceThumbnailSha256": "3a927cb2710820a7abf8280109ab6234b1812bede81aa42695546cfae3230b96",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.7235
+      }
     },
     {
       "id": "wc-60b73ac8590a15f6ebb6843f8a4c1ae2fd0e2414",
@@ -86010,7 +86032,13 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "60b73ac8590a15f6ebb6843f8a4c1ae2fd0e2414",
       "sha256": "d5ee1f7cfc6cf79736bd0b7b4ddf8b187812bc2c27b6ea499dbd9f6d2ba983ae",
-      "sourceThumbnailSha256": "31f8ce3661f2c32286366b41a187d8cfe3b5d474669f5095cc6491c259dda6a1"
+      "sourceThumbnailSha256": "31f8ce3661f2c32286366b41a187d8cfe3b5d474669f5095cc6491c259dda6a1",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Other",
+        "relativeScore": 0.5724
+      }
     },
     {
       "id": "wc-a6ab37f873ea84d7cb0360e89eee6794d700fc1e",
@@ -86023,9 +86051,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/2f5c7d815cec0b0fd87fdd2cf16b5ee6852ea544ada7ab2e0d462a6771055c2e.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Zeekr_7x,_Auto_2025,_Zurich_(20251029-P1074321).jpg",
@@ -86037,7 +86066,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "a6ab37f873ea84d7cb0360e89eee6794d700fc1e",
       "sha256": "2f5c7d815cec0b0fd87fdd2cf16b5ee6852ea544ada7ab2e0d462a6771055c2e",
-      "sourceThumbnailSha256": "eaf763431bb08a21d9d9331a804059283cc164d63ac7b628d423d9317f44deb0"
+      "sourceThumbnailSha256": "eaf763431bb08a21d9d9331a804059283cc164d63ac7b628d423d9317f44deb0",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9675
+      }
     }
   ],
   "modern_last_action": "enrich",
