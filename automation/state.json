@@ -86536,12 +86536,39 @@
       "commonsSha": "18563007fa12a3aa5946234061c30de0adfb3cd6",
       "sha256": "b398040cc3e53f3171d966b3107a138605a15329f14fcb13f8ba740a240f6119",
       "sourceThumbnailSha256": "734437dace7a2e641b0687d9f593faf885fefec82caf3b238849bc37f65f806b"
+    },
+    {
+      "id": "wc-18a99d4bd1874304a40c2c9317c6c36b9e5debcf",
+      "vehicleId": "wd-q78154512",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz H247",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/22eca0aa19f9c502ee56dbc3c57997cb4f50b758dad861c117d73e5aa92b506e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_Mercedes-Benz_GLA-Class_GLA200_Progressive.jpg",
+      "sourceName": "File:2021 Mercedes-Benz GLA-Class GLA200 Progressive.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/42/2021_Mercedes-Benz_GLA-Class_GLA200_Progressive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2021 Mercedes-Benz GLA-Class GLA200 Progressive.jpg \u2014 Chanokchon | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "18a99d4bd1874304a40c2c9317c6c36b9e5debcf",
+      "sha256": "22eca0aa19f9c502ee56dbc3c57997cb4f50b758dad861c117d73e5aa92b506e",
+      "sourceThumbnailSha256": "97d18ff6c119964eeca5aca8109edba04c7791ae155500e6c84e00067bb0e78f"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3816,
+  "balance_scan_offset": 3818,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1335,
+  "balance_priority_cycle": 1336,
   "model_retry_after": {
     "Q126855590": 1798570850,
     "Q123485459": 1798570852,
@@ -86629,11 +86656,12 @@
     "Q113960878": 1798585513,
     "Q121436393": 1798585514,
     "Q134112843": 1798585516,
-    "Q107357059": 1798585517
+    "Q107357059": 1798585517,
+    "Q28064385": 1798585558
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 33692,
+  "discovery_priority_cycle": 33720,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
