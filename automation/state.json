@@ -85930,12 +85930,39 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9289
       }
+    },
+    {
+      "id": "wc-bdc97d0e23549d82fab7c1697d8957d561118c9d",
+      "vehicleId": "wd-q99342695",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/89758c18efb1d471ff4031fa2a7b972bfbe5c826bd07424c4609e52ec3d18c37.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_IMG_4924.jpg",
+      "sourceName": "File:Hyundai Ioniq 5 IMG 4924.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/29/Hyundai_Ioniq_5_IMG_4924.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai Ioniq 5 IMG 4924.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "bdc97d0e23549d82fab7c1697d8957d561118c9d",
+      "sha256": "89758c18efb1d471ff4031fa2a7b972bfbe5c826bd07424c4609e52ec3d18c37",
+      "sourceThumbnailSha256": "4a9302254e93675625d2c6137501f7725e47acc2cdcc27d94a6fe8f1065c64aa"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3732,
+  "balance_scan_offset": 3735,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1314,
+  "balance_priority_cycle": 1315,
   "model_retry_after": {
     "Q115676404": 1798557148,
     "Q124790537": 1798557180,
@@ -86025,7 +86052,9 @@
     "Q135557750": 1798570853,
     "Q137921385": 1798570854,
     "Q125961985": 1798570856,
-    "Q130526133": 1798570858
+    "Q130526133": 1798570858,
+    "Q86663388": 1798570900,
+    "Q106481505": 1798570906
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
