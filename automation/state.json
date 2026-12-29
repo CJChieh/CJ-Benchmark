@@ -86671,12 +86671,39 @@
       "commonsSha": "56f6cecc6b73b611900c8274989f586da48c6c18",
       "sha256": "3a856c58c430dde9e128fcf924b95b2abbe454313ef7394886859917569fc99d",
       "sourceThumbnailSha256": "fa8e596368eb07de89554d008a92be7e3ffdcda54041227f71cbaaac281ac7c9"
+    },
+    {
+      "id": "wc-6cde27dbad43da8a9f7d54c9d0bede01e3c1f663",
+      "vehicleId": "wd-q127874036",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "7X",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8f7f5148591c743a030d572ce611c4cca3d54f22420f2cac9efc53c988038649.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeekr_7X,_Auto_2025,_Zurich_(20251029-P1074218).jpg",
+      "sourceName": "File:Zeekr 7X, Auto 2025, Zurich (20251029-P1074218).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Zeekr_7X%2C_Auto_2025%2C_Zurich_%2820251029-P1074218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Zeekr 7X, Auto 2025, Zurich (20251029-P1074218).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6cde27dbad43da8a9f7d54c9d0bede01e3c1f663",
+      "sha256": "8f7f5148591c743a030d572ce611c4cca3d54f22420f2cac9efc53c988038649",
+      "sourceThumbnailSha256": "2a49d47930cc51e60744169068dab617f20fba414b1ff59762c8057b93a8fe96"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3832,
+  "balance_scan_offset": 3835,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1341,
+  "balance_priority_cycle": 1342,
   "model_retry_after": {
     "Q126855590": 1798570850,
     "Q123485459": 1798570852,
@@ -86775,11 +86802,13 @@
     "Q106553049": 1798585642,
     "Q111210349": 1798585644,
     "Q107994801": 1798585646,
-    "Q44954381": 1798585695
+    "Q44954381": 1798585695,
+    "Q135084540": 1798585780,
+    "Q111666705": 1798585782
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 33804,
+  "discovery_priority_cycle": 33832,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
