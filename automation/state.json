@@ -85736,12 +85736,66 @@
       "commonsSha": "4863249f8478a8e6967f139e3284e9ed67d384ce",
       "sha256": "bca79f86763f66fa255627a82adcee6ba82f0f8c6df4292f772b440519c8b38c",
       "sourceThumbnailSha256": "b28fd0cf6a14a67428fbcf65bed68da862d9f25d4339518d8644d161777cde07"
+    },
+    {
+      "id": "wc-89abbbe0a3724546e175453d4ddab3b165a7a260",
+      "vehicleId": "wd-q106553049",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "001",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/bc169b09f625fa288bd3867487e580e03c7d52f500b5eceaf18bcfb2aee7d73f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow,_Zatsepa_23,_May_2026_01.jpg",
+      "sourceName": "File:Moscow, Zatsepa 23, May 2026 01.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Moscow%2C_Zatsepa_23%2C_May_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Moscow, Zatsepa 23, May 2026 01.jpg \u2014 Retired electrician | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "89abbbe0a3724546e175453d4ddab3b165a7a260",
+      "sha256": "bc169b09f625fa288bd3867487e580e03c7d52f500b5eceaf18bcfb2aee7d73f",
+      "sourceThumbnailSha256": "f93f0ebe0a60f53675469d4f4a82849dd5f9d253ded087125c2e9d7460de0157"
+    },
+    {
+      "id": "wc-72aea46885d8a98fbae72df91bd67d7b83db7f25",
+      "vehicleId": "wd-q106553049",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "001",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/96644a5c6090f8273cefba701c677e71eda70b4ea6a96420c637fdd992746741.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow,_2nd_Samarinskaya_4,_Sept_2026_03.jpg",
+      "sourceName": "File:Moscow, 2nd Samarinskaya 4, Sept 2026 03.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Moscow%2C_2nd_Samarinskaya_4%2C_Sept_2026_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Moscow, 2nd Samarinskaya 4, Sept 2026 03.jpg \u2014 Retired electrician | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "72aea46885d8a98fbae72df91bd67d7b83db7f25",
+      "sha256": "96644a5c6090f8273cefba701c677e71eda70b4ea6a96420c637fdd992746741",
+      "sourceThumbnailSha256": "b1ad8fa77b7e65f5a1e7deba4ce547ead11b0633b03de5860aac760d7f8befaf"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3712,
+  "balance_scan_offset": 3714,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1309,
+  "balance_priority_cycle": 1310,
   "model_retry_after": {
     "Q65147399": 1798546198,
     "Q44954423": 1798546204,
@@ -85894,11 +85948,12 @@
     "Q116044540": 1798558594,
     "Q56307011": 1798558597,
     "Q97120015": 1798558599,
-    "Q142282231": 1798558599
+    "Q142282231": 1798558599,
+    "Q142282511": 1798558636
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 32768,
+  "discovery_priority_cycle": 32796,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
