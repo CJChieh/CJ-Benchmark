@@ -85601,12 +85601,39 @@
       "commonsSha": "52af67c7114728db19fb0647bfb7981e7ae51016",
       "sha256": "2f70ba17a1f55a4909367cfb9a01e15ce966452580566fa63ffee0de5c33146d",
       "sourceThumbnailSha256": "b47209355160e120489c740a858eaf666b841140e0738068ecc04f8dc0e234d4"
+    },
+    {
+      "id": "wc-31cf439bd67bcc7e138752ffd2cdcc0a1e1fc520",
+      "vehicleId": "wd-q125491308",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Arcfox",
+      "model": "Arcfox Alpha T5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8e76aef8888a4e4d85b3b90486f9d95720c7a67516e41660b03ab1c5f929ec01.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_International_Automotive_%26_Supply_Chain_Expo_(Hong_Kong)_14-06-2025(29).jpg",
+      "sourceName": "File:2025 International Automotive & Supply Chain Expo (Hong Kong) 14-06-2025(29).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/62/2025_International_Automotive_%26_Supply_Chain_Expo_%28Hong_Kong%29_14-06-2025%2829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2025 International Automotive & Supply Chain Expo (Hong Kong) 14-06-2025(29).jpg \u2014 LN9267 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "31cf439bd67bcc7e138752ffd2cdcc0a1e1fc520",
+      "sha256": "8e76aef8888a4e4d85b3b90486f9d95720c7a67516e41660b03ab1c5f929ec01",
+      "sourceThumbnailSha256": "5f3fe4cb1a85987f0c2d1d294ea83b0ec3e9286fd8a0eec1ad8fa69cc0aac45d"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3660,
+  "balance_scan_offset": 3664,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1297,
+  "balance_priority_cycle": 1298,
   "model_retry_after": {
     "Q60771088": 1798536421,
     "Q24732059": 1798536422,
@@ -85744,11 +85771,14 @@
     "Q96472452": 1798557421,
     "Q107140450": 1798557422,
     "Q60965166": 1798557425,
-    "Q105975708": 1798557429
+    "Q105975708": 1798557429,
+    "Q111594172": 1798557468,
+    "Q109654007": 1798557473,
+    "Q107185864": 1798557475
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 32404,
+  "discovery_priority_cycle": 32432,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
