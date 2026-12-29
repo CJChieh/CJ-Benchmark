@@ -86293,12 +86293,39 @@
       "commonsSha": "0ecf36de4f308bc8b1eaff811dbb0f1441945591",
       "sha256": "98a773b8bd8f326da32b117e6f3fa661eb1fdc46519edc398ce2cff01afcfeb0",
       "sourceThumbnailSha256": "ed627eb3fed541c3a7904fd6b1c5a352460fd056b7166ecc9aa407428061c08e"
+    },
+    {
+      "id": "wc-8316dd10074fe55cc3d8a69f4c7632b8b615c260",
+      "vehicleId": "wd-q48756503",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Clio V",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/cf42167c66b3698f92fc0ca06c2a3d637dfaa04f9285c7a2428d0f16d7c2f58b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:GIMS_2019,_Le_Grand-Saconnex_(GIMS1211).jpg",
+      "sourceName": "File:GIMS 2019, Le Grand-Saconnex (GIMS1211).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/ef/GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS1211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:GIMS 2019, Le Grand-Saconnex (GIMS1211).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "8316dd10074fe55cc3d8a69f4c7632b8b615c260",
+      "sha256": "cf42167c66b3698f92fc0ca06c2a3d637dfaa04f9285c7a2428d0f16d7c2f58b",
+      "sourceThumbnailSha256": "c9d335ada9056dc0a2dfd124cb77792f3adb86aebe6a8c1fe96d8d5a8aee6025"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3780,
+  "balance_scan_offset": 3784,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1327,
+  "balance_priority_cycle": 1328,
   "model_retry_after": {
     "Q126855590": 1798570850,
     "Q123485459": 1798570852,
@@ -86356,11 +86383,14 @@
     "Q86671945": 1798585249,
     "Q97120015": 1798585251,
     "Q142282231": 1798585251,
-    "Q142282511": 1798585251
+    "Q142282511": 1798585251,
+    "Q63636478": 1798585276,
+    "Q21233131": 1798585284,
+    "Q64151961": 1798585286
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 33540,
+  "discovery_priority_cycle": 33552,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
