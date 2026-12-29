@@ -87283,9 +87283,10 @@
       "kind": "Reference",
       "type": "Electric MPV",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Unclassified",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/705778b7c46d618690d28ea421b99aadf4ffbf9a86f239c5137ce5e9669a28cf.webp",
       "source": "https://commons.wikimedia.org/wiki/File:2025_XPeng_X9_Luxury.jpg",
@@ -87297,7 +87298,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "3e36e590f168c478f0721cd1edc847cd2c99b6d6",
       "sha256": "705778b7c46d618690d28ea421b99aadf4ffbf9a86f239c5137ce5e9669a28cf",
-      "sourceThumbnailSha256": "b7d84ffd62dd8cddb776c4ed295af33eb83dc89d6d92639022cdd2d584eb6f14"
+      "sourceThumbnailSha256": "b7d84ffd62dd8cddb776c4ed295af33eb83dc89d6d92639022cdd2d584eb6f14",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9735
+      }
     },
     {
       "id": "wc-c056da532c160781a235f7ef29ac06687962e433",
@@ -87310,9 +87321,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Unclassified",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/f3739845175443a1c87ab075a9fc81c00950a7619d0e529ebf9f1ee0f75a967d.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Kia_EV6_CV_white_(2).jpg",
@@ -87324,7 +87336,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "c056da532c160781a235f7ef29ac06687962e433",
       "sha256": "f3739845175443a1c87ab075a9fc81c00950a7619d0e529ebf9f1ee0f75a967d",
-      "sourceThumbnailSha256": "104df8b231f9e909bc4e7a701fc88498be303f077f40e21ebe3ad97845829a34"
+      "sourceThumbnailSha256": "104df8b231f9e909bc4e7a701fc88498be303f077f40e21ebe3ad97845829a34",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9259
+      }
     }
   ],
   "modern_last_action": "enrich",
