@@ -84739,19 +84739,40 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.948
       }
+    },
+    {
+      "id": "wc-f2a79b635e88f721e9348b9a1f123a8d7a5fdf5a",
+      "vehicleId": "wd-q110184725",
+      "editionId": null,
+      "variantId": null,
+      "brand": "NIO",
+      "model": "ET5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/cc2db69582abbf8600c3e57e4434a389e126fc2e250a99908b751669fb5e2bbc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nio_eT5_blue_with_Shanghai_new-energy_plate_in_Suzhou_(back)-20230706.jpg",
+      "sourceName": "File:Nio eT5 blue with Shanghai new-energy plate in Suzhou (back)-20230706.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Nio_eT5_blue_with_Shanghai_new-energy_plate_in_Suzhou_%28back%29-20230706.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Nio eT5 blue with Shanghai new-energy plate in Suzhou (back)-20230706.jpg \u2014 Shwangtianyuan | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f2a79b635e88f721e9348b9a1f123a8d7a5fdf5a",
+      "sha256": "cc2db69582abbf8600c3e57e4434a389e126fc2e250a99908b751669fb5e2bbc",
+      "sourceThumbnailSha256": "878c07b5da796d806e6274bce322e75762c33a4e7337605ce58fee0a2fc80f30"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 3599,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1264,
+  "balance_priority_cycle": 1265,
   "model_retry_after": {
-    "Q114840014": 1798524966,
-    "Q107108337": 1798524968,
-    "Q108377456": 1798524969,
-    "Q126689663": 1798524971,
-    "Q110184725": 1798524973,
-    "Q123470261": 1798524975,
     "Q130223132": 1798525045,
     "Q133829013": 1798525046,
     "Q134455869": 1798525047,
@@ -84913,7 +84934,12 @@
     "Q1029670": 1798531989,
     "Q122700951": 1798546525,
     "Q140044619": 1798546526,
-    "Q108120003": 1798546528
+    "Q108120003": 1798546528,
+    "Q123470261": 1798546597,
+    "Q114840014": 1798546598,
+    "Q107108337": 1798546600,
+    "Q108377456": 1798546601,
+    "Q126689663": 1798546602
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
