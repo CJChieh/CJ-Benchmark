@@ -85493,12 +85493,39 @@
       "commonsSha": "969970578c15aeee6f2d5de1975e8ad6afbd4a87",
       "sha256": "d9160ed9a1d1d31e386eb9b6ca1775c3b189e50e2d227533df7d4f1b8a9ab987",
       "sourceThumbnailSha256": "9c55f9010037bfba234b7a92f8ae4d82f845aa088547e092184129b74c445644"
+    },
+    {
+      "id": "wc-464d8497979344e5e0a5487caba67e3e1ae14cc9",
+      "vehicleId": "wd-q109654007",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "G9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/922d886833329a9d242c44895f2e4cfb53be5889159b5c03f8eb938166ea4eaa.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_G9_006.jpg",
+      "sourceName": "File:XPeng G9 006.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b5/XPeng_G9_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng G9 006.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "464d8497979344e5e0a5487caba67e3e1ae14cc9",
+      "sha256": "922d886833329a9d242c44895f2e4cfb53be5889159b5c03f8eb938166ea4eaa",
+      "sourceThumbnailSha256": "1763fdf175bdb4082b7b6ad3e597264900ab816f49ba7520e4fd779d06c8a065"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3631,
+  "balance_scan_offset": 3632,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1290,
+  "balance_priority_cycle": 1291,
   "model_retry_after": {
     "Q60771088": 1798536421,
     "Q24732059": 1798536422,
