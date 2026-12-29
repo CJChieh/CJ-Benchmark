@@ -86077,16 +86077,40 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9675
       }
+    },
+    {
+      "id": "wc-6cbb4713c355aa9ccbb1189f2d3bcce164f20451",
+      "vehicleId": "wd-q130527663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "XPeng P7+",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/57727bc0d080b4d66f7d6afa5dab6fb31bae8a31e41057c135e707e59a7ab9f3.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7%2B_IAA_2025_DSC_1812.jpg",
+      "sourceName": "File:XPeng P7+ IAA 2025 DSC 1812.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e1/XPeng_P7%2B_IAA_2025_DSC_1812.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng P7+ IAA 2025 DSC 1812.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6cbb4713c355aa9ccbb1189f2d3bcce164f20451",
+      "sha256": "57727bc0d080b4d66f7d6afa5dab6fb31bae8a31e41057c135e707e59a7ab9f3",
+      "sourceThumbnailSha256": "7f44ee315170ea6ba5fdc09bba25d5f24b3c51a41caf35b37ae93810337ef5f5"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3757,
+  "balance_scan_offset": 3758,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1320,
+  "balance_priority_cycle": 1321,
   "model_retry_after": {
-    "Q60771088": 1798558726,
-    "Q24732059": 1798558727,
-    "Q63481262": 1798558730,
     "Q101479666": 1798558768,
     "Q55523987": 1798558769,
     "Q29993764": 1798558772,
