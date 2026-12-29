@@ -1,5 +1,5 @@
 {
-  "cursor": "Q125251713",
+  "cursor": "Q136388844",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -86104,16 +86104,40 @@
       "commonsSha": "6cbb4713c355aa9ccbb1189f2d3bcce164f20451",
       "sha256": "57727bc0d080b4d66f7d6afa5dab6fb31bae8a31e41057c135e707e59a7ab9f3",
       "sourceThumbnailSha256": "7f44ee315170ea6ba5fdc09bba25d5f24b3c51a41caf35b37ae93810337ef5f5"
+    },
+    {
+      "id": "wc-98310be2727aa2c5a01a9b73914c31bf101de6f6",
+      "vehicleId": "xpengx9",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "X9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric MPV",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/59f99b1b247febea2e47ef8f6bebee34b6628f5e395a750b6eaebef0135fd9f8.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_X9_003_(cropped).jpg",
+      "sourceName": "File:XPeng X9 003 (cropped).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/dc/XPeng_X9_003_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng X9 003 (cropped).jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "98310be2727aa2c5a01a9b73914c31bf101de6f6",
+      "sha256": "59f99b1b247febea2e47ef8f6bebee34b6628f5e395a750b6eaebef0135fd9f8",
+      "sourceThumbnailSha256": "fe4f6e24aa7de900dee50971e9ce11a08f29f259ac066840a306f98487bf4b97"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3758,
+  "balance_scan_offset": 3759,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1321,
+  "balance_priority_cycle": 1322,
   "model_retry_after": {
-    "Q101479666": 1798558768,
-    "Q55523987": 1798558769,
-    "Q29993764": 1798558772,
     "Q126855590": 1798570850,
     "Q123485459": 1798570852,
     "Q135557750": 1798570853,
@@ -86143,11 +86167,14 @@
     "Q21207407": 1798580321,
     "Q107571089": 1798580324,
     "Q124790537": 1798580330,
-    "Q125251713": 1798580331
+    "Q125251713": 1798580331,
+    "Q109535581": 1798580396,
+    "Q111924369": 1798580397,
+    "Q136388844": 1798580398
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 33500,
+  "discovery_priority_cycle": 33503,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -86288,7 +86315,7 @@
   "v20_lanes": {
     "subclass-2020+": {
       "cursor": "",
-      "until": 1798557227
+      "until": 1798580392
     },
     "category-2015-19": {
       "cursor": "",
@@ -86308,11 +86335,11 @@
     },
     "nested-2020+": {
       "cursor": "",
-      "until": 1798557227
+      "until": 1798580392
     },
     "category-2020+": {
       "cursor": "",
-      "until": 1798557227
+      "until": 1798580392
     },
     "subtype-2015-19": {
       "cursor": "",
