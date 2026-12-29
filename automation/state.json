@@ -87246,9 +87246,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/79bf7e86784d0a9c6e3b93d464338adc13c3697a46c353886636db404cf49c39.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:23_Hyundai_Ioniq_5_SEL_(3).jpg",
@@ -87260,7 +87260,17 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "commonsSha": "c606aed67b3dd8c0da229735115a9c4300175a78",
       "sha256": "79bf7e86784d0a9c6e3b93d464338adc13c3697a46c353886636db404cf49c39",
-      "sourceThumbnailSha256": "79bf7e86784d0a9c6e3b93d464338adc13c3697a46c353886636db404cf49c39"
+      "sourceThumbnailSha256": "79bf7e86784d0a9c6e3b93d464338adc13c3697a46c353886636db404cf49c39",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9922
+      }
     }
   ],
   "modern_last_action": "enrich",
