@@ -84928,12 +84928,66 @@
       "commonsSha": "0bccc1a3af11987685237d0d15f61899937dc6cd",
       "sha256": "3cef11d9fe47f99f2dbb6bda2ebbbea03df9a5dd68deacf7aad9db96857f019c",
       "sourceThumbnailSha256": "716fa64171ffb071165eaa3fb83d4697fa9bdbbe3cd757cefe1bc27d1d708228"
+    },
+    {
+      "id": "wc-5518823434f741413efd611d8f71f62a34f761ac",
+      "vehicleId": "wd-q60747116",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Changan Ford Automobile",
+      "model": "Ford Taurus China",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/46969e9c949a517cc5b3a1767807f5b85a85e7e3687a88ad77380648dc823373.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_Chang%27an-Ford_Taurus_(facelift).jpg",
+      "sourceName": "File:2019 Chang'an-Ford Taurus (facelift).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/06/2019_Chang%27an-Ford_Taurus_%28facelift%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2019 Chang'an-Ford Taurus (facelift).jpg \u2014 User 3204 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "5518823434f741413efd611d8f71f62a34f761ac",
+      "sha256": "46969e9c949a517cc5b3a1767807f5b85a85e7e3687a88ad77380648dc823373",
+      "sourceThumbnailSha256": "99adbfe07d4ca2ad1801b163d582da3db8c92e5ae1e5a6258acea81ff265f0ff"
+    },
+    {
+      "id": "wc-f167085ac81e8e0e5ceb46a95b4eed871c59c797",
+      "vehicleId": "wd-q60747116",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Changan Ford Automobile",
+      "model": "Ford Taurus China",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2e6eb45b8d00032d7ab0f5540a2d738f39d6f267ffed8281929147322b08af0c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Taurus_VII_facelift_005.jpg",
+      "sourceName": "File:Ford Taurus VII facelift 005.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/49/Ford_Taurus_VII_facelift_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Ford Taurus VII facelift 005.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f167085ac81e8e0e5ceb46a95b4eed871c59c797",
+      "sha256": "2e6eb45b8d00032d7ab0f5540a2d738f39d6f267ffed8281929147322b08af0c",
+      "sourceThumbnailSha256": "c4fe07e3bc8963cc3f6f7d2260e9f9c9dcee7ea89c83ff6042a1447fba363b45"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3618,
+  "balance_scan_offset": 3620,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1278,
+  "balance_priority_cycle": 1279,
   "model_retry_after": {
     "Q130526133": 1798527101,
     "Q85793017": 1798527103,
@@ -85095,7 +85149,8 @@
     "Q135084540": 1798548401,
     "Q127874036": 1798548422,
     "Q106069882": 1798548424,
-    "Q136088543": 1798548426
+    "Q136088543": 1798548426,
+    "Q114414285": 1798548453
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
