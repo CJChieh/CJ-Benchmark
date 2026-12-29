@@ -84793,17 +84793,40 @@
       "commonsSha": "b7a03d7107732a3cab31aed765bb0007c106dea5",
       "sha256": "0a904d1b1f85cabd4f704de75c64bedb653a021e9bec2067073dff45d90e707c",
       "sourceThumbnailSha256": "c5c61e5d9b6e2c082746517ef2467586e5ecda0656fca5ae191e849dbfc29d40"
+    },
+    {
+      "id": "wc-59f5a2d0fc6c3423f0de62560daad8a6251218fc",
+      "vehicleId": "wd-q136088543",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID. Polo",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3e17bd96f6a5fe1a4e5cd93e3638aac65b47d20729c65bd63098882ed5022f5e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:ID.Polo_in_blue.jpg",
+      "sourceName": "File:ID.Polo in blue.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/89/ID.Polo_in_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:ID.Polo in blue.jpg \u2014 Oil150kv | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "59f5a2d0fc6c3423f0de62560daad8a6251218fc",
+      "sha256": "3e17bd96f6a5fe1a4e5cd93e3638aac65b47d20729c65bd63098882ed5022f5e",
+      "sourceThumbnailSha256": "beee818c9c42dad4634b86d32da87165d667b6f8ae52d8d076d0952e6b41013e"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 3611,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1274,
+  "balance_priority_cycle": 1275,
   "model_retry_after": {
-    "Q135084540": 1798526690,
-    "Q127874036": 1798526692,
-    "Q106069882": 1798526695,
-    "Q65147581": 1798526698,
     "Q30753091": 1798526760,
     "Q48756503": 1798526768,
     "Q60747116": 1798526770,
@@ -84965,7 +84988,8 @@
     "Q106793330": 1798548215,
     "Q120278400": 1798548217,
     "Q109967114": 1798548219,
-    "Q111666705": 1798548288
+    "Q111666705": 1798548288,
+    "Q65147581": 1798548356
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
