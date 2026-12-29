@@ -86011,12 +86011,39 @@
       "commonsSha": "60b73ac8590a15f6ebb6843f8a4c1ae2fd0e2414",
       "sha256": "d5ee1f7cfc6cf79736bd0b7b4ddf8b187812bc2c27b6ea499dbd9f6d2ba983ae",
       "sourceThumbnailSha256": "31f8ce3661f2c32286366b41a187d8cfe3b5d474669f5095cc6491c259dda6a1"
+    },
+    {
+      "id": "wc-a6ab37f873ea84d7cb0360e89eee6794d700fc1e",
+      "vehicleId": "wd-q127874036",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "7X",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2f5c7d815cec0b0fd87fdd2cf16b5ee6852ea544ada7ab2e0d462a6771055c2e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeekr_7x,_Auto_2025,_Zurich_(20251029-P1074321).jpg",
+      "sourceName": "File:Zeekr 7x, Auto 2025, Zurich (20251029-P1074321).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/88/Zeekr_7x%2C_Auto_2025%2C_Zurich_%2820251029-P1074321%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Zeekr 7x, Auto 2025, Zurich (20251029-P1074321).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "a6ab37f873ea84d7cb0360e89eee6794d700fc1e",
+      "sha256": "2f5c7d815cec0b0fd87fdd2cf16b5ee6852ea544ada7ab2e0d462a6771055c2e",
+      "sourceThumbnailSha256": "eaf763431bb08a21d9d9331a804059283cc164d63ac7b628d423d9317f44deb0"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3750,
+  "balance_scan_offset": 3751,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1318,
+  "balance_priority_cycle": 1319,
   "model_retry_after": {
     "Q115676404": 1798557148,
     "Q124790537": 1798557180,
