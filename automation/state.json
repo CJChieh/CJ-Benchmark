@@ -86089,9 +86089,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/57727bc0d080b4d66f7d6afa5dab6fb31bae8a31e41057c135e707e59a7ab9f3.webp",
       "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7%2B_IAA_2025_DSC_1812.jpg",
@@ -86103,7 +86104,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "6cbb4713c355aa9ccbb1189f2d3bcce164f20451",
       "sha256": "57727bc0d080b4d66f7d6afa5dab6fb31bae8a31e41057c135e707e59a7ab9f3",
-      "sourceThumbnailSha256": "7f44ee315170ea6ba5fdc09bba25d5f24b3c51a41caf35b37ae93810337ef5f5"
+      "sourceThumbnailSha256": "7f44ee315170ea6ba5fdc09bba25d5f24b3c51a41caf35b37ae93810337ef5f5",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9604
+      }
     },
     {
       "id": "wc-98310be2727aa2c5a01a9b73914c31bf101de6f6",
@@ -86116,9 +86127,10 @@
       "kind": "Reference",
       "type": "Electric MPV",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Unclassified",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/59f99b1b247febea2e47ef8f6bebee34b6628f5e395a750b6eaebef0135fd9f8.webp",
       "source": "https://commons.wikimedia.org/wiki/File:XPeng_X9_003_(cropped).jpg",
@@ -86130,7 +86142,17 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "commonsSha": "98310be2727aa2c5a01a9b73914c31bf101de6f6",
       "sha256": "59f99b1b247febea2e47ef8f6bebee34b6628f5e395a750b6eaebef0135fd9f8",
-      "sourceThumbnailSha256": "fe4f6e24aa7de900dee50971e9ce11a08f29f259ac066840a306f98487bf4b97"
+      "sourceThumbnailSha256": "fe4f6e24aa7de900dee50971e9ce11a08f29f259ac066840a306f98487bf4b97",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9679
+      }
     },
     {
       "id": "wc-88a2fef160ac4814e88ca7be3940d5891301986b",
@@ -86143,9 +86165,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/44333b68f65fb2114cc88ae242e638297b147c32503fc3738f93b846f8a8793e.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KIA_EV6_Motor.jpg",
@@ -86157,7 +86179,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "commonsSha": "88a2fef160ac4814e88ca7be3940d5891301986b",
       "sha256": "44333b68f65fb2114cc88ae242e638297b147c32503fc3738f93b846f8a8793e",
-      "sourceThumbnailSha256": "8e1f079c3bd0818830208f6a746f539961978a42b7526722aff906f19495cfac"
+      "sourceThumbnailSha256": "8e1f079c3bd0818830208f6a746f539961978a42b7526722aff906f19495cfac",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.6999
+      }
     },
     {
       "id": "wc-3da14053293d43022a1275eecb1788cf7524da6c",
@@ -86170,9 +86202,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Overall exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Overall exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/0a3026d655c2497ec8545f253169d63b328a43be14df27bbdcf0bb23bce6f1b1.webp",
       "source": "https://commons.wikimedia.org/wiki/File:2023_Lamborghini_Huracan_Tecnica_Blue.jpg",
@@ -86184,7 +86217,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "3da14053293d43022a1275eecb1788cf7524da6c",
       "sha256": "0a3026d655c2497ec8545f253169d63b328a43be14df27bbdcf0bb23bce6f1b1",
-      "sourceThumbnailSha256": "0ce88ddd91ba4b6a09f8f3b574fb1b90438e558d3ba835e8accbb26bb3379e57"
+      "sourceThumbnailSha256": "0ce88ddd91ba4b6a09f8f3b574fb1b90438e558d3ba835e8accbb26bb3379e57",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.988
+      }
     },
     {
       "id": "wc-0e3e6b84f2d7dd3f38987517f37512478fd4b488",
@@ -86197,9 +86240,10 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior",
+        "Side profile"
       ],
-      "detail": "Unclassified",
+      "detail": "Side profile",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/6a3532cbec0a14c57d4179a2879b06fd3e5e6e048540affeaf9558582af8d0fc.webp",
       "source": "https://commons.wikimedia.org/wiki/File:2023_Lamborghini_Huracan_Tecnica_5.jpg",
@@ -86211,7 +86255,17 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "commonsSha": "0e3e6b84f2d7dd3f38987517f37512478fd4b488",
       "sha256": "6a3532cbec0a14c57d4179a2879b06fd3e5e6e048540affeaf9558582af8d0fc",
-      "sourceThumbnailSha256": "3fb388c94531d236e4100e8ea93d726931cf2933c0767db2c0369efe04bffea8"
+      "sourceThumbnailSha256": "3fb388c94531d236e4100e8ea93d726931cf2933c0767db2c0369efe04bffea8",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "classified",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8509
+      }
     }
   ],
   "modern_last_action": "enrich",
