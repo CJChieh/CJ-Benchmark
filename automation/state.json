@@ -1,5 +1,5 @@
 {
-  "cursor": "Q97370281",
+  "cursor": "Q125251713",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -85439,12 +85439,66 @@
       "commonsSha": "86c293d93bc9faccd43705686d7a53e71e1d8e17",
       "sha256": "f572dea3bd7fd6e0580d637fbd7d2f3b2eb951fd79d2f5583311a6a53b3f3aab",
       "sourceThumbnailSha256": "13f20876788b96e6172542be3264036531efa9b6f86953e1f01be65fc422eb62"
+    },
+    {
+      "id": "wc-066aa27a36fb1a3f36e4e68f65d3189b8aed9593",
+      "vehicleId": "wd-q111594172",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lamborghini",
+      "model": "Lamborghini Hurac\u00e1n Tecnica",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4ba518ed1f1d326d3ce1188f67f3f8ec60e748cdd084144e73b78aea12514cf6.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Tecnica_3.jpg",
+      "sourceName": "File:Lamborghini Huracan Tecnica 3.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Lamborghini_Huracan_Tecnica_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lamborghini Huracan Tecnica 3.jpg \u2014 Calreyn88 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "066aa27a36fb1a3f36e4e68f65d3189b8aed9593",
+      "sha256": "4ba518ed1f1d326d3ce1188f67f3f8ec60e748cdd084144e73b78aea12514cf6",
+      "sourceThumbnailSha256": "25e45785819a8c034b2ac6a91e1efb6be30747361c4c3fcc9d23de8d291cbb79"
+    },
+    {
+      "id": "wc-969970578c15aeee6f2d5de1975e8ad6afbd4a87",
+      "vehicleId": "wd-q111594172",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lamborghini",
+      "model": "Lamborghini Hurac\u00e1n Tecnica",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d9160ed9a1d1d31e386eb9b6ca1775c3b189e50e2d227533df7d4f1b8a9ab987.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Lamborghini_Huracan_Tecnica.jpg",
+      "sourceName": "File:2024 Lamborghini Huracan Tecnica.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ac/2024_Lamborghini_Huracan_Tecnica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2024 Lamborghini Huracan Tecnica.jpg \u2014 Calreyn88 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "969970578c15aeee6f2d5de1975e8ad6afbd4a87",
+      "sha256": "d9160ed9a1d1d31e386eb9b6ca1775c3b189e50e2d227533df7d4f1b8a9ab987",
+      "sourceThumbnailSha256": "9c55f9010037bfba234b7a92f8ae4d82f845aa088547e092184129b74c445644"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3630,
+  "balance_scan_offset": 3631,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1289,
+  "balance_priority_cycle": 1290,
   "model_retry_after": {
     "Q60771088": 1798536421,
     "Q24732059": 1798536422,
@@ -85546,11 +85600,13 @@
     "Q127792241": 1798549176,
     "Q114257197": 1798549178,
     "Q124471809": 1798549180,
-    "Q115676404": 1798557148
+    "Q115676404": 1798557148,
+    "Q124790537": 1798557180,
+    "Q125251713": 1798557180
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 32320,
+  "discovery_priority_cycle": 32324,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -85699,7 +85755,7 @@
     },
     "subtype-2020+": {
       "cursor": "",
-      "until": 1798534862
+      "until": 1798557174
     },
     "direct-2020+": {
       "cursor": "Q97171485",
@@ -85707,7 +85763,7 @@
     },
     "brand-2015-19": {
       "cursor": "",
-      "until": 1798534862
+      "until": 1798557174
     },
     "nested-2020+": {
       "cursor": "",
