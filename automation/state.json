@@ -84982,12 +84982,39 @@
       "commonsSha": "f167085ac81e8e0e5ceb46a95b4eed871c59c797",
       "sha256": "2e6eb45b8d00032d7ab0f5540a2d738f39d6f267ffed8281929147322b08af0c",
       "sourceThumbnailSha256": "c4fe07e3bc8963cc3f6f7d2260e9f9c9dcee7ea89c83ff6042a1447fba363b45"
+    },
+    {
+      "id": "wc-4bdb81e18dc291f1e8852b4309099130c1159536",
+      "vehicleId": "wd-q45273105",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Aspark",
+      "model": "Aspark Owl",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/32f1d1be7dd33436f2a5d2f987d263b75074da4e033e83c1c99516213551f737.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aspark_Owl,_IAA_2017,_Frankfurt_(1Y7A3342).jpg",
+      "sourceName": "File:Aspark Owl, IAA 2017, Frankfurt (1Y7A3342).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/38/Aspark_Owl%2C_IAA_2017%2C_Frankfurt_%281Y7A3342%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Aspark Owl, IAA 2017, Frankfurt (1Y7A3342).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "4bdb81e18dc291f1e8852b4309099130c1159536",
+      "sha256": "32f1d1be7dd33436f2a5d2f987d263b75074da4e033e83c1c99516213551f737",
+      "sourceThumbnailSha256": "82249adc89b5ff88355be42df8ee881406d55f493b46ce94190a3904da20aa6a"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 3620,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1279,
+  "balance_priority_cycle": 1280,
   "model_retry_after": {
     "Q130526133": 1798527101,
     "Q85793017": 1798527103,
@@ -85154,7 +85181,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 32040,
+  "discovery_priority_cycle": 32068,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
