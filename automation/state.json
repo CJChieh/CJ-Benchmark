@@ -83961,12 +83961,39 @@
       "commonsSha": "a9446fcfbdbd76ed4501ae7d89fe59d07320865c",
       "sha256": "581f9393205614d4636dd79b5fd6cdc3fb557d29b95ba94ede5a8ac1af1c536c",
       "sourceThumbnailSha256": "bd99a93b475a6fe917aa093927721ab28cc800683a438d1cf3097f5ad00f677a"
+    },
+    {
+      "id": "wc-b008a93d62a09eea555af08570012ff85c0e6914",
+      "vehicleId": "wd-q136088543",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID. Polo",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/b3b8ffd8f8727e4417c5c56ae64c625f13f2cf1c8ce67441db081e4f6196746c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.Polo_Leonberg_2026_IMG_8675.jpg",
+      "sourceName": "File:Volkswagen ID.Polo Leonberg 2026 IMG 8675.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/62/Volkswagen_ID.Polo_Leonberg_2026_IMG_8675.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID.Polo Leonberg 2026 IMG 8675.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "b008a93d62a09eea555af08570012ff85c0e6914",
+      "sha256": "b3b8ffd8f8727e4417c5c56ae64c625f13f2cf1c8ce67441db081e4f6196746c",
+      "sourceThumbnailSha256": "e947804f0f3b2f450fe3fd8e6075efc734e8147767187ff12414f1927ddd1d0f"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3439,
+  "balance_scan_offset": 3440,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1224,
+  "balance_priority_cycle": 1225,
   "model_retry_after": {
     "Q64019734": 1798507100,
     "Q21207407": 1798507102,
