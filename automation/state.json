@@ -86266,12 +86266,39 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.8509
       }
+    },
+    {
+      "id": "wc-0ecf36de4f308bc8b1eaff811dbb0f1441945591",
+      "vehicleId": "wd-q106553049",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "001",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/98a773b8bd8f326da32b117e6f3fa661eb1fdc46519edc398ce2cff01afcfeb0.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeekr_001_002.jpg",
+      "sourceName": "File:Zeekr 001 002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/41/Zeekr_001_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Zeekr 001 002.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "0ecf36de4f308bc8b1eaff811dbb0f1441945591",
+      "sha256": "98a773b8bd8f326da32b117e6f3fa661eb1fdc46519edc398ce2cff01afcfeb0",
+      "sourceThumbnailSha256": "ed627eb3fed541c3a7904fd6b1c5a352460fd056b7166ecc9aa407428061c08e"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3775,
+  "balance_scan_offset": 3780,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1326,
+  "balance_priority_cycle": 1327,
   "model_retry_after": {
     "Q126855590": 1798570850,
     "Q123485459": 1798570852,
@@ -86325,7 +86352,11 @@
     "Q107938216": 1798580505,
     "Q108264992": 1798580507,
     "Q123498159": 1798580548,
-    "Q105975708": 1798580552
+    "Q105975708": 1798580552,
+    "Q86671945": 1798585249,
+    "Q97120015": 1798585251,
+    "Q142282231": 1798585251,
+    "Q142282511": 1798585251
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
@@ -86521,5 +86552,5 @@
     "Q24732059",
     "Q99643351"
   ],
-  "search_backoff_until": 1798560513
+  "search_backoff_until": 1798565449
 }
