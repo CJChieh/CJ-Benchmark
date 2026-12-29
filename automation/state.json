@@ -85144,14 +85144,40 @@
       "commonsSha": "f68fd47da59a4fc9eadb805a0c9ef148dab367f1",
       "sha256": "4d0ec7d077810191aaa2ad903397d752fc8d39100ad17de3a82a5cfd2cca5ed2",
       "sourceThumbnailSha256": "3675d861deda02a6f74a80c87c72f0c22d4559f01e0719ea581443fddeb17beb"
+    },
+    {
+      "id": "wc-d2a783b52803bd6cf42b7a1b9bacc76274ecbffd",
+      "vehicleId": "wd-q114257197",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lotus Cars",
+      "model": "Lotus Emeya",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/52d410433fc595c93521365feb2152387cf7d80f4eb61d6a369bf8ec585c761b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Emeya_Auto_Zuerich_2024_DSC_6789.jpg",
+      "sourceName": "File:Lotus Emeya Auto Zuerich 2024 DSC 6789.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Lotus_Emeya_Auto_Zuerich_2024_DSC_6789.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lotus Emeya Auto Zuerich 2024 DSC 6789.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d2a783b52803bd6cf42b7a1b9bacc76274ecbffd",
+      "sha256": "52d410433fc595c93521365feb2152387cf7d80f4eb61d6a369bf8ec585c761b",
+      "sourceThumbnailSha256": "e9f3c460fbca0be6cafcece60d525ed34c98ba7d877ec136165982bb72644dd4"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3621,
+  "balance_scan_offset": 3622,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1285,
+  "balance_priority_cycle": 1286,
   "model_retry_after": {
-    "Q124796254": 1798527421,
     "Q131190341": 1798527448,
     "Q120562322": 1798527453,
     "Q25379342": 1798534855,
@@ -85310,7 +85336,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 32264,
+  "discovery_priority_cycle": 32292,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
