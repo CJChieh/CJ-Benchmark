@@ -84585,14 +84585,40 @@
       "commonsSha": "371690d1b6643a381a81c21fce2af172f5971b16",
       "sha256": "5ebd703e94026aaea3a77352f3cc6026f7bb7edc752163a36a8b7d1979e220d6",
       "sourceThumbnailSha256": "058a9274521e3198f2c76e7e339b736965d6d0370a68c1d3fd9db3ada4e7249b"
+    },
+    {
+      "id": "wc-9eb187d3f3468c5ee52fcce2fc1550477403c06c",
+      "vehicleId": "xpengx9",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "X9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric MPV",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4efe78df4f4d9353816447b25587ff173c0265815d4776af4f63da3c399c6bdd.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Private_XPeng_X9_%E7%B2%A4BC290xx_2024-05-27.jpg",
+      "sourceName": "File:(CHN-Guangdong) Private XPeng X9 \u7ca4BC290xx 2024-05-27.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/df/%28CHN-Guangdong%29_Private_XPeng_X9_%E7%B2%A4BC290xx_2024-05-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:(CHN-Guangdong) Private XPeng X9 \u7ca4BC290xx 2024-05-27.jpg \u2014 S5A-0043 | (CHN-Guangdong) Private XPeng X9 \u7ca4BC290xx 2024-05-27 | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "9eb187d3f3468c5ee52fcce2fc1550477403c06c",
+      "sha256": "4efe78df4f4d9353816447b25587ff173c0265815d4776af4f63da3c399c6bdd",
+      "sourceThumbnailSha256": "fae9b4cc87e883e7fbdc57742446609b7d82825e38ba3042bf0f078493d1f391"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3556,
+  "balance_scan_offset": 3557,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1253,
+  "balance_priority_cycle": 1254,
   "model_retry_after": {
-    "Q107994801": 1798515066,
     "Q105642743": 1798515087,
     "Q107938216": 1798515089,
     "Q134112843": 1798515090,
@@ -84756,7 +84782,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 30500,
+  "discovery_priority_cycle": 30528,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -84948,5 +84974,5 @@
     "Q24732059",
     "Q99643351"
   ],
-  "search_backoff_until": 1798515056
+  "search_backoff_until": 1798516864
 }
