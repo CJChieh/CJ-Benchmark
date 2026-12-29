@@ -85547,12 +85547,39 @@
       "commonsSha": "749b4ab0049244c3f426fc7e27c16b43387826d4",
       "sha256": "c9e90bc7d1d6abd1b4dfbd880f6d44e19bb8cc33f56733133748cc745ba215ca",
       "sourceThumbnailSha256": "e19d55b49a6d2b6c3aea1380418e1c3e1bfecf505cdb3a70b53c551d3b61a629"
+    },
+    {
+      "id": "wc-9c9ec2cc585d7a7caafa9ebe34c43ad3f3e6aa3a",
+      "vehicleId": "wd-q60965166",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Polestar",
+      "model": "Polestar 2",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c1445b683c278dfee18b6d172cc969b1ef13e91dad198bf6fd0f5aeb45e0bf23.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Alternate_Energy_Fair_25.jpg",
+      "sourceName": "File:Alternate Energy Fair 25.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Alternate_Energy_Fair_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Alternate Energy Fair 25.jpg \u2014 Curlyrnd | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "9c9ec2cc585d7a7caafa9ebe34c43ad3f3e6aa3a",
+      "sha256": "c1445b683c278dfee18b6d172cc969b1ef13e91dad198bf6fd0f5aeb45e0bf23",
+      "sourceThumbnailSha256": "19dd60c66efae9a9a0407c0aadb1c7dc818140a415d1a2ab31de4dd5dc927dc8"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3640,
+  "balance_scan_offset": 3645,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1293,
+  "balance_priority_cycle": 1294,
   "model_retry_after": {
     "Q60771088": 1798536421,
     "Q24732059": 1798536422,
@@ -85672,11 +85699,15 @@
     "Q125739580": 1798557273,
     "Q126689651": 1798557274,
     "Q126689657": 1798557274,
-    "Q135532758": 1798557275
+    "Q135532758": 1798557275,
+    "Q134375827": 1798557308,
+    "Q97171485": 1798557309,
+    "Q104904487": 1798557310,
+    "Q130527663": 1798557314
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 32331,
+  "discovery_priority_cycle": 32348,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
