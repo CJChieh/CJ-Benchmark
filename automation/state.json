@@ -86563,12 +86563,39 @@
       "commonsSha": "18a99d4bd1874304a40c2c9317c6c36b9e5debcf",
       "sha256": "22eca0aa19f9c502ee56dbc3c57997cb4f50b758dad861c117d73e5aa92b506e",
       "sourceThumbnailSha256": "97d18ff6c119964eeca5aca8109edba04c7791ae155500e6c84e00067bb0e78f"
+    },
+    {
+      "id": "wc-ff05e8fe1abd65b638d699a12ae8ec714c80d3f7",
+      "vehicleId": "wd-q130527663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "XPeng P7+",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/05f6de1f62f1e3bde9e34e4406555a929b4c5cfcda0c2cf142ebf3103d9c5d3a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7%2B_facelift_002.jpg",
+      "sourceName": "File:XPeng P7+ facelift 002.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/9a/XPeng_P7%2B_facelift_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng P7+ facelift 002.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "ff05e8fe1abd65b638d699a12ae8ec714c80d3f7",
+      "sha256": "05f6de1f62f1e3bde9e34e4406555a929b4c5cfcda0c2cf142ebf3103d9c5d3a",
+      "sourceThumbnailSha256": "ebdcf1ce96993408d022bf78d63ffdbed995a02e3070dc44525d59961ac22077"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3824,
+  "balance_scan_offset": 3828,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1337,
+  "balance_priority_cycle": 1338,
   "model_retry_after": {
     "Q126855590": 1798570850,
     "Q123485459": 1798570852,
@@ -86663,11 +86690,14 @@
     "Q107140450": 1798585592,
     "Q127604610": 1798585593,
     "Q134375827": 1798585594,
-    "Q106859601": 1798585595
+    "Q106859601": 1798585595,
+    "Q106553049": 1798585642,
+    "Q111210349": 1798585644,
+    "Q107994801": 1798585646
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 33748,
+  "discovery_priority_cycle": 33776,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
