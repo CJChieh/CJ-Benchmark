@@ -86914,12 +86914,39 @@
       "commonsSha": "32b1912dd230862396584dee2f0731c347acfbce",
       "sha256": "bae12f0d9d136a5c1802d3a55f71bb5b3f0164d22dbdac162d93497ff1156b00",
       "sourceThumbnailSha256": "18cf7efa5012a7daf96fdae67c01064e933ad708ab9e1ea39eba4ff2cb40b5a8"
+    },
+    {
+      "id": "wc-a2951f6bda8400d8a99e45f9748886e1fc150e40",
+      "vehicleId": "wd-q29578348",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Luxgen",
+      "model": "Luxgen U5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/de9b0ebf824edfaf919346a43463782fc351e9dee3d8cd6e9833b2509c2a02e9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%BF%BD%E7%84%A6_(50406561427).jpg",
+      "sourceName": "File:\u8ffd\u7126 (50406561427).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/52/%E8%BF%BD%E7%84%A6_%2850406561427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:\u8ffd\u7126 (50406561427).jpg \u2014 \u8ff7\u60d8\u7684\u4eba\u751f | \u8ffd\u7126 | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "a2951f6bda8400d8a99e45f9748886e1fc150e40",
+      "sha256": "de9b0ebf824edfaf919346a43463782fc351e9dee3d8cd6e9833b2509c2a02e9",
+      "sourceThumbnailSha256": "403c55873403a4b7aca15cebc09eaca5542ec8e3c1940f90a800c2b2a1987c22"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3898,
+  "balance_scan_offset": 3899,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1355,
+  "balance_priority_cycle": 1356,
   "model_retry_after": {
     "Q126855590": 1798570850,
     "Q123485459": 1798570852,
@@ -87081,7 +87108,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 34140,
+  "discovery_priority_cycle": 34168,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
