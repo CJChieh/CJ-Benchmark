@@ -1,5 +1,5 @@
 {
-  "cursor": "Q74955156",
+  "cursor": "Q97370281",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -84558,21 +84558,40 @@
       "commonsSha": "b48388aed20ea94bb1d629ce44a7b78ec38bb6f8",
       "sha256": "a32b465d72ac41a33580e96487134d4f5c8dae1accde7244c1ca5f47282e4a61",
       "sourceThumbnailSha256": "6561f72a3821ca6683721b94f8417df1f06b1b8f3718de2878122b708a5de476"
+    },
+    {
+      "id": "wc-371690d1b6643a381a81c21fce2af172f5971b16",
+      "vehicleId": "wd-q63481262",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Chevrolet",
+      "model": "Chevrolet Monza China",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5ebd703e94026aaea3a77352f3cc6026f7bb7edc752163a36a8b7d1979e220d6.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Monza_IMG003.jpg",
+      "sourceName": "File:Chevrolet Monza IMG003.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Chevrolet_Monza_IMG003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Chevrolet Monza IMG003.jpg \u2014 Anonymousfox36 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "371690d1b6643a381a81c21fce2af172f5971b16",
+      "sha256": "5ebd703e94026aaea3a77352f3cc6026f7bb7edc752163a36a8b7d1979e220d6",
+      "sourceThumbnailSha256": "058a9274521e3198f2c76e7e339b736965d6d0370a68c1d3fd9db3ada4e7249b"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3549,
+  "balance_scan_offset": 3550,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1251,
+  "balance_priority_cycle": 1252,
   "model_retry_after": {
-    "Q63036057": 1798514913,
-    "Q23058524": 1798514915,
-    "Q26186522": 1798514916,
-    "Q63481262": 1798514918,
-    "Q55523987": 1798514919,
-    "Q29993764": 1798514921,
-    "Q101479666": 1798514960,
-    "Q99643351": 1798514962,
     "Q85387520": 1798514984,
     "Q134275568": 1798514986,
     "Q123498159": 1798515016,
@@ -84734,7 +84753,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 30460,
+  "discovery_priority_cycle": 30488,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -84914,12 +84933,12 @@
       "until": 1798536424
     },
     "direct-2015-19": {
-      "cursor": "Q74955156",
-      "until": 0
+      "cursor": "",
+      "until": 1798536583
     },
     "subclass-2015-19": {
       "cursor": "",
-      "until": 1798514855
+      "until": 1798536583
     }
   },
   "v20_initial_positions": [
