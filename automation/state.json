@@ -86590,12 +86590,39 @@
       "commonsSha": "ff05e8fe1abd65b638d699a12ae8ec714c80d3f7",
       "sha256": "05f6de1f62f1e3bde9e34e4406555a929b4c5cfcda0c2cf142ebf3103d9c5d3a",
       "sourceThumbnailSha256": "ebdcf1ce96993408d022bf78d63ffdbed995a02e3070dc44525d59961ac22077"
+    },
+    {
+      "id": "wc-fb7c8c40712675ead2698efbda5b72983c2b1486",
+      "vehicleId": "wd-q124471809",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.4 Crozz",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f7d1c2acc12a5917f665c657bc0a82d26648c2f33d61062b24d31fff01f6a979.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.4_Crozz_and_ID.4_X_IMG001.jpg",
+      "sourceName": "File:Volkswagen ID.4 Crozz and ID.4 X IMG001.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Volkswagen_ID.4_Crozz_and_ID.4_X_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Volkswagen ID.4 Crozz and ID.4 X IMG001.jpg \u2014 Anonymousfox36 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "fb7c8c40712675ead2698efbda5b72983c2b1486",
+      "sha256": "f7d1c2acc12a5917f665c657bc0a82d26648c2f33d61062b24d31fff01f6a979",
+      "sourceThumbnailSha256": "6c358500565eb2f70fcee63cb76343b22296d173cc95612eb629b83ab123060f"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3828,
+  "balance_scan_offset": 3829,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1338,
+  "balance_priority_cycle": 1339,
   "model_retry_after": {
     "Q126855590": 1798570850,
     "Q123485459": 1798570852,
