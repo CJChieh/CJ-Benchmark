@@ -85198,15 +85198,40 @@
       "commonsSha": "4e5d37e9f32f134d84614092b789fb06fe7ee06d",
       "sha256": "f3166afaa023d228e8a71f695eadde0e23bc99e173b9e9d917c7c007ec02500f",
       "sourceThumbnailSha256": "0bd16a3c3e2658ea0210619cf59cd306d8ce7c1b62bf905dd74109e3cf89617a"
+    },
+    {
+      "id": "wc-2a0ec32ab8df9def559ca31b91941f045ec23c72",
+      "vehicleId": "wd-q105975708",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/16e5ab360c28ed2d247c790deaaa6804e84e659fd0ce1ee5503daa132578c248.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_NY_Auto_Show_April_74.jpg",
+      "sourceName": "File:2023 NY Auto Show April 74.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/89/2023_NY_Auto_Show_April_74.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2023 NY Auto Show April 74.jpg \u2014 SeichanGant | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "2a0ec32ab8df9def559ca31b91941f045ec23c72",
+      "sha256": "16e5ab360c28ed2d247c790deaaa6804e84e659fd0ce1ee5503daa132578c248",
+      "sourceThumbnailSha256": "14e304f4dbaf4827c8e4f2ea178504245f096695e07efadb9dab17c81721095c"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3623,
+  "balance_scan_offset": 3628,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1287,
+  "balance_priority_cycle": 1288,
   "model_retry_after": {
-    "Q131190341": 1798527448,
-    "Q120562322": 1798527453,
     "Q25379342": 1798534855,
     "Q105340427": 1798534856,
     "Q56319401": 1798534857,
@@ -85359,11 +85384,15 @@
     "Q85793017": 1798548727,
     "Q112631422": 1798548729,
     "Q135412223": 1798548731,
-    "Q124302862": 1798548731
+    "Q124302862": 1798548731,
+    "Q124796254": 1798549174,
+    "Q127792241": 1798549176,
+    "Q114257197": 1798549178,
+    "Q124471809": 1798549180
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 32292,
+  "discovery_priority_cycle": 32320,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
