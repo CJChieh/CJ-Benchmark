@@ -83718,12 +83718,39 @@
       "commonsSha": "0192eadd27910a5b35576fae37c52961393f7d1c",
       "sha256": "c2070df2e0f73d668e387a86a44a1362762ec42dfa87faf5a83fef08e61e1308",
       "sourceThumbnailSha256": "13437f9ee17f3a564e712e4417e60be5b18f28578d4f70bbb6717c18a5b74098"
+    },
+    {
+      "id": "wc-b15b134dea87d82b4860de10b96bba52f95ef0e1",
+      "vehicleId": "wd-q99342695",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/1c39083dea509f1091723ecc4ae636b8db15c2f1f97f18133651de17d969f489.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:23_Hyundai_Ioniq_5_SE_(3).jpg",
+      "sourceName": "File:23 Hyundai Ioniq 5 SE (3).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/60/23_Hyundai_Ioniq_5_SE_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:23 Hyundai Ioniq 5 SE (3).jpg \u2014 HJUdall | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "b15b134dea87d82b4860de10b96bba52f95ef0e1",
+      "sha256": "1c39083dea509f1091723ecc4ae636b8db15c2f1f97f18133651de17d969f489",
+      "sourceThumbnailSha256": "51795518e57713f8edbad0ac961e3bc602c32fb40929d4b658672284aea84180"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3427,
+  "balance_scan_offset": 3430,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1218,
+  "balance_priority_cycle": 1219,
   "model_retry_after": {
     "Q64019734": 1798507100,
     "Q21207407": 1798507102,
@@ -83822,7 +83849,9 @@
     "Q107211543": 1798525126,
     "Q122780476": 1798525126,
     "Q24514423": 1798525164,
-    "Q126855590": 1798525214
+    "Q126855590": 1798525214,
+    "Q86663388": 1798525242,
+    "Q106481505": 1798525248
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
