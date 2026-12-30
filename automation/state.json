@@ -90754,9 +90754,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/a00b2cd376ba62d66ec9eeb7bdc415deabad54a707874608d7344383335f725c.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_Long_Range_Modern_NE1_PE_Atlas_White_(21).jpg",
@@ -90768,7 +90768,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "823de4884082592ebca768fdc452db6d03d26b1b",
       "sha256": "a00b2cd376ba62d66ec9eeb7bdc415deabad54a707874608d7344383335f725c",
-      "sourceThumbnailSha256": "073a3a13aba800e79b4f87ee6e207647cb83c9a75b4d93940d56300da184e82b"
+      "sourceThumbnailSha256": "073a3a13aba800e79b4f87ee6e207647cb83c9a75b4d93940d56300da184e82b",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9445
+      }
     }
   ],
   "modern_last_action": "enrich",
