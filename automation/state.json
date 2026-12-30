@@ -90216,12 +90216,39 @@
       "commonsSha": "5eac0342535e350bab4cae4e2133d0a90136c397",
       "sha256": "c959bf5113488cca8dd8d961766afc54f3f7e76272c8c4867a745a63d5df5d74",
       "sourceThumbnailSha256": "1df6bce8ce48a3287ec8d345e0655bc8d80602bddde1fed52c0998ecfd5e3b16"
+    },
+    {
+      "id": "wc-cd4e063a7dbd3044dfe47c43ffc676cd3f6477a0",
+      "vehicleId": "wd-q111594172",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lamborghini",
+      "model": "Lamborghini Hurac\u00e1n Tecnica",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/99fbe9f0757e3eb41c43d95fdb317cdd7df259535a7cd0f099ec88baed63a615.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Lamborghini_Huracan_Technica.jpg",
+      "sourceName": "File:2022 Lamborghini Huracan Technica.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/de/2022_Lamborghini_Huracan_Technica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2022 Lamborghini Huracan Technica.jpg \u2014 Calreyn88 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "cd4e063a7dbd3044dfe47c43ffc676cd3f6477a0",
+      "sha256": "99fbe9f0757e3eb41c43d95fdb317cdd7df259535a7cd0f099ec88baed63a615",
+      "sourceThumbnailSha256": "284725274ec2415822d492584eced3a4f77c0d19ac72742bba450d0f23f78cb7"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4550,
+  "balance_scan_offset": 4551,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1534,
+  "balance_priority_cycle": 1535,
   "model_retry_after": {
     "Q130223132": 1798664490,
     "Q133829013": 1798664494,
