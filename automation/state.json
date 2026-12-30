@@ -88500,12 +88500,39 @@
       "commonsSha": "4f0fc5e33c9fa9df2db9bf1f8412df7fb84b311f",
       "sha256": "47648402023f7b9c4fbe49ccbfff25e757c6e42eb7c22d96a70df906acb27421",
       "sourceThumbnailSha256": "6e6e7d2db006d1ff32358dfd32c060c787b6834ae21b44326670ed9c833bdb2c"
+    },
+    {
+      "id": "wc-f1aa412c924ee7cd95246105afecb7cd2e128bcb",
+      "vehicleId": "wd-q90020491",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford of Europe",
+      "model": "Ford Focus 4th generation",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5489ab1825bb9b20dfadba7a2810ae9839c046c910dcc8bd6c62541d3a97485f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Ford_Focus_Vignale_1.0.jpg",
+      "sourceName": "File:2018 Ford Focus Vignale 1.0.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/12/2018_Ford_Focus_Vignale_1.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2018 Ford Focus Vignale 1.0.jpg \u2014 Vauxford | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f1aa412c924ee7cd95246105afecb7cd2e128bcb",
+      "sha256": "5489ab1825bb9b20dfadba7a2810ae9839c046c910dcc8bd6c62541d3a97485f",
+      "sourceThumbnailSha256": "3fbc994342105e9e4599c4f60d12011f4c87488ecb4a561b9e53f652aff708ab"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4216,
+  "balance_scan_offset": 4218,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1439,
+  "balance_priority_cycle": 1440,
   "model_retry_after": {
     "Q123470261": 1798611426,
     "Q124471809": 1798611428,
@@ -88637,11 +88664,12 @@
     "Q63481262": 1798632899,
     "Q135084540": 1798632950,
     "Q114257197": 1798632952,
-    "Q123498159": 1798632957
+    "Q123498159": 1798632957,
+    "Q44954381": 1798633016
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 40496,
+  "discovery_priority_cycle": 40524,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
