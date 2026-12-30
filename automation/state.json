@@ -88743,12 +88743,39 @@
       "commonsSha": "3bd6bc9fff6a9fb7f74e59f52908460745c4aa1b",
       "sha256": "a297c0db182aa58815935b6710ee4a8279d2fde0c8573ba1eff7ece2bb1611c5",
       "sourceThumbnailSha256": "b752661a12dbcd107b9892e78c017af073d7f142998bd9f68939449ab7c156c6"
+    },
+    {
+      "id": "wc-6089c10c672e069a90873ae42503a579d764305c",
+      "vehicleId": "wd-q136088543",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID. Polo",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/938899603ca125c9a3197b5b46e292ef9ce993b3ec38a0d6760f8a4faeadc793.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:VW_ID._Polo,_Auto_2026,_Zurich_(20261104-P1099104).jpg",
+      "sourceName": "File:VW ID. Polo, Auto 2026, Zurich (20261104-P1099104).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/28/VW_ID._Polo%2C_Auto_2026%2C_Zurich_%2820261104-P1099104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:VW ID. Polo, Auto 2026, Zurich (20261104-P1099104).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6089c10c672e069a90873ae42503a579d764305c",
+      "sha256": "938899603ca125c9a3197b5b46e292ef9ce993b3ec38a0d6760f8a4faeadc793",
+      "sourceThumbnailSha256": "dc89a6204d27fb0f3de115ae0de49932ef19fc17fa44831435abd110d0ae6d01"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4243,
+  "balance_scan_offset": 4247,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1448,
+  "balance_priority_cycle": 1449,
   "model_retry_after": {
     "Q122780476": 1798621237,
     "Q124302862": 1798621237,
@@ -88881,7 +88908,10 @@
     "Q118288024": 1798633206,
     "Q126689663": 1798633248,
     "Q140044619": 1798633249,
-    "Q108120003": 1798633251
+    "Q108120003": 1798633251,
+    "Q110184725": 1798633415,
+    "Q127792241": 1798633418,
+    "Q124471809": 1798633420
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
