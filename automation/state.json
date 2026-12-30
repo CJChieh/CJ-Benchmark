@@ -88284,19 +88284,40 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9658
       }
+    },
+    {
+      "id": "wc-1936f31b9725b1c37821d26222a8360614c6df58",
+      "vehicleId": "wd-q106553049",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "001",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5f501364887d94fb7e752b916bf7efbdb6c5cd9f554b62ef469878789cb84527.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeekr_001_behind_Polestar_2.jpg",
+      "sourceName": "File:Zeekr 001 behind Polestar 2.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/36/Zeekr_001_behind_Polestar_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Zeekr 001 behind Polestar 2.jpg \u2014 Randolph1981 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "1936f31b9725b1c37821d26222a8360614c6df58",
+      "sha256": "5f501364887d94fb7e752b916bf7efbdb6c5cd9f554b62ef469878789cb84527",
+      "sourceThumbnailSha256": "3429b3f594547a70b2cd55d8af91d8ec5872b202abc3ce92ee208b5cc07ed5e0"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4174,
+  "balance_scan_offset": 4175,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1428,
+  "balance_priority_cycle": 1429,
   "model_retry_after": {
-    "Q106859601": 1798610952,
-    "Q127425702": 1798610954,
-    "Q97171485": 1798610954,
-    "Q104904487": 1798610956,
-    "Q115676404": 1798610956,
-    "Q106553049": 1798610961,
     "Q116044540": 1798611000,
     "Q56307011": 1798611003,
     "Q123498159": 1798611008,
