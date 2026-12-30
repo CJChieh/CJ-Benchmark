@@ -90081,12 +90081,39 @@
       "commonsSha": "184195d973ed802373dc5b4f3afc13b7c79f9040",
       "sha256": "29dca8fac46376404507153e270dd996b5146b2969f2569544a5b235fc61a930",
       "sourceThumbnailSha256": "f934ae9b5ed1eefbd9b59f4f66f3d0932aa4a596f6d8e96dc20c22d4bcb445ae"
+    },
+    {
+      "id": "wc-387ad2ea30f7f174d462aca9bf72ae2242f886d0",
+      "vehicleId": "wd-q106553049",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "001",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c82b094a189a30a5bc3b68d60ef6df0dfd79d92043499bf2412f80873a146777.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:20211112_Zeekr_001_on_display_at_360_Plaza.jpg",
+      "sourceName": "File:20211112 Zeekr 001 on display at 360 Plaza.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/55/20211112_Zeekr_001_on_display_at_360_Plaza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:20211112 Zeekr 001 on display at 360 Plaza.jpg \u2014 Windmemories | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "387ad2ea30f7f174d462aca9bf72ae2242f886d0",
+      "sha256": "c82b094a189a30a5bc3b68d60ef6df0dfd79d92043499bf2412f80873a146777",
+      "sourceThumbnailSha256": "a1468580a07b7bf7302ec9f9216797b78722f5cf4a342bb1083000665def2477"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4535,
+  "balance_scan_offset": 4537,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1528,
+  "balance_priority_cycle": 1529,
   "model_retry_after": {
     "Q130223132": 1798664490,
     "Q133829013": 1798664494,
@@ -90175,7 +90202,8 @@
     "Q110123748": 1798679577,
     "Q106793330": 1798679579,
     "Q120278400": 1798679581,
-    "Q109967114": 1798679582
+    "Q109967114": 1798679582,
+    "Q142282231": 1798680465
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
