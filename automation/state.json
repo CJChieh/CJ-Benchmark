@@ -89397,12 +89397,39 @@
       "commonsSha": "caff5e79da6b470f121f184779e91fe2c99f1b13",
       "sha256": "2407eec7d2acff4c4be83bf02d8cf44046afdeeeb3537c09eab1394b4bd4f86f",
       "sourceThumbnailSha256": "b9cb74235d75292abb7fb40df6664d6650c9b45858446791d11799221a2a3c8c"
+    },
+    {
+      "id": "wc-cbb53c3cca7140baeeefdeff2b6741247a05af0a",
+      "vehicleId": "wd-q110184725",
+      "editionId": null,
+      "variantId": null,
+      "brand": "NIO",
+      "model": "ET5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/0d0141f536cc5b82f52e0cac13b90ac437be2a1e10408484df6331706a0e9cd6.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:NIO_ET5.jpg",
+      "sourceName": "File:NIO ET5.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/42/NIO_ET5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:NIO ET5.jpg \u2014 conceptphoto.info | https://www.flickr.com/photos/7c0/52819728534/ | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "cbb53c3cca7140baeeefdeff2b6741247a05af0a",
+      "sha256": "0d0141f536cc5b82f52e0cac13b90ac437be2a1e10408484df6331706a0e9cd6",
+      "sourceThumbnailSha256": "0310fe051436e9a085aed429d61eb80ec271b3a2b5cc3a6b37d96f422e0cea01"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4369,
+  "balance_scan_offset": 4375,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1481,
+  "balance_priority_cycle": 1482,
   "model_retry_after": {
     "Q134455869": 1798642862,
     "Q106069882": 1798642865,
@@ -89487,11 +89514,16 @@
     "Q104872169": 1798657705,
     "Q116044540": 1798657707,
     "Q56307011": 1798657710,
-    "Q114608144": 1798657712
+    "Q114608144": 1798657712,
+    "Q118288024": 1798657752,
+    "Q114840014": 1798657752,
+    "Q107108337": 1798657754,
+    "Q108377456": 1798657756,
+    "Q110123748": 1798657757
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 43240,
+  "discovery_priority_cycle": 43268,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
