@@ -87698,12 +87698,39 @@
       "commonsSha": "ae2c424d5ade0caabe3b994a791dcf8e14dae9fc",
       "sha256": "20b8d694ef5ab3ed045ef779d03677ba0c0742b3b88c8d7a7dc1e046fc5e6bed",
       "sourceThumbnailSha256": "5ac8325a1528dcfdd38b309e0917acdb45dc43b99939eceb7d268cba40b4a724"
+    },
+    {
+      "id": "wc-ccbd8aaa87c9737743a82e3a1480a14169b09d76",
+      "vehicleId": "wd-q105975708",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3d7c2a97bbbcc65d16c13ea87e75321b890211d0fdff8f7a78571d5ae0dec5a9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV6_Auto_Zuerich_2021_IMG_0435.jpg",
+      "sourceName": "File:Kia EV6 Auto Zuerich 2021 IMG 0435.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/67/Kia_EV6_Auto_Zuerich_2021_IMG_0435.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Kia EV6 Auto Zuerich 2021 IMG 0435.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ccbd8aaa87c9737743a82e3a1480a14169b09d76",
+      "sha256": "3d7c2a97bbbcc65d16c13ea87e75321b890211d0fdff8f7a78571d5ae0dec5a9",
+      "sourceThumbnailSha256": "ec89af05a0c6813c183d6a038505be51f754c93ee9c3ed2cc6639fe7c2fa81b1"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4008,
+  "balance_scan_offset": 4012,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1393,
+  "balance_priority_cycle": 1394,
   "model_retry_after": {
     "Q86663388": 1798592505,
     "Q126855590": 1798592507,
@@ -87797,11 +87824,14 @@
     "Q97171485": 1798610954,
     "Q104904487": 1798610956,
     "Q115676404": 1798610956,
-    "Q106553049": 1798610961
+    "Q106553049": 1798610961,
+    "Q116044540": 1798611000,
+    "Q56307011": 1798611003,
+    "Q123498159": 1798611008
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 37472,
+  "discovery_priority_cycle": 37500,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
