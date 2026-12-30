@@ -89289,12 +89289,39 @@
       "commonsSha": "056d5f2baefcd8a4200af2cf06af679007f9b00f",
       "sha256": "6e267034f6b52929d670dceccfc21ad5f19f7f2a1b4751941b457d1c9bec3997",
       "sourceThumbnailSha256": "ec1ce936d6f29b9260b5c91f557c2e6bf4039bd27539d4b7bf079558e566b9e0"
+    },
+    {
+      "id": "wc-46b857c319d5824568e4aa79972207c8f96d0213",
+      "vehicleId": "xpengx9",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "X9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric MPV",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2eb9ecf4ebb3836c2440465d5d3df2706c03401ba6b83e0c3152bb55ad88cc0e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_X9,_IAA_Summit_2025,_Munich_(20250908-P1049563).jpg",
+      "sourceName": "File:XPeng X9, IAA Summit 2025, Munich (20250908-P1049563).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f2/XPeng_X9%2C_IAA_Summit_2025%2C_Munich_%2820250908-P1049563%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng X9, IAA Summit 2025, Munich (20250908-P1049563).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "46b857c319d5824568e4aa79972207c8f96d0213",
+      "sha256": "2eb9ecf4ebb3836c2440465d5d3df2706c03401ba6b83e0c3152bb55ad88cc0e",
+      "sourceThumbnailSha256": "7f9a6cc71935e627de07669ff24f69ea66d50fdadf2e115cec063ffcbb9a9d9d"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4344,
+  "balance_scan_offset": 4345,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1474,
+  "balance_priority_cycle": 1475,
   "model_retry_after": {
     "Q134455869": 1798642862,
     "Q106069882": 1798642865,
