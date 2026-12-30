@@ -88662,17 +88662,40 @@
       "commonsSha": "02c8afa31fcaa5c6df2ccbe1b3395ed762805f09",
       "sha256": "a9fc3a90c6f1e855c60feeb013329384eb0e11b81f79569452e440aacf41412b",
       "sourceThumbnailSha256": "360e9f52ea5ad74a83ccc2f608e3031a9cece03abba310294466ec0500d3bfea"
+    },
+    {
+      "id": "wc-72ad335f577c6e63e7e4265ba911b4404349a9ab",
+      "vehicleId": "wd-q109654007",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "G9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f7aa13217661304683e0565604c040c0a49b34d948821e481c6944382993618a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3%E5%B8%82_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E4%B8%AD%E5%BA%B7%E8%B7%AF_Zhongkang_Road_%E5%8D%93%E6%82%85%E5%8C%AF%E8%B3%BC%E7%89%A9%E5%95%86%E5%A0%B4_INJOY_Mall_shop_%E5%B0%8F%E9%B5%AC%E5%B0%8F%E8%BB%8A_Xpeng_Motors_showroom_August_2023_Px3_02.jpg",
+      "sourceName": "File:SZ \u6df1\u5733\u5e02 Shenzhen \u798f\u7530 Futian \u4e2d\u5eb7\u8def Zhongkang Road \u5353\u6085\u532f\u8cfc\u7269\u5546\u5834 INJOY Mall shop \u5c0f\u9d6c\u5c0f\u8eca Xpeng Motors showroom August 2023 Px3 02.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8d/SZ_%E6%B7%B1%E5%9C%B3%E5%B8%82_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E4%B8%AD%E5%BA%B7%E8%B7%AF_Zhongkang_Road_%E5%8D%93%E6%82%85%E5%8C%AF%E8%B3%BC%E7%89%A9%E5%95%86%E5%A0%B4_INJOY_Mall_shop_%E5%B0%8F%E9%B5%AC%E5%B0%8F%E8%BB%8A_Xpeng_Motors_showroom_August_2023_Px3_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:SZ \u6df1\u5733\u5e02 Shenzhen \u798f\u7530 Futian \u4e2d\u5eb7\u8def Zhongkang Road \u5353\u6085\u532f\u8cfc\u7269\u5546\u5834 INJOY Mall shop \u5c0f\u9d6c\u5c0f\u8eca Xpeng Motors showroom August 2023 Px3 02.jpg \u2014 Poon SHUISHOU Simmonz | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "72ad335f577c6e63e7e4265ba911b4404349a9ab",
+      "sha256": "f7aa13217661304683e0565604c040c0a49b34d948821e481c6944382993618a",
+      "sourceThumbnailSha256": "2f65b668aa1390d6fde28ea800eac49b402d922034cc9209fb7ae272c2539f7c"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4230,
+  "balance_scan_offset": 4232,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1444,
+  "balance_priority_cycle": 1445,
   "model_retry_after": {
-    "Q78154512": 1798611546,
-    "Q63636478": 1798611551,
-    "Q48756503": 1798611559,
-    "Q60747116": 1798611562,
     "Q54850424": 1798611564,
     "Q120562322": 1798611634,
     "Q44954423": 1798611677,
@@ -88804,7 +88827,8 @@
     "Q90020491": 1798633125,
     "Q29578348": 1798633128,
     "Q28064385": 1798633131,
-    "Q29993764": 1798633134
+    "Q29993764": 1798633134,
+    "Q111594172": 1798633165
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
