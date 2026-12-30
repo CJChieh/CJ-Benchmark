@@ -89586,12 +89586,39 @@
       "commonsSha": "71679e766e5df111b75ec83aaccebde16b19190e",
       "sha256": "1532c3fff4ed75674399494dacb8d67c307e7ade5f6ee11cfc04c0894e729df6",
       "sourceThumbnailSha256": "3952ffb949256805aa66c96a7e55eda763a0174b0a0f766d117ce430bef34fa5"
+    },
+    {
+      "id": "wc-270481fc1b0ac479738b83c13eac4f7b12c14a51",
+      "vehicleId": "wd-q63481262",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Chevrolet",
+      "model": "Chevrolet Monza China",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e1282da65a42125e02464483cb738f5a3cb0bda90205df52ece3ac7735ba74e8.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:CHEVROLET_MONZA_FACELIFT_China.jpg",
+      "sourceName": "File:CHEVROLET MONZA FACELIFT China.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/ae/CHEVROLET_MONZA_FACELIFT_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:CHEVROLET MONZA FACELIFT China.jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "270481fc1b0ac479738b83c13eac4f7b12c14a51",
+      "sha256": "e1282da65a42125e02464483cb738f5a3cb0bda90205df52ece3ac7735ba74e8",
+      "sourceThumbnailSha256": "883e695c1178c7c8d601867c02f442452bb0cabb31fa35c5484ec27f8d60a170"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4397,
+  "balance_scan_offset": 4403,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1487,
+  "balance_priority_cycle": 1488,
   "model_retry_after": {
     "Q134455869": 1798642862,
     "Q106069882": 1798642865,
@@ -89699,11 +89726,16 @@
     "Q106793330": 1798657921,
     "Q120278400": 1798657923,
     "Q109967114": 1798657924,
-    "Q116821965": 1798657926
+    "Q116821965": 1798657926,
+    "Q64019734": 1798657948,
+    "Q21207407": 1798657950,
+    "Q107571089": 1798657953,
+    "Q25379342": 1798657955,
+    "Q31836809": 1798657957
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 43352,
+  "discovery_priority_cycle": 43380,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
