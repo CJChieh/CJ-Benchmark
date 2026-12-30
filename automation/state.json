@@ -87563,12 +87563,66 @@
       "commonsSha": "cdfa7dd8cb61dacf3c104e01579cea8f4865d000",
       "sha256": "582ccaa45c09795933e32963efc05f1c761e595337b7e910ecabb239f700c0d5",
       "sourceThumbnailSha256": "6d29ddde0e8f611fe3c0b6f5873ccfab671ce605432820839d1d60b3a2d46420"
+    },
+    {
+      "id": "wc-8698c78eeb40326f23bb4aec02fe97bd4746bbaa",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c0981856fd41478381b516f636cc808e1cbd60000477989e633d1f35096d73fd.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_007.jpg",
+      "sourceName": "File:BYD Seal 007.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f7/BYD_Seal_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Seal 007.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "8698c78eeb40326f23bb4aec02fe97bd4746bbaa",
+      "sha256": "c0981856fd41478381b516f636cc808e1cbd60000477989e633d1f35096d73fd",
+      "sourceThumbnailSha256": "3ac3f46ab26b56946a46046cd4aa55c1b20f836d366b64f38a36299a5ef50b9a"
+    },
+    {
+      "id": "wc-488c7e83ff9567908a1cb74c0deaffc5798342a3",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/bcfbcfce00b669bc4ecaad7df0badc425787316d515099d9cb9f2029977b96f5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_2.jpg",
+      "sourceName": "File:BYD Seal 2.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/28/BYD_Seal_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Seal 2.jpg \u2014 Ganesh Mohan T | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "488c7e83ff9567908a1cb74c0deaffc5798342a3",
+      "sha256": "bcfbcfce00b669bc4ecaad7df0badc425787316d515099d9cb9f2029977b96f5",
+      "sourceThumbnailSha256": "84e27043855c67634468fcb6c879f72c384526722a880cd7ed4b06de2b74cabd"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3993,
+  "balance_scan_offset": 3995,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1388,
+  "balance_priority_cycle": 1389,
   "model_retry_after": {
     "Q86663388": 1798592505,
     "Q126855590": 1798592507,
@@ -87651,7 +87705,8 @@
     "Q21207407": 1798610803,
     "Q107571089": 1798610807,
     "Q25379342": 1798610809,
-    "Q63481262": 1798610811
+    "Q63481262": 1798610811,
+    "Q116821965": 1798610849
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
