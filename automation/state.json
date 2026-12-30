@@ -90324,12 +90324,39 @@
       "commonsSha": "de28e9a5e831a3c285ed3341e119d57e83a4bd8c",
       "sha256": "ba5d04a4414c60508f5c2ae8867a1b98240f89e309e5a308a293ec53eedab027",
       "sourceThumbnailSha256": "252030f4434a4f117fb576f604a85244b9ff34d2e2687e7c2c2075995ea79bbe"
+    },
+    {
+      "id": "wc-c993e4361d34c823ed3ccf3789b9272ad7319cb0",
+      "vehicleId": "wd-q60965166",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Polestar",
+      "model": "Polestar 2",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8e6af83cfb6c8cd64bec49271e168fa0184532dca519e7bd41bc3cc673cbb331.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Polestar_2_Genf_2019_1Y7A5073.jpg",
+      "sourceName": "File:Polestar 2 Genf 2019 1Y7A5073.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Polestar_2_Genf_2019_1Y7A5073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Polestar 2 Genf 2019 1Y7A5073.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "c993e4361d34c823ed3ccf3789b9272ad7319cb0",
+      "sha256": "8e6af83cfb6c8cd64bec49271e168fa0184532dca519e7bd41bc3cc673cbb331",
+      "sourceThumbnailSha256": "b6173f0c30a21b8fab50a0ef33bfe1f0c41835b3ff8b89d34bfe10a7cbd63197"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4561,
+  "balance_scan_offset": 4567,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1537,
+  "balance_priority_cycle": 1538,
   "model_retry_after": {
     "Q130223132": 1798664490,
     "Q133829013": 1798664494,
@@ -90436,11 +90463,16 @@
     "Q115676404": 1798680705,
     "Q134455872": 1798680706,
     "Q97120015": 1798680707,
-    "Q106553049": 1798680711
+    "Q106553049": 1798680711,
+    "Q109654007": 1798680736,
+    "Q135412223": 1798680738,
+    "Q112269712": 1798680739,
+    "Q133828814": 1798680740,
+    "Q130527663": 1798680744
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 47580,
+  "discovery_priority_cycle": 47608,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
