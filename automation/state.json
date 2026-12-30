@@ -87401,12 +87401,39 @@
       "commonsSha": "ee4517e5ea82f80326f9ae23562f7b8a7b57cdcb",
       "sha256": "fa24bb29aa300392d3233e057b489026e1821b74917a1d269a57d82b1ad5a845",
       "sourceThumbnailSha256": "237c4b2314f527049e6c520c9b69a8f315705affb77a9cc6daa58d4d74969dda"
+    },
+    {
+      "id": "wc-aaf4f5728cd8debf623a217ec03f5239fcc15b03",
+      "vehicleId": "wd-q106553049",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Zeekr",
+      "model": "001",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e4c76d83d7eb3b5e5cc682c2eac09e4f58011d981f7b4fb48b6419792799d814.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeekr_001_IMG007.jpg",
+      "sourceName": "File:Zeekr 001 IMG007.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Zeekr_001_IMG007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Zeekr 001 IMG007.jpg \u2014 Zotyefan | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "aaf4f5728cd8debf623a217ec03f5239fcc15b03",
+      "sha256": "e4c76d83d7eb3b5e5cc682c2eac09e4f58011d981f7b4fb48b6419792799d814",
+      "sourceThumbnailSha256": "4082676f77785a7f3cfff394c4688e3a293410f51a7d28e5737a476b546e843f"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 3973,
+  "balance_scan_offset": 3978,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1382,
+  "balance_priority_cycle": 1383,
   "model_retry_after": {
     "Q86663388": 1798592505,
     "Q126855590": 1798592507,
@@ -87473,7 +87500,11 @@
     "Q131190341": 1798610613,
     "Q113960878": 1798610615,
     "Q121436393": 1798610617,
-    "Q134112843": 1798610618
+    "Q134112843": 1798610618,
+    "Q134455872": 1798610655,
+    "Q137477579": 1798610656,
+    "Q137579308": 1798610657,
+    "Q142282511": 1798610658
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
