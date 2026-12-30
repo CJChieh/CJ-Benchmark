@@ -88689,14 +88689,40 @@
       "commonsSha": "72ad335f577c6e63e7e4265ba911b4404349a9ab",
       "sha256": "f7aa13217661304683e0565604c040c0a49b34d948821e481c6944382993618a",
       "sourceThumbnailSha256": "2f65b668aa1390d6fde28ea800eac49b402d922034cc9209fb7ae272c2539f7c"
+    },
+    {
+      "id": "wc-9028e01fdbdea7c6101082c343d2363dc2732abe",
+      "vehicleId": "wd-q110184725",
+      "editionId": null,
+      "variantId": null,
+      "brand": "NIO",
+      "model": "ET5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7a2715871f108c98bd3a8d3f487733bc307e0e30c04ea95ce77798d6a2257f36.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:NIO_ET5_193955.jpg",
+      "sourceName": "File:NIO ET5 193955.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c7/NIO_ET5_193955.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:NIO ET5 193955.jpg \u2014 Trop86 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "9028e01fdbdea7c6101082c343d2363dc2732abe",
+      "sha256": "7a2715871f108c98bd3a8d3f487733bc307e0e30c04ea95ce77798d6a2257f36",
+      "sourceThumbnailSha256": "377ee50a23e6668d1cf48ba39ca672ac296cf14e11945740c4916880f1ebbe87"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4238,
+  "balance_scan_offset": 4242,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1446,
+  "balance_priority_cycle": 1447,
   "model_retry_after": {
-    "Q120562322": 1798611634,
     "Q44954423": 1798611677,
     "Q106628175": 1798611679,
     "Q61986597": 1798611683,
@@ -88833,7 +88859,10 @@
     "Q60965166": 1798633199,
     "Q101479666": 1798633201,
     "Q99643351": 1798633203,
-    "Q118288024": 1798633206
+    "Q118288024": 1798633206,
+    "Q126689663": 1798633248,
+    "Q140044619": 1798633249,
+    "Q108120003": 1798633251
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
