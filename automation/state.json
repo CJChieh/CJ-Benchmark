@@ -90405,12 +90405,39 @@
       "commonsSha": "f0ab72e301ffe7a592be85e30b52df58b057a460",
       "sha256": "27c802f482aeef93071fde053f33bd901280e8c7cf34dba77fb2a9066aa67b17",
       "sourceThumbnailSha256": "35a1b1b984fc2b2ea22ba4648ed84ebce5fc1e803c3214f20d3127dbf75bfb94"
+    },
+    {
+      "id": "wc-f5c902907bea596abb68c6d1014cf4532aa5e3e0",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/facfe076a02dcc37764ab5b7372a0bf1d114232f994e1381d21a8a9558b6672f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_005.jpg",
+      "sourceName": "File:BYD Seal 005.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/c/c4/BYD_Seal_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Seal 005.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f5c902907bea596abb68c6d1014cf4532aa5e3e0",
+      "sha256": "facfe076a02dcc37764ab5b7372a0bf1d114232f994e1381d21a8a9558b6672f",
+      "sourceThumbnailSha256": "6afe734a4e7900bd77101145fb362631469a34fd25c59e5de13d355fd6405c56"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4586,
+  "balance_scan_offset": 4589,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1542,
+  "balance_priority_cycle": 1543,
   "model_retry_after": {
     "Q130223132": 1798664490,
     "Q133829013": 1798664494,
@@ -90539,7 +90566,9 @@
     "Q123470261": 1798680872,
     "Q124471809": 1798680874,
     "Q136088543": 1798680875,
-    "Q116821965": 1798680877
+    "Q116821965": 1798680877,
+    "Q114257197": 1798680922,
+    "Q123498159": 1798680926
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
