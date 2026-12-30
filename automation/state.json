@@ -90742,12 +90742,39 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.6607
       }
+    },
+    {
+      "id": "wc-823de4884082592ebca768fdc452db6d03d26b1b",
+      "vehicleId": "wd-q99342695",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a00b2cd376ba62d66ec9eeb7bdc415deabad54a707874608d7344383335f725c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_Long_Range_Modern_NE1_PE_Atlas_White_(21).jpg",
+      "sourceName": "File:Hyundai IONIQ 5 Long Range Modern NE1 PE Atlas White (21).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Hyundai_IONIQ_5_Long_Range_Modern_NE1_PE_Atlas_White_%2821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai IONIQ 5 Long Range Modern NE1 PE Atlas White (21).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "823de4884082592ebca768fdc452db6d03d26b1b",
+      "sha256": "a00b2cd376ba62d66ec9eeb7bdc415deabad54a707874608d7344383335f725c",
+      "sourceThumbnailSha256": "073a3a13aba800e79b4f87ee6e207647cb83c9a75b4d93940d56300da184e82b"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4632,
+  "balance_scan_offset": 4634,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1554,
+  "balance_priority_cycle": 1555,
   "model_retry_after": {
     "Q105642743": 1798672921,
     "Q97159640": 1798672926,
@@ -90900,7 +90927,8 @@
     "Q130526133": 1798686795,
     "Q107211543": 1798686797,
     "Q122780476": 1798686797,
-    "Q124302862": 1798686798
+    "Q124302862": 1798686798,
+    "Q106481505": 1798686841
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
