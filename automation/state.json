@@ -87725,12 +87725,39 @@
       "commonsSha": "ccbd8aaa87c9737743a82e3a1480a14169b09d76",
       "sha256": "3d7c2a97bbbcc65d16c13ea87e75321b890211d0fdff8f7a78571d5ae0dec5a9",
       "sourceThumbnailSha256": "ec89af05a0c6813c183d6a038505be51f754c93ee9c3ed2cc6639fe7c2fa81b1"
+    },
+    {
+      "id": "wc-72e8f03b1607d7cedcde10d833c08b5db0c70c71",
+      "vehicleId": "wd-q110184725",
+      "editionId": null,
+      "variantId": null,
+      "brand": "NIO",
+      "model": "ET5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4a7c14db55ce6f620507ef259987104d06db997c92dc5577438eb9d18b8f779a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Showcar_Nio_ET5T_No-plate_2024-05-25.jpg",
+      "sourceName": "File:(CHN-Guangdong) Showcar Nio ET5T No-plate 2024-05-25.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/de/%28CHN-Guangdong%29_Showcar_Nio_ET5T_No-plate_2024-05-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:(CHN-Guangdong) Showcar Nio ET5T No-plate 2024-05-25.jpg \u2014 S5A-0043 | (CHN-Guangdong) Showcar Nio ET5T No-plate 2024-05-25 | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "72e8f03b1607d7cedcde10d833c08b5db0c70c71",
+      "sha256": "4a7c14db55ce6f620507ef259987104d06db997c92dc5577438eb9d18b8f779a",
+      "sourceThumbnailSha256": "d4835117ff9436bbcbe4034b407688b5ae3e67c48b395d31371e851724ef51ec"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4012,
+  "balance_scan_offset": 4017,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1394,
+  "balance_priority_cycle": 1395,
   "model_retry_after": {
     "Q86663388": 1798592505,
     "Q126855590": 1798592507,
@@ -87827,7 +87854,11 @@
     "Q106553049": 1798610961,
     "Q116044540": 1798611000,
     "Q56307011": 1798611003,
-    "Q123498159": 1798611008
+    "Q123498159": 1798611008,
+    "Q122700951": 1798611037,
+    "Q85387520": 1798611040,
+    "Q134275568": 1798611041,
+    "Q110123748": 1798611043
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
