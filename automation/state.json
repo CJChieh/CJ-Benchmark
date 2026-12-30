@@ -90351,12 +90351,39 @@
       "commonsSha": "c993e4361d34c823ed3ccf3789b9272ad7319cb0",
       "sha256": "8e6af83cfb6c8cd64bec49271e168fa0184532dca519e7bd41bc3cc673cbb331",
       "sourceThumbnailSha256": "b6173f0c30a21b8fab50a0ef33bfe1f0c41835b3ff8b89d34bfe10a7cbd63197"
+    },
+    {
+      "id": "wc-ce4cf7b05e0de3a28abd9afc2e241ffb13cc1a84",
+      "vehicleId": "wd-q124471809",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.4 Crozz",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/a4844da43176d2887483466c72dd4466b3761b131aa8bb2193c7addcd6051adf.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ID.4_CROZZ_China_(8).jpg",
+      "sourceName": "File:VOLKSWAGEN ID.4 CROZZ China (8).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8b/VOLKSWAGEN_ID.4_CROZZ_China_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:VOLKSWAGEN ID.4 CROZZ China (8).jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "ce4cf7b05e0de3a28abd9afc2e241ffb13cc1a84",
+      "sha256": "a4844da43176d2887483466c72dd4466b3761b131aa8bb2193c7addcd6051adf",
+      "sourceThumbnailSha256": "14d02f7e63eb261d7a3460776d4b57fdca3565158526ddc6aaba23dcb57883db"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4567,
+  "balance_scan_offset": 4568,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1538,
+  "balance_priority_cycle": 1539,
   "model_retry_after": {
     "Q130223132": 1798664490,
     "Q133829013": 1798664494,
