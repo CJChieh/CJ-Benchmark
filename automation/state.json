@@ -89144,19 +89144,40 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9537
       }
+    },
+    {
+      "id": "wc-bb096533bc23159594b4d70f51c497b0200fc387",
+      "vehicleId": "wd-q99342695",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/495e70a16b9476ad29a66bd999deaabb6755c4a8c233ba1afff8b26d845e4037.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_(2022)_(52571327851).jpg",
+      "sourceName": "File:Hyundai Ioniq 5 (2022) (52571327851).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/32/Hyundai_Ioniq_5_%282022%29_%2852571327851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai Ioniq 5 (2022) (52571327851).jpg \u2014 Charles from Port Chester, New York | Hyundai Ioniq 5 (2022) | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "bb096533bc23159594b4d70f51c497b0200fc387",
+      "sha256": "495e70a16b9476ad29a66bd999deaabb6755c4a8c233ba1afff8b26d845e4037",
+      "sourceThumbnailSha256": "6a10e7a8cc5c9f73227da0e1c39609d54619621525dd04e3d15dee3b1cc06cb7"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4288,
+  "balance_scan_offset": 4290,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1460,
+  "balance_priority_cycle": 1461,
   "model_retry_after": {
-    "Q125961985": 1798621331,
-    "Q99342695": 1798621333,
-    "Q113288890": 1798621335,
-    "Q113380367": 1798621336,
-    "Q114344844": 1798621338,
-    "Q126855590": 1798621339,
     "Q65147399": 1798621407,
     "Q30753091": 1798621410,
     "Q135557750": 1798621411,
@@ -89299,7 +89320,8 @@
     "Q106481505": 1798642922,
     "Q130526133": 1798642925,
     "Q107211543": 1798642927,
-    "Q10378311": 1798628528
+    "Q10378311": 1798628528,
+    "Q125961985": 1798642968
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
