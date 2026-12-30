@@ -89721,12 +89721,39 @@
       "commonsSha": "9854214832f8d993a4ac8f50146a25b9b6c4bb73",
       "sha256": "7a3d07471c7c48d94d1865e3344b883a572ff144f9df2f3bbb4af791c38c1b43",
       "sourceThumbnailSha256": "f73228e908d73246e7525dd5ba452afd3251abe9ae8009a17dd5457dc78d2396"
+    },
+    {
+      "id": "wc-6983675c48c20f870b366dcbb46fcb978f437a53",
+      "vehicleId": "wd-q45273105",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Aspark",
+      "model": "Aspark Owl",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/0fdb01e1b9e775d06e8feab68e0df4b19052a5c29e524a280b9be50e341046f6.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_Aspark_Owl_(1).jpg",
+      "sourceName": "File:2020 Aspark Owl (1).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a5/2020_Aspark_Owl_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2020 Aspark Owl (1).jpg \u2014 Liam Walker | From Discord server - With their permission | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6983675c48c20f870b366dcbb46fcb978f437a53",
+      "sha256": "0fdb01e1b9e775d06e8feab68e0df4b19052a5c29e524a280b9be50e341046f6",
+      "sourceThumbnailSha256": "504fc4c380bd4e550fdd19701865103a2421918c570d3a51b40fc93488dd1cc0"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4453,
+  "balance_scan_offset": 4454,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1499,
+  "balance_priority_cycle": 1500,
   "model_retry_after": {
     "Q134455869": 1798642862,
     "Q106069882": 1798642865,
@@ -89889,7 +89916,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 43632,
+  "discovery_priority_cycle": 43660,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
