@@ -89156,9 +89156,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/495e70a16b9476ad29a66bd999deaabb6755c4a8c233ba1afff8b26d845e4037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_(2022)_(52571327851).jpg",
@@ -89170,7 +89170,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "commonsSha": "bb096533bc23159594b4d70f51c497b0200fc387",
       "sha256": "495e70a16b9476ad29a66bd999deaabb6755c4a8c233ba1afff8b26d845e4037",
-      "sourceThumbnailSha256": "6a10e7a8cc5c9f73227da0e1c39609d54619621525dd04e3d15dee3b1cc06cb7"
+      "sourceThumbnailSha256": "6a10e7a8cc5c9f73227da0e1c39609d54619621525dd04e3d15dee3b1cc06cb7",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9344
+      }
     }
   ],
   "modern_last_action": "enrich",
