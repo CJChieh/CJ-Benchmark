@@ -88259,9 +88259,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/fbfcabc43cb65f70077ccc0301c414abc49267313767fb4583ff74afe45e3930.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_and_Hyundai_Ioniq_5_(1).jpg",
@@ -88273,7 +88273,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "11280adf2dd3c3cfa5411d56438aaf926689b6ce",
       "sha256": "fbfcabc43cb65f70077ccc0301c414abc49267313767fb4583ff74afe45e3930",
-      "sourceThumbnailSha256": "c60875cb8f6bd72e3533bb0bf02d9070c57d8b87dab001ed5ea5af313029fac7"
+      "sourceThumbnailSha256": "c60875cb8f6bd72e3533bb0bf02d9070c57d8b87dab001ed5ea5af313029fac7",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9658
+      }
     }
   ],
   "modern_last_action": "enrich",
