@@ -87887,12 +87887,39 @@
       "commonsSha": "67c03ceed26391c9cea2460d928197335b89d6f7",
       "sha256": "063816b53564343e78b27fb637a2fbe4b669962a1b0e09577bbab14420779d86",
       "sourceThumbnailSha256": "f6df6768fac5b8f913816685fadb8d66c80ff7231cfde4da6ec91db6527b9d2b"
+    },
+    {
+      "id": "wc-243c2a6c89096294a669eb71b2cc6187d84cd58e",
+      "vehicleId": "wd-q90020491",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford of Europe",
+      "model": "Ford Focus 4th generation",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/db030d0ccb34c35809ea066bee9170912fc1b4d734e3661b0b55ba53fd3b7016.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Focus_Mk_IV_Hybrid_at_IAA_2019_IMG_0414.jpg",
+      "sourceName": "File:Ford Focus Mk IV Hybrid at IAA 2019 IMG 0414.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ford_Focus_Mk_IV_Hybrid_at_IAA_2019_IMG_0414.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Ford Focus Mk IV Hybrid at IAA 2019 IMG 0414.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "243c2a6c89096294a669eb71b2cc6187d84cd58e",
+      "sha256": "db030d0ccb34c35809ea066bee9170912fc1b4d734e3661b0b55ba53fd3b7016",
+      "sourceThumbnailSha256": "e9dbddb3de92e5d8e61ef8abb4889bb7b261fd477326bcc4180339c6bf228f4c"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4026,
+  "balance_scan_offset": 4027,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1399,
+  "balance_priority_cycle": 1400,
   "model_retry_after": {
     "Q86663388": 1798592505,
     "Q126855590": 1798592507,
@@ -88002,7 +88029,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 37556,
+  "discovery_priority_cycle": 37584,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
