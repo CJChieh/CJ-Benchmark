@@ -90378,12 +90378,39 @@
       "commonsSha": "ce4cf7b05e0de3a28abd9afc2e241ffb13cc1a84",
       "sha256": "a4844da43176d2887483466c72dd4466b3761b131aa8bb2193c7addcd6051adf",
       "sourceThumbnailSha256": "14d02f7e63eb261d7a3460776d4b57fdca3565158526ddc6aaba23dcb57883db"
+    },
+    {
+      "id": "wc-f0ab72e301ffe7a592be85e30b52df58b057a460",
+      "vehicleId": "wd-q110184725",
+      "editionId": null,
+      "variantId": null,
+      "brand": "NIO",
+      "model": "ET5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/27c802f482aeef93071fde053f33bd901280e8c7cf34dba77fb2a9066aa67b17.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E4%B8%AD%E5%B1%B1_Zhongshan_%E6%9D%B1%E5%8D%80_Dong_District_%E9%95%B7%E6%B1%9F%E8%B7%AF_ChangJiang_Road_%E5%AD%AB%E6%96%87%E6%9D%B1%E8%B7%AF_SunWen_East_Road_%E5%AF%8C%E9%80%B8%E5%9F%8E_Top_Park_Mall_shop_car_showroom_September_2024_R12S_33.jpg",
+      "sourceName": "File:GD \u5ee3\u6771 Guangdong \u4e2d\u5c71 Zhongshan \u6771\u5340 Dong District \u9577\u6c5f\u8def ChangJiang Road \u5b6b\u6587\u6771\u8def SunWen East Road \u5bcc\u9038\u57ce Top Park Mall shop car showroom September 2024 R12S 33.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/75/GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E4%B8%AD%E5%B1%B1_Zhongshan_%E6%9D%B1%E5%8D%80_Dong_District_%E9%95%B7%E6%B1%9F%E8%B7%AF_ChangJiang_Road_%E5%AD%AB%E6%96%87%E6%9D%B1%E8%B7%AF_SunWen_East_Road_%E5%AF%8C%E9%80%B8%E5%9F%8E_Top_Park_Mall_shop_car_showroom_September_2024_R12S_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:GD \u5ee3\u6771 Guangdong \u4e2d\u5c71 Zhongshan \u6771\u5340 Dong District \u9577\u6c5f\u8def ChangJiang Road \u5b6b\u6587\u6771\u8def SunWen East Road \u5bcc\u9038\u57ce Top Park Mall shop car showroom September 2024 R12S 33.jpg \u2014 Tongkwim 238 Bjaiame | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "f0ab72e301ffe7a592be85e30b52df58b057a460",
+      "sha256": "27c802f482aeef93071fde053f33bd901280e8c7cf34dba77fb2a9066aa67b17",
+      "sourceThumbnailSha256": "35a1b1b984fc2b2ea22ba4648ed84ebce5fc1e803c3214f20d3127dbf75bfb94"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4574,
+  "balance_scan_offset": 4580,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1540,
+  "balance_priority_cycle": 1541,
   "model_retry_after": {
     "Q130223132": 1798664490,
     "Q133829013": 1798664494,
@@ -90501,7 +90528,12 @@
     "Q56319401": 1798680793,
     "Q23058524": 1798680794,
     "Q26186522": 1798680796,
-    "Q60771088": 1798680796
+    "Q60771088": 1798680796,
+    "Q105975708": 1798680837,
+    "Q111594172": 1798680840,
+    "Q60965166": 1798680842,
+    "Q101479666": 1798680844,
+    "Q99643351": 1798680846
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
