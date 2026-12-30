@@ -90297,12 +90297,39 @@
       "commonsSha": "dacaeeb875abc0d0566336f09d61b8e616e3eacc",
       "sha256": "d24ec4c93357a1519cc888002a015acecb3a463c63bc575f9c0368f2cb0baefa",
       "sourceThumbnailSha256": "1eefb568c247af3cd201c6d3eeb2c7108c51d6b9fb11a97e6e1e66c7754a73e1"
+    },
+    {
+      "id": "wc-de28e9a5e831a3c285ed3341e119d57e83a4bd8c",
+      "vehicleId": "wd-q130527663",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "XPeng P7+",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/ba5d04a4414c60508f5c2ae8867a1b98240f89e309e5a308a293ec53eedab027.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7%2B_(2026)_IMG_7226.jpg",
+      "sourceName": "File:XPeng P7+ (2026) IMG 7226.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/0b/XPeng_P7%2B_%282026%29_IMG_7226.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng P7+ (2026) IMG 7226.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "de28e9a5e831a3c285ed3341e119d57e83a4bd8c",
+      "sha256": "ba5d04a4414c60508f5c2ae8867a1b98240f89e309e5a308a293ec53eedab027",
+      "sourceThumbnailSha256": "252030f4434a4f117fb576f604a85244b9ff34d2e2687e7c2c2075995ea79bbe"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4555,
+  "balance_scan_offset": 4561,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1536,
+  "balance_priority_cycle": 1537,
   "model_retry_after": {
     "Q130223132": 1798664490,
     "Q133829013": 1798664494,
@@ -90404,7 +90431,12 @@
     "Q118120953": 1798680595,
     "Q29578348": 1798680666,
     "Q78154512": 1798680669,
-    "Q48756503": 1798680676
+    "Q48756503": 1798680676,
+    "Q104904487": 1798680705,
+    "Q115676404": 1798680705,
+    "Q134455872": 1798680706,
+    "Q97120015": 1798680707,
+    "Q106553049": 1798680711
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
@@ -90599,5 +90631,6 @@
   "v20_initial_positions": [
     "Q24732059",
     "Q99643351"
-  ]
+  ],
+  "search_backoff_until": 1798660905
 }
