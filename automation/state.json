@@ -89316,12 +89316,39 @@
       "commonsSha": "46b857c319d5824568e4aa79972207c8f96d0213",
       "sha256": "2eb9ecf4ebb3836c2440465d5d3df2706c03401ba6b83e0c3152bb55ad88cc0e",
       "sourceThumbnailSha256": "7f9a6cc71935e627de07669ff24f69ea66d50fdadf2e115cec063ffcbb9a9d9d"
+    },
+    {
+      "id": "wc-cefbfe010e6ad88ec5fcfbf9fbec1a10b6965c67",
+      "vehicleId": "wd-q78154512",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz H247",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/de749e93afc8128dcf11c9b31bb83f10c28aa3737ccfdf832f4aecbb10ce1301.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLA_200d_4MATIC_(H247)_ver.Doraemon%EF%BC%9ANobita%27s_New_Dinosaur_(1).jpg",
+      "sourceName": "File:Mercedes-Benz GLA 200d 4MATIC (H247) ver.Doraemon\uff1aNobita's New Dinosaur (1).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/03/Mercedes-Benz_GLA_200d_4MATIC_%28H247%29_ver.Doraemon%EF%BC%9ANobita%27s_New_Dinosaur_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Mercedes-Benz GLA 200d 4MATIC (H247) ver.Doraemon\uff1aNobita's New Dinosaur (1).jpg \u2014 Tokumeigakarinoaoshima | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "cefbfe010e6ad88ec5fcfbf9fbec1a10b6965c67",
+      "sha256": "de749e93afc8128dcf11c9b31bb83f10c28aa3737ccfdf832f4aecbb10ce1301",
+      "sourceThumbnailSha256": "dd16ef138ae8d8fff6129e5dbd1667884442f532115c8ce6562169bafad6000b"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4345,
+  "balance_scan_offset": 4349,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1475,
+  "balance_priority_cycle": 1476,
   "model_retry_after": {
     "Q134455869": 1798642862,
     "Q106069882": 1798642865,
@@ -89385,11 +89412,14 @@
     "Q134375827": 1798657439,
     "Q106859601": 1798657441,
     "Q127425702": 1798657442,
-    "Q142282511": 1798657479
+    "Q142282511": 1798657479,
+    "Q90020491": 1798657532,
+    "Q29578348": 1798657534,
+    "Q28064385": 1798657538
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 43100,
+  "discovery_priority_cycle": 43128,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
