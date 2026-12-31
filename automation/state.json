@@ -91690,15 +91690,40 @@
       "commonsSha": "bb7def1d0c60953cd805af9b2c620ee98efdfe45",
       "sha256": "6f212e3dde70b6cf37139e5fdf8d9bdd913fd37d0a71d61159ffd832f338dfc3",
       "sourceThumbnailSha256": "21b3837a1d23a5fa71ad34f092c0b75fa8535d2f3d214551604f006f46ea8963"
+    },
+    {
+      "id": "wc-a662b1611ff7a5c92ae2586ec611552d1582d599",
+      "vehicleId": "wd-q105975708",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5fc8fc7f626cc99b607c11545c15b6075481de0a8c334b887b3ac12d7c56dcff.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV6_004.jpg",
+      "sourceName": "File:Kia EV6 004.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kia_EV6_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Kia EV6 004.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "a662b1611ff7a5c92ae2586ec611552d1582d599",
+      "sha256": "5fc8fc7f626cc99b607c11545c15b6075481de0a8c334b887b3ac12d7c56dcff",
+      "sourceThumbnailSha256": "86e6181da821b4bd96faedbc819761e55ed2b8bc3c9c60fa094aa3e4fbee93c3"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5000,
+  "balance_scan_offset": 5002,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1632,
+  "balance_priority_cycle": 1633,
   "model_retry_after": {
-    "Q105975708": 1798708869,
-    "Q86663388": 1798708872,
     "Q104872169": 1798708874,
     "Q29578348": 1798708916,
     "Q28064385": 1798708920,
@@ -91849,7 +91874,8 @@
     "Q44954381": 1798730425,
     "Q65147399": 1798730426,
     "Q90020491": 1798730429,
-    "Q48756503": 1798730437
+    "Q48756503": 1798730437,
+    "Q118120953": 1798730473
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
