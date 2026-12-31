@@ -1,5 +1,5 @@
 {
-  "cursor": "Q125251713",
+  "cursor": "Q136388844",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -90806,12 +90806,39 @@
       "commonsSha": "4d7dd76b000e7d28310502e992e03b9319c23eb8",
       "sha256": "4e8b45c18fc6571d0e12fc06c4f844ac1a8b839b9a80530b3681256087e34945",
       "sourceThumbnailSha256": "2fb18ad4c5de084694083ac37e5a7eadbba2e5864f9e1998ab50da621af2c8ac"
+    },
+    {
+      "id": "wc-de069c008a43994f5115911aa3025bae5e3502c0",
+      "vehicleId": "wd-q48756503",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Clio V",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/cb1c2d3475a25a0920cc8834ad43061a4f4cc2bbc2aebdde7c866e6fa097357b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_TCe_Zen_2023_(52963403595).jpg",
+      "sourceName": "File:Renault Clio TCe Zen 2023 (52963403595).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Renault_Clio_TCe_Zen_2023_%2852963403595%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Renault Clio TCe Zen 2023 (52963403595).jpg \u2014 RL GNZLZ from Chile | Renault Clio TCe Zen 2023 | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "de069c008a43994f5115911aa3025bae5e3502c0",
+      "sha256": "cb1c2d3475a25a0920cc8834ad43061a4f4cc2bbc2aebdde7c866e6fa097357b",
+      "sourceThumbnailSha256": "0ad089009d7c2dd9c9457e228ae14116b322038416eb4f25075a0ed61b404148"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4691,
+  "balance_scan_offset": 4692,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1567,
+  "balance_priority_cycle": 1568,
   "model_retry_after": {
     "Q137921385": 1798686790,
     "Q125961985": 1798686792,
@@ -90850,11 +90877,12 @@
     "Q115676404": 1798707648,
     "Q134455872": 1798707649,
     "Q56307011": 1798707690,
-    "Q114608144": 1798707692
+    "Q114608144": 1798707692,
+    "Q136388844": 1798707730
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 50525,
+  "discovery_priority_cycle": 50527,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -90995,7 +91023,7 @@
   "v20_lanes": {
     "subclass-2020+": {
       "cursor": "",
-      "until": 1798678934
+      "until": 1798707725
     },
     "category-2015-19": {
       "cursor": "",
@@ -91018,8 +91046,8 @@
       "until": 1798707650
     },
     "category-2020+": {
-      "cursor": "Q120309331",
-      "until": 0
+      "cursor": "",
+      "until": 1798707725
     },
     "subtype-2015-19": {
       "cursor": "",
