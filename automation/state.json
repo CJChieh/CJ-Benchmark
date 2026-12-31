@@ -91474,12 +91474,39 @@
       "commonsSha": "ad007dc11d0b30ceff1489b042c6501b00bc2f45",
       "sha256": "13757757dded028c686e9cfe0f0ac1edc08f4dc5426c75de0be04af2febab681",
       "sourceThumbnailSha256": "e33c4e047ded1030bd8abd2ee5aaa76b85d88038dc953a6cb22375dcafe713e3"
+    },
+    {
+      "id": "wc-6a2668e142cb651a0da6e64f7d8116aa4663046f",
+      "vehicleId": "wd-q60965166",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Polestar",
+      "model": "Polestar 2",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/5809b58cb2b36a14d539bafb3c386a4d44dfd99b5a494af5fef933d715f0b42e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Polestar_2_CMA_Snow_(6).jpg",
+      "sourceName": "File:Polestar 2 CMA Snow (6).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/86/Polestar_2_CMA_Snow_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Polestar 2 CMA Snow (6).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6a2668e142cb651a0da6e64f7d8116aa4663046f",
+      "sha256": "5809b58cb2b36a14d539bafb3c386a4d44dfd99b5a494af5fef933d715f0b42e",
+      "sourceThumbnailSha256": "6f8cf09ea12ea9c80fbdc95c7c08b3bf6abbb28d6204f362c067231c218a755f"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4928,
+  "balance_scan_offset": 4932,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1617,
+  "balance_priority_cycle": 1618,
   "model_retry_after": {
     "Q107185864": 1798708342,
     "Q125491308": 1798708344,
@@ -91621,11 +91648,14 @@
     "Q31836809": 1798729792,
     "Q85387520": 1798729794,
     "Q134275568": 1798729795,
-    "Q110123748": 1798729863
+    "Q110123748": 1798729863,
+    "Q137477579": 1798729883,
+    "Q137579308": 1798729885,
+    "Q140322232": 1798729885
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 53628,
+  "discovery_priority_cycle": 53656,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
