@@ -92387,12 +92387,39 @@
       "commonsSha": "2f29a1bbb7b3390d7ffe062b10f0cffbe7100168",
       "sha256": "727c3a118bf49ff68744075890e4f88c945da44ed3fd96bd846fe74b6cea3219",
       "sourceThumbnailSha256": "9101c682378e294344ba45bfe2ccb89dc79b6c82cb6d61b603b7e196ae2987ee"
+    },
+    {
+      "id": "wc-4af0b0f05fac15b2b6f576159423720180cce7fb",
+      "vehicleId": "wd-q54850424",
+      "editionId": null,
+      "variantId": null,
+      "brand": "McLaren",
+      "model": "McLaren 570GT",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e847a43cfc5e0200c3e8a6e8b1dd0386048ff398c44b243563104fc678767a67.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:McLaren_570GT_at_Rybrook_Cars.jpg",
+      "sourceName": "File:McLaren 570GT at Rybrook Cars.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/28/McLaren_570GT_at_Rybrook_Cars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:McLaren 570GT at Rybrook Cars.jpg \u2014 Carfanatic2019 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "4af0b0f05fac15b2b6f576159423720180cce7fb",
+      "sha256": "e847a43cfc5e0200c3e8a6e8b1dd0386048ff398c44b243563104fc678767a67",
+      "sourceThumbnailSha256": "30851bb89058fb129abc47689cb751182e5dcdc8d3fdd74661882e90f76e70ae"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 5209,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1684,
+  "balance_priority_cycle": 1685,
   "model_retry_after": {
     "Q112631422": 1798743641,
     "Q105642743": 1798743643,
@@ -92559,7 +92586,8 @@
     "Q124796254": 1798752856,
     "Q21207407": 1798752858,
     "Q107571089": 1798752861,
-    "Q63481262": 1798752936
+    "Q63481262": 1798752936,
+    "Q78154512": 1798752968
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
