@@ -90914,12 +90914,39 @@
       "commonsSha": "4462ae3c621499dbb34e3fa018d8cb02449a0425",
       "sha256": "4538e5ea929090ec309454ba7750615279c8990e63a5af55e7df3203b79589c9",
       "sourceThumbnailSha256": "e4ea59ea5cff9e241e692d9cd2e30f564160861c1e3b5ed2024c89f8efa68da2"
+    },
+    {
+      "id": "wc-0254558676747cdb6a6fcfb7fe2fe3a2ecb96538",
+      "vehicleId": "wd-q90020491",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Ford of Europe",
+      "model": "Ford Focus 4th generation",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/ff4532ab6e7d929590c89a2675da1332a7b4759cd5018b01aff4dd1169af7816.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Oefening_Defending_Freedom_2019-2.jpg",
+      "sourceName": "File:Oefening Defending Freedom 2019-2.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Oefening_Defending_Freedom_2019-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Oefening Defending Freedom 2019-2.jpg \u2014 Defensie | https://magazines.defensie.nl/kmarmagazine/2019/10/02_antiterrorisme_oefening_op_hoog_niveau_10-2019 | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "0254558676747cdb6a6fcfb7fe2fe3a2ecb96538",
+      "sha256": "ff4532ab6e7d929590c89a2675da1332a7b4759cd5018b01aff4dd1169af7816",
+      "sourceThumbnailSha256": "8f5a7b0b894cf83dfed84458ff7a0944e7a3ee019ca00a6e12c3fb1758f81ef6"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4732,
+  "balance_scan_offset": 4733,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1575,
+  "balance_priority_cycle": 1576,
   "model_retry_after": {
     "Q137921385": 1798686790,
     "Q125961985": 1798686792,
@@ -91006,7 +91033,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 50604,
+  "discovery_priority_cycle": 50632,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
