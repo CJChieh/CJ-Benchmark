@@ -91609,19 +91609,40 @@
       "commonsSha": "b43ef60617177413589134d16b9cb36f9eb1ed3e",
       "sha256": "fafab3ffb7e123b918cb0b230d2c04f3fbaf019bbd616090330b4ab1b095c85b",
       "sourceThumbnailSha256": "2290f73a5d3dca1ef863285bdb56ff0e58534f7225d2c24bd93b79fa04845b76"
+    },
+    {
+      "id": "wc-26a3e084a84c0f82b5971759409a924039000ee2",
+      "vehicleId": "wd-q48756503",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Clio V",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2fbd815da51da9c01c281b52e0b737e95a902dd44dea4f1b45f5f15d4adee0a8.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_R.S._Line_Genf_2019_1Y7A5979.jpg",
+      "sourceName": "File:Renault Clio R.S. Line Genf 2019 1Y7A5979.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Renault_Clio_R.S._Line_Genf_2019_1Y7A5979.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Renault Clio R.S. Line Genf 2019 1Y7A5979.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "26a3e084a84c0f82b5971759409a924039000ee2",
+      "sha256": "2fbd815da51da9c01c281b52e0b737e95a902dd44dea4f1b45f5f15d4adee0a8",
+      "sourceThumbnailSha256": "037c90dfb491cb633e554f4355d18b355699697725b3772527f359f204f6051a"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4978,
+  "balance_scan_offset": 4980,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1627,
+  "balance_priority_cycle": 1628,
   "model_retry_after": {
-    "Q113288890": 1798708672,
-    "Q111594172": 1798708675,
-    "Q109654007": 1798708680,
-    "Q113380367": 1798708682,
-    "Q114344844": 1798708684,
-    "Q107211543": 1798708686,
     "Q21207407": 1798708730,
     "Q107571089": 1798708734,
     "Q29993764": 1798708736,
@@ -91770,11 +91791,12 @@
     "Q125961985": 1798730247,
     "Q130526133": 1798730250,
     "Q114414285": 1798730252,
-    "Q126855590": 1798730254
+    "Q126855590": 1798730254,
+    "Q55523987": 1798730291
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 53852,
+  "discovery_priority_cycle": 53880,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
