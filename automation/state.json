@@ -91501,12 +91501,39 @@
       "commonsSha": "6a2668e142cb651a0da6e64f7d8116aa4663046f",
       "sha256": "5809b58cb2b36a14d539bafb3c386a4d44dfd99b5a494af5fef933d715f0b42e",
       "sourceThumbnailSha256": "6f8cf09ea12ea9c80fbdc95c7c08b3bf6abbb28d6204f362c067231c218a755f"
+    },
+    {
+      "id": "wc-ba4fd29a63d2fed6a3e94faf3ebe0ddabbc834f8",
+      "vehicleId": "xpengx9",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "X9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Electric MPV",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f6c0014dfed8336ada56ace1eed6fe587a874c3a971fc34b80be32f08a2c3f02.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow,_Xpeng_X9_black,_Mar_2026_01.jpg",
+      "sourceName": "File:Moscow, Xpeng X9 black, Mar 2026 01.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/38/Moscow%2C_Xpeng_X9_black%2C_Mar_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Moscow, Xpeng X9 black, Mar 2026 01.jpg \u2014 Retired electrician | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC0",
+      "licenseKey": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commonsSha": "ba4fd29a63d2fed6a3e94faf3ebe0ddabbc834f8",
+      "sha256": "f6c0014dfed8336ada56ace1eed6fe587a874c3a971fc34b80be32f08a2c3f02",
+      "sourceThumbnailSha256": "b5d18ef5e05fe5682e54aecda2ada94ca17011c07472eabd5bf1aaa037b5633b"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4932,
+  "balance_scan_offset": 4936,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1618,
+  "balance_priority_cycle": 1619,
   "model_retry_after": {
     "Q107185864": 1798708342,
     "Q125491308": 1798708344,
@@ -91651,7 +91678,10 @@
     "Q110123748": 1798729863,
     "Q137477579": 1798729883,
     "Q137579308": 1798729885,
-    "Q140322232": 1798729885
+    "Q140322232": 1798729885,
+    "Q127792241": 1798729911,
+    "Q123470261": 1798729912,
+    "Q116044540": 1798729915
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
