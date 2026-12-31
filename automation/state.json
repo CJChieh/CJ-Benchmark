@@ -92036,17 +92036,40 @@
       "commonsSha": "da2587fb8887252461bd9c7c041f2328c856acda",
       "sha256": "4b62e9e9e19217df7973af7d1a99eea21511843f4a900cd5563b20a9292452e0",
       "sourceThumbnailSha256": "537ba72ff055e94fcf7a41386451a077a0f3ae12c27aaf14c399d04593e20ff3"
+    },
+    {
+      "id": "wc-7568e74320460bdc6f53b895fae9cd95d3eff9e2",
+      "vehicleId": "wd-q110184725",
+      "editionId": null,
+      "variantId": null,
+      "brand": "NIO",
+      "model": "ET5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/558c4d998ed88f88631bd6e7ea504fc0efbeebe4536de87f319b9451e21137d8.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:NIO_ET5_Touring.jpg",
+      "sourceName": "File:NIO ET5 Touring.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/98/NIO_ET5_Touring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:NIO ET5 Touring.jpg \u2014 Ssu | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "7568e74320460bdc6f53b895fae9cd95d3eff9e2",
+      "sha256": "558c4d998ed88f88631bd6e7ea504fc0efbeebe4536de87f319b9451e21137d8",
+      "sourceThumbnailSha256": "f7efb2e8bec10226e44b475b04bdfd0118eae8b0ae384e90daa49a9ec47b0cf0"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5102,
+  "balance_scan_offset": 5106,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1658,
+  "balance_priority_cycle": 1659,
   "model_retry_after": {
-    "Q25379342": 1798730139,
-    "Q105340427": 1798730140,
-    "Q56319401": 1798730141,
-    "Q23058524": 1798730143,
     "Q122780476": 1798730167,
     "Q124302862": 1798730168,
     "Q130223132": 1798730170,
@@ -92175,7 +92198,10 @@
     "Q127604610": 1798751623,
     "Q134375827": 1798751624,
     "Q137477579": 1798751624,
-    "Q137579308": 1798751626
+    "Q137579308": 1798751626,
+    "Q99643351": 1798751760,
+    "Q126689663": 1798751761,
+    "Q140044619": 1798751762
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
