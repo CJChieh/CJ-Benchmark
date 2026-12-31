@@ -92360,12 +92360,39 @@
       "commonsSha": "d2e0cfb726e0dcfeeda13dc7e8725e0ec98bd838",
       "sha256": "1236ef750489565cc1eb3d0123ba2ef63162a9c37facbd9e062c0371a519d386",
       "sourceThumbnailSha256": "c488a7e4e781b05668920d4e7fb8e4295ed7cfa215d92f1dc8646c4bcbd6a14c"
+    },
+    {
+      "id": "wc-2f29a1bbb7b3390d7ffe062b10f0cffbe7100168",
+      "vehicleId": "wd-q78154512",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz H247",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/727c3a118bf49ff68744075890e4f88c945da44ed3fd96bd846fe74b6cea3219.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_H247_IMG_3417.jpg",
+      "sourceName": "File:Mercedes-Benz H247 IMG 3417.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Mercedes-Benz_H247_IMG_3417.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Mercedes-Benz H247 IMG 3417.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "2f29a1bbb7b3390d7ffe062b10f0cffbe7100168",
+      "sha256": "727c3a118bf49ff68744075890e4f88c945da44ed3fd96bd846fe74b6cea3219",
+      "sourceThumbnailSha256": "9101c682378e294344ba45bfe2ccb89dc79b6c82cb6d61b603b7e196ae2987ee"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 5209,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1683,
+  "balance_priority_cycle": 1684,
   "model_retry_after": {
     "Q112631422": 1798743641,
     "Q105642743": 1798743643,
@@ -92531,11 +92558,12 @@
     "Q24514423": 1798752855,
     "Q124796254": 1798752856,
     "Q21207407": 1798752858,
-    "Q107571089": 1798752861
+    "Q107571089": 1798752861,
+    "Q63481262": 1798752936
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 57212,
+  "discovery_priority_cycle": 57240,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
