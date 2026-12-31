@@ -92705,14 +92705,40 @@
       "commonsSha": "5b129913560b8dcdf45ab5e4e98c3d3b516fd4af",
       "sha256": "7c94d0ffcb3365a195658ec67db33650c4decde7a2f6d22fe5a3099ff5ac1f76",
       "sourceThumbnailSha256": "3c85581b593e0cd32ac95b195947516895e67ce9339ed70aacd3d1e610555bdc"
+    },
+    {
+      "id": "wc-53451c413855d925fa2456cd049fb36b7f81979b",
+      "vehicleId": "wd-q105975708",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/316460f2ea5ae8d1cf4bda1930293ccb9ce8d23b922602aaf204c9963c988e5e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV6_003.jpg",
+      "sourceName": "File:Kia EV6 003.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/47/Kia_EV6_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Kia EV6 003.jpg \u2014 JustAnotherCarDesigner | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "53451c413855d925fa2456cd049fb36b7f81979b",
+      "sha256": "316460f2ea5ae8d1cf4bda1930293ccb9ce8d23b922602aaf204c9963c988e5e",
+      "sourceThumbnailSha256": "9e49eb12e863c8324c0450e0546c868edbabe91ec49797c730b9c6d662b1487b"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 5253,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1719,
+  "balance_priority_cycle": 1720,
   "model_retry_after": {
-    "Q111594172": 1798752563,
     "Q109654007": 1798752589,
     "Q120562322": 1798752631,
     "Q30753091": 1798752679,
@@ -92875,11 +92901,12 @@
     "Q122780476": 1798774134,
     "Q124302862": 1798774134,
     "Q127792241": 1798774136,
-    "Q124471809": 1798774137
+    "Q124471809": 1798774137,
+    "Q123498159": 1798774161
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 61132,
+  "discovery_priority_cycle": 61160,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
