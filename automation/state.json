@@ -90968,12 +90968,39 @@
       "commonsSha": "29cd9fa05bca3ddfe1af4e25c706fd59e4eaf313",
       "sha256": "886063abc4b54dc7177fb985e3485af6f6259745972eebbc18b7587870c31e5f",
       "sourceThumbnailSha256": "620fd558a70687d3022abd016f5d1e9c114efe5ceb140bc54f88689e78ab9f09"
+    },
+    {
+      "id": "wc-6356baa08b8ebe8981e9e3ff354137a5797f0221",
+      "vehicleId": "wd-q105975708",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/8434850abaf508d4e3ee0ab46b5a76dddf7523299d48a2345fe45e9322c07c15.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Kia_EV6_GT-Line_Auto_Zuerich_2024_DSC_6471.jpg",
+      "sourceName": "File:2025 Kia EV6 GT-Line Auto Zuerich 2024 DSC 6471.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/9/96/2025_Kia_EV6_GT-Line_Auto_Zuerich_2024_DSC_6471.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2025 Kia EV6 GT-Line Auto Zuerich 2024 DSC 6471.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "6356baa08b8ebe8981e9e3ff354137a5797f0221",
+      "sha256": "8434850abaf508d4e3ee0ab46b5a76dddf7523299d48a2345fe45e9322c07c15",
+      "sourceThumbnailSha256": "9001bb055645e958b4599676135f45ac5188006a246a9797daed227277a1504e"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4737,
+  "balance_scan_offset": 4740,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1577,
+  "balance_priority_cycle": 1578,
   "model_retry_after": {
     "Q137921385": 1798686790,
     "Q125961985": 1798686792,
@@ -91059,11 +91086,13 @@
     "Q110123748": 1798708058,
     "Q110184725": 1798708113,
     "Q127792241": 1798708115,
-    "Q123470261": 1798708117
+    "Q123470261": 1798708117,
+    "Q116044540": 1798708140,
+    "Q123498159": 1798708144
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 50632,
+  "discovery_priority_cycle": 50660,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
