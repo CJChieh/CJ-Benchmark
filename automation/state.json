@@ -91636,12 +91636,39 @@
       "commonsSha": "26a3e084a84c0f82b5971759409a924039000ee2",
       "sha256": "2fbd815da51da9c01c281b52e0b737e95a902dd44dea4f1b45f5f15d4adee0a8",
       "sourceThumbnailSha256": "037c90dfb491cb633e554f4355d18b355699697725b3772527f359f204f6051a"
+    },
+    {
+      "id": "wc-aeca054097d1d5faa52d406acd591f74242c278b",
+      "vehicleId": "wd-q111594172",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lamborghini",
+      "model": "Lamborghini Hurac\u00e1n Tecnica",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/edb916c4fb37b29c36465d436b76ade9f6633623527d4ecc3451fe250054f6da.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Lamborghini_Huracan_Tecnica_2.jpg",
+      "sourceName": "File:2023 Lamborghini Huracan Tecnica 2.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/88/2023_Lamborghini_Huracan_Tecnica_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2023 Lamborghini Huracan Tecnica 2.jpg \u2014 Calreyn88 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "aeca054097d1d5faa52d406acd591f74242c278b",
+      "sha256": "edb916c4fb37b29c36465d436b76ade9f6633623527d4ecc3451fe250054f6da",
+      "sourceThumbnailSha256": "30338586e865ef9c68bd94d60e8f038be72ab851844ace0e28778970050c02ef"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4980,
+  "balance_scan_offset": 4986,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1628,
+  "balance_priority_cycle": 1629,
   "model_retry_after": {
     "Q21207407": 1798708730,
     "Q107571089": 1798708734,
@@ -91792,7 +91819,12 @@
     "Q130526133": 1798730250,
     "Q114414285": 1798730252,
     "Q126855590": 1798730254,
-    "Q55523987": 1798730291
+    "Q55523987": 1798730291,
+    "Q113380367": 1798730322,
+    "Q114344844": 1798730323,
+    "Q123485459": 1798730325,
+    "Q107211543": 1798730327,
+    "Q113288890": 1798730328
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
