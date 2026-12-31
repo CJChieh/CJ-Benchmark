@@ -92009,19 +92009,40 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9766
       }
+    },
+    {
+      "id": "wc-da2587fb8887252461bd9c7c041f2328c856acda",
+      "vehicleId": "wd-q60965166",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Polestar",
+      "model": "Polestar 2",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/4b62e9e9e19217df7973af7d1a99eea21511843f4a900cd5563b20a9292452e0.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Polestar_2_CMA_Snow_(8).jpg",
+      "sourceName": "File:Polestar 2 CMA Snow (8).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Polestar_2_CMA_Snow_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Polestar 2 CMA Snow (8).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "da2587fb8887252461bd9c7c041f2328c856acda",
+      "sha256": "4b62e9e9e19217df7973af7d1a99eea21511843f4a900cd5563b20a9292452e0",
+      "sourceThumbnailSha256": "537ba72ff055e94fcf7a41386451a077a0f3ae12c27aaf14c399d04593e20ff3"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5101,
+  "balance_scan_offset": 5102,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1657,
+  "balance_priority_cycle": 1658,
   "model_retry_after": {
-    "Q110184725": 1798730041,
-    "Q123498159": 1798730046,
-    "Q107185864": 1798730047,
-    "Q125491308": 1798730049,
-    "Q131190341": 1798730051,
-    "Q134455869": 1798730117,
     "Q25379342": 1798730139,
     "Q105340427": 1798730140,
     "Q56319401": 1798730141,
@@ -92158,7 +92179,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 56652,
+  "discovery_priority_cycle": 56680,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
