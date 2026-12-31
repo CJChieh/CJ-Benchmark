@@ -91717,14 +91717,40 @@
       "commonsSha": "a662b1611ff7a5c92ae2586ec611552d1582d599",
       "sha256": "5fc8fc7f626cc99b607c11545c15b6075481de0a8c334b887b3ac12d7c56dcff",
       "sourceThumbnailSha256": "86e6181da821b4bd96faedbc819761e55ed2b8bc3c9c60fa094aa3e4fbee93c3"
+    },
+    {
+      "id": "wc-9113d5312d0cf30d79b3570ccbca9fb6533e3698",
+      "vehicleId": "wd-q99342695",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Hyundai",
+      "model": "Ioniq 5",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/02f6f6db63a0616ba716aa9011edc90e26b71eb8dfcbfe5232e157595f7f7f47.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_Long_Range_Modern_NE1_PE_Atlas_White_(30).jpg",
+      "sourceName": "File:Hyundai IONIQ 5 Long Range Modern NE1 PE Atlas White (30).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Hyundai_IONIQ_5_Long_Range_Modern_NE1_PE_Atlas_White_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Hyundai IONIQ 5 Long Range Modern NE1 PE Atlas White (30).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "9113d5312d0cf30d79b3570ccbca9fb6533e3698",
+      "sha256": "02f6f6db63a0616ba716aa9011edc90e26b71eb8dfcbfe5232e157595f7f7f47",
+      "sourceThumbnailSha256": "e76123127e4705a7beafa6fd8cd6d56cd05e14cbc083b5f37a51c6099433f734"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5002,
+  "balance_scan_offset": 5005,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1633,
+  "balance_priority_cycle": 1634,
   "model_retry_after": {
-    "Q104872169": 1798708874,
     "Q29578348": 1798708916,
     "Q28064385": 1798708920,
     "Q109535581": 1798709003,
@@ -91875,11 +91901,13 @@
     "Q65147399": 1798730426,
     "Q90020491": 1798730429,
     "Q48756503": 1798730437,
-    "Q118120953": 1798730473
+    "Q118120953": 1798730473,
+    "Q86663388": 1798730498,
+    "Q106481505": 1798730503
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 53964,
+  "discovery_priority_cycle": 53992,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
