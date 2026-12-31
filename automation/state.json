@@ -91157,12 +91157,39 @@
       "commonsSha": "d7da3c73e4afdff6ee64c20f984363afb1a66336",
       "sha256": "4aff294551487e0802350e0d2aabc5cecea2838b32652ad234bc98ea703c406a",
       "sourceThumbnailSha256": "f15ffca209afe51f69ac84551434232a6371f5658402f18d67c1ab2c5327ccbc"
+    },
+    {
+      "id": "wc-a00401e37f7dcfa5e58302cc84bfe8c1e3568c9f",
+      "vehicleId": "wd-q114257197",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lotus Cars",
+      "model": "Lotus Emeya",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f1c17622460bcad8e76d2655440764b6d38750dfd660216b79890844fa3e4717.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Lotus_Emeya_(54163701929).jpg",
+      "sourceName": "File:2024 Lotus Emeya (54163701929).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d9/2024_Lotus_Emeya_%2854163701929%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2024 Lotus Emeya (54163701929).jpg \u2014 Rutger van der Maar | 2024 Lotus Emeya | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 2.0",
+      "licenseKey": "cc-by-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "commonsSha": "a00401e37f7dcfa5e58302cc84bfe8c1e3568c9f",
+      "sha256": "f1c17622460bcad8e76d2655440764b6d38750dfd660216b79890844fa3e4717",
+      "sourceThumbnailSha256": "4a4be462c4241bda0671aaea4251ddae0b5fe7f56c1b48585f25bde169f0bcfd"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4800,
+  "balance_scan_offset": 4804,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1592,
+  "balance_priority_cycle": 1593,
   "model_retry_after": {
     "Q105642743": 1798696843,
     "Q97159640": 1798696848,
@@ -91283,7 +91310,10 @@
     "Q29993764": 1798708736,
     "Q44954381": 1798708737,
     "Q65147399": 1798708739,
-    "Q90020491": 1798708742
+    "Q90020491": 1798708742,
+    "Q135084540": 1798708781,
+    "Q111666705": 1798708784,
+    "Q127874036": 1798708785
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
