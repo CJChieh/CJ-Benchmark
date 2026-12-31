@@ -91049,12 +91049,39 @@
       "commonsSha": "80b973d8c9b31fc1abc780677dd6b597fbeed35a",
       "sha256": "84e2155ef503e9e089a01cacb9f04c49beb3ae73924257cc4b2115ad6129163a",
       "sourceThumbnailSha256": "30b3dc0329787d91374d7f9363050379382eaa178a2e4cad865ff2db79e926d6"
+    },
+    {
+      "id": "wc-e7f06066b7bb71009f70ebf7d49a648c79d64042",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/60a5b85e6edbdbb488c8aa40246577a586cf894b39a0406bc697681d9b1a22db.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_IAA_2023_1X7A0502.jpg",
+      "sourceName": "File:BYD Seal IAA 2023 1X7A0502.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/f6/BYD_Seal_IAA_2023_1X7A0502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Seal IAA 2023 1X7A0502.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "e7f06066b7bb71009f70ebf7d49a648c79d64042",
+      "sha256": "60a5b85e6edbdbb488c8aa40246577a586cf894b39a0406bc697681d9b1a22db",
+      "sourceThumbnailSha256": "8d0fddb6933259a00a005963c0d07dbf91737ab15aa90b91cf40449224bcb976"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4766,
+  "balance_scan_offset": 4767,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1584,
+  "balance_priority_cycle": 1585,
   "model_retry_after": {
     "Q106481505": 1798686841,
     "Q65147399": 1798686863,
