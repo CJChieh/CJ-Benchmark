@@ -92948,14 +92948,40 @@
       "commonsSha": "d067a635f3b1a9f8fd98d97b49b4b217c6311c2a",
       "sha256": "b651dacd4a2fbbe511270356ae7d9e6bbef6802f56e9b5dbd18e8517cc642465",
       "sourceThumbnailSha256": "bf597ba3b4d063927d2d056b223be8d85fe147997b3b2bde6f73a959b0a9159e"
+    },
+    {
+      "id": "wc-68ddc1fbeacf7c0513e66cb602000f59ba651a59",
+      "vehicleId": "wd-q54850424",
+      "editionId": null,
+      "variantId": null,
+      "brand": "McLaren",
+      "model": "McLaren 570GT",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/2b0fa9ed6222f674a9df7e8f3782ce6d5f61cf9579443b0fff2a971c58315e07.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2017_McLaren_570GT_WMC570GT_@_UWA_Car_Park_3,Crawley.jpg",
+      "sourceName": "File:2017 McLaren 570GT WMC570GT @ UWA Car Park 3,Crawley.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/5/58/2017_McLaren_570GT_WMC570GT_%40_UWA_Car_Park_3%2CCrawley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2017 McLaren 570GT WMC570GT @ UWA Car Park 3,Crawley.jpg \u2014 ZidaneHartono | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "68ddc1fbeacf7c0513e66cb602000f59ba651a59",
+      "sha256": "2b0fa9ed6222f674a9df7e8f3782ce6d5f61cf9579443b0fff2a971c58315e07",
+      "sourceThumbnailSha256": "87409b4cb52c82611d312fcb648266036ae4aaa62e6793ba423e04db0dbbee3d"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5288,
+  "balance_scan_offset": 5294,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1731,
+  "balance_priority_cycle": 1732,
   "model_retry_after": {
-    "Q54850424": 1798752989,
     "Q112631422": 1798765282,
     "Q105642743": 1798765284,
     "Q97159640": 1798765288,
@@ -93116,11 +93142,16 @@
     "Q1002874": 1798760117,
     "Q1025167": 1798760117,
     "Q107571089": 1798774587,
-    "Q63481262": 1798774589
+    "Q63481262": 1798774589,
+    "Q24514423": 1798774612,
+    "Q124796254": 1798774613,
+    "Q21207407": 1798774614,
+    "Q78154512": 1798774618,
+    "Q60747116": 1798774619
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 61356,
+  "discovery_priority_cycle": 61384,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
