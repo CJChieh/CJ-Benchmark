@@ -91211,12 +91211,39 @@
       "commonsSha": "409d9fa75e18a12658d5c8ddd10c09aaa2258301",
       "sha256": "5890cfb236cc4e52489144b847db55a63851ddc1745462ed24c4c29e44941838",
       "sourceThumbnailSha256": "f9a83f27d823f9a476b20f7399edc705286ab5dcff8ad8fdab3ccdc7cf06915d"
+    },
+    {
+      "id": "wc-82f90f7c1511e0dbf23547e6d0a141456f6a8364",
+      "vehicleId": "wd-q54850424",
+      "editionId": null,
+      "variantId": null,
+      "brand": "McLaren",
+      "model": "McLaren 570GT",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/c545d2d2ac9985bcec6eb7ab70d830402538688e3e689a296f2aea2600dbd505.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:McLaren_570GT_Monaco_IMG_1172.jpg",
+      "sourceName": "File:McLaren 570GT Monaco IMG 1172.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/3/37/McLaren_570GT_Monaco_IMG_1172.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:McLaren 570GT Monaco IMG 1172.jpg \u2014 Alexander Migl | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "82f90f7c1511e0dbf23547e6d0a141456f6a8364",
+      "sha256": "c545d2d2ac9985bcec6eb7ab70d830402538688e3e689a296f2aea2600dbd505",
+      "sourceThumbnailSha256": "60bac213d71ac68a2136cb16301fe6c8779a3766b05c225249e38d07ca1b4ac0"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4837,
+  "balance_scan_offset": 4842,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1599,
+  "balance_priority_cycle": 1600,
   "model_retry_after": {
     "Q105642743": 1798696843,
     "Q97159640": 1798696848,
@@ -91372,11 +91399,15 @@
     "Q1025211": 1798694687,
     "Q1002352": 1798694688,
     "Q1002373": 1798694688,
-    "Q1002399": 1798694689
+    "Q1002399": 1798694689,
+    "Q21233131": 1798709168,
+    "Q64151961": 1798709171,
+    "Q30753091": 1798709174,
+    "Q60747116": 1798709176
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 51164,
+  "discovery_priority_cycle": 51192,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
