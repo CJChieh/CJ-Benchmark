@@ -91663,19 +91663,40 @@
       "commonsSha": "aeca054097d1d5faa52d406acd591f74242c278b",
       "sha256": "edb916c4fb37b29c36465d436b76ade9f6633623527d4ecc3451fe250054f6da",
       "sourceThumbnailSha256": "30338586e865ef9c68bd94d60e8f038be72ab851844ace0e28778970050c02ef"
+    },
+    {
+      "id": "wc-bb7def1d0c60953cd805af9b2c620ee98efdfe45",
+      "vehicleId": "wd-q109654007",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "G9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/6f212e3dde70b6cf37139e5fdf8d9bdd913fd37d0a71d61159ffd832f338dfc3.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_G9_IMG009.jpg",
+      "sourceName": "File:XPeng G9 IMG009.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/87/XPeng_G9_IMG009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng G9 IMG009.jpg \u2014 Zotyefan | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "bb7def1d0c60953cd805af9b2c620ee98efdfe45",
+      "sha256": "6f212e3dde70b6cf37139e5fdf8d9bdd913fd37d0a71d61159ffd832f338dfc3",
+      "sourceThumbnailSha256": "21b3837a1d23a5fa71ad34f092c0b75fa8535d2f3d214551604f006f46ea8963"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4986,
+  "balance_scan_offset": 4988,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1629,
+  "balance_priority_cycle": 1630,
   "model_retry_after": {
-    "Q21207407": 1798708730,
-    "Q107571089": 1798708734,
-    "Q29993764": 1798708736,
-    "Q44954381": 1798708737,
-    "Q65147399": 1798708739,
-    "Q90020491": 1798708742,
     "Q135084540": 1798708781,
     "Q111666705": 1798708784,
     "Q127874036": 1798708785,
@@ -91824,11 +91845,12 @@
     "Q114344844": 1798730323,
     "Q123485459": 1798730325,
     "Q107211543": 1798730327,
-    "Q113288890": 1798730328
+    "Q113288890": 1798730328,
+    "Q111594172": 1798730350
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 53880,
+  "discovery_priority_cycle": 53908,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
