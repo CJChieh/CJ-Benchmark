@@ -92678,14 +92678,40 @@
       "commonsSha": "399c87ef670597e289219551770e8ce9f18fcda3",
       "sha256": "00439f5e5a865f0972e45a16d0c75a494f6925704c51eb8b3322ce722f752cff",
       "sourceThumbnailSha256": "fe9aa889f08ca7458b86f26212737c9fb1a5affbdf8b5c4b4f11d946f39c7dc8"
+    },
+    {
+      "id": "wc-5b129913560b8dcdf45ab5e4e98c3d3b516fd4af",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7c94d0ffcb3365a195658ec67db33650c4decde7a2f6d22fe5a3099ff5ac1f76.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Showcar_BYD_Seal_No-plate_2024-10-24.jpg",
+      "sourceName": "File:(SGP-Singapore) Showcar BYD Seal No-plate 2024-10-24.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/2/22/%28SGP-Singapore%29_Showcar_BYD_Seal_No-plate_2024-10-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:(SGP-Singapore) Showcar BYD Seal No-plate 2024-10-24.jpg \u2014 S5A-0043 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY 4.0",
+      "licenseKey": "cc-by-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commonsSha": "5b129913560b8dcdf45ab5e4e98c3d3b516fd4af",
+      "sha256": "7c94d0ffcb3365a195658ec67db33650c4decde7a2f6d22fe5a3099ff5ac1f76",
+      "sourceThumbnailSha256": "3c85581b593e0cd32ac95b195947516895e67ce9339ed70aacd3d1e610555bdc"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5248,
+  "balance_scan_offset": 5253,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1718,
+  "balance_priority_cycle": 1719,
   "model_retry_after": {
-    "Q99342695": 1798752516,
     "Q111594172": 1798752563,
     "Q109654007": 1798752589,
     "Q120562322": 1798752631,
@@ -92845,7 +92871,11 @@
     "Q86663388": 1798774080,
     "Q106481505": 1798774085,
     "Q118120953": 1798774086,
-    "Q104872169": 1798774088
+    "Q104872169": 1798774088,
+    "Q122780476": 1798774134,
+    "Q124302862": 1798774134,
+    "Q127792241": 1798774136,
+    "Q124471809": 1798774137
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
