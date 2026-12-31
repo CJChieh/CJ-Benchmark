@@ -90860,12 +90860,39 @@
       "commonsSha": "defb96ca4dd2f21f75493f49d45feb7683e01ded",
       "sha256": "ce18ed2a090d3af79db968dd73c90ded81c9827b098f5eed6b8a50bf2765a027",
       "sourceThumbnailSha256": "dd36283feaf7ea17dbed5f9ef600f7e20f3135dd5ee37a8d5825128d03cf1ae3"
+    },
+    {
+      "id": "wc-8bd62ebd45961e3d9f163b659bb3735b7383877c",
+      "vehicleId": "wd-q60965166",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Polestar",
+      "model": "Polestar 2",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7f762fc82a324b04432cd5f6f64fc14841dbb38e87504da3012357be73e74cec.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Polestar_2_CMA_Thunder_(2).jpg",
+      "sourceName": "File:Polestar 2 CMA Thunder (2).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/1/16/Polestar_2_CMA_Thunder_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Polestar 2 CMA Thunder (2).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "8bd62ebd45961e3d9f163b659bb3735b7383877c",
+      "sha256": "7f762fc82a324b04432cd5f6f64fc14841dbb38e87504da3012357be73e74cec",
+      "sourceThumbnailSha256": "23f8a938ce9956919d207e5c03fbdfdd06bb3b22047077971baa09c1ca969ffa"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 4715,
+  "balance_scan_offset": 4720,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1572,
+  "balance_priority_cycle": 1573,
   "model_retry_after": {
     "Q137921385": 1798686790,
     "Q125961985": 1798686792,
@@ -90933,7 +90960,11 @@
     "Q26186522": 1798707933,
     "Q60771088": 1798707934,
     "Q24732059": 1798707936,
-    "Q31836809": 1798707937
+    "Q31836809": 1798707937,
+    "Q142282633": 1798707965,
+    "Q130527663": 1798707969,
+    "Q111210349": 1798707972,
+    "Q107994801": 1798707974
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
