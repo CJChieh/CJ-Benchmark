@@ -93872,14 +93872,40 @@
       "commonsSha": "fb088b39f526c8efd96184b6b09db23c973c9057",
       "sha256": "2b3a1b1b51eacd171cd5b1044f0c9b5e2e1435c461d2db1009343183c232f849",
       "sourceThumbnailSha256": "cdaa8e5c558ded2a9f149d703f5708e20405bdf88b8737e37e9f321b11cfd717"
+    },
+    {
+      "id": "wc-960b438582b89e393abaf2aa8c06e8dff1b6d44d",
+      "vehicleId": "wd-q54850424",
+      "editionId": null,
+      "variantId": null,
+      "brand": "McLaren",
+      "model": "McLaren 570GT",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/be5551e965b9f4868ec35644db52df011c76025da51f1d1767bd3243cd67700f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_McLaren_570GT.jpg",
+      "sourceName": "File:2019 McLaren 570GT.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/4b/2019_McLaren_570GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2019 McLaren 570GT.jpg \u2014 Calreyn88 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "960b438582b89e393abaf2aa8c06e8dff1b6d44d",
+      "sha256": "be5551e965b9f4868ec35644db52df011c76025da51f1d1767bd3243cd67700f",
+      "sourceThumbnailSha256": "24438a02216b64d2410483649be6f22d57c8fb40bcfac2b2418eb2e053787804"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 5481,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1818,
+  "balance_priority_cycle": 1819,
   "model_retry_after": {
-    "Q54850424": 1798796300,
     "Q1025245": 1798801244,
     "Q10283405": 1798801244,
     "Q10263733": 1798801245,
@@ -94044,7 +94070,8 @@
     "Q24514423": 1798817889,
     "Q124796254": 1798817890,
     "Q21207407": 1798817892,
-    "Q63481262": 1798817894
+    "Q63481262": 1798817894,
+    "Q60747116": 1798817922
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
