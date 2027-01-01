@@ -93234,12 +93234,39 @@
       "commonsSha": "14e9afb81c88074d5ccb727f40c3fa4bd9765eb1",
       "sha256": "7736ee952551ac844510d3fddf275bcadac4b2bd8807ea3bfb9cc14e4be066f4",
       "sourceThumbnailSha256": "587ab64f0c16e6b15f6fdbef5c45e56c661d37cce879e299e800807b1995225a"
+    },
+    {
+      "id": "wc-baf1c801b049b82bd9fe3102ff1b1bbe787b4390",
+      "vehicleId": "wd-q124471809",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.4 Crozz",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/9723831a53164661db302dc9ca2787b01d8db558aa65d716a5a682059e3f6d64.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ID.4_CROZZ_China_(14).jpg",
+      "sourceName": "File:VOLKSWAGEN ID.4 CROZZ China (14).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/7e/VOLKSWAGEN_ID.4_CROZZ_China_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:VOLKSWAGEN ID.4 CROZZ China (14).jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "baf1c801b049b82bd9fe3102ff1b1bbe787b4390",
+      "sha256": "9723831a53164661db302dc9ca2787b01d8db558aa65d716a5a682059e3f6d64",
+      "sourceThumbnailSha256": "ea3994f5905a8aca74dee2f8fc758613095ff2ae6e80d81a3fd213dc2fc34576"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5376,
+  "balance_scan_offset": 5380,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1764,
+  "balance_priority_cycle": 1765,
   "model_retry_after": {
     "Q111594172": 1798774282,
     "Q109654007": 1798774340,
@@ -93395,7 +93422,10 @@
     "Q86663388": 1798795725,
     "Q106481505": 1798795731,
     "Q118120953": 1798795733,
-    "Q104872169": 1798795735
+    "Q104872169": 1798795735,
+    "Q122780476": 1798795854,
+    "Q124302862": 1798795855,
+    "Q127792241": 1798795857
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
