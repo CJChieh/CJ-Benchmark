@@ -94033,9 +94033,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/dd9aba984c1191b33654e35f4b80fe7cc3884cd2e91bfdd5812a5d62ed492feb.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nio_ET5T_facelift_001.jpg",
@@ -94047,7 +94047,17 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "commonsSha": "f0ef0ff6f2dacffcbc4771660dd07a89dad61726",
       "sha256": "dd9aba984c1191b33654e35f4b80fe7cc3884cd2e91bfdd5812a5d62ed492feb",
-      "sourceThumbnailSha256": "13feb2490bfdf183a66b3752ea334f4a423e68981db0e38b2781e5b98dfd94a5"
+      "sourceThumbnailSha256": "13feb2490bfdf183a66b3752ea334f4a423e68981db0e38b2781e5b98dfd94a5",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.8288
+      }
     }
   ],
   "modern_last_action": "enrich",
