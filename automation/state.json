@@ -93423,15 +93423,40 @@
       "commonsSha": "01c12c41b41b296fa15df2ca65068a928d51677c",
       "sha256": "1cf8e29bb50d81322e3aa7324cd783684ddc9b5b472e24cce9710151cc1666a6",
       "sourceThumbnailSha256": "f7ab75b08b939cca7ae6a7bbeb164fd77df72bbc66e6c87264c6956b40146a95"
+    },
+    {
+      "id": "wc-42f5b5256005abf818d606a4acd7386440996a30",
+      "vehicleId": "wd-q54850424",
+      "editionId": null,
+      "variantId": null,
+      "brand": "McLaren",
+      "model": "McLaren 570GT",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/3399be963c07a54c0535ecc3457d9200c634ac5b35efbc228fe88b785291405e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:McLaren_570GT_-_Caramulo_(50597049868).jpg",
+      "sourceName": "File:McLaren 570GT - Caramulo (50597049868).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/eb/McLaren_570GT_-_Caramulo_%2850597049868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:McLaren 570GT - Caramulo (50597049868).jpg \u2014 Freggs | McLaren 750GT - Caramulo | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "42f5b5256005abf818d606a4acd7386440996a30",
+      "sha256": "3399be963c07a54c0535ecc3457d9200c634ac5b35efbc228fe88b785291405e",
+      "sourceThumbnailSha256": "c6148d5aeb8a1bbba1fd1a0b929a1ffec7d62ffae331fc77a4611581849b76c0"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 5380,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1775,
+  "balance_priority_cycle": 1776,
   "model_retry_after": {
-    "Q54850424": 1798774646,
-    "Q16944129": 1798774648,
     "Q105642743": 1798794091,
     "Q97159640": 1798794097,
     "Q107938216": 1798794099,
@@ -93590,11 +93615,13 @@
     "Q60747116": 1798796237,
     "Q24514423": 1798796239,
     "Q124796254": 1798796241,
-    "Q21207407": 1798796243
+    "Q21207407": 1798796243,
+    "Q16944129": 1798796268,
+    "Q78154512": 1798796272
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 64044,
+  "discovery_priority_cycle": 64072,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
