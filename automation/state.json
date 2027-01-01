@@ -93315,12 +93315,39 @@
       "commonsSha": "95d28592ae78fe251fe07849602fd71ff6956abd",
       "sha256": "b8dfc7cd14b6d64eeaf5d8ec4804fb284be9c0aa69a3994e6cbeebdf9b3dcf42",
       "sourceThumbnailSha256": "e8d7fb337378dfe7ae94248fe7a060101daabf33f1ade7f8381ef14cf2216738"
+    },
+    {
+      "id": "wc-d421f47ab4eac5060a071312815153e8c4177b6b",
+      "vehicleId": "wd-q109654007",
+      "editionId": null,
+      "variantId": null,
+      "brand": "XPeng",
+      "model": "G9",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/d0b883dd8993ce3bc4245f80ea6d333c70f417cb13afd6b46b950489a1ae6e2f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_G9_02_China_2023-04-01.jpg",
+      "sourceName": "File:XPeng G9 02 China 2023-04-01.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d0/XPeng_G9_02_China_2023-04-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:XPeng G9 02 China 2023-04-01.jpg \u2014 Navigator84 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "d421f47ab4eac5060a071312815153e8c4177b6b",
+      "sha256": "d0b883dd8993ce3bc4245f80ea6d333c70f417cb13afd6b46b950489a1ae6e2f",
+      "sourceThumbnailSha256": "57963a712198ec00f639905a5fbb7e81d2fcde0a63b603ea566b9b5decfd6e50"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 5380,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1768,
+  "balance_priority_cycle": 1769,
   "model_retry_after": {
     "Q109535581": 1798774389,
     "Q111924369": 1798774390,
