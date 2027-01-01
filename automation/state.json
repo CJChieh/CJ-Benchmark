@@ -93656,12 +93656,39 @@
       "commonsSha": "7c27e7a81531f215b863a7165060aa4b95a2b425",
       "sha256": "f6a3f17855037f7c4af97eeffa63200d5543a2036b37be61190edb1c53c8637a",
       "sourceThumbnailSha256": "5a7cef25a2a5a7f8f5e939af0ae2059653b955f59a1ef99c1688af292d38e6b6"
+    },
+    {
+      "id": "wc-bf02ee50deef78233fd3885cb4f30c05f7354240",
+      "vehicleId": "wd-q124471809",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.4 Crozz",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/90d7a29a9ee2c2ccc2cf636d285ed722a7032304bb2793becc48ab98cb688a83.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ID.4_CROZZ_%26_ID.6_CROZZ_CATALOG_IN_CHINA_(4).jpg",
+      "sourceName": "File:VOLKSWAGEN ID.4 CROZZ & ID.6 CROZZ CATALOG IN CHINA (4).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/86/VOLKSWAGEN_ID.4_CROZZ_%26_ID.6_CROZZ_CATALOG_IN_CHINA_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:VOLKSWAGEN ID.4 CROZZ & ID.6 CROZZ CATALOG IN CHINA (4).jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "bf02ee50deef78233fd3885cb4f30c05f7354240",
+      "sha256": "90d7a29a9ee2c2ccc2cf636d285ed722a7032304bb2793becc48ab98cb688a83",
+      "sourceThumbnailSha256": "11049c9b54baa1e7b45fbd1e54c7d6a23b92029c9397cc789bfd1cc5723c887a"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 5460,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1808,
+  "balance_priority_cycle": 1809,
   "model_retry_after": {
     "Q109654007": 1798796013,
     "Q99342695": 1798796043,
@@ -93825,7 +93852,8 @@
     "Q86663388": 1798817398,
     "Q122780476": 1798817475,
     "Q124302862": 1798817476,
-    "Q127792241": 1798817478
+    "Q127792241": 1798817478,
+    "Q111594172": 1798817578
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
