@@ -93818,16 +93818,40 @@
       "commonsSha": "134c18a79baad82598199034057268a86dbcf45a",
       "sha256": "871aa1dc8279fa571183595524c440e650b04bef71c87c4903ac690bb20133a1",
       "sourceThumbnailSha256": "198fea43cb1b800b8e94af02f0792140327ff13c891b22e1d730c86d58274414"
+    },
+    {
+      "id": "wc-e726a0c1a3d3479364d3e536d4bf3a6129005bae",
+      "vehicleId": "wd-q48756503",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Clio V",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f2b6f1e97c1d925db3402f711d3df8b02df62d87a9dabfc483da51d342423631.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_Renault_Clio_Iconic_TCe.jpg",
+      "sourceName": "File:2020 Renault Clio Iconic TCe.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/be/2020_Renault_Clio_Iconic_TCe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:2020 Renault Clio Iconic TCe.jpg \u2014 Calreyn88 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "e726a0c1a3d3479364d3e536d4bf3a6129005bae",
+      "sha256": "f2b6f1e97c1d925db3402f711d3df8b02df62d87a9dabfc483da51d342423631",
+      "sourceThumbnailSha256": "05e4d7a6a118ce0fb2641958d3cb0d957ee3455f840e1c6d5050ed0bea171c79"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 5469,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1815,
+  "balance_priority_cycle": 1816,
   "model_retry_after": {
-    "Q48756503": 1798796153,
-    "Q107571089": 1798796195,
-    "Q63481262": 1798796198,
     "Q60747116": 1798796237,
     "Q24514423": 1798796239,
     "Q124796254": 1798796241,
@@ -93992,7 +94016,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 66872,
+  "discovery_priority_cycle": 66900,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
