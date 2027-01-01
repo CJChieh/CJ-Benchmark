@@ -94084,7 +94084,13 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "0ed3103bbcf623bb50f789141417877b61d24ac3",
       "sha256": "bd6080e2fd4f385ac788de3414b4cb019c0b7782deb15b85a528a00cd4420287",
-      "sourceThumbnailSha256": "b91d8efaaef5548eb7788f5efefa12d3ecb767dbcec5651aee56f2ac6172435b"
+      "sourceThumbnailSha256": "b91d8efaaef5548eb7788f5efefa12d3ecb767dbcec5651aee56f2ac6172435b",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "review",
+        "suggestedDomain": "Other",
+        "relativeScore": 0.6607
+      }
     },
     {
       "id": "wc-0fbf870a287e0616e1212af460c7cfd4ab5d2c2b",
@@ -94097,9 +94103,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/f996d74aed7cb47e6775c92bf20738d45b2d246651e5ad584543111c3769087e.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_BYD_Seal.jpg",
@@ -94111,7 +94117,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "commonsSha": "0fbf870a287e0616e1212af460c7cfd4ab5d2c2b",
       "sha256": "f996d74aed7cb47e6775c92bf20738d45b2d246651e5ad584543111c3769087e",
-      "sourceThumbnailSha256": "7f285fb4f25ebbc193ff9f503d2487c9a5440ff3d15a65049d644d9ee964d323"
+      "sourceThumbnailSha256": "7f285fb4f25ebbc193ff9f503d2487c9a5440ff3d15a65049d644d9ee964d323",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9979
+      }
     }
   ],
   "modern_last_action": "enrich",
