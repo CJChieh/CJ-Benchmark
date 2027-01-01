@@ -93207,12 +93207,39 @@
       "commonsSha": "b53439a1281e21f55f84a3d2aaf613421df54c7b",
       "sha256": "a9b7193e2fcadc03a10b58552353b7e58ff0660ec4034239481fb126c895b674",
       "sourceThumbnailSha256": "d99f4c250fb951aa2917534818000ade605a59097aaab45b1ddb04f83894c959"
+    },
+    {
+      "id": "wc-14e9afb81c88074d5ccb727f40c3fa4bd9765eb1",
+      "vehicleId": "wd-q105975708",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/7736ee952551ac844510d3fddf275bcadac4b2bd8807ea3bfb9cc14e4be066f4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV6_CV_taxi_(2).jpg",
+      "sourceName": "File:Kia EV6 CV taxi (2).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/70/Kia_EV6_CV_taxi_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Kia EV6 CV taxi (2).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "14e9afb81c88074d5ccb727f40c3fa4bd9765eb1",
+      "sha256": "7736ee952551ac844510d3fddf275bcadac4b2bd8807ea3bfb9cc14e4be066f4",
+      "sourceThumbnailSha256": "587ab64f0c16e6b15f6fdbef5c45e56c661d37cce879e299e800807b1995225a"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5375,
+  "balance_scan_offset": 5376,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1763,
+  "balance_priority_cycle": 1764,
   "model_retry_after": {
     "Q111594172": 1798774282,
     "Q109654007": 1798774340,
@@ -93372,7 +93399,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 63820,
+  "discovery_priority_cycle": 63848,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
