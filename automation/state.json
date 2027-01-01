@@ -93683,12 +93683,39 @@
       "commonsSha": "bf02ee50deef78233fd3885cb4f30c05f7354240",
       "sha256": "90d7a29a9ee2c2ccc2cf636d285ed722a7032304bb2793becc48ab98cb688a83",
       "sourceThumbnailSha256": "11049c9b54baa1e7b45fbd1e54c7d6a23b92029c9397cc789bfd1cc5723c887a"
+    },
+    {
+      "id": "wc-b7076206ca023a4dea5c1394905abe86577059e5",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/926618e808c2fbf35c8aa80d35c09d3181c48e7cf048f3a7ef10b469e824165d.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:IAA_Open_Space_2023,_Munich_(P1120043).jpg",
+      "sourceName": "File:IAA Open Space 2023, Munich (P1120043).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/6/69/IAA_Open_Space_2023%2C_Munich_%28P1120043%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:IAA Open Space 2023, Munich (P1120043).jpg \u2014 Matti Blume | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "b7076206ca023a4dea5c1394905abe86577059e5",
+      "sha256": "926618e808c2fbf35c8aa80d35c09d3181c48e7cf048f3a7ef10b469e824165d",
+      "sourceThumbnailSha256": "0d45a7cc37f07644d3052efdaec4a26c268426c5a9d2260c477d4fa098bc6978"
     }
   ],
   "modern_last_action": "enrich",
   "balance_scan_offset": 5460,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1809,
+  "balance_priority_cycle": 1810,
   "model_retry_after": {
     "Q109654007": 1798796013,
     "Q99342695": 1798796043,
@@ -93853,11 +93880,12 @@
     "Q122780476": 1798817475,
     "Q124302862": 1798817476,
     "Q127792241": 1798817478,
-    "Q111594172": 1798817578
+    "Q111594172": 1798817578,
+    "Q124471809": 1798817600
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 66760,
+  "discovery_priority_cycle": 66788,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
