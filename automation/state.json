@@ -94140,9 +94140,9 @@
       "kind": "Reference",
       "type": "Unspecified",
       "categories": [
-        "Unclassified"
+        "Exterior"
       ],
-      "detail": "Unclassified",
+      "detail": "Exterior",
       "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
       "image": "assets/auto/5d390233a96c01a5fe1920513882be7ccd0020905117dcde307dfb9ca6be4a27.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_TCe_100_Intens_2023_(52791916778).jpg",
@@ -94154,7 +94154,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "commonsSha": "50d1630422fae50bd92aaeb0f1dbc1d55a82c5d0",
       "sha256": "5d390233a96c01a5fe1920513882be7ccd0020905117dcde307dfb9ca6be4a27",
-      "sourceThumbnailSha256": "91cbf0835e7d777111b57f5f3a3221784d4502c900ef2d542083d543351fbc80"
+      "sourceThumbnailSha256": "91cbf0835e7d777111b57f5f3a3221784d4502c900ef2d542083d543351fbc80",
+      "visionOriginalCategories": [
+        "Unclassified"
+      ],
+      "visionOriginalDetail": "Unclassified",
+      "vision": {
+        "version": "clip-b32-v15-1",
+        "status": "domain-only",
+        "suggestedDomain": "Exterior",
+        "relativeScore": 0.9898
+      }
     }
   ],
   "modern_last_action": "enrich",
