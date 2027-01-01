@@ -94058,21 +94058,40 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.8288
       }
+    },
+    {
+      "id": "wc-0ed3103bbcf623bb50f789141417877b61d24ac3",
+      "vehicleId": "wd-q124471809",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Volkswagen",
+      "model": "Volkswagen ID.4 Crozz",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/bd6080e2fd4f385ac788de3414b4cb019c0b7782deb15b85a528a00cd4420287.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ID.4_CROZZ_%26_ID.6_CROZZ_CATALOG_IN_CHINA_(2).jpg",
+      "sourceName": "File:VOLKSWAGEN ID.4 CROZZ & ID.6 CROZZ CATALOG IN CHINA (2).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d3/VOLKSWAGEN_ID.4_CROZZ_%26_ID.6_CROZZ_CATALOG_IN_CHINA_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:VOLKSWAGEN ID.4 CROZZ & ID.6 CROZZ CATALOG IN CHINA (2).jpg \u2014 Dinkun Chen | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "0ed3103bbcf623bb50f789141417877b61d24ac3",
+      "sha256": "bd6080e2fd4f385ac788de3414b4cb019c0b7782deb15b85a528a00cd4420287",
+      "sourceThumbnailSha256": "b91d8efaaef5548eb7788f5efefa12d3ecb767dbcec5651aee56f2ac6172435b"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5572,
+  "balance_scan_offset": 5573,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1837,
+  "balance_priority_cycle": 1838,
   "model_retry_after": {
-    "Q16944129": 1798817887,
-    "Q24514423": 1798817889,
-    "Q124796254": 1798817890,
-    "Q21207407": 1798817892,
-    "Q63481262": 1798817894,
-    "Q60747116": 1798817922,
-    "Q78154512": 1798817945,
-    "Q54850424": 1798817947,
     "Q127425702": 1798838117,
     "Q97171485": 1798838118,
     "Q104904487": 1798838119,
@@ -94157,7 +94176,7 @@
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 69140,
+  "discovery_priority_cycle": 69168,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -94349,5 +94368,5 @@
     "Q24732059",
     "Q99643351"
   ],
-  "search_backoff_until": 1798818318
+  "search_backoff_until": 1798828127
 }
