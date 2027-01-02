@@ -95010,12 +95010,39 @@
       "commonsSha": "a7eaba33c66800472a5c5ae43222ed86ba146eb8",
       "sha256": "e9837b05530f6c7a8575eeb50b122b2cd36377d73ad29f86e860a02bff7ea984",
       "sourceThumbnailSha256": "25d1c9a9f4a86fbb11f4cc489f51887749e910ec961de3470f2c4759863fcb59"
+    },
+    {
+      "id": "wc-f6ebffc617bb3a3e9067161ea4fd67aab34587bf",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/e0562653b3cb38cd6dcaa39d68a89cfc2a3bd56bbd963a0a202761ad27db313d.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_IAA_2023_1X7A0504.jpg",
+      "sourceName": "File:BYD Seal IAA 2023 1X7A0504.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/db/BYD_Seal_IAA_2023_1X7A0504.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Seal IAA 2023 1X7A0504.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "f6ebffc617bb3a3e9067161ea4fd67aab34587bf",
+      "sha256": "e0562653b3cb38cd6dcaa39d68a89cfc2a3bd56bbd963a0a202761ad27db313d",
+      "sourceThumbnailSha256": "4fc18d5c1305692fc21d998f93c0ccefdb97b8f934a3c24b7540ad8aca0c7791"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5986,
+  "balance_scan_offset": 5992,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1929,
+  "balance_priority_cycle": 1930,
   "model_retry_after": {
     "Q107108337": 1798902147,
     "Q99643351": 1798902222,
@@ -95092,11 +95119,16 @@
     "Q106069882": 1798919436,
     "Q65147581": 1798919439,
     "Q118120953": 1798919440,
-    "Q104872169": 1798919442
+    "Q104872169": 1798919442,
+    "Q136088543": 1798919480,
+    "Q106793330": 1798919481,
+    "Q120278400": 1798919483,
+    "Q109967114": 1798919485,
+    "Q116821965": 1798919487
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 74796,
+  "discovery_priority_cycle": 74824,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
