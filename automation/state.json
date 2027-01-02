@@ -1,5 +1,5 @@
 {
-  "cursor": "Q142393756",
+  "cursor": "Q74955156",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -94192,12 +94192,39 @@
       "commonsSha": "74b84c8aa38e92116644e02895b4ddf97e10a04f",
       "sha256": "9a7d9a39f464bafc5f5a45185c25c460a54956a01267d0b265ae417cab9d926a",
       "sourceThumbnailSha256": "9a7d9a39f464bafc5f5a45185c25c460a54956a01267d0b265ae417cab9d926a"
+    },
+    {
+      "id": "wc-4e4c908d45bdc056aecce60d4c58d7c77c6f6793",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/387dcdf9be2112c213fd6aac643c7bfec6a0a7bf12135933262028b008f212aa.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_IAA_2023_1X7A0503.jpg",
+      "sourceName": "File:BYD Seal IAA 2023 1X7A0503.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/0/01/BYD_Seal_IAA_2023_1X7A0503.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Seal IAA 2023 1X7A0503.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "4e4c908d45bdc056aecce60d4c58d7c77c6f6793",
+      "sha256": "387dcdf9be2112c213fd6aac643c7bfec6a0a7bf12135933262028b008f212aa",
+      "sourceThumbnailSha256": "535e1e2db3a36aa481d7cec696317c1047616707b04513cc673f2471be0dac1e"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5606,
+  "balance_scan_offset": 5608,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1845,
+  "balance_priority_cycle": 1846,
   "model_retry_after": {
     "Q30753091": 1798858882,
     "Q140322232": 1798858912,
@@ -94235,11 +94262,12 @@
     "Q125739580": 1798869709,
     "Q126689651": 1798869710,
     "Q126689657": 1798869710,
-    "Q135532758": 1798869710
+    "Q135532758": 1798869710,
+    "Q116821965": 1798869745
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 69263,
+  "discovery_priority_cycle": 69268,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -94416,11 +94444,11 @@
     },
     "nested-2015-19": {
       "cursor": "",
-      "until": 1798838363
+      "until": 1798869749
     },
     "direct-2015-19": {
-      "cursor": "",
-      "until": 1798838438
+      "cursor": "Q74955156",
+      "until": 0
     },
     "subclass-2015-19": {
       "cursor": "",
