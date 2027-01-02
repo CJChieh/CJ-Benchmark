@@ -94902,12 +94902,39 @@
       "commonsSha": "5a7e92cfcbd071e6d7883addcbc04c2e0ce80684",
       "sha256": "bdac128f20238e3a4d34ff70da3c0a31f276134f5c41994ffb8511e4b2d8e59e",
       "sourceThumbnailSha256": "fb952593e54a7633fceab23b63d40000f1a5aa0e2ec4dd596ebd778def9066c7"
+    },
+    {
+      "id": "wc-338ce3317304fd9e62f38745a8194e8e761e6ddb",
+      "vehicleId": "wd-q111594172",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lamborghini",
+      "model": "Lamborghini Hurac\u00e1n Tecnica",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/418c3de2ab351a9f7f1a18cf9e1de3eb498aadc74d4cfb26b1fe5fdbd59bf985.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Tecnica.jpg",
+      "sourceName": "File:Lamborghini Hurac\u00e1n Tecnica.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Lamborghini_Hurac%C3%A1n_Tecnica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lamborghini Hurac\u00e1n Tecnica.jpg \u2014 Alexandre Prevot | https://www.flickr.com/photos/32569229@N06/54585077705/ | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 2.0",
+      "licenseKey": "cc-by-sa-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commonsSha": "338ce3317304fd9e62f38745a8194e8e761e6ddb",
+      "sha256": "418c3de2ab351a9f7f1a18cf9e1de3eb498aadc74d4cfb26b1fe5fdbd59bf985",
+      "sourceThumbnailSha256": "2f0b54a104435a723b462b10c049889f77dccd72e6889fb229e6845bf45a7904"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5950,
+  "balance_scan_offset": 5951,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1920,
+  "balance_priority_cycle": 1921,
   "model_retry_after": {
     "Q107108337": 1798902147,
     "Q99643351": 1798902222,
