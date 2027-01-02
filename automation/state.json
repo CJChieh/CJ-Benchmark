@@ -1,5 +1,5 @@
 {
-  "cursor": "Q125251713",
+  "cursor": "Q136388844",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -94165,59 +94165,40 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9898
       }
+    },
+    {
+      "id": "wc-74b84c8aa38e92116644e02895b4ddf97e10a04f",
+      "vehicleId": "wd-q48756503",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Clio V",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/9a7d9a39f464bafc5f5a45185c25c460a54956a01267d0b265ae417cab9d926a.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_TCe100_Techno_BF_Black_Diamond_(23).jpg",
+      "sourceName": "File:Renault Clio TCe100 Techno BF Black Diamond (23).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/7/77/Renault_Clio_TCe100_Techno_BF_Black_Diamond_%2823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Renault Clio TCe100 Techno BF Black Diamond (23).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "74b84c8aa38e92116644e02895b4ddf97e10a04f",
+      "sha256": "9a7d9a39f464bafc5f5a45185c25c460a54956a01267d0b265ae417cab9d926a",
+      "sourceThumbnailSha256": "9a7d9a39f464bafc5f5a45185c25c460a54956a01267d0b265ae417cab9d926a"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5598,
+  "balance_scan_offset": 5600,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1843,
+  "balance_priority_cycle": 1844,
   "model_retry_after": {
-    "Q137477579": 1798838507,
-    "Q137579308": 1798838508,
-    "Q142282633": 1798838509,
-    "Q86671945": 1798838510,
-    "Q97120015": 1798838511,
-    "Q142282231": 1798838512,
-    "Q107357059": 1798838581,
-    "Q112269712": 1798838582,
-    "Q133828814": 1798838583,
-    "Q129177268": 1798838585,
-    "Q115668517": 1798838586,
-    "Q122774173": 1798838588,
-    "Q25158719": 1798838657,
-    "Q105340427": 1798838659,
-    "Q56319401": 1798838660,
-    "Q23058524": 1798838661,
-    "Q44954423": 1798838666,
-    "Q142282511": 1798838667,
-    "Q116044540": 1798838736,
-    "Q56307011": 1798838738,
-    "Q114608144": 1798838740,
-    "Q113288890": 1798838742,
-    "Q113380367": 1798838744,
-    "Q114344844": 1798838745,
-    "Q137921385": 1798838813,
-    "Q125491308": 1798838814,
-    "Q125961985": 1798838816,
-    "Q131190341": 1798838817,
-    "Q113960878": 1798838819,
-    "Q130526133": 1798838822,
-    "Q120278400": 1798838890,
-    "Q109967114": 1798838892,
-    "Q116821965": 1798838893,
-    "Q135084540": 1798838895,
-    "Q111666705": 1798838897,
-    "Q127874036": 1798838899,
-    "Q28064385": 1798838968,
-    "Q106628175": 1798838970,
-    "Q61986597": 1798838973,
-    "Q63036057": 1798838978,
-    "Q64019734": 1798838979,
-    "Q55523987": 1798838981,
-    "Q127792241": 1798847954,
-    "Q123470261": 1798847955,
-    "Q136088543": 1798847957,
-    "Q106793330": 1798847959,
     "Q30753091": 1798858882,
     "Q140322232": 1798858912,
     "Q106553049": 1798858916,
@@ -94238,11 +94219,15 @@
     "Q118288024": 1798860079,
     "Q114840014": 1798860080,
     "Q124790537": 1798860087,
-    "Q125251713": 1798860087
+    "Q125251713": 1798860087,
+    "Q64151961": 1798869638,
+    "Q109535581": 1798869668,
+    "Q111924369": 1798869669,
+    "Q136388844": 1798869670
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 69256,
+  "discovery_priority_cycle": 69259,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -94383,7 +94368,7 @@
   "v20_lanes": {
     "subclass-2020+": {
       "cursor": "",
-      "until": 1798838204
+      "until": 1798869646
     },
     "category-2015-19": {
       "cursor": "",
@@ -94403,11 +94388,11 @@
     },
     "nested-2020+": {
       "cursor": "",
-      "until": 1798838204
+      "until": 1798869646
     },
     "category-2020+": {
       "cursor": "",
-      "until": 1798838204
+      "until": 1798869646
     },
     "subtype-2015-19": {
       "cursor": "",
@@ -94434,5 +94419,5 @@
     "Q24732059",
     "Q99643351"
   ],
-  "search_backoff_until": 1798839081
+  "search_backoff_until": 1798849838
 }
