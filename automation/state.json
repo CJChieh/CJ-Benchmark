@@ -1,5 +1,5 @@
 {
-  "cursor": "Q136388844",
+  "cursor": "Q142393756",
   "vehicles": [
     {
       "id": "wd-q1002352",
@@ -94875,12 +94875,39 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9884
       }
+    },
+    {
+      "id": "wc-5a7e92cfcbd071e6d7883addcbc04c2e0ce80684",
+      "vehicleId": "wd-q48756503",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Renault",
+      "model": "Renault Clio V",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/bdac128f20238e3a4d34ff70da3c0a31f276134f5c41994ffb8511e4b2d8e59e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_TCe100_Techno_BF_Black_Diamond_(76).jpg",
+      "sourceName": "File:Renault Clio TCe100 Techno BF Black Diamond (76).jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Renault_Clio_TCe100_Techno_BF_Black_Diamond_%2876%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Renault Clio TCe100 Techno BF Black Diamond (76).jpg \u2014 Damian B Oh | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "5a7e92cfcbd071e6d7883addcbc04c2e0ce80684",
+      "sha256": "bdac128f20238e3a4d34ff70da3c0a31f276134f5c41994ffb8511e4b2d8e59e",
+      "sourceThumbnailSha256": "fb952593e54a7633fceab23b63d40000f1a5aa0e2ec4dd596ebd778def9066c7"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5947,
+  "balance_scan_offset": 5950,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1919,
+  "balance_priority_cycle": 1920,
   "model_retry_after": {
     "Q107108337": 1798902147,
     "Q99643351": 1798902222,
@@ -94917,11 +94944,19 @@
     "Q97159640": 1798918338,
     "Q109535581": 1798918342,
     "Q111924369": 1798918343,
-    "Q136388844": 1798918344
+    "Q136388844": 1798918344,
+    "Q21233131": 1798918384,
+    "Q64151961": 1798918386,
+    "Q117945143": 1798918402,
+    "Q124369066": 1798918402,
+    "Q125739580": 1798918403,
+    "Q126689651": 1798918403,
+    "Q126689657": 1798918403,
+    "Q135532758": 1798918404
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 74635,
+  "discovery_priority_cycle": 74639,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
@@ -95090,11 +95125,11 @@
     },
     "subtype-2015-19": {
       "cursor": "",
-      "until": 1798891430
+      "until": 1798918395
     },
     "brand-2020+": {
       "cursor": "",
-      "until": 1798891430
+      "until": 1798918395
     },
     "nested-2015-19": {
       "cursor": "",
