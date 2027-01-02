@@ -95037,12 +95037,39 @@
       "commonsSha": "f6ebffc617bb3a3e9067161ea4fd67aab34587bf",
       "sha256": "e0562653b3cb38cd6dcaa39d68a89cfc2a3bd56bbd963a0a202761ad27db313d",
       "sourceThumbnailSha256": "4fc18d5c1305692fc21d998f93c0ccefdb97b8f934a3c24b7540ad8aca0c7791"
+    },
+    {
+      "id": "wc-8938de962b0acaffc3a85ac03a34eb148dbbba82",
+      "vehicleId": "wd-q78154512",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Mercedes-Benz",
+      "model": "Mercedes-Benz H247",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/db1e46addc4d2110b2f54b914ad4f58982df35137ca647ece0587251b6cba4df.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_frontview_of_the_model_car_of_Mercedes-Benz_GLA_200d_4MATIC_(H247)_ver.Attack_on_Titan.jpg",
+      "sourceName": "File:The frontview of the model car of Mercedes-Benz GLA 200d 4MATIC (H247) ver.Attack on Titan.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/e/ea/The_frontview_of_the_model_car_of_Mercedes-Benz_GLA_200d_4MATIC_%28H247%29_ver.Attack_on_Titan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:The frontview of the model car of Mercedes-Benz GLA 200d 4MATIC (H247) ver.Attack on Titan.jpg \u2014 Tokumeigakarinoaoshima | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "8938de962b0acaffc3a85ac03a34eb148dbbba82",
+      "sha256": "db1e46addc4d2110b2f54b914ad4f58982df35137ca647ece0587251b6cba4df",
+      "sourceThumbnailSha256": "e4b6a7b5f39c9c497aea70d7c0c4336ffca78a20bdc2bafb114d2d0ca349a32e"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5998,
+  "balance_scan_offset": 6004,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1931,
+  "balance_priority_cycle": 1932,
   "model_retry_after": {
     "Q107108337": 1798902147,
     "Q99643351": 1798902222,
@@ -95130,11 +95157,16 @@
     "Q112269712": 1798919515,
     "Q133828814": 1798919516,
     "Q129177268": 1798919518,
-    "Q134375827": 1798919519
+    "Q134375827": 1798919519,
+    "Q44954381": 1798919557,
+    "Q65147399": 1798919558,
+    "Q90020491": 1798919562,
+    "Q29578348": 1798919563,
+    "Q28064385": 1798919567
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 74852,
+  "discovery_priority_cycle": 74880,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
