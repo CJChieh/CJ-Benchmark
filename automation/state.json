@@ -94536,20 +94536,40 @@
         "suggestedDomain": "Exterior",
         "relativeScore": 0.9848
       }
+    },
+    {
+      "id": "wc-91f64991915dca422edceaf1a427ae03df153b2c",
+      "vehicleId": "wd-q114414285",
+      "editionId": null,
+      "variantId": null,
+      "brand": "BYD",
+      "model": "Seal",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/647414ece99c366befd4f88451f7e4dddbfd63dfab9e9c5a72876971a18fa7a4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_GIMS_2024_1X7A2366.jpg",
+      "sourceName": "File:BYD Seal GIMS 2024 1X7A2366.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/dc/BYD_Seal_GIMS_2024_1X7A2366.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:BYD Seal GIMS 2024 1X7A2366.jpg \u2014 Alexander-93 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "91f64991915dca422edceaf1a427ae03df153b2c",
+      "sha256": "647414ece99c366befd4f88451f7e4dddbfd63dfab9e9c5a72876971a18fa7a4",
+      "sourceThumbnailSha256": "d3939e53e51219c60754eb825e7b7d9beed8b6efd0095a1ca8140a7f4f3ef49d"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5788,
+  "balance_scan_offset": 5791,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1882,
+  "balance_priority_cycle": 1883,
   "model_retry_after": {
-    "Q116821965": 1798869745,
-    "Q114414285": 1798869771,
-    "Q135084540": 1798869772,
-    "Q111666705": 1798869774,
-    "Q127874036": 1798869776,
-    "Q114257197": 1798869778,
-    "Q106069882": 1798869780,
     "Q24514423": 1798869823,
     "Q124796254": 1798869824,
     "Q44954423": 1798869829,
@@ -94693,7 +94713,9 @@
     "Q122774173": 1798891322,
     "Q96472452": 1798891324,
     "Q96337308": 1798891326,
-    "Q136388844": 1798891331
+    "Q136388844": 1798891331,
+    "Q106069882": 1798891395,
+    "Q116821965": 1798891397
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
