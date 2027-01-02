@@ -94327,12 +94327,39 @@
       "commonsSha": "8812cf05d7f24969c69633c14d0eeabe08f67f1e",
       "sha256": "e0715e6517398fa78aecd425e09c189cc550df1b2025b3ab94a5bc0925068acd",
       "sourceThumbnailSha256": "e1130a4d929869defbaa84c86a3f9628495ddb3f7ce4b3a466650224420a7f81"
+    },
+    {
+      "id": "wc-dbcc60e346ab7322313180dd58bb8a0af57df24e",
+      "vehicleId": "wd-q105975708",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Kia",
+      "model": "EV6",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/f06919121dfd6425bc5bea9e0c4139098c5478cfcf044330c9c78f15853e52ca.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV6_p%C3%A5_Gardermoen,_Oslo.jpg",
+      "sourceName": "File:Kia EV6 p\u00e5 Gardermoen, Oslo.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Kia_EV6_p%C3%A5_Gardermoen%2C_Oslo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Kia EV6 p\u00e5 Gardermoen, Oslo.jpg \u2014 Ssu | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "dbcc60e346ab7322313180dd58bb8a0af57df24e",
+      "sha256": "f06919121dfd6425bc5bea9e0c4139098c5478cfcf044330c9c78f15853e52ca",
+      "sourceThumbnailSha256": "c43aad6ce5ebc5dee1a2e4ca37f9921494d256e1b23ae5c7e5cbdc1d4ff22d1f"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5682,
+  "balance_scan_offset": 5687,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1860,
+  "balance_priority_cycle": 1861,
   "model_retry_after": {
     "Q30753091": 1798858882,
     "Q140322232": 1798858912,
@@ -94441,7 +94468,11 @@
     "Q123485459": 1798870431,
     "Q135557750": 1798870433,
     "Q97171485": 1798870433,
-    "Q60747116": 1798870472
+    "Q60747116": 1798870472,
+    "Q127792241": 1798870501,
+    "Q123470261": 1798870502,
+    "Q136088543": 1798870504,
+    "Q123498159": 1798870507
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
