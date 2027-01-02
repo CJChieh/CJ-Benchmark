@@ -94671,12 +94671,39 @@
       "commonsSha": "880c375768970f0ce5fc107b01befcbac23bd4c7",
       "sha256": "6dfc90956ea8f8c00e83954493eb8c6a08cc1e02ca82933343fb1755711f06b5",
       "sourceThumbnailSha256": "bf287621a2bcbc99f5efb356df6bc915a979348d89d0ebeec17f9abd96321c9d"
+    },
+    {
+      "id": "wc-3baed47ad25ab302ca75c018d193324a5648d630",
+      "vehicleId": "wd-q111594172",
+      "editionId": null,
+      "variantId": null,
+      "brand": "Lamborghini",
+      "model": "Lamborghini Hurac\u00e1n Tecnica",
+      "year": "Unspecified",
+      "kind": "Reference",
+      "type": "Unspecified",
+      "categories": [
+        "Unclassified"
+      ],
+      "detail": "Unclassified",
+      "description": "Model-level image linked by verified Commons category or Wikidata/Commons metadata. Interior/exterior may also use Commons description text. Component tags use explicit file-title or model-specific category evidence only; exact generation, trim and photo year are unconfirmed.",
+      "image": "assets/auto/0decf50d356a8ff6afc181b67f8a38bcadb08436db57da9717a3dcaf70dcbed8.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Tecnica_6.jpg",
+      "sourceName": "File:Lamborghini Huracan Tecnica 6.jpg",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Lamborghini_Huracan_Tecnica_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "credit": "File:Lamborghini Huracan Tecnica 6.jpg \u2014 Calreyn88 | Own work | Wikimedia Commons; thumbnail resized; re-encoded to WebP",
+      "license": "CC BY-SA 4.0",
+      "licenseKey": "cc-by-sa-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSha": "3baed47ad25ab302ca75c018d193324a5648d630",
+      "sha256": "0decf50d356a8ff6afc181b67f8a38bcadb08436db57da9717a3dcaf70dcbed8",
+      "sourceThumbnailSha256": "6d2c3a9c397674fa04020f1216df725ebe4278eca27c3bf3bc5c23ec7e29c437"
     }
   ],
   "modern_last_action": "enrich",
-  "balance_scan_offset": 5892,
+  "balance_scan_offset": 5897,
   "balance_generation": "19.1",
-  "balance_priority_cycle": 1901,
+  "balance_priority_cycle": 1902,
   "model_retry_after": {
     "Q120562322": 1798870903,
     "Q44954381": 1798871081,
@@ -94832,11 +94859,15 @@
     "Q115676404": 1798892433,
     "Q124302862": 1798892433,
     "Q108377456": 1798892434,
-    "Q105975708": 1798892438
+    "Q105975708": 1798892438,
+    "Q123485459": 1798892459,
+    "Q106859601": 1798892461,
+    "Q104904487": 1798892462,
+    "Q99342695": 1798892464
   },
   "earlier_cursor": "Q24732059",
   "discovery_generation": "19.1",
-  "discovery_priority_cycle": 72220,
+  "discovery_priority_cycle": 72248,
   "model_year_cache": {
     "Q106069882": 2021,
     "Q107938216": 2022,
